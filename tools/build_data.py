@@ -70,6 +70,26 @@ def check(name, text):
         raise SystemExit(1)
 
 
+# Texts over GitHub's upload limit are stored as two part files, split at a
+# verse boundary; concatenating the parts reproduces the source exactly.
+SPLIT = {"bible-web.txt", "tanakh-hebrew-wlc.txt"}
+
+
+def write_data(name, text):
+    if name not in SPLIT:
+        (DATA / name).write_text(text, encoding="utf-8")
+        return
+    lines = text.splitlines(keepends=True)
+    half = len(lines) // 2
+    stem = name[:-4]
+    (DATA / f"{stem}-1.txt").write_text("".join(lines[:half]), encoding="utf-8")
+    (DATA / f"{stem}-2.txt").write_text("".join(lines[half:]), encoding="utf-8")
+    full = DATA / name
+    if full.exists():
+        full.unlink()
+    print(f"{name}: split into {stem}-1.txt + {stem}-2.txt")
+
+
 def build_ebible():
     for out_name, zip_name in EBIBLE.items():
         url = f"https://ebible.org/Scriptures/{zip_name}"
@@ -80,7 +100,7 @@ def build_ebible():
         if not text.endswith("\n"):
             text += "\n"
         check(out_name, text)
-        (DATA / out_name).write_text(text, encoding="utf-8")
+        write_data(out_name, text)
 
 
 QURAN_HEADER = """# Holy Shelf data file. One ayah per line: Qnnn 1:verse text
@@ -116,7 +136,7 @@ def build_quran():
         if len(surahs) != 114 or total != 6236:
             raise SystemExit(f"{out_name}: surahs={len(surahs)} ayahs={total}, want 114/6236")
         print(f"{out_name}: surahs=114 ayahs=6236 ok")
-        (DATA / out_name).write_text("\n".join(lines) + "\n", encoding="utf-8")
+        write_data(out_name, "\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":

@@ -11,14 +11,18 @@ Retrieved 2026-12-10. Regenerate with `python3 tools/build_data.py`
 | File | Text | Source | License / terms | Counts |
 |---|---|---|---|---|
 | `data/bible-kjv.txt` | King James (Authorized) Version, standardized text of 1769, protocanon only | eBible.org `eng-kjv2006_vpl.zip` | Public domain. Caveat: letters patent mean printing in the United Kingdom (or importing printed copies into the UK) needs permission. Text courtesy of eBible.org. | 66 books, 1,189 chapters, 31,102 verses |
-| `data/bible-web.txt` | World English Bible, including deuterocanonical books | eBible.org `eng-web_vpl.zip` | Public domain. "World English Bible" is a trademark of eBible.org. Text courtesy of eBible.org. | 81 books, 1,402 chapters, 38,058 verses |
+| `data/bible-web-1.txt` + `data/bible-web-2.txt` | World English Bible, including deuterocanonical books | eBible.org `eng-web_vpl.zip` | Public domain. "World English Bible" is a trademark of eBible.org. Text courtesy of eBible.org. | 81 books, 1,402 chapters, 38,058 verses |
 | `data/bible-asv.txt` | American Standard Version (1901) | eBible.org `eng-asv_vpl.zip` | Public domain. Text courtesy of eBible.org. | 66 books, 1,189 chapters, 31,102 verses |
 | `data/tanakh-jps1917.txt` | JPS TaNaKH 1917 (Jewish Publication Society) | eBible.org `engjps_vpl.zip` | Public domain. Text courtesy of eBible.org. | 39 books, 929 chapters, 23,145 verses |
-| `data/tanakh-hebrew-wlc.txt` | Westminster Leningrad Codex Hebrew text | eBible.org `hboWLC_vpl.zip` | Public domain. Text courtesy of eBible.org. (Lemma/morphology data in the source archive is CC BY-SA; this site uses the text only.) | 39 books, 929 chapters, 23,213 verses |
+| `data/tanakh-hebrew-wlc-1.txt` + `data/tanakh-hebrew-wlc-2.txt` | Westminster Leningrad Codex Hebrew text | eBible.org `hboWLC_vpl.zip` | Public domain. Text courtesy of eBible.org. (Lemma/morphology data in the source archive is CC BY-SA; this site uses the text only.) | 39 books, 929 chapters, 23,213 verses |
 | `data/quran-arabic-uthmani.txt` | Qur'an, Arabic Uthmani text | Tanzil Project via AlQuran Cloud API (`quran-uthmani`) | CC BY 3.0, verbatim copy. Attribution: Tanzil Project (https://tanzil.net). **Changing the Arabic text is not allowed.** The notice is kept in the data file header and in the reader. | 114 surahs, 6,236 ayahs |
 | `data/quran-pickthall.txt` | Qur'an English translation, Mohammed Marmaduke William Pickthall (1930) | Tanzil Project via AlQuran Cloud API (`en.pickthall`) | Non-commercial use with credit, per Tanzil translation terms; the 1930 translation itself is out of copyright in most jurisdictions. Credited in the data file header and in the reader. | 114 surahs, 6,236 ayahs |
 
 ## Transformations
+
+- Two texts larger than GitHub's upload limit are stored as two part files
+  each, split at a verse boundary; the reader joins them back together.
+  Concatenating the parts reproduces the source file exactly.
 
 - Bible and Tanakh verse-per-line files are copied from the eBible.org
   archives unchanged, except the Hebrew WLC file: 10 verses leak stripped

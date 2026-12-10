@@ -43,11 +43,11 @@ const WORKS = {
     meta:"66–81 books · 1,189–1,402 chapters",
     defaultBook:"GEN",
     versions:{
-      kjv:{label:"King James Version",short:"KJV",file:"data/bible-kjv.txt",lang:"English · 1611/1769",
+      kjv:{label:"King James Version",short:"KJV",files:["data/bible-kjv.txt"],lang:"English · 1611/1769",
         source:"King James (Authorized) Version, standardized text of 1769, protocanon only. Public domain (UK Crown-rights caveat for print in the United Kingdom). Text courtesy of eBible.org."},
-      web:{label:"World English Bible",short:"WEB",file:"data/bible-web.txt",lang:"English · modern",
+      web:{label:"World English Bible",short:"WEB",files:["data/bible-web-1.txt","data/bible-web-2.txt"],lang:"English · modern",
         source:"World English Bible, including the deuterocanonical books. Public domain; “World English Bible” is a trademark of eBible.org. Text courtesy of eBible.org."},
-      asv:{label:"American Standard Version",short:"ASV",file:"data/bible-asv.txt",lang:"English · 1901",
+      asv:{label:"American Standard Version",short:"ASV",files:["data/bible-asv.txt"],lang:"English · 1901",
         source:"American Standard Version (1901). Public domain. Text courtesy of eBible.org."}
     }
   },
@@ -57,9 +57,9 @@ const WORKS = {
     meta:"39 books · 929 chapters · Torah = first five",
     defaultBook:"GEN",
     versions:{
-      jps1917:{label:"JPS 1917 English",short:"JPS 1917",file:"data/tanakh-jps1917.txt",lang:"English · 1917",
+      jps1917:{label:"JPS 1917 English",short:"JPS 1917",files:["data/tanakh-jps1917.txt"],lang:"English · 1917",
         source:"JPS TaNaKH 1917, Jewish Publication Society. Public domain. Text courtesy of eBible.org. Chapter and verse numbering follows the English convention; the Hebrew numbering sometimes differs."},
-      "hebrew-wlc":{label:"Hebrew — Westminster Leningrad Codex",short:"Hebrew",file:"data/tanakh-hebrew-wlc.txt",lang:"Biblical Hebrew",rtl:true,
+      "hebrew-wlc":{label:"Hebrew — Westminster Leningrad Codex",short:"Hebrew",files:["data/tanakh-hebrew-wlc-1.txt","data/tanakh-hebrew-wlc-2.txt"],lang:"Biblical Hebrew",rtl:true,
         source:"Westminster Leningrad Codex Hebrew text. Public domain. Text courtesy of eBible.org. Chapter and verse numbering follows the Hebrew convention; the English numbering sometimes differs."}
     }
   },
@@ -69,9 +69,9 @@ const WORKS = {
     meta:"114 surahs · 6,236 ayahs",
     defaultBook:"Q001",
     versions:{
-      pickthall:{label:"Pickthall English",short:"Pickthall",file:"data/quran-pickthall.txt",lang:"English · 1930",
+      pickthall:{label:"Pickthall English",short:"Pickthall",files:["data/quran-pickthall.txt"],lang:"English · 1930",
         source:"English translation by Mohammed Marmaduke William Pickthall (1930), via the Tanzil Project and AlQuran Cloud, non-commercial use with credit."},
-      arabic:{label:"Arabic — Uthmani",short:"Arabic",file:"data/quran-arabic-uthmani.txt",lang:"Arabic",rtl:true,
+      arabic:{label:"Arabic — Uthmani",short:"Arabic",files:["data/quran-arabic-uthmani.txt"],lang:"Arabic",rtl:true,
         source:"Arabic Uthmani text from the Tanzil Project (tanzil.net), CC BY 3.0, copied verbatim via AlQuran Cloud. The Arabic text must not be changed; keep this attribution."}
     }
   }
@@ -97,9 +97,12 @@ async function loadVersion(workId, versionId){
   const key = workId + "/" + versionId;
   if (cache.has(key)) return cache.get(key);
   const version = WORKS[workId].versions[versionId];
-  const res = await fetch(version.file);
-  if (!res.ok) throw new Error("Could not load " + version.file + " (" + res.status + ")");
-  const text = await res.text();
+  const parts = await Promise.all(version.files.map(async f => {
+    const res = await fetch(f);
+    if (!res.ok) throw new Error("Could not load " + f + " (" + res.status + ")");
+    return res.text();
+  }));
+  const text = parts.join("");
   const books = new Map(); const order = [];
   for (const line of text.split("\n")){
     if (!line || line[0] === "#") continue;
