@@ -29,7 +29,6 @@ button{cursor:pointer}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
 .topbar{
-  position:sticky;top:0;z-index:20;
   display:flex;align-items:center;justify-content:space-between;gap:12px;
   padding:10px 18px;
   background:color-mix(in srgb, var(--bg) 88%, transparent);
@@ -107,7 +106,6 @@ html[data-theme="light"] .btn{color:#fffaf0}
 .controls{
   display:flex;flex-wrap:wrap;gap:9px;align-items:center;
   background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;
-  position:sticky;top:57px;z-index:15;
 }
 .controls label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);display:flex;flex-direction:column;gap:4px}
 .controls select{
@@ -163,8 +161,18 @@ html[data-theme="light"] .btn{color:#fffaf0}
 @media (max-width:720px){
   .compare-head{display:none}
   .compare-row{grid-template-columns:1fr;gap:4px}
-  .controls{top:53px}
-  .controls select{max-width:160px}
+  .topbar{padding:8px 12px;flex-wrap:nowrap}
+  .brand{font-size:1.02rem}
+  .top-actions{flex-wrap:nowrap;gap:5px;overflow-x:auto;justify-content:flex-end}
+  .top-actions button,.top-link{padding:5px 9px;font-size:.82rem;white-space:nowrap}
+  main{padding:18px 12px 50px}
+  .reader-title{font-size:1.9rem}
+  .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+  .controls label{min-width:0}
+  .controls select{width:100%;max-width:none;padding:8px;font-size:.95rem}
+  .controls .spacer{display:none}
+  .ctl-btn{padding:8px 6px;font-size:.9rem;text-align:center}
+  .chapter-card{padding:20px 16px}
 }
 .chapter-nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
 .chapter-nav a{
