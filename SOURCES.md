@@ -1,0 +1,43 @@
+# Sources & licenses
+
+Every text on The Holy Shelf is public domain or openly licensed. Ancient
+texts may be free while a particular translation is copyrighted, so each
+version below was checked before import. Modern translations (NIV, ESV, the
+new JPS Tanakh, etc.) are **not** hosted without a license.
+
+Retrieved 2026-12-10. Regenerate with `python3 tools/build_data.py`
+(the script verifies book/chapter/verse counts and fails on mismatch).
+
+| File | Text | Source | License / terms | Counts |
+|---|---|---|---|---|
+| `data/bible-kjv.txt` | King James (Authorized) Version, standardized text of 1769, protocanon only | eBible.org `eng-kjv2006_vpl.zip` | Public domain. Caveat: letters patent mean printing in the United Kingdom (or importing printed copies into the UK) needs permission. Text courtesy of eBible.org. | 66 books, 1,189 chapters, 31,102 verses |
+| `data/bible-web.txt` | World English Bible, including deuterocanonical books | eBible.org `eng-web_vpl.zip` | Public domain. "World English Bible" is a trademark of eBible.org. Text courtesy of eBible.org. | 81 books, 1,402 chapters, 38,058 verses |
+| `data/bible-asv.txt` | American Standard Version (1901) | eBible.org `eng-asv_vpl.zip` | Public domain. Text courtesy of eBible.org. | 66 books, 1,189 chapters, 31,102 verses |
+| `data/tanakh-jps1917.txt` | JPS TaNaKH 1917 (Jewish Publication Society) | eBible.org `engjps_vpl.zip` | Public domain. Text courtesy of eBible.org. | 39 books, 929 chapters, 23,145 verses |
+| `data/tanakh-hebrew-wlc.txt` | Westminster Leningrad Codex Hebrew text | eBible.org `hboWLC_vpl.zip` | Public domain. Text courtesy of eBible.org. (Lemma/morphology data in the source archive is CC BY-SA; this site uses the text only.) | 39 books, 929 chapters, 23,213 verses |
+| `data/quran-arabic-uthmani.txt` | Qur'an, Arabic Uthmani text | Tanzil Project via AlQuran Cloud API (`quran-uthmani`) | CC BY 3.0, verbatim copy. Attribution: Tanzil Project (https://tanzil.net). **Changing the Arabic text is not allowed.** The notice is kept in the data file header and in the reader. | 114 surahs, 6,236 ayahs |
+| `data/quran-pickthall.txt` | Qur'an English translation, Mohammed Marmaduke William Pickthall (1930) | Tanzil Project via AlQuran Cloud API (`en.pickthall`) | Non-commercial use with credit, per Tanzil translation terms; the 1930 translation itself is out of copyright in most jurisdictions. Credited in the data file header and in the reader. | 114 surahs, 6,236 ayahs |
+
+## Transformations
+
+- Bible and Tanakh verse-per-line files are copied from the eBible.org
+  archives unchanged, except the Hebrew WLC file: 10 verses leak stripped
+  markup fragments for large/suspended letters (for example in
+  Deuteronomy 6:4). The markup is removed and the letters kept.
+- Qur'an texts were converted from AlQuran Cloud JSON to the same
+  verse-per-line format (`Qnnn 1:verse text`) without changing the words.
+  A leading byte-order mark in the API response was stripped.
+- No text is edited, abridged, or censored. Chapter/verse numbering follows
+  each source; Hebrew and English numbering sometimes differ (for example
+  Malachi 3:23–24 in Hebrew is Malachi 4:5–6 in English), which the reader
+  notes where relevant.
+
+## Planned shelves — rights notes
+
+- **Mishnah & Talmud:** Sefaria's library. Classical texts are public
+  domain; Sefaria translations are generally CC BY-SA, some modern
+  translations CC BY-NC. Each version's license gets checked before import.
+- **Buddhist canon:** Dhammapada, Pali Canon suttas, Heart/Diamond Sutras —
+  only public-domain or openly licensed translations.
+- **Rastafari:** Kebra Nagast, Holy Piby, The Promised Key, Haile Selassie
+  speeches — full text only where rights are clear, link out where not.

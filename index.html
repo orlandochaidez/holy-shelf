@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The Holy Shelf — full sacred texts from many traditions, free to read, search, and compare. Bible, Torah and Tanakh, and Qur'an, with more shelves coming.">
+<meta name="theme-color" content="#14100b">
+<title>The Holy Shelf</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2314100b'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23d4a94e' font-family='Georgia,serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">✦</span> The Holy Shelf</a>
+  <nav class="top-actions" aria-label="Shelf tools">
+    <button id="btn-random" type="button" title="Open a random passage">Random</button>
+    <a class="top-link" href="#/bookmarks">Bookmarks</a>
+    <a class="top-link" href="#/search">Search</a>
+    <button id="btn-theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="site-footer">
+  <p>Free to read. Every text keeps its source and license line in the reader.
+  Full ledger in <a href="SOURCES.md">SOURCES.md</a>.</p>
+  <p class="footer-sub">Presented neutrally, unedited — the good, the bad, and the ugly.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

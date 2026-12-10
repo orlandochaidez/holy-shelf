@@ -1,0 +1,526 @@
+"use strict";
+/* The Holy Shelf — static reader. Data files are one verse per line:
+   BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
+
+const BOOK_NAMES = {
+  GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
+  JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
+  "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
+  EZR:"Ezra",NEH:"Nehemiah",EST:"Esther",JOB:"Job",PSA:"Psalms",PRO:"Proverbs",
+  ECC:"Ecclesiastes",SOL:"Song of Solomon",ISA:"Isaiah",JER:"Jeremiah",
+  LAM:"Lamentations",EZE:"Ezekiel",DAN:"Daniel",HOS:"Hosea",JOE:"Joel",
+  AMO:"Amos",OBA:"Obadiah",JON:"Jonah",MIC:"Micah",NAH:"Nahum",HAB:"Habakkuk",
+  ZEP:"Zephaniah",HAG:"Haggai",ZEC:"Zechariah",MAL:"Malachi",
+  TOB:"Tobit",JDT:"Judith",ESG:"Esther (Greek)",WIS:"Wisdom of Solomon",
+  SIR:"Sirach",BAR:"Baruch","1MA":"1 Maccabees","2MA":"2 Maccabees",
+  "1ES":"1 Esdras",PRM:"Prayer of Manasseh",PSX:"Psalm 151","3MA":"3 Maccabees",
+  "4ES":"2 Esdras","4MA":"4 Maccabees",DNG:"Daniel (Greek)",
+  MAT:"Matthew",MAR:"Mark",LUK:"Luke",JOH:"John",ACT:"Acts",ROM:"Romans",
+  "1CO":"1 Corinthians","2CO":"2 Corinthians",GAL:"Galatians",EPH:"Ephesians",
+  PHI:"Philippians",COL:"Colossians","1TH":"1 Thessalonians","2TH":"2 Thessalonians",
+  "1TI":"1 Timothy","2TI":"2 Timothy",TIT:"Titus",PHM:"Philemon",HEB:"Hebrews",
+  JAM:"James","1PE":"1 Peter","2PE":"2 Peter","1JO":"1 John","2JO":"2 John",
+  "3JO":"3 John",JUD:"Jude",REV:"Revelation"
+};
+const HEBREW_NAMES = {
+  GEN:"בראשית",EXO:"שמות",LEV:"ויקרא",NUM:"במדבר",DEU:"דברים",JOS:"יהושע",
+  JDG:"שופטים","1SA":"שמואל א","2SA":"שמואל ב","1KI":"מלכים א","2KI":"מלכים ב",
+  ISA:"ישעיהו",JER:"ירמיהו",EZE:"יחזקאל",HOS:"הושע",JOE:"יואל",AMO:"עמוס",
+  OBA:"עובדיה",JON:"יונה",MIC:"מיכה",NAH:"נחום",HAB:"חבקוק",ZEP:"צפניה",
+  HAG:"חגי",ZEC:"זכריה",MAL:"מלאכי",PSA:"תהלים",PRO:"משלי",JOB:"איוב",
+  SOL:"שיר השירים",RUT:"רות",LAM:"איכה",ECC:"קהלת",EST:"אסתר",DAN:"דניאל",
+  EZR:"עזרא",NEH:"נחמיה","1CH":"דברי הימים א","2CH":"דברי הימים ב"
+};
+const TANAKH_ORDER = ["GEN","EXO","LEV","NUM","DEU","JOS","JDG","1SA","2SA","1KI","2KI",
+  "ISA","JER","EZE","HOS","JOE","AMO","OBA","JON","MIC","NAH","HAB","ZEP","HAG","ZEC","MAL",
+  "PSA","PRO","JOB","SOL","RUT","LAM","ECC","EST","DAN","EZR","NEH","1CH","2CH"];
+const SURAH_NAMES = [["Al-Faatiha", "The Opening", "سُورَةُ ٱلْفَاتِحَةِ"], ["Al-Baqara", "The Cow", "سُورَةُ البَقَرَةِ"], ["Aal-i-Imraan", "The Family of Imraan", "سُورَةُ آلِ عِمۡرَانَ"], ["An-Nisaa", "The Women", "سُورَةُ النِّسَاءِ"], ["Al-Maaida", "The Table", "سُورَةُ المَائـِدَةِ"], ["Al-An'aam", "The Cattle", "سُورَةُ الأَنۡعَامِ"], ["Al-A'raaf", "The Heights", "سُورَةُ الأَعۡرَافِ"], ["Al-Anfaal", "The Spoils of War", "سُورَةُ الأَنفَالِ"], ["At-Tawba", "The Repentance", "سُورَةُ التَّوۡبَةِ"], ["Yunus", "Jonas", "سُورَةُ يُونُسَ"], ["Hud", "Hud", "سُورَةُ هُودٍ"], ["Yusuf", "Joseph", "سُورَةُ يُوسُفَ"], ["Ar-Ra'd", "The Thunder", "سُورَةُ الرَّعۡدِ"], ["Ibrahim", "Abraham", "سُورَةُ إِبۡرَاهِيمَ"], ["Al-Hijr", "The Rock", "سُورَةُ الحِجۡرِ"], ["An-Nahl", "The Bee", "سُورَةُ النَّحۡلِ"], ["Al-Israa", "The Night Journey", "سُورَةُ الإِسۡرَاءِ"], ["Al-Kahf", "The Cave", "سُورَةُ الكَهۡفِ"], ["Maryam", "Mary", "سُورَةُ مَرۡيَمَ"], ["Taa-Haa", "Taa-Haa", "سُورَةُ طه"], ["Al-Anbiyaa", "The Prophets", "سُورَةُ الأَنبِيَاءِ"], ["Al-Hajj", "The Pilgrimage", "سُورَةُ الحَجِّ"], ["Al-Muminoon", "The Believers", "سُورَةُ المُؤۡمِنُونَ"], ["An-Noor", "The Light", "سُورَةُ النُّورِ"], ["Al-Furqaan", "The Criterion", "سُورَةُ الفُرۡقَانِ"], ["Ash-Shu'araa", "The Poets", "سُورَةُ الشُّعَرَاءِ"], ["An-Naml", "The Ant", "سُورَةُ النَّمۡلِ"], ["Al-Qasas", "The Stories", "سُورَةُ القَصَصِ"], ["Al-Ankaboot", "The Spider", "سُورَةُ العَنكَبُوتِ"], ["Ar-Room", "The Romans", "سُورَةُ الرُّومِ"], ["Luqman", "Luqman", "سُورَةُ لُقۡمَانَ"], ["As-Sajda", "The Prostration", "سُورَةُ السَّجۡدَةِ"], ["Al-Ahzaab", "The Clans", "سُورَةُ الأَحۡزَابِ"], ["Saba", "Sheba", "سُورَةُ سَبَإٍ"], ["Faatir", "The Originator", "سُورَةُ فَاطِرٍ"], ["Yaseen", "Yaseen", "سُورَةُ يسٓ"], ["As-Saaffaat", "Those drawn up in Ranks", "سُورَةُ الصَّافَّاتِ"], ["Saad", "The letter Saad", "سُورَةُ صٓ"], ["Az-Zumar", "The Groups", "سُورَةُ الزُّمَرِ"], ["Ghafir", "The Forgiver", "سُورَةُ غَافِرٍ"], ["Fussilat", "Explained in detail", "سُورَةُ فُصِّلَتۡ"], ["Ash-Shura", "Consultation", "سُورَةُ الشُّورَىٰ"], ["Az-Zukhruf", "Ornaments of gold", "سُورَةُ الزُّخۡرُفِ"], ["Ad-Dukhaan", "The Smoke", "سُورَةُ الدُّخَانِ"], ["Al-Jaathiya", "Crouching", "سُورَةُ الجَاثِيَةِ"], ["Al-Ahqaf", "The Dunes", "سُورَةُ الأَحۡقَافِ"], ["Muhammad", "Muhammad", "سُورَةُ مُحَمَّدٍ"], ["Al-Fath", "The Victory", "سُورَةُ الفَتۡحِ"], ["Al-Hujuraat", "The Inner Apartments", "سُورَةُ الحُجُرَاتِ"], ["Qaaf", "The letter Qaaf", "سُورَةُ قٓ"], ["Adh-Dhaariyat", "The Winnowing Winds", "سُورَةُ الذَّارِيَاتِ"], ["At-Tur", "The Mount", "سُورَةُ الطُّورِ"], ["An-Najm", "The Star", "سُورَةُ النَّجۡمِ"], ["Al-Qamar", "The Moon", "سُورَةُ القَمَرِ"], ["Ar-Rahmaan", "The Beneficent", "سُورَةُ الرَّحۡمَٰن"], ["Al-Waaqia", "The Inevitable", "سُورَةُ الوَاقِعَةِ"], ["Al-Hadid", "The Iron", "سُورَةُ الحَدِيدِ"], ["Al-Mujaadila", "The Pleading Woman", "سُورَةُ المُجَادلَةِ"], ["Al-Hashr", "The Exile", "سُورَةُ الحَشۡرِ"], ["Al-Mumtahana", "She that is to be examined", "سُورَةُ المُمۡتَحنَةِ"], ["As-Saff", "The Ranks", "سُورَةُ الصَّفِّ"], ["Al-Jumu'a", "Friday", "سُورَةُ الجُمُعَةِ"], ["Al-Munaafiqoon", "The Hypocrites", "سُورَةُ المُنَافِقُونَ"], ["At-Taghaabun", "Mutual Disillusion", "سُورَةُ التَّغَابُنِ"], ["At-Talaaq", "Divorce", "سُورَةُ الطَّلَاقِ"], ["At-Tahrim", "The Prohibition", "سُورَةُ التَّحۡرِيمِ"], ["Al-Mulk", "The Sovereignty", "سُورَةُ المُلۡكِ"], ["Al-Qalam", "The Pen", "سُورَةُ القَلَمِ"], ["Al-Haaqqa", "The Reality", "سُورَةُ الحَاقَّةِ"], ["Al-Ma'aarij", "The Ascending Stairways", "سُورَةُ المَعَارِجِ"], ["Nooh", "Noah", "سُورَةُ نُوحٍ"], ["Al-Jinn", "The Jinn", "سُورَةُ الجِنِّ"], ["Al-Muzzammil", "The Enshrouded One", "سُورَةُ المُزَّمِّلِ"], ["Al-Muddaththir", "The Cloaked One", "سُورَةُ المُدَّثِّرِ"], ["Al-Qiyaama", "The Resurrection", "سُورَةُ القِيَامَةِ"], ["Al-Insaan", "Man", "سُورَةُ الإِنسَانِ"], ["Al-Mursalaat", "The Emissaries", "سُورَةُ المُرۡسَلَاتِ"], ["An-Naba", "The Announcement", "سُورَةُ النَّبَإِ"], ["An-Naazi'aat", "Those who drag forth", "سُورَةُ النَّازِعَاتِ"], ["Abasa", "He frowned", "سُورَةُ عَبَسَ"], ["At-Takwir", "The Overthrowing", "سُورَةُ التَّكۡوِيرِ"], ["Al-Infitaar", "The Cleaving", "سُورَةُ الانفِطَارِ"], ["Al-Mutaffifin", "Defrauding", "سُورَةُ المُطَفِّفِينَ"], ["Al-Inshiqaaq", "The Splitting Open", "سُورَةُ الانشِقَاقِ"], ["Al-Burooj", "The Constellations", "سُورَةُ البُرُوجِ"], ["At-Taariq", "The Morning Star", "سُورَةُ الطَّارِقِ"], ["Al-A'laa", "The Most High", "سُورَةُ الأَعۡلَىٰ"], ["Al-Ghaashiya", "The Overwhelming", "سُورَةُ الغَاشِيَةِ"], ["Al-Fajr", "The Dawn", "سُورَةُ الفَجۡرِ"], ["Al-Balad", "The City", "سُورَةُ البَلَدِ"], ["Ash-Shams", "The Sun", "سُورَةُ الشَّمۡسِ"], ["Al-Lail", "The Night", "سُورَةُ اللَّيۡلِ"], ["Ad-Dhuhaa", "The Morning Hours", "سُورَةُ الضُّحَىٰ"], ["Ash-Sharh", "The Consolation", "سُورَةُ الشَّرۡحِ"], ["At-Tin", "The Fig", "سُورَةُ التِّينِ"], ["Al-Alaq", "The Clot", "سُورَةُ العَلَقِ"], ["Al-Qadr", "The Power, Fate", "سُورَةُ القَدۡرِ"], ["Al-Bayyina", "The Evidence", "سُورَةُ البَيِّنَةِ"], ["Az-Zalzala", "The Earthquake", "سُورَةُ الزَّلۡزَلَةِ"], ["Al-Aadiyaat", "The Chargers", "سُورَةُ العَادِيَاتِ"], ["Al-Qaari'a", "The Calamity", "سُورَةُ القَارِعَةِ"], ["At-Takaathur", "Competition", "سُورَةُ التَّكَاثُرِ"], ["Al-Asr", "The Declining Day, Epoch", "سُورَةُ العَصۡرِ"], ["Al-Humaza", "The Traducer", "سُورَةُ الهُمَزَةِ"], ["Al-Fil", "The Elephant", "سُورَةُ الفِيلِ"], ["Quraish", "Quraysh", "سُورَةُ قُرَيۡشٍ"], ["Al-Maa'un", "Almsgiving", "سُورَةُ المَاعُونِ"], ["Al-Kawthar", "Abundance", "سُورَةُ الكَوۡثَرِ"], ["Al-Kaafiroon", "The Disbelievers", "سُورَةُ الكَافِرُونَ"], ["An-Nasr", "Divine Support", "سُورَةُ النَّصۡرِ"], ["Al-Masad", "The Palm Fibre", "سُورَةُ المَسَدِ"], ["Al-Ikhlaas", "Sincerity", "سُورَةُ الإِخۡلَاصِ"], ["Al-Falaq", "The Dawn", "سُورَةُ الفَلَقِ"], ["An-Naas", "Mankind", "سُورَةُ النَّاسِ"]];
+
+const WORKS = {
+  bible:{
+    title:"The Bible", tradition:"Christianity", glyph:"Ω",
+    blurb:"Old and New Testament, complete. The World English Bible shelf also carries the deuterocanonical books — Tobit, Maccabees, Sirach and friends.",
+    meta:"66–81 books · 1,189–1,402 chapters",
+    defaultBook:"GEN",
+    versions:{
+      kjv:{label:"King James Version",short:"KJV",file:"data/bible-kjv.txt",lang:"English · 1611/1769",
+        source:"King James (Authorized) Version, standardized text of 1769, protocanon only. Public domain (UK Crown-rights caveat for print in the United Kingdom). Text courtesy of eBible.org."},
+      web:{label:"World English Bible",short:"WEB",file:"data/bible-web.txt",lang:"English · modern",
+        source:"World English Bible, including the deuterocanonical books. Public domain; “World English Bible” is a trademark of eBible.org. Text courtesy of eBible.org."},
+      asv:{label:"American Standard Version",short:"ASV",file:"data/bible-asv.txt",lang:"English · 1901",
+        source:"American Standard Version (1901). Public domain. Text courtesy of eBible.org."}
+    }
+  },
+  tanakh:{
+    title:"Torah & Tanakh", tradition:"Judaism", glyph:"ת",
+    blurb:"The five books of Torah first, then the Prophets and the Writings — the whole Tanakh in Hebrew and in the classic 1917 JPS English translation.",
+    meta:"39 books · 929 chapters · Torah = first five",
+    defaultBook:"GEN",
+    versions:{
+      jps1917:{label:"JPS 1917 English",short:"JPS 1917",file:"data/tanakh-jps1917.txt",lang:"English · 1917",
+        source:"JPS TaNaKH 1917, Jewish Publication Society. Public domain. Text courtesy of eBible.org. Chapter and verse numbering follows the English convention; the Hebrew numbering sometimes differs."},
+      "hebrew-wlc":{label:"Hebrew — Westminster Leningrad Codex",short:"Hebrew",file:"data/tanakh-hebrew-wlc.txt",lang:"Biblical Hebrew",rtl:true,
+        source:"Westminster Leningrad Codex Hebrew text. Public domain. Text courtesy of eBible.org. Chapter and verse numbering follows the Hebrew convention; the English numbering sometimes differs."}
+    }
+  },
+  quran:{
+    title:"The Qur'an", tradition:"Islam", glyph:"ق",
+    blurb:"All 114 surahs in the Arabic Uthmani text and in Mohammed Marmaduke Pickthall's 1930 English translation.",
+    meta:"114 surahs · 6,236 ayahs",
+    defaultBook:"Q001",
+    versions:{
+      pickthall:{label:"Pickthall English",short:"Pickthall",file:"data/quran-pickthall.txt",lang:"English · 1930",
+        source:"English translation by Mohammed Marmaduke William Pickthall (1930), via the Tanzil Project and AlQuran Cloud, non-commercial use with credit."},
+      arabic:{label:"Arabic — Uthmani",short:"Arabic",file:"data/quran-arabic-uthmani.txt",lang:"Arabic",rtl:true,
+        source:"Arabic Uthmani text from the Tanzil Project (tanzil.net), CC BY 3.0, copied verbatim via AlQuran Cloud. The Arabic text must not be changed; keep this attribution."}
+    }
+  }
+};
+const COMING = [
+  {glyph:"מ",title:"Mishnah & Talmud",tradition:"Judaism",blurb:"Babylonian and Jerusalem Talmud, Mishnah, and commentaries — the next Jewish shelf, via Sefaria's open library."},
+  {glyph:"☸",title:"Buddhist Canon",tradition:"Buddhism",blurb:"Dhammapada, Pali Canon suttas, Heart and Diamond Sutras — license-checked translations, full text."},
+  {glyph:"✡",title:"Rastafari Shelf",tradition:"Rastafari",blurb:"Kebra Nagast, Holy Piby, The Promised Key, and speeches of Haile Selassie — full text where rights are clear, links where they are not."}
+];
+
+const app = document.getElementById("app");
+const cache = new Map(); // "work/version" -> parsed
+const $ = (sel, el=document) => el.querySelector(sel);
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function toast(msg){
+  const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove("show"), 2200);
+}
+
+/* ---------- data ---------- */
+async function loadVersion(workId, versionId){
+  const key = workId + "/" + versionId;
+  if (cache.has(key)) return cache.get(key);
+  const version = WORKS[workId].versions[versionId];
+  const res = await fetch(version.file);
+  if (!res.ok) throw new Error("Could not load " + version.file + " (" + res.status + ")");
+  const text = await res.text();
+  const books = new Map(); const order = [];
+  for (const line of text.split("\n")){
+    if (!line || line[0] === "#") continue;
+    const sp1 = line.indexOf(" ");
+    const sp2 = line.indexOf(" ", sp1 + 1);
+    if (sp1 < 0 || sp2 < 0) continue;
+    const code = line.slice(0, sp1);
+    const ref = line.slice(sp1 + 1, sp2);
+    const colon = ref.indexOf(":");
+    const chapter = +ref.slice(0, colon), verse = +ref.slice(colon + 1);
+    let book = books.get(code);
+    if (!book){ book = {code, chapters:new Map()}; books.set(code, book); order.push(code); }
+    let ch = book.chapters.get(chapter);
+    if (!ch){ ch = []; book.chapters.set(chapter, ch); }
+    ch.push({v:verse, text:line.slice(sp2 + 1)});
+  }
+  let bookOrder = order;
+  if (workId === "tanakh") bookOrder = TANAKH_ORDER.filter(c => books.has(c));
+  const parsed = {books, order:bookOrder};
+  cache.set(key, parsed);
+  return parsed;
+}
+
+function bookName(workId, code){
+  if (workId === "quran"){
+    const n = +code.slice(1);
+    const s = SURAH_NAMES[n - 1];
+    return s ? `${n}. ${s[0]}` : code;
+  }
+  return BOOK_NAMES[code] || code;
+}
+function bookSub(workId, code){
+  if (workId === "quran"){
+    const s = SURAH_NAMES[+code.slice(1) - 1];
+    return s ? `${s[1]} · ${s[2]}` : "";
+  }
+  if (workId === "tanakh") return HEBREW_NAMES[code] || "";
+  return "";
+}
+function refLabel(workId, code, chapter, verse){
+  if (workId === "quran") return `${bookName(workId, code)}${verse ? ", ayah " + verse : ""}`;
+  return `${bookName(workId, code)} ${chapter}${verse ? ":" + verse : ""}`;
+}
+function readHash(workId, versionId, code, chapter, verse){
+  return `#/read/${workId}/${versionId}/${code}/${chapter}` + (verse ? `?v=${verse}` : "");
+}
+
+/* ---------- bookmarks / prefs ---------- */
+const store = {
+  get(k, fallback){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; }catch(e){ return fallback; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+function bookmarks(){ return store.get("holy-shelf-bookmarks", []); }
+function isBookmarked(id){ return bookmarks().some(b => b.id === id); }
+function toggleBookmark(entry){
+  let list = bookmarks();
+  if (list.some(b => b.id === entry.id)){
+    list = list.filter(b => b.id !== entry.id);
+    toast("Bookmark removed");
+  } else {
+    list.unshift(entry);
+    toast("Bookmarked");
+  }
+  store.set("holy-shelf-bookmarks", list);
+}
+
+/* ---------- home ---------- */
+function renderHome(){
+  document.title = "The Holy Shelf";
+  const last = store.get("holy-shelf-last", null);
+  const cards = Object.entries(WORKS).map(([workId, work]) => {
+    const chips = Object.entries(work.versions).map(([versionId, v]) =>
+      `<a class="chip" href="${readHash(workId, versionId, work.defaultBook, 1)}">${esc(v.short)} <small>${esc(v.lang)}</small></a>`
+    ).join("");
+    return `<section class="book-card">
+      <div class="glyph" aria-hidden="true">${work.glyph}</div>
+      <div class="tradition">${esc(work.tradition)}</div>
+      <h2>${esc(work.title)}</h2>
+      <p>${esc(work.blurb)}</p>
+      <div class="meta">${esc(work.meta)}</div>
+      <div class="version-chips">${chips}</div>
+    </section>`;
+  }).join("");
+  const coming = COMING.map(c => `<section class="book-card soon">
+      <div class="glyph" aria-hidden="true">${c.glyph}</div>
+      <div class="tradition">${esc(c.tradition)} · coming</div>
+      <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>
+    </section>`).join("");
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">Every tradition · Full text · Free</div>
+      <h1>The Holy Shelf</h1>
+      <p>The holiest, dopest library on the internet: complete sacred texts,
+      side-by-side versions, full-text search — presented neutrally and unedited.</p>
+      <div class="hero-actions">
+        <button class="btn" id="hero-random" type="button">✦ Open a random passage</button>
+        <a class="btn ghost" href="#/search">Search every shelf</a>
+      </div>
+      ${last ? `<div class="continue-bar"><span class="where">Continue reading<br><b>${esc(last.label)}</b></span>
+        <a class="btn ghost" href="${esc(last.hash)}">Continue</a></div>` : ""}
+    </div>
+    <div class="shelf-label">On the shelf now</div>
+    <div class="shelf">${cards}</div>
+    <div class="shelf-label">Next shelves</div>
+    <div class="shelf">${coming}</div>`;
+  $("#hero-random").addEventListener("click", randomPassage);
+  window.scrollTo(0, 0);
+}
+
+/* ---------- reader ---------- */
+let readerState = null;
+
+async function renderReader(workId, versionId, code, chapter, verse){
+  const work = WORKS[workId];
+  if (!work || !work.versions[versionId]){ renderHome(); return; }
+  const version = work.versions[versionId];
+  document.title = `${refLabel(workId, code, chapter)} · ${version.short} · The Holy Shelf`;
+  app.innerHTML = `<div class="loading">Opening ${esc(work.title)} — ${esc(version.label)}…</div>`;
+  let parsed;
+  try{ parsed = await loadVersion(workId, versionId); }
+  catch(e){
+    app.innerHTML = `<div class="error-box"><b>That shelf would not open.</b><br>${esc(e.message)}<br>
+      <a href="#/">Back to the shelf</a></div>`;
+    return;
+  }
+  if (!parsed.books.has(code)) code = parsed.order[0];
+  const book = parsed.books.get(code);
+  const chapterNums = [...book.chapters.keys()].sort((a,b)=>a-b);
+  if (!book.chapters.has(chapter)) chapter = chapterNums[0];
+  const compareId = readerState && readerState.workId === workId ? readerState.compareId : "";
+  readerState = {workId, versionId, code, chapter, compareId};
+  const label = `${work.title} · ${version.short} · ${refLabel(workId, code, chapter)}`;
+  store.set("holy-shelf-last", {hash:readHash(workId, versionId, code, chapter), label});
+
+  const flat = [];
+  for (const c of parsed.order){
+    const nums = [...parsed.books.get(c).chapters.keys()].sort((a,b)=>a-b);
+    for (const n of nums) flat.push([c, n]);
+  }
+  const idx = flat.findIndex(([c,n]) => c === code && n === chapter);
+  const prev = flat[idx - 1], next = flat[idx + 1];
+
+  const versionOptions = Object.entries(work.versions).map(([id,v]) =>
+    `<option value="${id}"${id===versionId?" selected":""}>${esc(v.label)}</option>`).join("");
+  const compareOptions = `<option value="">No compare</option>` +
+    Object.entries(work.versions).filter(([id])=>id!==versionId).map(([id,v]) =>
+      `<option value="${id}"${id===compareId?" selected":""}>${esc(v.label)}</option>`).join("");
+  const bookOptions = parsed.order.map(c =>
+    `<option value="${c}"${c===code?" selected":""}>${esc(bookName(workId,c))}</option>`).join("");
+  const chapterOptions = chapterNums.map(n =>
+    `<option value="${n}"${n===chapter?" selected":""}>${workId==="quran" ? "Surah" : "Chapter"} ${n}</option>`).join("");
+
+  const sub = bookSub(workId, code);
+  app.innerHTML = `
+    <div class="reader-head">
+      <div class="crumbs"><a href="#/">The Holy Shelf</a> · ${esc(work.tradition)} · ${esc(version.label)}</div>
+      <h1 class="reader-title">${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h1>
+      <p class="reader-sub">${sub ? esc(sub) + " · " : ""}${esc(work.title)} — ${esc(version.lang)}</p>
+    </div>
+    <div class="controls">
+      <label>Version<select id="ctl-version">${versionOptions}</select></label>
+      <label>Compare<select id="ctl-compare">${compareOptions}</select></label>
+      <label>${workId==="quran" ? "Surah" : "Book"}<select id="ctl-book">${bookOptions}</select></label>
+      ${chapterNums.length > 1 ? `<label>Chapter<select id="ctl-chapter">${chapterOptions}</select></label>` : ""}
+      <span class="spacer"></span>
+      <button class="ctl-btn" id="ctl-books" type="button" aria-expanded="false">All ${workId==="quran" ? "surahs" : "books"}</button>
+      <button class="ctl-btn" id="ctl-smaller" type="button" aria-label="Smaller text">A−</button>
+      <button class="ctl-btn" id="ctl-bigger" type="button" aria-label="Bigger text">A+</button>
+      <button class="ctl-btn" id="ctl-bookmark" type="button">🔖 Chapter</button>
+    </div>
+    <div class="books-panel" id="books-panel" hidden>
+      <h3>${esc(work.title)} — ${esc(version.short)}</h3>
+      <div class="book-grid">${parsed.order.map(c =>
+        `<a href="${readHash(workId, versionId, c, 1)}" class="${c===code?"current":""}">${esc(bookName(workId,c))}${bookSub(workId,c) ? ` <span class="heb">${esc(bookSub(workId,c))}</span>` : ""}</a>`).join("")}
+      </div>
+      ${chapterNums.length > 1 ? `<div class="chapter-row">${chapterNums.map(n =>
+        `<a href="${readHash(workId, versionId, code, n)}" class="${n===chapter?"current":""}">${n}</a>`).join("")}</div>` : ""}
+    </div>
+    <article class="chapter-card">
+      <h2>${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h2>
+      <p class="chapter-note">Tap a verse number to bookmark it.</p>
+      <div id="chapter-body" class="verses"><div class="loading">Loading…</div></div>
+    </article>
+    <nav class="chapter-nav">
+      ${prev ? `<a href="${readHash(workId, versionId, prev[0], prev[1])}"><span class="dir">← Previous</span>${esc(refLabel(workId, prev[0], prev[1]))}</a>` : "<span></span>"}
+      ${next ? `<a href="${readHash(workId, versionId, next[0], next[1])}"><span class="dir">Next →</span>${esc(refLabel(workId, next[0], next[1]))}</a>` : "<span></span>"}
+    </nav>
+    <p class="source-line">${esc(version.source)}</p>`;
+
+  await paintChapter(workId, versionId, code, chapter, compareId, verse);
+
+  $("#ctl-version").addEventListener("change", e =>
+    location.hash = readHash(workId, e.target.value, code, chapter));
+  $("#ctl-compare").addEventListener("change", async e => {
+    readerState.compareId = e.target.value;
+    await paintChapter(workId, versionId, code, chapter, e.target.value, verse);
+  });
+  $("#ctl-book").addEventListener("change", e =>
+    location.hash = readHash(workId, versionId, e.target.value, 1));
+  const chapterSel = $("#ctl-chapter");
+  if (chapterSel) chapterSel.addEventListener("change", e =>
+    location.hash = readHash(workId, versionId, code, +e.target.value));
+  $("#ctl-books").addEventListener("click", e => {
+    const panel = $("#books-panel");
+    panel.hidden = !panel.hidden;
+    e.currentTarget.setAttribute("aria-expanded", String(!panel.hidden));
+  });
+  $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
+  $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
+  $("#ctl-bookmark").addEventListener("click", () => {
+    toggleBookmark({id:`${workId}/${versionId}/${code}/${chapter}`,
+      label, hash:readHash(workId, versionId, code, chapter)});
+  });
+  if (!verse) window.scrollTo(0, 0);
+}
+
+function verseHtml(workId, versionId, code, chapter, verse, rtl){
+  const id = `${workId}/${versionId}/${code}/${chapter}:${verse.v}`;
+  const marked = isBookmarked(id) ? " bookmarked" : "";
+  return `<p class="verse${marked}" data-verse="${verse.v}">
+    <button class="vnum" type="button" data-bookmark="${esc(id)}"
+      data-label="${esc(WORKS[workId].title + " · " + WORKS[workId].versions[versionId].short + " · " + refLabel(workId, code, chapter, verse.v))}"
+      data-hash="${esc(readHash(workId, versionId, code, chapter, verse.v))}"
+      title="Bookmark this verse">${verse.v}</button><span${rtl ? ' class="rtl"' : ""}>${esc(verse.text)}</span></p>`;
+}
+
+async function paintChapter(workId, versionId, code, chapter, compareId, highlightVerse){
+  const body = $("#chapter-body");
+  if (!body) return;
+  const work = WORKS[workId];
+  const parsed = await loadVersion(workId, versionId);
+  const verses = parsed.books.get(code).chapters.get(chapter) || [];
+  const rtl = !!work.versions[versionId].rtl;
+  if (!compareId){
+    body.innerHTML = verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
+  } else {
+    let other = null;
+    try{ other = await loadVersion(workId, compareId); }catch(e){ /* fall through */ }
+    const otherVerses = other && other.books.has(code) && other.books.get(code).chapters.has(chapter)
+      ? other.books.get(code).chapters.get(chapter) : null;
+    if (!otherVerses){
+      body.innerHTML = `<p class="chapter-note">${esc(work.versions[compareId].label)} does not carry this ${workId==="quran" ? "surah" : "book/chapter"} — showing ${esc(work.versions[versionId].short)} alone.</p>` +
+        verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
+    } else {
+      const otherMap = new Map(otherVerses.map(v => [v.v, v]));
+      const nums = [...new Set([...verses.map(v=>v.v), ...otherVerses.map(v=>v.v)])].sort((a,b)=>a-b);
+      const mainMap = new Map(verses.map(v => [v.v, v]));
+      const otherRtl = !!work.versions[compareId].rtl;
+      body.innerHTML =
+        `<div class="compare-head"><span>${esc(work.versions[versionId].label)}</span><span>${esc(work.versions[compareId].label)}</span></div>` +
+        nums.map(n => `<div class="compare-row">
+          <div>${mainMap.has(n) ? verseHtml(workId, versionId, code, chapter, mainMap.get(n), rtl) : ""}</div>
+          <div>${otherMap.has(n) ? verseHtml(workId, compareId, code, chapter, otherMap.get(n), otherRtl) : ""}</div>
+        </div>`).join("") +
+        `<p class="source-line">${esc(work.versions[compareId].source)}</p>`;
+    }
+  }
+  body.querySelectorAll("[data-bookmark]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      toggleBookmark({id:btn.dataset.bookmark, label:btn.dataset.label, hash:btn.dataset.hash});
+      btn.closest(".verse").classList.toggle("bookmarked", isBookmarked(btn.dataset.bookmark));
+    });
+  });
+  if (highlightVerse){
+    const el = body.querySelector(`.verse[data-verse="${highlightVerse}"]`);
+    if (el){
+      el.classList.add("hl");
+      setTimeout(() => el.scrollIntoView({block:"center", behavior:"smooth"}), 60);
+    }
+  }
+}
+
+function bumpFont(delta){
+  const cur = store.get("holy-shelf-font", 1.16);
+  const next = Math.min(1.7, Math.max(0.92, +(cur + delta).toFixed(2)));
+  store.set("holy-shelf-font", next);
+  document.documentElement.style.setProperty("--read-size", next + "rem");
+}
+
+/* ---------- search ---------- */
+function normalize(s){
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7\u064b-\u0652]/g, "");
+}
+function renderSearch(params){
+  document.title = "Search · The Holy Shelf";
+  const q = params.get("q") || "";
+  const scope = params.get("scope") || "all";
+  const scopeOptions = [`<option value="all"${scope==="all"?" selected":""}>Every shelf, every version</option>`];
+  for (const [workId, work] of Object.entries(WORKS))
+    for (const [versionId, v] of Object.entries(work.versions))
+      scopeOptions.push(`<option value="${workId}/${versionId}"${scope===workId+"/"+versionId?" selected":""}>${esc(work.title)} — ${esc(v.short)}</option>`);
+  app.innerHTML = `
+    <h1 class="page-title">Search the shelf</h1>
+    <p class="page-sub">Full-text search across the Bible, Torah &amp; Tanakh, and Qur'an.
+    Searching every version downloads each text once, then it is instant.</p>
+    <form class="search-form" id="search-form">
+      <input type="search" id="search-q" placeholder="Try: love thy neighbour · burning bush · mercy" value="${esc(q)}" autocomplete="off">
+      <select id="search-scope" aria-label="Search scope">${scopeOptions.join("")}</select>
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div id="search-results">${q ? '<div class="loading">Searching…</div>' : '<div class="empty">Type a word or phrase to search the full texts.</div>'}</div>`;
+  $("#search-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const query = $("#search-q").value.trim();
+    const sc = $("#search-scope").value;
+    location.hash = `#/search?q=${encodeURIComponent(query)}&scope=${encodeURIComponent(sc)}`;
+  });
+  $("#search-q").focus();
+  if (q) runSearch(q, scope);
+}
+
+async function runSearch(q, scope){
+  const box = $("#search-results");
+  const targets = [];
+  for (const [workId, work] of Object.entries(WORKS))
+    for (const versionId of Object.keys(work.versions))
+      if (scope === "all" || scope === workId + "/" + versionId) targets.push([workId, versionId]);
+  const needle = normalize(q);
+  const results = [];
+  for (const [workId, versionId] of targets){
+    if (box) box.innerHTML = `<div class="loading">Searching ${esc(WORKS[workId].title)} — ${esc(WORKS[workId].versions[versionId].short)}… (${results.length} found so far)</div>`;
+    let parsed;
+    try{ parsed = await loadVersion(workId, versionId); }catch(e){ continue; }
+    for (const code of parsed.order){
+      const book = parsed.books.get(code);
+      for (const [chapter, verses] of [...book.chapters.entries()].sort((a,b)=>a[0]-b[0])){
+        for (const verse of verses){
+          if (normalize(verse.text).includes(needle)){
+            results.push({workId, versionId, code, chapter, verse});
+            if (results.length >= 300) break;
+          }
+        }
+        if (results.length >= 300) break;
+      }
+      if (results.length >= 300) break;
+    }
+    if (results.length >= 300) break;
+  }
+  if (!box) return;
+  if (!results.length){
+    box.innerHTML = `<div class="empty">No matches for “${esc(q)}” in that scope.<br>
+      Older translations spell things their own way — try a shorter word.</div>`;
+    return;
+  }
+  const pattern = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+  box.innerHTML = `<p class="page-sub">${results.length}${results.length>=300 ? "+" : ""} match${results.length===1?"":"es"} for “${esc(q)}”</p>` +
+    results.map(r => `<a class="result" href="${readHash(r.workId, r.versionId, r.code, r.chapter, r.verse.v)}">
+      <span class="ref">${esc(WORKS[r.workId].title)} · ${esc(WORKS[r.workId].versions[r.versionId].short)} · ${esc(refLabel(r.workId, r.code, r.chapter, r.verse.v))}</span><br>
+      ${esc(r.verse.text).replace(pattern, "<mark>$1</mark>")}</a>`).join("");
+}
+
+/* ---------- bookmarks page ---------- */
+function renderBookmarks(){
+  document.title = "Bookmarks · The Holy Shelf";
+  const list = bookmarks();
+  app.innerHTML = `
+    <h1 class="page-title">Bookmarks</h1>
+    <p class="page-sub">Saved on this device only.</p>
+    <div style="margin-top:20px">${list.length ? list.map((b,i) => `
+      <div class="bookmark-row">
+        <a class="result" href="${esc(b.hash)}"><span class="ref">🔖</span> ${esc(b.label)}</a>
+        <button type="button" data-remove="${i}" aria-label="Remove bookmark">Remove</button>
+      </div>`).join("")
+      : `<div class="empty">Nothing bookmarked yet.<br>Open any chapter and tap a verse number, or the 🔖 Chapter button.</div>`}
+    </div>`;
+  app.querySelectorAll("[data-remove]").forEach(btn => btn.addEventListener("click", () => {
+    const list2 = bookmarks();
+    list2.splice(+btn.dataset.remove, 1);
+    store.set("holy-shelf-bookmarks", list2);
+    renderBookmarks();
+  }));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- random ---------- */
+async function randomPassage(){
+  const workIds = Object.keys(WORKS);
+  const workId = workIds[Math.floor(Math.random() * workIds.length)];
+  const versionIds = Object.keys(WORKS[workId].versions);
+  const versionId = versionIds[Math.floor(Math.random() * versionIds.length)];
+  toast("Opening a random passage…");
+  try{
+    const parsed = await loadVersion(workId, versionId);
+    const code = parsed.order[Math.floor(Math.random() * parsed.order.length)];
+    const chapters = [...parsed.books.get(code).chapters.keys()];
+    const chapter = chapters[Math.floor(Math.random() * chapters.length)];
+    const verses = parsed.books.get(code).chapters.get(chapter);
+    const verse = verses[Math.floor(Math.random() * verses.length)];
+    location.hash = readHash(workId, versionId, code, chapter, verse.v);
+  }catch(e){ toast("That shelf would not open — try again"); }
+}
+
+/* ---------- router / chrome ---------- */
+function route(){
+  const raw = location.hash.replace(/^#/, "") || "/";
+  const [path, query] = raw.split("?");
+  const params = new URLSearchParams(query || "");
+  const parts = path.split("/").filter(Boolean);
+  if (parts[0] === "read" && parts.length >= 5){
+    renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
+  } else if (parts[0] === "search"){
+    renderSearch(params);
+  } else if (parts[0] === "bookmarks"){
+    renderBookmarks();
+  } else {
+    renderHome();
+  }
+}
+window.addEventListener("hashchange", route);
+document.addEventListener("keydown", e => {
+  if (!readerState || /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
+  const nav = document.querySelectorAll(".chapter-nav a");
+  if (e.key === "ArrowLeft" && nav[0]) location.hash = nav[0].getAttribute("href");
+  if (e.key === "ArrowRight" && nav[nav.length - 1]) location.hash = nav[nav.length - 1].getAttribute("href");
+});
+$("#btn-random").addEventListener("click", randomPassage);
+$("#btn-theme").addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = next;
+  store.set("holy-shelf-theme", next);
+});
+if (store.get("holy-shelf-theme", "dark") === "light") document.documentElement.dataset.theme = "light";
+document.documentElement.style.setProperty("--read-size", store.get("holy-shelf-font", 1.16) + "rem");
+route();
