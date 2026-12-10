@@ -45,3 +45,30 @@ Retrieved 2026-12-10. Regenerate with `python3 tools/build_data.py`
   only public-domain or openly licensed translations.
 - **Rastafari:** Kebra Nagast, Holy Piby, The Promised Key, Haile Selassie
   speeches — full text only where rights are clear, link out where not.
+
+## Buddhist Shelf
+
+- **Dhammapada** — translated from Pali by F. Max Müller, *Sacred Books of
+  the East* vol. X (1881). Public domain. Via Project Gutenberg eBook #2017.
+  Traditional continuous verse numbering 1–423; pairs Müller printed together
+  (e.g. "58, 59.") appear under both numbers.
+- **Diamond Sutra** — translated from the Chinese of Kumarajiva by William
+  Gemmell (1912). Public domain in the USA. Via Project Gutenberg eBook
+  #64623. Translator footnotes omitted; paragraphs numbered as verses.
+  Chapters 3 and 4 carry a combined label in the source and are shown as
+  chapter 3.
+
+## Rastafari Shelf
+
+- **Kebra Nagast** — translated from the Ethiopic by E. A. Wallis Budge
+  (1922), *The Queen of Sheba and Her Only Son Menyelek*. Public domain in
+  the USA. Text from Internet Archive OCR of the 1922 edition; spacing and
+  hyphenation cleaned, wording unedited. Paragraphs numbered as verses;
+  each chapter heading is verse 1 of its chapter. OCR imperfections may
+  remain.
+- **Holy Piby** — Robert Athlyi Rogers (Newark, January 1924). Public domain
+  in the USA. Via Project Gutenberg eBook #61962. Original spelling and
+  verse numbering preserved, including the source's two chapters numbered
+  14, shown here in sequence as chapters 14 and 15 of the second book.
+
+Both shelves are rebuilt by `tools/build_shelf2.py`.

@@ -19,6 +19,9 @@ const BOOK_NAMES = {
   "1CO":"1 Corinthians","2CO":"2 Corinthians",GAL:"Galatians",EPH:"Ephesians",
   PHI:"Philippians",COL:"Colossians","1TH":"1 Thessalonians","2TH":"2 Thessalonians",
   "1TI":"1 Timothy","2TI":"2 Timothy",TIT:"Titus",PHM:"Philemon",HEB:"Hebrews",
+  DHP:"Dhammapada",DIAMOND:"Diamond Sutra",KEBRA:"Kebra Nagast",
+  PREFACE:"Preface",ATHLYI:"Book 1 · Athlyi",AGGREGATION:"Book 2 · Aggregation",
+  APOSTLES:"Book 3 · Facts of the Apostles",PRECAUTION:"Book 4 · Precaution",
   JAM:"James","1PE":"1 Peter","2PE":"2 Peter","1JO":"1 John","2JO":"2 John",
   "3JO":"3 John",JUD:"Jude",REV:"Revelation"
 };
@@ -74,12 +77,36 @@ const WORKS = {
       arabic:{label:"Arabic — Uthmani",short:"Arabic",files:["data/quran-arabic-uthmani.txt"],lang:"Arabic",rtl:true,
         source:"Arabic Uthmani text from the Tanzil Project (tanzil.net), CC BY 3.0, copied verbatim via AlQuran Cloud. The Arabic text must not be changed; keep this attribution."}
     }
+  },
+  buddhist:{
+    title:"Buddhist Shelf", tradition:"Buddhism", glyph:"☸",
+    blurb:"The Dhammapada — 423 verses of the Buddha's teaching — and the Diamond Sutra, the Mahayana classic on emptiness and letting go.",
+    meta:"2 texts · 423 Dhammapada verses · 32 Diamond Sutra chapters",
+    defaultBook:"DHP",
+    versions:{
+      dhammapada:{label:"Dhammapada — Müller",short:"Dhammapada",files:["data/buddhist-dhammapada-muller.txt"],lang:"English · 1881",
+        source:"Dhammapada, translated from Pali by F. Max Müller (Sacred Books of the East vol. X, 1881). Public domain, via Project Gutenberg eBook #2017. Verse numbering is the traditional continuous 1–423; verse pairs Müller printed together appear under both numbers."},
+      diamond:{label:"Diamond Sutra — Gemmell",short:"Diamond Sutra",files:["data/buddhist-diamond-sutra-gemmell.txt"],lang:"English · 1912",
+        source:"The Diamond Sutra (Chin-Kang-Ching), translated from the Chinese of Kumarajiva by William Gemmell (1912). Public domain in the USA, via Project Gutenberg eBook #64623. Translator footnotes omitted; paragraphs are numbered as verses. Chapters 3 and 4 are labelled together in the source."}
+    }
+  },
+  rasta:{
+    title:"Rastafari Shelf", tradition:"Rastafari", glyph:"✡",
+    blurb:"The Kebra Nagast — Ethiopia's Glory of Kings, Solomon, the Queen of Sheba, and the Ark's journey to Aksum — and the Holy Piby, the Black Man's Bible that helped spark the movement.",
+    meta:"2 texts · 117 Kebra Nagast chapters · Holy Piby complete",
+    defaultBook:"KEBRA",
+    versions:{
+      kebra:{label:"Kebra Nagast — Budge",short:"Kebra Nagast",files:["data/rasta-kebra-nagast.txt"],lang:"English · 1922",
+        source:"Kebra Nagast (The Glory of Kings), translated from the Ethiopic by E. A. Wallis Budge (1922). Public domain in the USA. Text from Internet Archive OCR of the 1922 edition; spacing and hyphenation cleaned, wording unedited. Paragraphs are numbered as verses and each chapter heading is verse 1."},
+      piby:{label:"Holy Piby — Rogers",short:"Holy Piby",files:["data/rasta-holy-piby.txt"],lang:"English · 1924",
+        source:"The Holy Piby by Robert Athlyi Rogers (Newark, January 1924). Public domain in the USA, via Project Gutenberg eBook #61962. Original spelling and verse numbering preserved, including the source's two chapters numbered 14 (shown here in sequence)."}
+    }
   }
 };
 const COMING = [
   {glyph:"מ",title:"Mishnah & Talmud",tradition:"Judaism",blurb:"Babylonian and Jerusalem Talmud, Mishnah, and commentaries — the next Jewish shelf, via Sefaria's open library."},
-  {glyph:"☸",title:"Buddhist Canon",tradition:"Buddhism",blurb:"Dhammapada, Pali Canon suttas, Heart and Diamond Sutras — license-checked translations, full text."},
-  {glyph:"✡",title:"Rastafari Shelf",tradition:"Rastafari",blurb:"Kebra Nagast, Holy Piby, The Promised Key, and speeches of Haile Selassie — full text where rights are clear, links where they are not."}
+  {glyph:"🕉",title:"Hindu Shelf",tradition:"Hinduism",blurb:"Bhagavad Gita, Upanishads, and Vedic hymns in classic public-domain translations."},
+  {glyph:"☯",title:"Taoist Shelf",tradition:"Taoism",blurb:"Tao Te Ching and Chuang Tzu — the Way and its power, in full."}
 ];
 
 const app = document.getElementById("app");

@@ -6,7 +6,7 @@ neutrally and unedited — the good, the bad, and the ugly.
 
 Live at **https://orlandochaidez.com/holy-shelf/** (GitHub Pages).
 
-## On the shelf (v1)
+## On the shelf
 
 - **The Bible** — King James Version, World English Bible (including the
   deuterocanonical books), American Standard Version. Full Old + New Testament.
@@ -15,7 +15,12 @@ Live at **https://orlandochaidez.com/holy-shelf/** (GitHub Pages).
 - **The Qur'an** — all 114 surahs in Arabic (Uthmani text) and Pickthall's
   1930 English translation.
 
-Next shelves: Mishnah & Talmud, Buddhist canon, Rastafari texts, and more.
+- **Buddhist Shelf** — the Dhammapada (Müller, 1881; all 423 verses) and
+  the Diamond Sutra (Gemmell, 1912; all 32 chapters).
+- **Rastafari Shelf** — the Kebra Nagast (Budge, 1922; all 117 chapters)
+  and the Holy Piby (Rogers, 1924; complete, original spelling).
+
+Next shelves: Mishnah & Talmud, Hindu texts, Taoist texts, and more.
 
 ## Features
 
