@@ -225,3 +225,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 20 (2026-12-11)
 - Questions of King Milinda, Rhys Davids 1890–94 (SBE XXXV–XXXVI), public domain, OCR via Internet Archive.
+
+## Shelf 21 (2026-12-11)
+- Buddhist Mahayana Texts (SBE XLIX, 1894), public domain, OCR via Internet Archive.

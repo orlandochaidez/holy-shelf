@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",MMT:"Some Works of the Torah (4QMMT)",PSALMS11Q:"Psalms Scroll (11Q5)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",RAMAYANA:"Ramayana",PROSEEDDA:"Prose Edda",JUBILEES:"Book of Jubilees",PISTIS:"Pistis Sophia",ATHARVA:"Atharvaveda",YASNA:"Yasna & Gathas",YAJUR:"Yajurveda",SAMA:"Samaveda",LEGENDS:"Buddhist Legends",LOTUS:"Lotus Sutra",SUTTANIPATA:"Sutta Nipata",SUTTAS:"Buddhist Suttas",JATAKA:"Jataka Tales",MILINDA:"Questions of King Milinda",PARVA1:"Book 1: Adi Parva",PARVA2:"Book 2: Sabha Parva",PARVA3:"Book 3: Vana Parva",PARVA4:"Book 4: Virata Parva",PARVA5:"Book 5: Udyoga Parva",PARVA6:"Book 6: Bhishma Parva",PARVA7:"Book 7: Drona Parva",PARVA8:"Book 8: Karna Parva",PARVA9:"Book 9: Shalya Parva",PARVA10:"Book 10: Sauptika Parva",PARVA11:"Book 11: Stri Parva",PARVA12:"Book 12: Santi Parva",PARVA13:"Book 13: Anusasana Parva",PARVA14:"Book 14: Aswamedha Parva",PARVA15:"Book 15: Asramavasika Parva",PARVA16:"Book 16: Mausala Parva",PARVA17:"Book 17: Mahaprasthanika Parva",PARVA18:"Book 18: Svargarohanika Parva",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",MMT:"Some Works of the Torah (4QMMT)",PSALMS11Q:"Psalms Scroll (11Q5)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",RAMAYANA:"Ramayana",PROSEEDDA:"Prose Edda",JUBILEES:"Book of Jubilees",PISTIS:"Pistis Sophia",ATHARVA:"Atharvaveda",YASNA:"Yasna & Gathas",YAJUR:"Yajurveda",SAMA:"Samaveda",LEGENDS:"Buddhist Legends",LOTUS:"Lotus Sutra",SUTTANIPATA:"Sutta Nipata",SUTTAS:"Buddhist Suttas",JATAKA:"Jataka Tales",MILINDA:"Questions of King Milinda",MAHAYANA:"Buddhist Mahayana Texts",PARVA1:"Book 1: Adi Parva",PARVA2:"Book 2: Sabha Parva",PARVA3:"Book 3: Vana Parva",PARVA4:"Book 4: Virata Parva",PARVA5:"Book 5: Udyoga Parva",PARVA6:"Book 6: Bhishma Parva",PARVA7:"Book 7: Drona Parva",PARVA8:"Book 8: Karna Parva",PARVA9:"Book 9: Shalya Parva",PARVA10:"Book 10: Sauptika Parva",PARVA11:"Book 11: Stri Parva",PARVA12:"Book 12: Santi Parva",PARVA13:"Book 13: Anusasana Parva",PARVA14:"Book 14: Aswamedha Parva",PARVA15:"Book 15: Asramavasika Parva",PARVA16:"Book 16: Mausala Parva",PARVA17:"Book 17: Mahaprasthanika Parva",PARVA18:"Book 18: Svargarohanika Parva",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -419,6 +419,12 @@ const WORKS = {
     versions:{rhysdavids:{label:"English — T. W. Rhys Davids (1890–94)",short:"Rhys Davids",lang:"English",
       files:["data/buddhist-milinda-rhysdavids.txt"],
       source:"The Questions of King Milinda, translated by T. W. Rhys Davids (1890–1894), Sacred Books of the East XXXV–XXXVI, public domain. OCR via Internet Archive."}}},
+  mahayana:{title:"Buddhist Mahayana Texts",tradition:"Buddhism",glyph:"🌏",
+    blurb:"The Buddha-karita life of Buddha, plus the great Mahayana sutras of the Pure Land.",
+    meta:"2 parts · English",defaultBook:"MAHAYANA",
+    versions:{sbe:{label:"English — Sacred Books of the East (1894)",short:"SBE",lang:"English",
+      files:["data/buddhist-mahayana-texts.txt"],
+      source:"Buddhist Mahayana Texts, Sacred Books of the East XLIX (1894), public domain. OCR via Internet Archive."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
     blurb:"Our own translation, from the Hebrew — fourteen scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, Sabbath Songs, Melchizedek, Copper Scroll, Some Works of the Torah, the Psalms Scroll, and four commentaries.",
     meta:"14 scrolls complete · Hebrew + our English",defaultBook:"1QS",
@@ -433,7 +439,7 @@ const WORKS = {
 };
 const COMING = [
   {glyph:"🍕",title:"The Pizza Bible",tradition:"Pizza",link:"#\/pizza",color:"#b91c1c",blurb:"Tony Gemignani's master class — nine styles, 75+ recipes. In copyright, so this one's a buy link, not a free text."},
-  {glyph:"🌏",title:"Mahayana Texts",tradition:"Buddhism",blurb:"SBE XLIX."},
+  {glyph:"🧘",title:"Vinaya Texts",tradition:"Buddhism",blurb:"Monastic rule."},
   {glyph:"🌊",title:"Ginza Rabba",tradition:"Mandaeism",blurb:"The Mandaean holy book."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
@@ -611,6 +617,7 @@ const ES_WORKS = {
   suttas:["Suttas budistas","El primer sermón y los últimos días del Buda."],
   jataka:["Cuentos Jataka","Historias de las vidas pasadas del Buda."],
   milinda:["Preguntas del rey Milinda","Un rey griego interroga al monje Nagasena."],
+  mahayana:["Textos mahayana","La vida del Buda y los sutras de la Tierra Pura."],
   dss:["Rollos del Mar Muerto","Nuestra propia traducción del hebreo — la Regla de la Comunidad."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
@@ -639,7 +646,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309",proseedda:"#0e7490",jubilees:"#57534e",gnostic:"#6d28d9",atharvaveda:"#9a3412",yasna:"#b91c1c",yajurveda:"#7c2d12",samaveda:"#b45309",legends:"#92400e",lotus:"#be185d",suttanipata:"#b45309",suttas:"#92400e",jataka:"#a16207",milinda:"#7c2d12"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309",proseedda:"#0e7490",jubilees:"#57534e",gnostic:"#6d28d9",atharvaveda:"#9a3412",yasna:"#b91c1c",yajurveda:"#7c2d12",samaveda:"#b45309",legends:"#92400e",lotus:"#be185d",suttanipata:"#b45309",suttas:"#92400e",jataka:"#a16207",milinda:"#7c2d12",mahayana:"#9a3412"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
