@@ -213,3 +213,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 16 (2026-12-11)
 - Lotus Sutra, Kern 1884 (SBE XXI), public domain, OCR via Internet Archive.
+
+## Shelf 17 (2026-12-11)
+- Sutta Nipata, Fausboll 1881 (SBE X), public domain, OCR via Internet Archive.
