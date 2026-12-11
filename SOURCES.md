@@ -153,3 +153,10 @@ Egyptian Book of the Dead translated by Renouf/Naville (1904),
 PG #69566; Old Babylonian Gilgamesh translated by Jastrow & Clay,
 PG #11000. All public domain in the USA. Rebuilt by
 `tools/build_shelf7.py`.
+
+## Spanish
+
+Interface available in English and Spanish (EN/ES toggle). Bible in
+Spanish: Reina-Valera 1909, public domain, via eBible.org
+(spaRV1909), split into two part files. Future shelves: check for a
+public-domain Spanish version before adding.

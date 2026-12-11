@@ -55,7 +55,9 @@ const WORKS = {
       web:{label:"World English Bible",short:"WEB",files:["data/bible-web-1.txt","data/bible-web-2.txt"],lang:"English · modern",
         source:"World English Bible, including the deuterocanonical books. Public domain; “World English Bible” is a trademark of eBible.org. Text courtesy of eBible.org."},
       asv:{label:"American Standard Version",short:"ASV",files:["data/bible-asv.txt"],lang:"English · 1901",
-        source:"American Standard Version (1901). Public domain. Text courtesy of eBible.org."}
+        source:"American Standard Version (1901). Public domain. Text courtesy of eBible.org."},
+      rv1909:{label:"Reina-Valera 1909",short:"RV1909",files:["data/bible-rv1909-1.txt","data/bible-rv1909-2.txt"],lang:"Español · 1909",
+        source:"Reina-Valera 1909. Public domain. Text courtesy of eBible.org."}
     }
   },
   tanakh:{
@@ -373,16 +375,70 @@ const store = {
   get(k, fallback){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; }catch(e){ return fallback; } },
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
+/* ---------- i18n ---------- */
+let LANG = store.get("holy-shelf-lang", "en");
+const ES = {
+  "Random":"Aleatorio","Bookmarks":"Marcadores","Search":"Buscar","Theme":"Tema",
+  "Every tradition · Full text · Free":"Toda tradición · Texto completo · Gratis",
+  "The holiest, dopest library on the internet: complete sacred texts,\n      side-by-side versions, full-text search — presented neutrally and unedited.":
+  "La biblioteca más sagrada y más chida de internet: textos sagrados completos, versiones lado a lado, búsqueda de texto completo — presentado neutral y sin editar.",
+  "✦ Open a random passage":"✦ Abrir un pasaje al azar",
+  "Search every shelf":"Buscar en todo el estante",
+  "Continue reading":"Seguir leyendo","Continue":"Continuar",
+  "Filter the shelf — title, tradition, topic…":"Filtrar el estante — título, tradición, tema…",
+  "On the shelf now":"Ya en el estante","Next shelves":"Próximos estantes",
+  "No books match —":"Ningún libro coincide —","reset filters":"restablecer filtros",
+  "All":"Todo","coming":"pronto",
+  "Search the shelf":"Buscar en el estante",
+  "Searching every version downloads each text once, then it is instant.":
+  "Buscar en cada versión descarga cada texto una vez, luego es instantáneo.",
+  "Type a word or phrase to search the full texts.":"Escribe una palabra o frase para buscar en los textos completos.",
+  "Version":"Versión","Compare":"Comparar","No compare":"Sin comparar",
+  "Book":"Libro","Chapter":"Capítulo","Daf (page)":"Daf (página)",
+  "Bookmark removed":"Marcador eliminado","Bookmarked":"Guardado",
+  "Building your book…":"Creando tu libro…"
+};
+const ES_WORKS = {
+  bible:["La Biblia","Antiguo y Nuevo Testamento, completo — ahora también en español con la Reina-Valera 1909."],
+  tanakh:["Torá y Tanaj","La Biblia hebrea en orden judío: Torá, Profetas y Escritos, en hebreo e inglés."],
+  quran:["El Corán","Las 114 suras completas, en árabe e inglés."],
+  buddhist:["Estante budista","El Dhammapada y el Sutra del Diamante."],
+  rastafari:["Estante rastafari","El Kebra Nagast y el Holy Piby."],
+  hindu:["Estante hindú","El Bhagavad Gita y los Upanishads."],
+  taoist:["Estante taoísta","El Tao Te Ching y Chuang Tzu."],
+  mishnah:["La Mishná","La ley oral puesta por escrito, 63 tratados."],
+  talmud:["El Talmud","El Talmud de Babilonia completo, 37 tratados."],
+  yerushalmi:["Talmud de Jerusalén","El Talmud de la tierra de Israel, 39 tratados."],
+  lds:["Libro de Mormón","El registro completo de los Santos de los Últimos Días."],
+  bahai:["Estante bahá'í","El Kitáb-i-Aqdas y Las Palabras Ocultas."],
+  sikh:["Estante sij","Las oraciones diarias: Japji, Rahiras y Sohila."],
+  confucian:["Las Analectas","Los dichos de Confucio y sus discípulos."],
+  enoch:["Libro de Enoc","1 Enoc completo — los Vigilantes y el juicio venidero."],
+  norse:["Edda poética","Los poemas nórdicos de dioses y héroes, hasta el Ragnarök."],
+  egyptian:["Libro de los Muertos egipcio","Los hechizos para salir de día y el juicio de Osiris."],
+  mesopotamian:["Epopeya de Gilgamesh","La epopeya más antigua de la Tierra."]
+};
+const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
+  "Buddhism":"Budismo","Rastafari":"Rastafari","Hinduism":"Hinduismo","Taoism":"Taoísmo",
+  "Latter-day Saints":"Santos de los Últimos Días","Bahá'í Faith":"Fe bahá'í",
+  "Sikhism":"Sijismo","Confucianism":"Confucianismo","Ancient":"Antiguo",
+  "Norse":"Nórdico","Egyptian":"Egipcio","Mesopotamian":"Mesopotámico",
+  "Zoroastrianism":"Zoroastrismo","Hermetic":"Hermético"};
+function t(str){ return LANG === "es" && ES[str] ? ES[str] : str; }
+function workTitle(id, w){ return LANG === "es" && ES_WORKS[id] ? ES_WORKS[id][0] : w.title; }
+function workBlurb(id, w){ return LANG === "es" && ES_WORKS[id] ? ES_WORKS[id][1] : w.blurb; }
+function tradName(x){ return LANG === "es" && ES_TRAD[x] ? ES_TRAD[x] : x; }
+
 function bookmarks(){ return store.get("holy-shelf-bookmarks", []); }
 function isBookmarked(id){ return bookmarks().some(b => b.id === id); }
 function toggleBookmark(entry){
   let list = bookmarks();
   if (list.some(b => b.id === entry.id)){
     list = list.filter(b => b.id !== entry.id);
-    toast("Bookmark removed");
+    toast(t("Bookmark removed"));
   } else {
     list.unshift(entry);
-    toast("Bookmarked");
+    toast(t("Bookmarked"));
   }
   store.set("holy-shelf-bookmarks", list);
 }
@@ -397,41 +453,40 @@ function renderHome(){
       `<a class="chip" href="${readHash(workId, versionId, work.defaultBook, 1)}">${esc(v.short)} <small>${esc(v.lang)}</small></a>`
     ).join("");
     return `<section class="book-card" data-tradition="${esc(work.tradition)}" data-search="${esc((work.title+" "+work.tradition+" "+work.blurb).toLowerCase())}">
-      <a class="cover" style="background:${COVER_COLORS[workId]||"#334155"}" href="${readHash(workId, Object.keys(work.versions)[0], work.defaultBook, 1)}" aria-label="Read ${esc(work.title)}"><span class="glyph" aria-hidden="true">${work.glyph}</span><span class="cover-title">${esc(work.title)}</span></a>
-      <div class="tradition">${esc(work.tradition)}</div>
-      <h2>${esc(work.title)}</h2>
-      <p>${esc(work.blurb)}</p>
+      <a class="cover" style="background:${COVER_COLORS[workId]||"#334155"}" href="${readHash(workId, Object.keys(work.versions)[0], work.defaultBook, 1)}" aria-label="Read ${esc(work.title)}"><span class="glyph" aria-hidden="true">${work.glyph}</span><span class="cover-title">${esc(workTitle(workId, work))}</span></a>
+      <div class="tradition">${esc(tradName(work.tradition))}</div>
+      <h2>${esc(workTitle(workId, work))}</h2>
+      <p>${esc(workBlurb(workId, work))}</p>
       <div class="meta">${esc(work.meta)}</div>
       <div class="version-chips">${chips}</div>
     </section>`;
   }).join("");
   const coming = COMING.map(c => `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">
       <div class="cover" style="background:#6b7280"><span class="glyph" aria-hidden="true">${c.glyph}</span><span class="cover-title">${esc(c.title)}</span></div>
-      <div class="tradition">${esc(c.tradition)} · coming</div>
+      <div class="tradition">${esc(tradName(c.tradition))} · ${t("coming")}</div>
       <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>
     </section>`).join("");
   const traditions = ["All", ...new Set([...Object.values(WORKS).map(w=>w.tradition), ...COMING.map(c=>c.tradition)])];
   app.innerHTML = `
     <div class="hero">
-      <div class="kicker">Every tradition · Full text · Free</div>
+      <div class="kicker">${t("Every tradition · Full text · Free")}</div>
       <h1>The Holy Shelf</h1>
-      <p>The holiest, dopest library on the internet: complete sacred texts,
-      side-by-side versions, full-text search — presented neutrally and unedited.</p>
+      <p>${t("The holiest, dopest library on the internet: complete sacred texts,\n      side-by-side versions, full-text search — presented neutrally and unedited.")}</p>
       <div class="hero-actions">
-        <button class="btn" id="hero-random" type="button">✦ Open a random passage</button>
-        <a class="btn ghost" href="#/search">Search every shelf</a>
+        <button class="btn" id="hero-random" type="button">${t("✦ Open a random passage")}</button>
+        <a class="btn ghost" href="#/search">${t("Search every shelf")}</a>
       </div>
-      ${last ? `<div class="continue-bar"><span class="where">Continue reading<br><b>${esc(last.label)}</b></span>
-        <a class="btn ghost" href="${esc(last.hash)}">Continue</a></div>` : ""}
+      ${last ? `<div class="continue-bar"><span class="where">${t("Continue reading")}<br><b>${esc(last.label)}</b></span>
+        <a class="btn ghost" href="${esc(last.hash)}">${t("Continue")}</a></div>` : ""}
     </div>
     <div class="utility-bar">
-      <input id="shelf-filter" type="search" placeholder="Filter the shelf — title, tradition, topic…" aria-label="Filter the shelf">
-      <div class="filter-pills">${traditions.map((t,i)=>`<button type="button" data-filter="${esc(t)}" aria-pressed="${i===0}">${esc(t)}</button>`).join("")}</div>
+      <input id="shelf-filter" type="search" placeholder="${t("Filter the shelf — title, tradition, topic…")}" aria-label="Filter the shelf">
+      <div class="filter-pills">${traditions.map((t,i)=>`<button type="button" data-filter="${esc(t)}" aria-pressed="${i===0}">${esc(t === "All" ? t("All") : tradName(t))}</button>`).join("")}</div>
     </div>
-    <div class="shelf-label">On the shelf now</div>
+    <div class="shelf-label">${t("On the shelf now")}</div>
     <div class="shelf" id="shelf-grid">${cards}</div>
-    <p class="no-results" id="no-results" hidden>No books match — <button type="button" id="reset-filters">reset filters</button></p>
-    <div class="shelf-label">Next shelves</div>
+    <p class="no-results" id="no-results" hidden>${t("No books match —")} <button type="button" id="reset-filters">${t("reset filters")}</button></p>
+    <div class="shelf-label">${t("Next shelves")}</div>
     <div class="shelf">${coming}</div>`;
   $("#hero-random").addEventListener("click", randomPassage);
   let activeTradition = "All";
@@ -480,7 +535,7 @@ function zipStore(files){ // files: [{name, data:Uint8Array}] stored, no compres
 }
 async function downloadEpub(workId, versionId, onlyCode){
   const work=WORKS[workId], version=work.versions[versionId];
-  toast("Building your book…");
+  toast(t("Building your book…"));
   const parsed = version.bookFiles
     ? await loadVersion(workId, versionId, onlyCode)
     : await loadVersion(workId, versionId);
@@ -563,7 +618,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
 
   const versionOptions = Object.entries(work.versions).map(([id,v]) =>
     `<option value="${id}"${id===versionId?" selected":""}>${esc(v.label)}</option>`).join("");
-  const compareOptions = `<option value="">No compare</option>` +
+  const compareOptions = `<option value="">${t("No compare")}</option>` +
     Object.entries(work.versions).filter(([id])=>id!==versionId).map(([id,v]) =>
       `<option value="${id}"${id===compareId?" selected":""}>${esc(v.label)}</option>`).join("");
   const bookOptions = parsed.order.map(c =>
@@ -579,8 +634,8 @@ async function renderReader(workId, versionId, code, chapter, verse){
       <p class="reader-sub">${sub ? esc(sub) + " · " : ""}${esc(work.title)} — ${esc(version.lang)}</p>
     </div>
     <div class="controls">
-      <label>Version<select id="ctl-version">${versionOptions}</select></label>
-      <label>Compare<select id="ctl-compare">${compareOptions}</select></label>
+      <label>${t("Version")}<select id="ctl-version">${versionOptions}</select></label>
+      <label>${t("Compare")}<select id="ctl-compare">${compareOptions}</select></label>
       <label>${workId==="quran" ? "Surah" : "Book"}<select id="ctl-book">${bookOptions}</select></label>
       ${chapterNums.length > 1 ? `<label>${workId==="talmud" ? "Daf (page)" : "Chapter"}<select id="ctl-chapter">${chapterOptions}</select></label>` : ""}
       <span class="spacer"></span>
@@ -747,7 +802,7 @@ function renderSearch(params){
     for (const [versionId, v] of Object.entries(work.versions))
       scopeOptions.push(`<option value="${workId}/${versionId}"${scope===workId+"/"+versionId?" selected":""}>${esc(work.title)} — ${esc(v.short)}</option>`);
   app.innerHTML = `
-    <h1 class="page-title">Search the shelf</h1>
+    <h1 class="page-title">${t("Search the shelf")}</h1>
     <p class="page-sub">Full-text search across the Bible, Torah &amp; Tanakh, and Qur'an.
     Searching every version downloads each text once, then it is instant.</p>
     <form class="search-form" id="search-form">
@@ -812,7 +867,7 @@ function renderBookmarks(){
   document.title = "Bookmarks · The Holy Shelf";
   const list = bookmarks();
   app.innerHTML = `
-    <h1 class="page-title">Bookmarks</h1>
+    <h1 class="page-title">${t("Bookmarks")}</h1>
     <p class="page-sub">Saved on this device only.</p>
     <div style="margin-top:20px">${list.length ? list.map((b,i) => `
       <div class="bookmark-row">
@@ -875,6 +930,21 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowRight" && nav[nav.length - 1]) location.hash = nav[nav.length - 1].getAttribute("href");
 });
 $("#btn-random").addEventListener("click", randomPassage);
+function paintChrome(){
+  $("#btn-random").textContent = t("Random");
+  $("#btn-theme").textContent = t("Theme");
+  $("#btn-lang").textContent = LANG === "es" ? "EN" : "ES";
+  document.querySelectorAll(".top-link").forEach(a => {
+    a.textContent = t(a.getAttribute("href") === "#/search" ? "Search" : "Bookmarks");
+  });
+  document.documentElement.lang = LANG;
+}
+$("#btn-lang").addEventListener("click", () => {
+  LANG = LANG === "es" ? "en" : "es";
+  store.set("holy-shelf-lang", LANG);
+  paintChrome(); route();
+});
+paintChrome();
 $("#btn-theme").addEventListener("click", () => {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
