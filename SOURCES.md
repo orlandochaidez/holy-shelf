@@ -203,3 +203,7 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Shelf 13 (2026-12-11)
 - Atharvaveda, Whitney 1905, public domain in the USA, OCR via Internet Archive.
 - Yasna & Gathas, Mills 1887 (SBE XXXI), public domain, OCR via Internet Archive.
+
+## Shelf 14 (2026-12-11)
+- White Yajurveda, Griffith 1899, public domain, OCR via Internet Archive.
+- Samaveda, Griffith 1893, public domain, OCR via Internet Archive.
