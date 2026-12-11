@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -227,12 +227,45 @@ const WORKS = {
         files:["data/ancient-1-enoch-charles.txt"],
         source:"The Book of Enoch (1 Enoch), translated by R. H. Charles (1917), Project Gutenberg eBook #77935, public domain in the USA."}
     }
+  },
+  norse:{
+    title:"Poetic Edda", tradition:"Norse", glyph:"⚡",
+    blurb:"The Old Norse poems of gods and heroes — Odin's wisdom, Thor's hammer, Loki's wrangling, and Ragnarok, the fate of the gods.",
+    meta:"Poems of gods & heroes · English",
+    defaultBook:"EDDA",
+    versions:{
+      bellows:{label:"English — Bellows (1923)",short:"Bellows",lang:"English",
+        files:["data/norse-poetic-edda-bellows.txt"],
+        source:"The Poetic Edda, translated by Henry Adams Bellows (1923), Project Gutenberg eBook #73533, public domain in the USA. Chapter = poem, verse = stanza; introductions and notes omitted."}
+    }
+  },
+  egyptian:{
+    title:"Egyptian Book of the Dead", tradition:"Egyptian", glyph:"𓂀",
+    blurb:"The spells for coming forth by day — hymns, passwords, and the weighing of the heart before Osiris, buried with the dead for three thousand years.",
+    meta:"150 chapters · English",
+    defaultBook:"DEAD",
+    versions:{
+      renouf:{label:"English — Renouf & Naville",short:"Renouf",lang:"English",
+        files:["data/egyptian-book-of-the-dead-renouf.txt"],
+        source:"The Egyptian Book of the Dead, translated by P. Le Page Renouf, completed by E. Naville (1904), Project Gutenberg eBook #69566, public domain in the USA."}
+    }
+  },
+  mesopotamian:{
+    title:"Epic of Gilgamesh", tradition:"Mesopotamian", glyph:"🏺",
+    blurb:"The oldest epic on Earth — Gilgamesh and Enkidu, the cedar forest, and the search for life that does not end, in its Old Babylonian version.",
+    meta:"Pennsylvania & Yale tablets · English",
+    defaultBook:"GILGAMESH",
+    versions:{
+      jastrow:{label:"English — Jastrow & Clay",short:"Jastrow",lang:"English",
+        files:["data/mesopotamian-gilgamesh-jastrow.txt"],
+        source:"An Old Babylonian Version of the Gilgamesh Epic, translated by Morris Jastrow Jr. and Albert T. Clay, Project Gutenberg eBook #11000, public domain in the USA."}
+    }
   }
 };
 const COMING = [
   {glyph:"🔥",title:"Avesta",tradition:"Zoroastrianism",blurb:"The Zoroastrian scriptures in Darmesteter's translation."},
   {glyph:"☯",title:"I Ching",tradition:"Confucianism",blurb:"The Book of Changes in Legge's translation."},
-  {glyph:"⚡",title:"Norse Eddas",tradition:"Norse",blurb:"Odin, Thor, and Ragnarok in the Poetic and Prose Eddas."}
+  {glyph:"🔱",title:"The Kybalion",tradition:"Hermetic",blurb:"Hermetic principles — as above, so below."}
 ];
 
 const app = document.getElementById("app");
@@ -355,7 +388,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);

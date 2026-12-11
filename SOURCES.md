@@ -145,3 +145,11 @@ Analects translated by James Legge, Project Gutenberg #3330, public
 domain; 20 books. 1 Enoch translated by R. H. Charles (1917),
 Project Gutenberg #77935, public domain. Rebuilt by
 `tools/build_shelf6.py`.
+
+## Ancient batch
+
+Poetic Edda translated by Henry Adams Bellows (1923), PG #73533;
+Egyptian Book of the Dead translated by Renouf/Naville (1904),
+PG #69566; Old Babylonian Gilgamesh translated by Jastrow & Clay,
+PG #11000. All public domain in the USA. Rebuilt by
+`tools/build_shelf7.py`.
