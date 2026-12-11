@@ -3,6 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -168,12 +169,37 @@ const WORKS = {
         bookFiles:{BERAKHOT:"data/yerushalmi-he-berakhot.b64.txt", PEAH:"data/yerushalmi-he-peah.b64.txt", DEMAI:"data/yerushalmi-he-demai.b64.txt", KILAYIM:"data/yerushalmi-he-kilayim.b64.txt", SHEVIIT:"data/yerushalmi-he-sheviit.b64.txt", TERUMOT:"data/yerushalmi-he-terumot.b64.txt", MAASROT:"data/yerushalmi-he-maasrot.b64.txt", MAASER_SHENI:"data/yerushalmi-he-maaser-sheni.b64.txt", CHALLAH:"data/yerushalmi-he-challah.b64.txt", ORLAH:"data/yerushalmi-he-orlah.b64.txt", BIKKURIM:"data/yerushalmi-he-bikkurim.b64.txt", SHABBAT:"data/yerushalmi-he-shabbat.b64.txt", ERUVIN:"data/yerushalmi-he-eruvin.b64.txt", PESACHIM:"data/yerushalmi-he-pesachim.b64.txt", SHEKALIM:"data/yerushalmi-he-shekalim.b64.txt", YOMA:"data/yerushalmi-he-yoma.b64.txt", SUKKAH:"data/yerushalmi-he-sukkah.b64.txt", BEITZAH:"data/yerushalmi-he-beitzah.b64.txt", ROSH_HASHANAH:"data/yerushalmi-he-rosh-hashanah.b64.txt", TAANIT:"data/yerushalmi-he-taanit.b64.txt", MEGILLAH:"data/yerushalmi-he-megillah.b64.txt", MOED_KATAN:"data/yerushalmi-he-moed-katan.b64.txt", CHAGIGAH:"data/yerushalmi-he-chagigah.b64.txt", YEVAMOT:"data/yerushalmi-he-yevamot.b64.txt", KETUBOT:"data/yerushalmi-he-ketubot.b64.txt", NEDARIM:"data/yerushalmi-he-nedarim.b64.txt", NAZIR:"data/yerushalmi-he-nazir.b64.txt", SOTAH:"data/yerushalmi-he-sotah.b64.txt", GITTIN:"data/yerushalmi-he-gittin.b64.txt", KIDDUSHIN:"data/yerushalmi-he-kiddushin.b64.txt", BAVA_KAMMA:"data/yerushalmi-he-bava-kamma.b64.txt", BAVA_METZIA:"data/yerushalmi-he-bava-metzia.b64.txt", BAVA_BATRA:"data/yerushalmi-he-bava-batra.b64.txt", SANHEDRIN:"data/yerushalmi-he-sanhedrin.b64.txt", MAKKOT:"data/yerushalmi-he-makkot.b64.txt", SHEVUOT:"data/yerushalmi-he-shevuot.b64.txt", AVODAH_ZARAH:"data/yerushalmi-he-avodah-zarah.b64.txt", HORAYOT:"data/yerushalmi-he-horayot.b64.txt", NIDDAH:"data/yerushalmi-he-niddah.b64.txt"},
         source:"Jerusalem Talmud, Hebrew edition by Heinrich W. Guggenheimer (De Gruyter, 1999–2015), CC BY, via Sefaria (sefaria.org). Chapters are perakim."}
     }
+  },
+  lds:{
+    title:"Book of Mormon", tradition:"Latter-day Saints", glyph:"🕍",
+    blurb:"Another testament of Jesus Christ, published by Joseph Smith in 1830 — the record of ancient peoples in the Americas, complete with all fifteen books.",
+    meta:"15 books · 239 chapters · English",
+    defaultBook:"1NEPHI",
+    versions:{
+      bom:{label:"Book of Mormon (1830)",short:"Book of Mormon",lang:"English",
+        files:["data/lds-book-of-mormon.txt"],
+        source:"The Book of Mormon (1830), Project Gutenberg eBook #17, public domain in the USA."}
+    }
+  },
+  bahai:{
+    title:"Bahá'í Shelf", tradition:"Bahá'í Faith", glyph:"✶",
+    blurb:"Bahá'u'lláh's book of laws, the Kitáb-i-Aqdas, and The Hidden Words — 153 short counsels from the Arabic and Persian.",
+    meta:"Kitáb-i-Aqdas · Hidden Words · English",
+    defaultBook:"AQDAS",
+    versions:{
+      aqdas:{label:"Kitáb-i-Aqdas",short:"Aqdas",lang:"English",
+        files:["data/bahai-kitab-i-aqdas.txt"],
+        source:"The Kitáb-i-Aqdas, authorized English translation. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16523."},
+      hidden:{label:"The Hidden Words",short:"Hidden Words",lang:"English",
+        files:["data/bahai-hidden-words.txt"],
+        source:"The Hidden Words of Bahá'u'lláh, translated by Shoghi Effendi. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16941. Chapter 1 from the Arabic, chapter 2 from the Persian."}
+    }
   }
 };
 const COMING = [
   {glyph:"☬",title:"Sikh Shelf",tradition:"Sikhism",blurb:"The Guru Granth Sahib and the Japji Sahib in English translation."},
-  {glyph:"✶",title:"Bahá'í Shelf",tradition:"Bahá'í Faith",blurb:"The Kitáb-i-Aqdas and The Hidden Words of Bahá'u'lláh."},
-  {glyph:"🕍",title:"Latter-day Saint Shelf",tradition:"Latter-day Saints",blurb:"Book of Mormon, Doctrine & Covenants, and Pearl of Great Price."}
+  {glyph:"☯",title:"I Ching & Analects",tradition:"Confucianism",blurb:"The Book of Changes and Confucius in Legge's translations."},
+  {glyph:"👁",title:"Book of Enoch",tradition:"Ancient",blurb:"The Enoch literature and Jubilees — the books that didn't make the Bible."}
 ];
 
 const app = document.getElementById("app");
@@ -296,7 +322,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);

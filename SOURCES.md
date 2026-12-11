@@ -119,3 +119,13 @@ Heinrich W. Guggenheimer (De Gruyter, 1999–2015), CC BY, English and
 Hebrew. Chapters are perakim; translator footnotes stripped. Stored
 base64-gzipped per tractate, loaded one at a time. Rebuilt by
 `tools/build_yerushalmi.py`.
+
+## Latter-day Saint and Baha'i shelves
+
+Book of Mormon (1830), Project Gutenberg eBook #17, public domain in
+the USA; 15 books, 6,598 verses as parsed. Kitab-i-Aqdas (190
+paragraphs) and The Hidden Words (71 Arabic + 82 Persian), authorized
+English translations, Copyright (c) Baha'i International Community,
+reproduced under its blanket permission for non-commercial use with
+the copyright notice attached and text unmodified, via Project
+Gutenberg eBooks #16523 and #16941. Rebuilt by `tools/build_shelf4.py`.
