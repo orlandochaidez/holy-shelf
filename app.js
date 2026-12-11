@@ -180,9 +180,19 @@ async function fetchTextFile(f){
   if (!f.endsWith(".b64.txt")) return text;
   const bin = atob(text.replace(/\s+/g, ""));
   const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
-  const stream = new Blob([bytes]).stream()
-    .pipeThrough(new DecompressionStream("gzip"));
-  return await new Response(stream).text();
+  const ds = new DecompressionStream("gzip");
+  const writer = ds.writable.getWriter();
+  writer.write(bytes);
+  writer.close();
+  const reader = ds.readable.getReader();
+  const decoder = new TextDecoder();
+  let out = "";
+  for (;;){
+    const {done, value} = await reader.read();
+    if (done) break;
+    out += decoder.decode(value, {stream:true});
+  }
+  return out + decoder.decode();
 }
 function parseInto(parsed, text){
   for (const line of text.split("\n")){
