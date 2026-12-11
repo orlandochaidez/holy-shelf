@@ -207,3 +207,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Shelf 14 (2026-12-11)
 - White Yajurveda, Griffith 1899, public domain, OCR via Internet Archive.
 - Samaveda, Griffith 1893, public domain, OCR via Internet Archive.
+
+## Shelf 15 (2026-12-11)
+- Buddhist Legends (Dhammapada Commentary), Burlingame 1921, public domain in the USA, OCR via Internet Archive.
