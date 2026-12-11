@@ -222,3 +222,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 19 (2026-12-11)
 - Jataka Tales vols. 1–2, Cowell ed. 1895, public domain, OCR via Internet Archive.
+
+## Shelf 20 (2026-12-11)
+- Questions of King Milinda, Rhys Davids 1890–94 (SBE XXXV–XXXVI), public domain, OCR via Internet Archive.
