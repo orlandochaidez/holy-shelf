@@ -210,3 +210,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 15 (2026-12-11)
 - Buddhist Legends (Dhammapada Commentary), Burlingame 1921, public domain in the USA, OCR via Internet Archive.
+
+## Shelf 16 (2026-12-11)
+- Lotus Sutra, Kern 1884 (SBE XXI), public domain, OCR via Internet Archive.
