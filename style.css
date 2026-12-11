@@ -55,7 +55,7 @@ main{max-width:1180px;margin:0 auto;padding:28px 18px 60px}
   border-radius:999px;padding:11px 22px;font-size:1rem;text-decoration:none;display:inline-block;
 }
 html[data-theme="light"] .btn{color:#fff}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost,html[data-theme="light"] .btn.ghost,html[data-theme="dark"] .btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
 .btn:hover{filter:brightness(1.07)}
 
