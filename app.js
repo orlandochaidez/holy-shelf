@@ -341,6 +341,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
 
   const flat = [];
   for (const c of parsed.order){
+    if (!parsed.books.has(c)) continue; // lazy shelves load one book at a time
     const nums = [...parsed.books.get(c).chapters.keys()].sort((a,b)=>a-b);
     for (const n of nums) flat.push([c, n]);
   }
