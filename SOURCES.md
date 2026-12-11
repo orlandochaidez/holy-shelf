@@ -72,3 +72,33 @@ Retrieved 2026-12-10. Regenerate with `python3 tools/build_data.py`
   14, shown here in sequence as chapters 14 and 15 of the second book.
 
 Both shelves are rebuilt by `tools/build_shelf2.py`.
+
+## Hindu Shelf
+
+- **Bhagavad Gita** — verse translation by Sir Edwin Arnold (1885),
+  *The Song Celestial*. Public domain in the USA. Via Project Gutenberg
+  eBook #2388. Stanzas numbered as verses.
+- **Upanishads** — Isa, Katha, and Kena, translated by Swami Paramananda
+  (1919). Public domain in the USA. Via Project Gutenberg eBook #3283.
+  Translation verses only; commentary and introductions omitted.
+
+## Taoist Shelf
+
+- **Tao Te Ching** — translated by James Legge (Sacred Books of the East
+  vol. XXXIX, 1891). Public domain in the USA. Via Project Gutenberg
+  eBook #216.
+- **Chuang Tzu** — translated by Herbert A. Giles (1889). Public domain in
+  the USA. Via Project Gutenberg eBook #59709. Translator arguments and
+  footnote markers omitted; paragraphs numbered as verses.
+
+## The Mishnah
+
+All 63 tractates, via Sefaria (sefaria.org):
+
+- **English** — William Davidson Edition with commentary by Rabbi Adin
+  Even-Israel Steinsaltz, CC BY-NC (38 tractates); Mishnah Yomit by
+  Dr. Joshua Kulp, CC BY (25 tractates). Non-commercial use with
+  attribution. Split into two part files for upload size.
+- **Hebrew** — ed. Romm, Vilna 1913. Public domain.
+
+These shelves are rebuilt by `tools/build_shelf3.py`.

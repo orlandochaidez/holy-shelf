@@ -36,8 +36,9 @@ Next shelves: Mishnah & Talmud, Hindu texts, Taoist texts, and more.
 
 Static site, no build step, no server cost. Each text is one plain-text data
 file in `data/`, one verse per line (`BOOK chapter:verse text`), loaded on
-demand and parsed in the browser. `tools/build_data.py` re-downloads the
-sources and regenerates the data files with count verification.
+demand and parsed in the browser. `tools/build_data.py`, `tools/build_shelf2.py`, and `tools/build_shelf3.py`
+re-download the sources and regenerate the data files with count
+verification.
 
 Sources, licenses, and attribution for every text are in
 [SOURCES.md](SOURCES.md). Modern copyrighted translations are never hosted

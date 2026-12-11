@@ -22,6 +22,9 @@ const BOOK_NAMES = {
   DHP:"Dhammapada",DIAMOND:"Diamond Sutra",KEBRA:"Kebra Nagast",
   PREFACE:"Preface",ATHLYI:"Book 1 · Athlyi",AGGREGATION:"Book 2 · Aggregation",
   APOSTLES:"Book 3 · Facts of the Apostles",PRECAUTION:"Book 4 · Precaution",
+  GITA:"Bhagavad Gita",ISAU:"Isa Upanishad",KATHA:"Katha Upanishad",KENA:"Kena Upanishad",
+  TAO:"Tao Te Ching",CHUANG:"Chuang Tzu",
+  BERAKHOT:"Mishnah Berakhot", PEAH:"Mishnah Peah", DEMAI:"Mishnah Demai", KILAYIM:"Mishnah Kilayim", SHEVIIT:"Mishnah Sheviit", TERUMOT:"Mishnah Terumot", MAASROT:"Mishnah Maasrot", MAASER_SHENI:"Mishnah Maaser Sheni", CHALLAH:"Mishnah Challah", ORLAH:"Mishnah Orlah", BIKKURIM:"Mishnah Bikkurim", SHABBAT:"Mishnah Shabbat", ERUVIN:"Mishnah Eruvin", PESACHIM:"Mishnah Pesachim", SHEKALIM:"Mishnah Shekalim", YOMA:"Mishnah Yoma", SUKKAH:"Mishnah Sukkah", BEITZAH:"Mishnah Beitzah", ROSH_HASHANAH:"Mishnah Rosh Hashanah", TAANIT:"Mishnah Taanit", MEGILLAH:"Mishnah Megillah", MOED_KATAN:"Mishnah Moed Katan", CHAGIGAH:"Mishnah Chagigah", YEVAMOT:"Mishnah Yevamot", KETUBOT:"Mishnah Ketubot", NEDARIM:"Mishnah Nedarim", NAZIR:"Mishnah Nazir", SOTAH:"Mishnah Sotah", GITTIN:"Mishnah Gittin", KIDDUSHIN:"Mishnah Kiddushin", BAVA_KAMMA:"Mishnah Bava Kamma", BAVA_METZIA:"Mishnah Bava Metzia", BAVA_BATRA:"Mishnah Bava Batra", SANHEDRIN:"Mishnah Sanhedrin", MAKKOT:"Mishnah Makkot", SHEVUOT:"Mishnah Shevuot", EDUYOT:"Mishnah Eduyot", AVODAH_ZARAH:"Mishnah Avodah Zarah", AVOT:"Mishnah Avot", HORAYOT:"Mishnah Horayot", ZEVACHIM:"Mishnah Zevachim", MENACHOT:"Mishnah Menachot", CHULLIN:"Mishnah Chullin", BEKHOROT:"Mishnah Bekhorot", ARAKHIN:"Mishnah Arakhin", TEMURAH:"Mishnah Temurah", KERITOT:"Mishnah Keritot", MEILAH:"Mishnah Meilah", TAMID:"Mishnah Tamid", MIDDOT:"Mishnah Middot", KINNIM:"Mishnah Kinnim", KELIM:"Mishnah Kelim", OHOLOT:"Mishnah Oholot", NEGAIM:"Mishnah Negaim", PARAH:"Mishnah Parah", TAHAROT:"Mishnah Taharot", MIKVAOT:"Mishnah Mikvaot", NIDDAH:"Mishnah Niddah", MAKHSHIRIN:"Mishnah Makhshirin", ZAVIM:"Mishnah Zavim", TEVUL_YOM:"Mishnah Tevul Yom", YADAYIM:"Mishnah Yadayim", OKTZIN:"Mishnah Oktzin",
   JAM:"James","1PE":"1 Peter","2PE":"2 Peter","1JO":"1 John","2JO":"2 John",
   "3JO":"3 John",JUD:"Jude",REV:"Revelation"
 };
@@ -101,12 +104,48 @@ const WORKS = {
       piby:{label:"Holy Piby — Rogers",short:"Holy Piby",files:["data/rasta-holy-piby.txt"],lang:"English · 1924",
         source:"The Holy Piby by Robert Athlyi Rogers (Newark, January 1924). Public domain in the USA, via Project Gutenberg eBook #61962. Original spelling and verse numbering preserved, including the source's two chapters numbered 14 (shown here in sequence)."}
     }
+  },
+  hindu:{
+    title:"Hindu Shelf", tradition:"Hinduism", glyph:"🕉",
+    blurb:"The Bhagavad Gita — Krishna's counsel to Arjuna on the battlefield — and three of the great Upanishads: Isa, Katha, and Kena.",
+    meta:"Gita 18 chapters · 3 Upanishads",
+    defaultBook:"GITA",
+    versions:{
+      gita:{label:"Bhagavad Gita — Arnold",short:"Bhagavad Gita",files:["data/hindu-bhagavad-gita-arnold.txt"],lang:"English verse · 1885",
+        source:"Bhagavad Gita (The Song Celestial), verse translation by Sir Edwin Arnold (1885). Public domain in the USA, via Project Gutenberg eBook #2388. Stanzas are numbered as verses."},
+      upanishads:{label:"Upanishads — Paramananda",short:"Upanishads",files:["data/hindu-upanishads-paramananda.txt"],lang:"English · 1919",
+        source:"Isa, Katha, and Kena Upanishads, translated by Swami Paramananda (1919). Public domain in the USA, via Project Gutenberg eBook #3283. Translation verses only; the translator's commentary and introductions are omitted."}
+    }
+  },
+  taoist:{
+    title:"Taoist Shelf", tradition:"Taoism", glyph:"☯",
+    blurb:"The Tao Te Ching — 81 short chapters on the Way — and Chuang Tzu, the wild, funny, profound stories of the other great Taoist sage.",
+    meta:"Tao Te Ching 81 chapters · Chuang Tzu 33 chapters",
+    defaultBook:"TAO",
+    versions:{
+      tao:{label:"Tao Te Ching — Legge",short:"Tao Te Ching",files:["data/taoist-tao-te-ching-legge.txt"],lang:"English · 1891",
+        source:"Tao Te Ching (The Tao Teh King), translated by James Legge (Sacred Books of the East vol. XXXIX, 1891). Public domain in the USA, via Project Gutenberg eBook #216."},
+      chuang:{label:"Chuang Tzu — Giles",short:"Chuang Tzu",files:["data/taoist-chuang-tzu-giles.txt"],lang:"English · 1889",
+        source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Translator arguments and footnote markers omitted; paragraphs are numbered as verses."}
+    }
+  },
+  mishnah:{
+    title:"The Mishnah", tradition:"Judaism", glyph:"מ",
+    blurb:"All 63 tractates of the Mishnah — the first great code of Jewish oral law, compiled around 200 CE — in English with commentary and in the Hebrew original.",
+    meta:"63 tractates · 525 chapters · English + Hebrew",
+    defaultBook:"BERAKHOT",
+    versions:{
+      english:{label:"English — Steinsaltz / Kulp",short:"English",files:["data/mishnah-english-1.txt","data/mishnah-english-2.txt"],lang:"English",
+        source:"English Mishnah via Sefaria (sefaria.org): the William Davidson Edition with commentary by Rabbi Adin Even-Israel Steinsaltz (CC BY-NC) for 38 tractates, and Mishnah Yomit by Dr. Joshua Kulp (CC BY) for the other 25. Non-commercial use with attribution."},
+      hebrew:{label:"Hebrew — Romm Vilna 1913",short:"Hebrew",files:["data/mishnah-hebrew.txt"],lang:"Hebrew",rtl:true,
+        source:"Hebrew Mishnah, ed. Romm, Vilna 1913. Public domain, via Sefaria (sefaria.org)."}
+    }
   }
 };
 const COMING = [
-  {glyph:"מ",title:"Mishnah & Talmud",tradition:"Judaism",blurb:"Babylonian and Jerusalem Talmud, Mishnah, and commentaries — the next Jewish shelf, via Sefaria's open library."},
-  {glyph:"🕉",title:"Hindu Shelf",tradition:"Hinduism",blurb:"Bhagavad Gita, Upanishads, and Vedic hymns in classic public-domain translations."},
-  {glyph:"☯",title:"Taoist Shelf",tradition:"Taoism",blurb:"Tao Te Ching and Chuang Tzu — the Way and its power, in full."}
+  {glyph:"📜",title:"The Talmud",tradition:"Judaism",blurb:"Babylonian Talmud — the giant commentary on the Mishnah, via Sefaria's open library. The biggest shelf yet."},
+  {glyph:"☬",title:"Sikh Shelf",tradition:"Sikhism",blurb:"The Guru Granth Sahib and the Japji Sahib in English translation."},
+  {glyph:"✶",title:"Bahá'í Shelf",tradition:"Bahá'í Faith",blurb:"The Kitáb-i-Aqdas and The Hidden Words of Bahá'u'lláh."}
 ];
 
 const app = document.getElementById("app");
