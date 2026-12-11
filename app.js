@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -294,8 +294,8 @@ const WORKS = {
       files:["data/stoic-meditations-long.txt"],
       source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
-    blurb:"Our own translation, from the Hebrew — nine scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, and the Habakkuk, Nahum, Psalms, and Isaiah commentaries.",
-    meta:"9 scrolls complete · Hebrew + our English",defaultBook:"1QS",
+    blurb:"Our own translation, from the Hebrew — twelve scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, Sabbath Songs, Melchizedek, Copper Scroll, and four commentaries.",
+    meta:"12 scrolls complete · Hebrew + our English",defaultBook:"1QS",
     versions:{
       english:{label:"English — Holy Shelf translation",short:"Holy Shelf",lang:"English",
         files:["data/dss-community-rule-english.txt"],

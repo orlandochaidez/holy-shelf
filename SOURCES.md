@@ -179,3 +179,4 @@ Thanksgiving Hymns (1QHa) complete, same method and sources.
 Damascus Document (CD) complete, same method and sources.
 Pesharim (1QpHab, 4Q169, 4Q171, 4Q161) complete, same method and sources.
 Temple Scroll (11Q19) complete, same method and sources.
+Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (3Q15): Hebrew from ETCBC dss dataset directly, same method.
