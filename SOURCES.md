@@ -216,3 +216,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 17 (2026-12-11)
 - Sutta Nipata, Fausboll 1881 (SBE X), public domain, OCR via Internet Archive.
+
+## Shelf 18 (2026-12-11)
+- Buddhist Suttas, Rhys Davids 1881 (SBE XI), public domain, OCR via Internet Archive.
