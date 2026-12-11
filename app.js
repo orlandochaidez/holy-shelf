@@ -368,6 +368,67 @@ function renderHome(){
   window.scrollTo(0, 0);
 }
 
+
+/* ---------- EPUB download (built on-device, opens in Apple Books) ---------- */
+const CRC_TABLE = (() => { const t=[]; for(let n=0;n<256;n++){let c=n; for(let k=0;k<8;k++) c=c&1?0xEDB88320^(c>>>1):c>>>1; t[n]=c>>>0;} return t; })();
+function crc32(bytes){ let c=0xFFFFFFFF; for(let i=0;i<bytes.length;i++) c=CRC_TABLE[(c^bytes[i])&0xFF]^(c>>>8); return (c^0xFFFFFFFF)>>>0; }
+function zipStore(files){ // files: [{name, data:Uint8Array}] stored, no compression
+  const enc = new TextEncoder(); const chunks=[]; const central=[]; let offset=0;
+  const u16=v=>[v&255,(v>>8)&255], u32=v=>[v&255,(v>>8)&255,(v>>16)&255,(v>>24)&255];
+  for (const f of files){
+    const name=enc.encode(f.name), crc=crc32(f.data), size=f.data.length;
+    const head=new Uint8Array([0x50,0x4B,3,4,20,0,0,0,0,0,0,0,0,0,...u32(crc),...u32(size),...u32(size),...u16(name.length),0,0]);
+    chunks.push(head,name,f.data);
+    central.push(new Uint8Array([0x50,0x4B,1,2,20,0,20,0,0,0,0,0,0,0,0,0,...u32(crc),...u32(size),...u32(size),...u16(name.length),0,0,0,0,0,0,0,0,0,0,0,0,...u32(offset)]),name);
+    offset += head.length + name.length + size;
+  }
+  const cdSize = central.reduce((a,c)=>a+c.length,0);
+  const end = new Uint8Array([0x50,0x4B,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(cdSize),...u32(offset),0,0]);
+  return new Blob([...chunks,...central,end],{type:"application/epub+zip"});
+}
+async function downloadEpub(workId, versionId, onlyCode){
+  const work=WORKS[workId], version=work.versions[versionId];
+  toast("Building your book…");
+  const parsed = version.bookFiles
+    ? await loadVersion(workId, versionId, onlyCode)
+    : await loadVersion(workId, versionId);
+  const codes = version.bookFiles ? [onlyCode] : parsed.order;
+  const title = version.bookFiles ? `${bookName(workId,onlyCode)} (${work.title} — ${version.short})`
+                                  : `${work.title} — ${version.short}`;
+  const enc=new TextEncoder(), escXml=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const files=[{name:"mimetype",data:enc.encode("application/epub+zip")}];
+  const items=[], spine=[], nav=[];
+  let n=0;
+  for (const code of codes){
+    const book=parsed.books.get(code); if(!book) continue;
+    for (const ch of [...book.chapters.keys()].sort((a,b)=>a-b)){
+      n++;
+      const id=`c${n}`, href=`${id}.xhtml`;
+      const verses=[...book.chapters.get(ch).entries()].sort((a,b)=>a[0]-b[0])
+        .map(([v,t])=>`<p><sup>${v}</sup> ${escXml(t)}</p>`).join("\n");
+      const heading=`${bookName(workId,code)} ${workId==="talmud"?"Daf ":""}${ch}`;
+      files.push({name:`OEBPS/${href}`,data:enc.encode(
+        `<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>${escXml(heading)}</title></head><body${version.rtl?' dir="rtl"':""}><h2>${escXml(heading)}</h2>${verses}</body></html>`)});
+      items.push(`<item id="${id}" href="${href}" media-type="application/xhtml+xml"/>`);
+      spine.push(`<itemref idref="${id}"/>`);
+      nav.push(`<li><a href="${href}">${escXml(heading)}</a></li>`);
+    }
+  }
+  files.push({name:"OEBPS/nav.xhtml",data:enc.encode(
+    `<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Contents</title></head><body><nav epub:type="toc"><h1>${escXml(title)}</h1><ol>${nav.join("")}</ol></nav><p>${escXml(version.source||"")}</p></body></html>`)});
+  files.push({name:"OEBPS/content.opf",data:enc.encode(
+    `<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">urn:holy-shelf:${workId}-${versionId}-${onlyCode||"full"}</dc:identifier><dc:title>${escXml(title)}</dc:title><dc:language>${version.rtl?"he":"en"}</dc:language><meta property="dcterms:modified">2026-12-10T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>${items.join("")}</manifest><spine>${spine.join("")}</spine></package>`)});
+  files.push({name:"META-INF/container.xml",data:enc.encode(
+    `<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`)});
+  const blob=zipStore(files);
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download=title.replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")+".epub";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 30000);
+  toast("Book ready — save it to Apple Books");
+}
+
 /* ---------- reader ---------- */
 let readerState = null;
 
@@ -429,6 +490,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
       <button class="ctl-btn" id="ctl-smaller" type="button" aria-label="Smaller text">A−</button>
       <button class="ctl-btn" id="ctl-bigger" type="button" aria-label="Bigger text">A+</button>
       <button class="ctl-btn" id="ctl-bookmark" type="button">🔖 Chapter</button>
+      <button class="ctl-btn" id="ctl-epub" type="button">⬇ EPUB${version.bookFiles ? " (this tractate)" : ""}</button>
     </div>
     <div class="books-panel" id="books-panel" hidden>
       <h3>${esc(work.title)} — ${esc(version.short)}</h3>
@@ -469,6 +531,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
   });
   $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
   $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
+  $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, code));
   $("#ctl-bookmark").addEventListener("click", () => {
     toggleBookmark({id:`${workId}/${versionId}/${code}/${chapter}`,
       label, hash:readHash(workId, versionId, code, chapter)});
