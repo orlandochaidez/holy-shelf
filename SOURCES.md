@@ -168,3 +168,9 @@ Meditations (Long) PG #2680; Secret Doctrine vol. 1 (Blavatsky
 1888) PG #54488; Urantia Book (1955), copyright held invalid by US
 courts, text via Internet Archive EPUB. Rebuilt by
 `tools/build_shelf8.py`.
+
+## Dead Sea Scrolls (pilot)
+
+Community Rule (1QS) column 1: Hebrew transcription via ETCBC dss
+dataset (Abegg), CC BY-NC 4.0; English is the Holy Shelf's own
+translation from the Hebrew (AI-assisted), brackets = restored.

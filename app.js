@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -292,7 +292,18 @@ const WORKS = {
     meta:"12 books · English",defaultBook:"MEDITATIONS",
     versions:{long:{label:"English — George Long (1862)",short:"Long",lang:"English",
       files:["data/stoic-meditations-long.txt"],
-      source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}}
+      source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}},
+  dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
+    blurb:"Our own translation, from the Hebrew — starting with the Community Rule (1QS), the rulebook of the sons of light. Pilot: column 1, more columns coming.",
+    meta:"Community Rule col. 1 · Hebrew + our English",defaultBook:"1QS",
+    versions:{
+      english:{label:"English — Holy Shelf translation",short:"Holy Shelf",lang:"English",
+        files:["data/dss-community-rule-english.txt"],
+        source:"Community Rule (1QS) column 1, translated from the Hebrew for The Holy Shelf (AI-assisted). Brackets mark words restored where the scroll is damaged. Hebrew transcription via the ETCBC dss dataset (Abegg), CC BY-NC 4.0."},
+      hebrew:{label:"Hebrew — 1QS",short:"Hebrew",lang:"Hebrew",rtl:true,
+        files:["data/dss-community-rule-hebrew.txt"],
+        source:"Community Rule (1QS) column 1, Hebrew transcription via the ETCBC dss dataset (M. G. Abegg Jr.), CC BY-NC 4.0. Brackets mark restored letters."}
+    }}
 };
 const COMING = [
   {glyph:"🔥",title:"Avesta",tradition:"Zoroastrianism",blurb:"The Zoroastrian scriptures in Darmesteter's translation."},
@@ -451,7 +462,8 @@ const ES_WORKS = {
   christianscience:["Ciencia y Salud","La llave de las Escrituras de Mary Baker Eddy."],
   urantia:["El Libro de Urantia","2.000 páginas de saber cósmico de 1955."],
   theosophy:["La Doctrina Secreta","La síntesis de Blavatsky — volumen 1, Cosmogenesis."],
-  stoic:["Meditaciones","Marco Aurelio escribiéndose a sí mismo."]
+  stoic:["Meditaciones","Marco Aurelio escribiéndose a sí mismo."],
+  dss:["Rollos del Mar Muerto","Nuestra propia traducción del hebreo — la Regla de la Comunidad."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
   "Buddhism":"Budismo","Rastafari":"Rastafari","Hinduism":"Hinduismo","Taoism":"Taoísmo",
@@ -479,7 +491,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
