@@ -138,3 +138,10 @@ The Sikh Religion vol. 1 (Oxford, 1909), public domain, via
 Wikisource; translator footnotes omitted. The full Granth's modern
 English translations remain in copyright, so the shelf starts with
 the daily prayers. Rebuilt by `tools/build_shelf5.py`.
+
+## Confucian and Enoch shelves
+
+Analects translated by James Legge, Project Gutenberg #3330, public
+domain; 20 books. 1 Enoch translated by R. H. Charles (1917),
+Project Gutenberg #77935, public domain. Rebuilt by
+`tools/build_shelf6.py`.

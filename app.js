@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -205,12 +205,34 @@ const WORKS = {
         files:["data/sikh-daily-prayers-macauliffe.txt"],
         source:"Japji, Rahiras and Sohila from the Guru Granth Sahib, translated by Max Arthur Macauliffe, The Sikh Religion vol. 1 (Oxford, 1909), public domain, via Wikisource. Translator footnotes omitted."}
     }
+  },
+  confucian:{
+    title:"The Analects", tradition:"Confucianism", glyph:"🏮",
+    blurb:"The sayings of Confucius and his disciples, compiled over centuries — how to learn, lead, and be a person of complete virtue.",
+    meta:"20 books · English",
+    defaultBook:"ANALECTS",
+    versions:{
+      legge:{label:"English — Legge",short:"Legge",lang:"English",
+        files:["data/confucian-analects-legge.txt"],
+        source:"The Analects of Confucius, translated by James Legge (Chinese Classics vol. 1), Project Gutenberg eBook #3330, public domain in the USA. Chapter = book, verse = chapter."}
+    }
+  },
+  enoch:{
+    title:"Book of Enoch", tradition:"Ancient", glyph:"👁",
+    blurb:"1 Enoch — the Watchers, the journeys through heaven, and the judgment to come. Quoted in Jude, kept whole only in Ethiopia, older than the New Testament.",
+    meta:"108 chapters · English",
+    defaultBook:"ENOCH",
+    versions:{
+      charles:{label:"English — Charles (1917)",short:"Charles",lang:"English",
+        files:["data/ancient-1-enoch-charles.txt"],
+        source:"The Book of Enoch (1 Enoch), translated by R. H. Charles (1917), Project Gutenberg eBook #77935, public domain in the USA."}
+    }
   }
 };
 const COMING = [
   {glyph:"🔥",title:"Avesta",tradition:"Zoroastrianism",blurb:"The Zoroastrian scriptures in Darmesteter's translation."},
-  {glyph:"☯",title:"I Ching & Analects",tradition:"Confucianism",blurb:"The Book of Changes and Confucius in Legge's translations."},
-  {glyph:"👁",title:"Book of Enoch",tradition:"Ancient",blurb:"The Enoch literature and Jubilees — the books that didn't make the Bible."}
+  {glyph:"☯",title:"I Ching",tradition:"Confucianism",blurb:"The Book of Changes in Legge's translation."},
+  {glyph:"⚡",title:"Norse Eddas",tradition:"Norse",blurb:"Odin, Thor, and Ragnarok in the Poetic and Prose Eddas."}
 ];
 
 const app = document.getElementById("app");
@@ -333,7 +355,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
