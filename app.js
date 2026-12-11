@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -262,12 +262,42 @@ const WORKS = {
         files:["data/mesopotamian-gilgamesh-jastrow.txt"],
         source:"An Old Babylonian Version of the Gilgamesh Epic, translated by Morris Jastrow Jr. and Albert T. Clay, Project Gutenberg eBook #11000, public domain in the USA."}
     }
-  }
+  },
+  hermetic:{title:"The Kybalion",tradition:"Hermetic",glyph:"🔱",
+    blurb:"Hermetic principles from 1908 — mentalism, correspondence, vibration: as above, so below.",
+    meta:"15 chapters · English",defaultBook:"KYBALION",
+    versions:{kybalion:{label:"English — Three Initiates (1908)",short:"Kybalion",lang:"English",
+      files:["data/hermetic-kybalion.txt"],
+      source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA."}}},
+  christianscience:{title:"Science and Health",tradition:"Christian Science",glyph:"🕊",
+    blurb:"Mary Baker Eddy's key to the Scriptures — the founding text of Christian Science, complete with glossary.",
+    meta:"17 chapters · English",defaultBook:"SCIENCEHEALTH",
+    versions:{eddy:{label:"English — Mary Baker Eddy",short:"Eddy",lang:"English",
+      files:["data/christian-science-science-and-health.txt"],
+      source:"Science and Health with Key to the Scriptures, by Mary Baker Eddy, Project Gutenberg eBook #3458, public domain in the USA."}}},
+  urantia:{title:"The Urantia Book",tradition:"Urantia",glyph:"🌌",
+    blurb:"2,000 pages of cosmic lore from 1955 — the universe, its beings, and the life of Jesus, paper by paper.",
+    meta:"196 papers + Foreword · English",defaultBook:"URANTIA",
+    versions:{urantia:{label:"English — 1955 text",short:"Urantia",lang:"English",
+      files:["data/urantia-book-1.txt","data/urantia-book-2.txt"],
+      source:"The Urantia Book (1955). Copyright held invalid by US courts (Michael Foundation v. Urantia Foundation, 9th Cir. 2003); text via Internet Archive. Chapter 1 = Foreword, then Papers 1–196."}}},
+  theosophy:{title:"The Secret Doctrine",tradition:"Theosophy",glyph:"👁‍🗨",
+    blurb:"Blavatsky's synthesis of science, religion and philosophy — volume 1, Cosmogenesis, built on the Stanzas of Dzyan.",
+    meta:"Vol. 1 · English",defaultBook:"SECRETDOCTRINE",
+    versions:{blavatsky:{label:"English — Blavatsky (1888)",short:"Blavatsky",lang:"English",
+      files:["data/theosophy-secret-doctrine-vol1-1.txt","data/theosophy-secret-doctrine-vol1-2.txt"],
+      source:"The Secret Doctrine vol. 1 (Cosmogenesis), by H. P. Blavatsky (1888), Project Gutenberg eBook #54488, public domain in the USA."}}},
+  stoic:{title:"Meditations",tradition:"Stoicism",glyph:"🏛",
+    blurb:"Marcus Aurelius writing to himself on duty, mortality, and living according to nature — an emperor's private notebook.",
+    meta:"12 books · English",defaultBook:"MEDITATIONS",
+    versions:{long:{label:"English — George Long (1862)",short:"Long",lang:"English",
+      files:["data/stoic-meditations-long.txt"],
+      source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}}
 };
 const COMING = [
   {glyph:"🔥",title:"Avesta",tradition:"Zoroastrianism",blurb:"The Zoroastrian scriptures in Darmesteter's translation."},
   {glyph:"☯",title:"I Ching",tradition:"Confucianism",blurb:"The Book of Changes in Legge's translation."},
-  {glyph:"🔱",title:"The Kybalion",tradition:"Hermetic",blurb:"Hermetic principles — as above, so below."}
+  {glyph:"🌽",title:"Popol Vuh",tradition:"Maya",blurb:"The Maya creation epic."}
 ];
 
 const app = document.getElementById("app");
@@ -416,7 +446,12 @@ const ES_WORKS = {
   enoch:["Libro de Enoc","1 Enoc completo — los Vigilantes y el juicio venidero."],
   norse:["Edda poética","Los poemas nórdicos de dioses y héroes, hasta el Ragnarök."],
   egyptian:["Libro de los Muertos egipcio","Los hechizos para salir de día y el juicio de Osiris."],
-  mesopotamian:["Epopeya de Gilgamesh","La epopeya más antigua de la Tierra."]
+  mesopotamian:["Epopeya de Gilgamesh","La epopeya más antigua de la Tierra."],
+  hermetic:["El Kybalión","Principios herméticos de 1908 — como es arriba, es abajo."],
+  christianscience:["Ciencia y Salud","La llave de las Escrituras de Mary Baker Eddy."],
+  urantia:["El Libro de Urantia","2.000 páginas de saber cósmico de 1955."],
+  theosophy:["La Doctrina Secreta","La síntesis de Blavatsky — volumen 1, Cosmogenesis."],
+  stoic:["Meditaciones","Marco Aurelio escribiéndose a sí mismo."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
   "Buddhism":"Budismo","Rastafari":"Rastafari","Hinduism":"Hinduismo","Taoism":"Taoísmo",
@@ -444,7 +479,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);

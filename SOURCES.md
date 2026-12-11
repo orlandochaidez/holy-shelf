@@ -160,3 +160,11 @@ Interface available in English and Spanish (EN/ES toggle). Bible in
 Spanish: Reina-Valera 1909, public domain, via eBible.org
 (spaRV1909), split into two part files. Future shelves: check for a
 public-domain Spanish version before adding.
+
+## Newer batch
+
+Kybalion (1908) PG #14209; Science and Health (Eddy) PG #3458;
+Meditations (Long) PG #2680; Secret Doctrine vol. 1 (Blavatsky
+1888) PG #54488; Urantia Book (1955), copyright held invalid by US
+courts, text via Internet Archive EPUB. Rebuilt by
+`tools/build_shelf8.py`.
