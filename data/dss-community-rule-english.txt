@@ -4468,3 +4468,870 @@ COPPER 12:10 In the pit north of Kohalit, its opening northward,
 COPPER 12:11 and tombs at its mouth: a copy of this document,
 COPPER 12:12 and its explanation, and their measurements, and the detail of every
 COPPER 12:13 single one.
+MMT 1:1 on the tenth
+MMT 1:2 on it, a Sabbath.
+MMT 1:3 On the twentieth
+MMT 1:4 and third
+MMT 1:5 on it, a Sabbath.
+MMT 1:6 On the thirtieth
+MMT 1:7 on it, a Sabbath.
+MMT 1:8 On the seventh
+MMT 1:9 of the third month
+MMT 1:10 a Sabbath.
+MMT 1:11 On the fourteenth
+MMT 1:12 on it, a Sabbath.
+MMT 1:13 On the fifteenth
+MMT 1:14 on it, the festival of
+MMT 1:15 Weeks.
+MMT 1:16 On the twentieth
+MMT 2:1 and first
+MMT 2:2 on it, a Sabbath.
+MMT 2:3 On the twentieth
+MMT 2:4 and eighth
+MMT 2:5 on it, a Sabbath.
+MMT 2:6 On it falls after
+MMT 2:7 the Sabbath
+MMT 2:8 and the second day
+MMT 2:9 and an additional day.
+MMT 2:10 And it is complete,
+MMT 2:11 the season:
+MMT 2:12 ninety
+MMT 2:13 and one
+MMT 2:14 days.
+MMT 2:15 On the fourth
+MMT 2:16 of the fourth month
+MMT 3:1 a Sabbath.
+MMT 3:2 On the eleventh
+MMT 3:3 on it, a Sabbath.
+MMT 3:4 On the eighteenth
+MMT 3:5 on it, a Sabbath.
+MMT 3:6 On the twentieth
+MMT 3:7 and fifth
+MMT 3:8 on it, a Sabbath.
+MMT 3:9 On the second
+MMT 3:10 of the fifth month
+MMT 3:11 a Sabbath.
+MMT 3:12 On the third
+MMT 3:13 on it, the festival of
+MMT 3:14 the wine,
+MMT 3:15 after
+MMT 3:16 the Sabbath.
+MMT 4:1 On the ninth
+MMT 4:2 on it, a Sabbath.
+MMT 4:3 On the sixteenth
+MMT 4:4 on it, a Sabbath.
+MMT 4:5 On the twentieth
+MMT 4:6 and third
+MMT 4:7 on it, a Sabbath.
+MMT 4:8 On the thirtieth
+MMT 4:9 on it, a Sabbath.
+MMT 4:10 On the seventh
+MMT 4:11 of the sixth month
+MMT 4:12 a Sabbath.
+MMT 4:13 On the fourteenth
+MMT 4:14 on it,
+MMT 4:15 a Sabbath.
+MMT 4:16 On the twentieth
+MMT 5:1 and first
+MMT 5:2 on it, a Sabbath.
+MMT 5:3 On the twentieth
+MMT 5:4 and second
+MMT 5:5 on it, the festival of
+MMT 5:6 the oil,
+MMT 5:7 after the Sabbath.
+MMT 5:8 After it
+MMT 5:9 the wood offering.
+MMT 5:10 On the twentieth
+MMT 5:11 and eighth
+MMT 5:12 on it, a Sabbath.
+MMT 6:1 and the eighth, on it a Sabbath. On it falls after the Sabbath, and the second day and the third day
+MMT 6:2 are additional. And the year is complete: three hundred and sixty-four
+MMT 6:3 days. [...]
+MMT 6:4 These are some of our words [...] which are some of the words of
+MMT 6:5 the works of the Torah that we think. And all of them concern [...]
+MMT 6:6 and the purity of [...] and concerning the heave offering of the grain of the Gentiles, that they [...]
+MMT 6:7 and touch it with their hands and defile it. And one must not eat
+MMT 6:8 of the grain of the Gentiles, nor come into the sanctuary. And concerning the sin offering,
+MMT 6:9 that they cook it in a copper vessel [...] in it the
+MMT 6:10 flesh of their sacrifices and [...] in the court [...] it
+MMT 6:11 in the broth of their sacrifices. And concerning the sacrifice of the Gentiles, we think that they sacrifice
+MMT 6:12 to the [...] which is like one who prostitutes to it. And also concerning the meal offering of the sacrifice of
+MMT 6:13 the peace offerings, which they leave over from one day to the next. And indeed it is written [...]
+MMT 6:14 that the meal offering is eaten with the fat and the flesh on the day they sacrifice them. For the sons of
+MMT 6:15 the priests ought to be warned about this matter, so that they do not
+MMT 6:16 cause the people to bear iniquity. And also concerning the purity of the heifer of the sin offering:
+MMT 6:17 the one who slaughters it, and the one who burns it, and the one who gathers its ashes, and the one who sprinkles the water of
+MMT 6:18 the sin offering — all these must wait for the setting of the sun to be pure,
+MMT 6:19 so that the pure does not sprinkle upon the impure. For the sons of
+MMT 7:1 Aaron ought to be [...]. And also
+MMT 7:2 concerning the skins of cattle and sheep, that they [...] from
+MMT 7:3 their skins, vessels [...] one must not
+MMT 7:4 bring them into the sanctuary [...].
+MMT 7:5 The priests ought to take care in all these matters, so that they do not
+MMT 7:6 cause the people to bear iniquity. And concerning what is written: a man who slaughters in the camp or
+MMT 7:7 slaughters outside the camp an ox or a lamb or a goat, for [...] north of the camp.
+MMT 7:8 And we think that the sanctuary is the tabernacle of the tent of meeting, and Jerusalem
+MMT 7:9 is the camp, and outside the camp is outside Jerusalem; the camp of
+MMT 7:10 their cities is outside the camp. [...] the sin offering, and they take out the ashes of
+MMT 7:11 the altar and burn the sin offering there, for Jerusalem is the place which
+MMT 8:1 [...] on the day
+MMT 8:2 [...] And concerning the pregnant animal, we think that one must not eat the offspring
+MMT 8:3 that is in its mother's womb after its slaughter; and you know that this is so, and the matter is written:
+MMT 8:4 a pregnant animal. And concerning the Ammonite and the Moabite
+MMT 8:5 and the bastard and the one crushed in the testicles and the one whose member is cut off, who come into the congregation
+MMT 8:6 [...] and take women
+MMT 8:7 to become one bone [...] impure. And also we think
+MMT 8:8 that one must not [...] and must not lie with them
+MMT 8:9 [...] and must not melt them together and make them
+MMT 8:10 one bone [...] and must not bring them
+MMT 8:11 into the sanctuary [...]. And you know that some of the people
+MMT 8:12 [...] intermingle,
+MMT 8:13 for all the sons of Israel ought to guard against every forbidden mixture
+MMT 8:14 and be in awe of the sanctuary [...]. And also concerning the blind,
+MMT 8:15 who do not see, to guard against every mixture
+MMT 9:1 lest they do not see.
+MMT 9:2 And also concerning the deaf, who have not heard statute and judgment and purity, and have not
+MMT 9:3 heard the judgments of Israel; for one who has neither seen nor heard does not
+MMT 9:4 know how to act, yet they come to the purity of the sanctuary.
+MMT 9:5 And also concerning the streams of liquid, we say that they have no
+MMT 9:6 purity. And also the streams do not separate between the impure
+MMT 9:7 and the pure, for the moisture of the streams and of what receives from them is like them,
+MMT 9:8 one moisture. And one must not bring into the camp of holiness dogs, for they
+MMT 9:9 eat some of the bones of the sanctuary and the flesh on them. For
+MMT 9:10 Jerusalem is the camp of holiness, and it is the place
+MMT 9:11 which He chose from all the tribes of Israel, for Jerusalem is the head of
+MMT 9:12 the camps of Israel. And also concerning the planting of fruit trees planted
+MMT 9:13 in the land of Israel: as firstfruits it belongs to the priests, and the tithe of the cattle
+MMT 9:14 and the flock belongs to the priests. And also concerning the lepers, we
+MMT 9:15 say that they must not come with the purity of holiness, for alone
+MMT 9:16 they shall be outside the house. And also it is written: from the time he shaves and washes,
+MMT 10:1 [...]
+MMT 10:2 [...]
+MMT 10:3 [...]
+MMT 10:4 [...]
+MMT 11:1 [...] concerning [...] [...]
+MMT 11:2 [...] the people [...]
+MMT 11:3 [...] atone for them, for concerning [...]
+MMT 11:4 [...] [...]
+MMT 12:1 [...] and concerning [...]
+MMT 13:1 the sin offering, that they cook it in a vessel [...]
+MMT 13:2 in it the flesh of their sacrifices [...]
+MMT 13:3 it in the broth of their sacrifices. And concerning the sacrifice of the Gentiles [...]
+MMT 13:4 they sacrifice to [...]
+MMT 13:5 the peace offering, which they leave over from one day to the next. And indeed it is written [...]
+MMT 13:6 that the meal offering is eaten with the fat and the flesh on the day they sacrifice them. For the sons of the priests
+MMT 13:7 ought to be warned about this matter, so that they do not cause the people to bear iniquity.
+MMT 13:8 And also concerning the purity of the heifer of the sin offering: the one who slaughters it, and the one who burns it, and the one who gathers
+MMT 13:9 its ashes, and the one who sprinkles the water of the sin offering — all these must wait for the setting of the sun
+MMT 13:10 to be pure, so that the pure does not sprinkle upon the impure. For the sons of
+MMT 13:11 Aaron ought to be [...]
+MMT 13:12 the skins of the cattle [...].
+MMT 14:1 [...] they do not slaughter in the sanctuary.
+MMT 14:2 [...] we think that one must not sacrifice the mother and the offspring on one day.
+MMT 14:3 [...] And concerning the pregnant animal, we think that one must not eat the offspring
+MMT 14:4 [...] and the matter is written: a pregnant animal.
+MMT 14:5 And concerning the Ammonite and the Moabite and the bastard and the one crushed in the testicles and the one whose member is cut off, who come
+MMT 14:6 into the congregation [...] and take women to become one bone.
+MMT 15:1 and be in awe of the sanctuary. And also concerning the blind, who do not
+MMT 15:2 see, to guard against every mixture, lest they do not
+MMT 15:3 see. And also concerning the deaf, who have not heard statute
+MMT 15:4 and judgment and purity, and have not heard the judgments of Israel;
+MMT 15:5 for one who has neither seen nor heard does not know how to act, yet they
+MMT 15:6 come to the purity of the sanctuary. And also concerning the streams of liquid, we
+MMT 15:7 say that they have no purity. And also the streams
+MMT 15:8 do not separate between the impure and the pure, for the moisture of the streams
+MMT 15:9 and of what receives from them is like them, one moisture. And one must not bring into the camp of holiness
+MMT 15:10 dogs, for they eat some of the bones of the sanctuary and the flesh
+MMT 15:11 on them, for Jerusalem is the camp of holiness; it is the place
+MMT 16:1 which He chose from all the tribes of Israel, for Jerusalem is the head of
+MMT 16:2 the camps of Israel. And also concerning the planting of fruit trees planted
+MMT 16:3 in the land of Israel: as firstfruits it belongs to the priests, and the tithe of the cattle
+MMT 16:4 and the flock belongs to the priests. And also concerning the lepers, we
+MMT 16:5 say that they must not come with the purity of holiness, for alone
+MMT 16:6 they shall be outside the house. And also it is written: from the time he shaves and washes, he shall sit outside
+MMT 16:7 his tent seven days. And now, while their impurity is still with them,
+MMT 16:8 the lepers come with the purity of holiness into the house. And you know
+MMT 16:9 that concerning one who sins unwittingly, not doing the commandment, and it is hidden from him, he must bring a
+MMT 16:10 sin offering. And concerning one who acts with a high hand, it is written that he despises and blasphemes.
+MMT 16:11 And also, while they still have the impurity of the plague, they must not be fed from the holy things
+MMT 17:1 until the sun comes in on the eighth day. And concerning the impurity of a dead
+MMT 17:2 person, we say that every bone, whether lacking
+MMT 17:3 or whole, is under the law of the dead or the slain.
+MMT 17:4 And concerning the fornication practiced among the people, though they are sons of holy
+MMT 17:5 seed, as it is written: Israel is holy. And concerning his clean animal,
+MMT 17:6 it is written that one must not mate it with a different kind. And concerning his clothing, it is written that it must not
+MMT 17:7 be mixed wool and linen, and that one must not sow his field and his vineyard with mixed kinds,
+MMT 17:8 because they are holy, and the sons of Aaron are most holy.
+MMT 17:9 And you know that some of the priests and the people intermingle,
+MMT 17:10 and they intermingle and defile the holy seed, and also
+MMT 17:11 their own seed with the harlots. For the sons of Aaron [...].
+MMT 18:1 [...] And also concerning the skins and bones of an impure animal: one must not make
+MMT 18:2 from their bones and from their skins handles of vessels. And also concerning the skin of the carcass of
+MMT 18:3 a clean animal: the one who carries its carcass must not approach the purity of the sanctuary
+MMT 18:4 [...]. And also concerning the [...] that they [...].
+MMT 19:1 [...] ought to take care in all these matters [...]
+MMT 19:2 [...] north of the camp [...]
+MMT 19:3 [...] and Jerusalem is the camp, and outside the camp is [...]
+MMT 19:4 [...] the sin offering, and they take out the ashes of the altar [...]
+MMT 19:5 [...] the place which He chose from all the tribes of Israel [...]
+MMT 19:6 [...] [...]
+MMT 20:1 [...] we think [...]
+MMT 20:2 [...] the pregnant animal [...].
+MMT 21:1 [...] And concerning the Ammonite and the Moabite and the bastard and the one crushed in the testicles [...]
+MMT 21:2 [...] and take women to become one bone [...]
+MMT 21:3 [...] impure. And also we think [...]
+MMT 21:4 [...] and must not melt them together and make them one bone [...]
+MMT 21:5 [...] that some of the people [...]
+MMT 21:6 [...] to guard against every forbidden mixture [...].
+MMT 22:1 we say that they have no purity. And also the streams do not separate between the impure and the pure,
+MMT 22:2 for the moisture of the streams and of what receives from them is like them, one moisture. And one must not bring into the camp of holiness dogs,
+MMT 22:3 for they eat some of the bones of the sanctuary and the flesh on them. For Jerusalem is the camp of holiness, and it is
+MMT 22:4 the place which He chose from all the tribes of Israel, for Jerusalem is the head of the camps of Israel. And also concerning the planting of
+MMT 22:5 fruit trees planted in the land of Israel: as firstfruits it belongs to the priests, and the tithe of the cattle and the flock belongs to the priests.
+MMT 22:6 And also concerning the lepers, we say that they must not come with the purity of holiness, for alone they shall be
+MMT 22:7 outside the house. And also it is written: from the time he shaves and washes, he shall sit outside his tent seven days. And now,
+MMT 22:8 while their impurity is still with them, the lepers come with the purity of holiness into the house. And you know that concerning one who sins unwittingly, not
+MMT 22:9 doing the commandment, and it is hidden from him, he must bring a sin offering. And concerning one who acts with a high hand, it is written that he despises and blasphemes.
+MMT 22:10 And also, while they still have the impurity of the plague, they must not be fed from the holy things until the sun comes in on the eighth day. And concerning
+MMT 22:11 the impurity of a dead person, we say that every bone, whether lacking or whole, is under the law of the dead or the slain
+MMT 22:12 person. And concerning the fornication practiced among the people, though they are sons of holy seed, as it is written: Israel is holy.
+MMT 22:13 And concerning his clean animal, it is written that one must not mate it with a different kind. And concerning his clothing, it must not be mixed wool and linen, and one must not sow
+MMT 22:14 his field and his vineyard with mixed kinds, because they are holy, and the sons of Aaron are most holy. And you know
+MMT 22:15 that some of the priests and the people intermingle, and they intermingle and defile the holy seed, and also their own seed.
+MMT 23:1 [...] [...]
+MMT 23:2 [...] that they come [...]
+MMT 23:3 and whoever [...] shall die [...].
+MMT 23:4 And concerning the women [...] violence and treachery [...]
+MMT 23:5 for in these [...] because of violence and fornication they perished [...] some
+MMT 23:6 places. And also it is written in the book of Moses: you shall not bring an abomination into your house, for
+MMT 23:7 the abomination is hated. And you know that we have separated ourselves from the multitude of the people and from all their impurity
+MMT 23:8 and from intermingling in these matters and from coming with them regarding these. And you know that no
+MMT 23:9 treachery or falsehood or evil is found in our hand, for concerning these we give [...] And also
+MMT 23:10 we have written to you that you should understand in the book of Moses and in the books of the prophets and in David [...]
+MMT 23:11 in the deeds of generation after generation. And in the book it is written [...] [...]
+MMT 23:12 and former things to you. And also it is written that you will turn from the way and evil will befall you; and it is written: and it shall be,
+MMT 23:13 when all these things come upon you in the end of days, the blessing and the curse,
+MMT 23:14 you shall take it to your heart and return to Him with all your heart and with all your soul in the end.
+MMT 23:15 And it is written in the book of Moses and in the books of the prophets that there will come [...]
+MMT 23:16 [...] the blessings that came [...] in the days of Solomon son of David, and also the curses
+MMT 24:1 [...] that came from the days of Jeroboam [...]
+MMT 24:2 [...] that will be brought [...]
+MMT 24:3 [...] in the book of Moses, and this [...].
+MMT 25:1 [...] your counsel and keep far [...]
+MMT 25:2 [...] so that you rejoice [...]
+MMT 25:3 [...] some of our words [...].
+MMT 26:1 [...] And also concerning the skin of the carcass of a clean animal, the one who carries
+MMT 26:2 [...] its carcass must not approach the purity of holiness [...]
+MMT 26:3 [...] concerning [...].
+MMT 27:1 [...] they come [...]
+MMT 27:2 [...] forbidden mixture [...]
+MMT 27:3 [...] land [...].
+MMT 28:1 [...] [...]
+MMT 28:2 [...] which they did [...]
+MMT 28:3 [...] mixture [...]
+MMT 28:4 [...] the woman [...].
+MMT 29:1 [...] [...]
+MMT 29:2 [...] all [...].
+MMT 30:1 [...] and the [...]
+MMT 30:2 [...] to the purity of [...]
+MMT 30:3 [...] [...]
+MMT 31:1 [...] [...]
+MMT 31:2 [...] [...]
+MMT 32:1 [...] [...]
+MMT 32:2 [...] most holy [...].
+MMT 33:1 [...] [...]
+MMT 34:1 the blessings that came in the days of Solomon son of David. And also the curses
+MMT 34:2 that came in the days of Jeroboam son of Nebat, until the exile of Jerusalem and Zedekiah king of Judah,
+MMT 34:3 that He would bring them in [...]. And we recognize that some of the blessings and the curses have come
+MMT 34:4 that are written in the book of Moses. And this is the end of days, when they will return in Israel
+MMT 34:5 forever [...] and will not turn back. And the wicked will act wickedly, and [...]
+MMT 34:6 and [...] Remember the kings of Israel and consider their deeds: whoever of them
+MMT 34:7 feared [...] the Torah was delivered from troubles, and they were seekers of Torah.
+MMT 35:1 in our hand treachery or falsehood or evil, for concerning all these we give
+MMT 35:2 [...] we have written them so that you understand in the book of Moses
+MMT 35:3 and in the books of the prophets and in David and in the deeds of generation after generation. And in the book it is written
+MMT 35:4 [...] not to you, and former things [...]
+MMT 35:5 it is written that you will turn from the way and evil will befall you. And it is written: and it shall be, when
+MMT 35:6 all these things come upon you in the end of days, the blessing
+MMT 35:7 and the curse, you shall take it to your heart and return to Him with all your heart
+MMT 35:8 and with all your soul in the end of time [...].
+MMT 36:1 bearing iniquities. Remember David, who was a man of mercies, and also
+MMT 36:2 he was delivered from many troubles and was forgiven. And also we have written to you
+MMT 36:3 some of the works of the Torah that we thought good for you and for your people, for we saw
+MMT 36:4 with you discernment and knowledge of Torah. Understand all these, and seek from Him that He set right
+MMT 36:5 your counsel and keep far from you thoughts of evil and the counsel of Belial,
+MMT 36:6 so that you rejoice in the end of time when you find some of our words true.
+MMT 36:7 And it will be reckoned to you as righteousness, when you do what is right and good before Him, for your good
+MMT 36:8 and for Israel.
+MMT 37:1 Remember David, who was a man of mercies, and also he was delivered
+MMT 37:2 from many troubles and was forgiven. And also we have written to you
+MMT 37:3 some of the works of the Torah that we thought good for you, for we saw
+MMT 38:1 with you discernment and knowledge of Torah. Understand these, and seek from Him
+MMT 38:2 that He set right your counsel and keep far from you a thought of evil,
+MMT 38:3 so that you rejoice in the end of time when you find of our words
+MMT 38:4 true. And it will be reckoned to you as righteousness, when you do what is right before Him,
+MMT 38:5 for your good and for Israel.
+PSALMS11Q 1:1 For the good are their souls, and for the perfect, to glorify the Most High: join together
+PSALMS11Q 1:2 to declare his salvation, and do not be slothful to declare his might and his glory
+PSALMS11Q 1:3 to all the simple: for wisdom was given to declare the glory of the LORD, and to tell
+PSALMS11Q 1:4 the abundance of his works, made known to man, to declare to the simple his might,
+PSALMS11Q 1:5 to make those lacking heart understand his greatness, who are far from her gates,
+PSALMS11Q 1:6 driven away ° ° ° ° from her entrances: for the Most High is he, the Lord of
+PSALMS11Q 1:7 Jacob, and his glory is over all his works: and a man who glorifies the Most High
+PSALMS11Q 1:8 will be accepted as one bringing an offering, as one sacrificing rams and young bulls,
+PSALMS11Q 1:9 as one fattening the altar with many burnt offerings, as incense of sweet savour from the hand of
+PSALMS11Q 1:10 the righteous: from the gates of the righteous her voice is heard, and from the assembly of the pious
+PSALMS11Q 1:11 her song: over their eating, when satisfied, she is spoken, and over their drinking, in company
+PSALMS11Q 1:12 together, their talk is in the law of the Most High, their words to declare his might:
+PSALMS11Q 1:13 how far is her word from the wicked, from all the insolent, to know her: behold,
+PSALMS11Q 1:14 the eyes of the LORD are upon the good, to have pity: and upon those who glorify him he multiplies his mercy,
+PSALMS11Q 1:15 from an evil time he saves their soul: bless the LORD, who redeems the poor from the hand of
+PSALMS11Q 1:16 strangers and saves the perfect from the hand of the wicked, who raises a horn from Jacob and judges:
+PSALMS11Q 2:1 For a worm cannot give thanks to you, nor can a maggot recount your mercy:
+PSALMS11Q 2:2 the living, the living, he gives thanks to you; all who stumble in foot give thanks to you, when you declare
+PSALMS11Q 2:3 your mercy to them and your righteousness instructs them: for in your hand is the soul of every
+PSALMS11Q 2:4 living thing; the breath of all flesh you have given: deal with us, O LORD,
+PSALMS11Q 2:5 according to your goodness, according to the abundance of your compassion and the abundance of your righteous deeds: hear,
+PSALMS11Q 2:6 O LORD, the voice of those who love his name, and do not abandon his mercy from them:
+PSALMS11Q 2:7 blessed is the LORD, who does righteous deeds, who crowns his pious ones with
+PSALMS11Q 2:8 mercy and compassion: my soul roars to praise your name, to give thanks with a shout for
+PSALMS11Q 2:9 your mercies, to declare your faithfulness; your praise is beyond searching: to death
+PSALMS11Q 2:10 I was given in my sin, and my iniquities sold me to Sheol, but you saved me,
+PSALMS11Q 2:11 O LORD, according to the abundance of your compassion and the abundance of your righteous deeds: I too have loved your
+PSALMS11Q 2:12 name, and in your shadow I have taken refuge: when I remember your might my heart grows strong,
+PSALMS11Q 2:13 and upon your mercies I have leaned: forgive, O LORD, my sin,
+PSALMS11Q 2:14 and cleanse me from my iniquity: grant me a spirit of faithfulness and knowledge; let me not stumble
+PSALMS11Q 2:15 in transgression: let not Satan rule over me, nor an unclean spirit, pain, or an evil
+PSALMS11Q 2:16 inclination possess my bones: for you, O LORD, are my praise, and for you I have hoped
+PSALMS11Q 2:17 all the day: let my brothers rejoice with me, and my father's house, who are desolate, when you are gracious to them
+PSALMS11Q 2:18 ° ° ° [...] ° them; I will rejoice in you:
+PSALMS11Q 3:1 I was a youth before I went astray, and I sought her: she came to me in her beauty, and until
+PSALMS11Q 3:2 her end I will seek her: even as a blossom drops when the grapes ripen, hearts rejoice;
+PSALMS11Q 3:3 my foot trod on level ground, for from my youth I knew her: I inclined my ear a little,
+PSALMS11Q 3:4 and much instruction I found: and she was to me as my teacher; I will give
+PSALMS11Q 3:5 my honour: I purposed and I played; I was zealous for good and will not turn back: my soul burned
+PSALMS11Q 3:6 for her and my face I did not turn away: I stirred my soul for her and in her heights I will not
+PSALMS11Q 3:7 be at ease: my hand I opened [...] and her nakedness I will consider; my palms I purified for her (?) :
+PSALMS11Q 4:1 your reward in its time: I will remember you for blessing, O Zion, with all my might;
+PSALMS11Q 4:2 I have loved you; blessed forever be your memory: great is your hope, O Zion, and peace,
+PSALMS11Q 4:3 and the expectation of your salvation is to come: generation after generation shall dwell in you, and generations of pious ones
+PSALMS11Q 4:4 are your glory, who long for the day of your salvation and rejoice in the abundance of your glory: the abundance of
+PSALMS11Q 4:5 your glory they shall suck, and in the streets of your glory they shall dance: the mercies of your prophets
+PSALMS11Q 4:6 you shall remember, and in the deeds of your pious ones you shall glory: violence is purged from your midst; falsehood
+PSALMS11Q 4:7 and injustice are cut off from you: your children shall rejoice in your midst, and your beloved ones are joined to you:
+PSALMS11Q 4:8 how they hoped for your salvation and mourned over you, your perfect ones: your hope shall not perish,
+PSALMS11Q 4:9 O Zion, and your expectation shall not be forgotten: who is he who perished in righteousness, or who escaped
+PSALMS11Q 4:10 in his injustice? A man is tested according to his way; each is repaid according to his deeds: round about are cut off
+PSALMS11Q 4:11 your enemies, O Zion, and scattered are all who hate you: sweet in the mouth is your praise, O Zion,
+PSALMS11Q 4:12 above all the world: many times I will mention you for blessing; with all my heart I will bless you:
+PSALMS11Q 4:13 eternal righteousness you shall attain, and blessings of honour you shall receive: take the vision
+PSALMS11Q 4:14 spoken over you, and the dreams of the prophets shall seek you: rise and grow wide, O Zion;
+PSALMS11Q 4:15 praise the Most High, your redeemer; my soul shall rejoice in your glory:
+PSALMS11Q 5:1 O LORD, I called to you; listen to me: I spread my palms
+PSALMS11Q 5:2 toward your holy dwelling: incline your ear and give me my request and my petition,
+PSALMS11Q 5:3 do not withhold from me: build my soul and do not tear it down, and do not expose it before
+PSALMS11Q 5:4 the wicked: the recompense of evil shall be turned back from me by the Judge of truth: O LORD,
+PSALMS11Q 5:5 do not judge me according to my sin, for no living thing is righteous before you:
+PSALMS11Q 5:6 give me understanding, O LORD, in your law, and teach me your judgments,
+PSALMS11Q 5:7 and many shall hear your works, and peoples shall honour your glory:
+PSALMS11Q 5:8 remember me and do not forget me, and do not bring me into hardships too strong for me:
+PSALMS11Q 5:9 the sins of my youth remove far from me, and let my transgressions not be remembered against me:
+PSALMS11Q 5:10 cleanse me, O LORD, from an evil plague, and let it not return to me again: dry up
+PSALMS11Q 5:11 its root from me, and let its leaves not sprout in me: you are glory, O LORD;
+PSALMS11Q 5:12 therefore my request before you is whole: to whom shall I cry, that he may give to me?
+PSALMS11Q 5:13 And what can the strength of men add before you, O LORD, my trust?
+PSALMS11Q 5:14 I called to the LORD and he answered me and healed the brokenness of my heart: I slumbered
+PSALMS11Q 5:15 and slept; I dreamed and also awoke: you sustained me, O LORD; my heart was struck and I called to the LORD:
+PSALMS11Q 6:1 Great and holy is the LORD, the Holy of holies, from generation to generation: before him splendour
+PSALMS11Q 6:2 goes, and behind him the roar of many waters: mercy and truth are round about his face; truth
+PSALMS11Q 6:3 and judgment and righteousness are the foundation of his throne: separating light from darkness, he prepared the dawn in the knowledge of
+PSALMS11Q 6:4 his heart: then all his angels saw and sang, for he showed them what they did not know:
+PSALMS11Q 6:5 crowning mountains with produce, and good food for every living thing: blessed is he who makes
+PSALMS11Q 6:6 the earth by his power, who establishes the world by his wisdom: by his understanding he stretched out the heavens and brings out
+PSALMS11Q 6:7 wind from his storehouses: he made lightnings for the rain and brings up clouds from the end of
+PSALMS11Q 7:1 And David son of Jesse was wise and a light like the light of the sun, and a scribe,
+PSALMS11Q 7:2 and discerning and perfect in all his ways before God and men: and the LORD gave
+PSALMS11Q 7:3 him a discerning and enlightened spirit: and he wrote psalms,
+PSALMS11Q 7:4 three thousand and six hundred, and songs to sing before the altar over the continual
+PSALMS11Q 7:5 burnt offering, for every day, for all the days of the year, three hundred and sixty-four,
+PSALMS11Q 7:6 and for the offering of the Sabbaths, fifty-two songs, and for the offering of the new
+PSALMS11Q 7:7 moons and for all the days of the festivals and for the Day of Atonement, thirty songs:
+PSALMS11Q 7:8 and all the songs he spoke were four hundred and forty-six, and songs
+PSALMS11Q 7:9 to play over the stricken, four: and the total was four thousand and fifty:
+PSALMS11Q 7:10 all these he spoke in prophecy given him from before the Most High:
+PSALMS11Q 8:1 Hallelujah. Of David son of Jesse. I was small among my brothers and youngest of my father's sons, and he made me
+PSALMS11Q 8:2 shepherd of his flock and ruler over his kids: my hands made a pipe and my fingers a lyre,
+PSALMS11Q 8:3 and I gave glory to the LORD: I said in my soul, the mountains shall not testify
+PSALMS11Q 8:4 of him, nor the hills declare: the trees lifted up my words and the flock my deeds:
+PSALMS11Q 8:5 for who shall declare and who shall speak and who shall recount the deeds of the Lord? All things God saw,
+PSALMS11Q 8:6 all things he heard and he listened: he sent his prophet to anoint me, Samuel,
+PSALMS11Q 8:7 to make me great: my brothers went out to meet him, fair of form and fair of appearance, tall in their stature,
+PSALMS11Q 8:8 beautiful in their hair; the LORD God did not choose them: and he sent and took me
+PSALMS11Q 8:9 from behind the flock and anointed me with the holy oil: and he made me prince over his people and ruler over the children of
+PSALMS11Q 8:10 his covenant:
+PSALMS11Q 8:11 The beginning of David's might after God's prophet anointed him: then I saw a Philistine
+PSALMS11Q 8:12 taunting from the ranks of the Philistines [...] I [...] [...] :
+PSALMS11Q 9:1 [...] ° ° [...]
+PSALMS11Q 9:2 [...] and poor am I, for [...]
+PSALMS11Q 9:3 [...] for a worm cannot give thanks to you,
+PSALMS11Q 9:4 nor can a maggot recount your mercy: the living, the living, gives thanks to you; to you give thanks
+PSALMS11Q 9:5 all who stumble in foot: when you declare your mercy to them and your righteousness
+PSALMS11Q 9:6 instructs them: for in your hand is the soul of every living thing; the breath of all flesh you have given: deal
+PSALMS11Q 9:7 with us, O LORD, according to your goodness, according to the abundance of your compassion and the abundance of your righteous deeds: hear,
+PSALMS11Q 9:8 O LORD, the voice of those who love his name, and do not abandon his mercy from them: blessed is the LORD,
+PSALMS11Q 9:9 who does righteous deeds, who crowns his pious ones with mercy and compassion: my soul roars
+PSALMS11Q 9:10 to praise your name, to give thanks with a shout for your mercies, to declare
+PSALMS11Q 9:11 your faithfulness; your praise is beyond searching: to death I was given in my sin, and my iniquities
+PSALMS11Q 9:12 sold me to Sheol, but you saved me, O LORD, according to the abundance of your compassion and the abundance of your righteous deeds:
+PSALMS11Q 9:13 I too have loved your name, and in your shadow I have taken refuge: when I remember your might my heart grows strong,
+PSALMS11Q 9:14 and upon your mercies I have leaned: forgive, O LORD, my sin and cleanse me
+PSALMS11Q 9:15 from my iniquity: grant me a spirit of faithfulness and knowledge; let me not stumble in transgression: let not
+PSALMS11Q 9:16 Satan rule over me, nor an unclean spirit, pain, or an evil inclination possess:
+PSALMS11Q 10:1 [...] who long
+PSALMS11Q 10:2 for the day of your salvation and rejoice in the abundance of your glory; the abundance of your glory they shall suck:
+PSALMS11Q 11:1 Of David, a psalm. Mercy and judgment I will sing; to you, O LORD, I will make music:
+PSALMS11Q 11:2 I will act wisely in a perfect way; when will you come to me? I will walk in the integrity of my heart
+PSALMS11Q 11:3 in the midst of my house: I will set no base thing before my eyes; doing
+PSALMS11Q 11:4 turnings-aside I hate; it shall not cling to me: a crooked heart shall depart from me;
+PSALMS11Q 11:5 evil I will not know: him who slanders his neighbour in secret, him I will destroy;
+PSALMS11Q 11:6 the haughty of eyes and proud of heart, him I cannot bear: my eyes are on the faithful of
+PSALMS11Q 11:7 the land, to dwell with me; he who walks in a perfect way, he shall serve me:
+PSALMS11Q 11:8 he who does deceit shall not dwell in the midst of my house; he who speaks lies shall not
+PSALMS11Q 11:9 stand before my eyes: every morning I will destroy all the wicked of the land, to cut off
+PSALMS11Q 11:10 from the city of the LORD all workers of iniquity:
+PSALMS11Q 11:11 A prayer of the poor, when he is faint and pours out his complaint before the LORD:
+PSALMS11Q 11:12 O LORD, hear my prayer, and let my cry come to you:
+PSALMS11Q 12:1 the destitute juniper, and he did not despise their prayer: this shall be written for a generation
+PSALMS11Q 12:2 to come, and a people yet created shall praise Yah: for he looked down from his holy height;
+PSALMS11Q 12:3 the LORD from heaven looked upon the earth: to hear the groaning of the prisoner,
+PSALMS11Q 12:4 to loose the children of death: to declare in Zion the name of the LORD and his praise
+PSALMS11Q 12:5 in Jerusalem: when peoples gather together and kingdoms, to serve the
+PSALMS11Q 12:6 LORD: for he afflicted my strength in the way; he shortened my days: I said to my God, do not
+PSALMS11Q 12:7 take me up in the midst of my days; through generations are your years: of old the earth
+PSALMS11Q 12:8 was founded, and the heavens are the work of your hands: they shall perish but you shall stand;
+PSALMS11Q 12:9 and all of them shall wear out like a garment; like clothing you shall change them and they shall pass: but you are the same,
+PSALMS11Q 12:10 and your years shall not end: the children of your servants shall dwell, and their seed before you shall be established
+PSALMS11Q 12:11 from generation to generation:
+PSALMS11Q 12:12 Bless the LORD, O my soul, and all that is within me, his holy name:
+PSALMS11Q 13:1 But you, O LORD my Lord, deal with me for your name's sake, for good is
+PSALMS11Q 13:2 your mercy; save me: for poor and needy am I, and my heart is wounded within me:
+PSALMS11Q 13:3 like a shadow when it declines I have walked; I am shaken off like a locust: my knees totter from fasting,
+PSALMS11Q 13:4 and my flesh is lean for lack of oil: and I have become a reproach to them; they see me and
+PSALMS11Q 13:5 shake their heads: help me, O LORD my God; save me
+PSALMS11Q 13:6 according to your mercy: and let them know that this is your hand; you, O LORD, have done it:
+PSALMS11Q 13:7 they curse, but you bless; they rise and are put to shame, but your servant rejoices:
+PSALMS11Q 13:8 let my accusers be clothed with disgrace, and wrap themselves in their shame as a cloak: I will give thanks to
+PSALMS11Q 13:9 the LORD greatly with my mouth, and in the midst of many I will praise him: for he stands :
+PSALMS11Q 14:1 [...] Please, O LORD, save now; please, O LORD,
+PSALMS11Q 14:2 grant success now: blessed is he who comes in the name of the LORD; we bless you in the name
+PSALMS11Q 14:3 from the house of the LORD: God is the LORD and he has given us light; bind the festival offering with cords
+PSALMS11Q 14:4 to the horns of the altar: you are my God and I will give thanks to you; my God, I will exalt you:
+PSALMS11Q 14:5 give thanks to the LORD, for he is good, for his mercy endures forever:
+PSALMS11Q 14:6 Of David. Bless the LORD, O my soul.
+PSALMS11Q 14:7 O LORD our God, you are very great; splendour
+PSALMS11Q 14:8 and majesty you have put on: covering yourself with light as a garment, stretching out the heavens like a curtain:
+PSALMS11Q 14:9 who lays the beams of his chambers in the waters, who makes the clouds his chariot, who walks on
+PSALMS11Q 14:10 the wings of the wind: who makes his angels winds, his ministers a flaming fire:
+PSALMS11Q 14:11 he founded the earth on its bases, that it not be moved forever and ever: the deep :
+PSALMS11Q 15:1 [...] the young lions roaring for prey and seeking their food from God: the sun rises
+PSALMS11Q 15:2 and they gather and lie down in their dens: man goes out
+PSALMS11Q 15:3 to his work and to his labour until evening: how many are your works, O LORD;
+PSALMS11Q 15:4 all of them you made in wisdom; the earth is full of your possessions: the sea, great
+PSALMS11Q 15:5 and wide, there is creeping things without number, living creatures small
+PSALMS11Q 15:6 with great: there ships go; Leviathan, whom you formed to play
+PSALMS11Q 15:7 in it: all of them wait for you, to give them their food in its time: you give to them,
+PSALMS11Q 15:8 they gather; you open your hand, they are satisfied with good: you take away their breath and they die
+PSALMS11Q 15:9 and return to their dust: you send your breath and they are created, and you renew the face of
+PSALMS11Q 15:10 the ground: may the glory of the LORD endure forever; may the LORD rejoice in his works:
+PSALMS11Q 15:11 who looks at the earth and it trembles; he touches the mountains and they smoke: I will sing
+PSALMS11Q 15:12 to the LORD in my life; I will make music to my God while I live: may my meditation be sweet to him;
+PSALMS11Q 15:13 I will rejoice in the LORD: as sinners are finished from the earth
+PSALMS11Q 15:14 and the wicked are no more (?) bless the LORD, O my soul. Hallelujah:
+PSALMS11Q 15:15 Hallelujah
+PSALMS11Q 15:16 for it is good to make music to our God, for it is pleasant; praise is fitting: he builds Jerusalem:
+PSALMS11Q 16:1 he sends his word and melts them; he makes his wind blow, waters flow: he declares his words to Jacob,
+PSALMS11Q 16:2 his statutes and his judgments to Israel: he has not done so for any nation;
+PSALMS11Q 16:3 judgments they have not known. Hallelujah:
+PSALMS11Q 16:4 Give thanks to the LORD, for he is good, for his mercy endures forever. Give thanks to the LORD, call
+PSALMS11Q 16:5 on his name; declare his deeds among the peoples: sing to him, make music to him; speak
+PSALMS11Q 16:6 of all his wonders: glory in his holy name; let the heart rejoice of those who seek
+PSALMS11Q 16:7 his will: seek the LORD and his might; seek his face always: remember
+PSALMS11Q 16:8 his wonders that he did, his signs and the judgments of his mouth: seed of Abraham
+PSALMS11Q 16:9 his servant, children of Jacob his chosen: for he is the LORD, and in the earth are
+PSALMS11Q 16:10 his judgments: he remembered his covenant forever, the word he commanded for a thousand generations: which he made
+PSALMS11Q 16:11 with Abraham, his oath to Isaac: and he established it to Jacob as a statute,
+PSALMS11Q 16:12 to Israel as an everlasting covenant: saying, to you I will give the land of Canaan,
+PSALMS11Q 16:13 the portion of your inheritance: [...]
+PSALMS11Q 17:1 [...] my pains [...] :
+PSALMS11Q 18:1 [...] He turned their heart to hate
+PSALMS11Q 18:2 His people, to plot against His servants. He sent Moses His servant, Aaron whom He chose.
+PSALMS11Q 18:3 They set among them the words of His signs and wonders in the land of Ham. He sent darkness,
+PSALMS11Q 18:4 and it was dark, and they did not rebel against His words. He turned
+PSALMS11Q 18:5 their waters to blood and killed their fish. Their land swarmed
+PSALMS11Q 18:6 with frogs in the chambers of their kings. He spoke, and there came a swarm of flies, gnats in all
+PSALMS11Q 18:7 their borders. He gave them hail for rain, flaming fire in their land. He struck their vines
+PSALMS11Q 18:8 and their fig trees and shattered the trees of their borders. He spoke, and there came locusts and young locusts without
+PSALMS11Q 18:9 number. They ate all the herbage in their land and ate the fruit of their soil.
+PSALMS11Q 18:10 He struck every firstborn in their land, the firstfruits of all their strength. He brought out His people
+PSALMS11Q 18:11 with silver and gold, and there was none among His tribes who stumbled. Egypt was glad at their going out, for
+PSALMS11Q 18:12 fear of them had fallen upon them. He spread a cloud for a covering and fire to light the night.
+PSALMS11Q 18:13 He was asked, and He brought quail, and He satisfied them with the bread of heaven. He opened a rock, and waters gushed out;
+PSALMS11Q 18:14 they ran in the dry places like a river. For He remembered His holy word, Abraham
+PSALMS11Q 18:15 His servant. He brought out His people with joy, His chosen ones with singing. He gave
+PSALMS11Q 18:16 them the lands of the nations, and they inherited the labor of the peoples, so that they might keep
+PSALMS11Q 18:17 His statutes and guard His laws. Hallelujah.
+PSALMS11Q 19:1 He upholds the orphan and the widow, and the way of the wicked He twists. [...]
+PSALMS11Q 19:2 From the LORD is all the earth; from Him [...]
+PSALMS11Q 19:3 in His making known to all His works, He created [...]
+PSALMS11Q 19:4 His mighty acts. The LORD shall reign forever, your God, O Zion, to generation
+PSALMS11Q 19:5 and generation. Hallelujah. Hallelujah.
+PSALMS11Q 19:6 Hallelujah. Praise the LORD from the heavens; praise Him in the heights. Praise Him,
+PSALMS11Q 19:7 all His angels; praise Him, all His host. Praise Him, sun and moon;
+PSALMS11Q 19:8 praise Him, all stars of light. Praise Him, heavens of heavens, and the waters
+PSALMS11Q 19:9 that are above the heavens. Let them praise the name of the LORD, for He
+PSALMS11Q 19:10 commanded and they were created. He established them forever and ever; He set a statute that shall not
+PSALMS11Q 19:11 pass away. Praise the LORD from the earth, sea monsters and all
+PSALMS11Q 19:12 deeps, fire and hail, snow and smoke, storm wind
+PSALMS11Q 19:13 doing His word, the mountains and all hills, fruit trees and all
+PSALMS11Q 19:14 cedars, the beasts and all cattle, creeping things and winged birds, kings of
+PSALMS11Q 19:15 the earth and all peoples, princes and all judges of the earth, young men
+PSALMS11Q 19:16 and also maidens, old men with youths. Let them praise the name of the LORD.
+PSALMS11Q 20:1 A song of ascents. I lift my eyes to the mountains; from where shall my help come?
+PSALMS11Q 20:2 My help is from the LORD, Maker of heaven and earth. He will not let your foot slip;
+PSALMS11Q 20:3 He who guards you will not slumber. Behold, He who guards Israel will neither slumber nor sleep
+PSALMS11Q 20:4 by night. The LORD is your keeper, your shade at your right hand. By day
+PSALMS11Q 20:5 the sun shall not strike you, nor the moon by night. The LORD shall guard you from all evil; He shall guard
+PSALMS11Q 20:6 your soul. He shall guard your going out and your coming in from now and forever.
+PSALMS11Q 20:7 A song of ascents, of David. I was glad when they said
+PSALMS11Q 20:8 to me, "Let us go to the house of the LORD." Our feet were standing within your gates,
+PSALMS11Q 20:9 O Jerusalem — Jerusalem built as a city joined together, where the tribes went up, the tribes of
+PSALMS11Q 20:10 the LORD, the testimony of Israel, to give thanks to the name of the LORD. For there sat thrones
+PSALMS11Q 20:11 for judgment, a throne for the house of David. Pray for the peace of Jerusalem; may those who love you prosper.
+PSALMS11Q 20:12 May there be peace within your walls and quiet in your palaces. For the sake of my brothers
+PSALMS11Q 20:13 and my companions I will speak peace concerning you. For the sake of the house of the LORD our God I will seek
+PSALMS11Q 20:14 your good.
+PSALMS11Q 20:15 Of David, for the ascents. To You I have lifted my eyes, O You who sit in the heavens. Behold,
+PSALMS11Q 20:16 as the eyes of servants are toward the hand of their masters, behold, as the eyes of a maidservant are toward the hand of her mistress,
+PSALMS11Q 21:1 the snare is broken and we have escaped. Our help is in the name of the LORD, Maker of
+PSALMS11Q 21:2 heaven and earth.
+PSALMS11Q 21:3 A song of ascents. Those who trust in the LORD are like Mount Zion, which cannot
+PSALMS11Q 21:4 be moved; it sits forever. Jerusalem — mountains are around it, and the LORD is
+PSALMS11Q 21:5 around His people from now and forever. For the rod of wickedness shall not rest
+PSALMS11Q 21:6 upon the lot of the righteous, lest the righteous put forth their hands to iniquity.
+PSALMS11Q 21:7 Do good, O LORD, to the good and to the upright in heart. As for crooked ways,
+PSALMS11Q 21:8 the LORD shall lead them away with all the workers of iniquity. Peace upon Israel.
+PSALMS11Q 21:9 A song of ascents. When the LORD restored
+PSALMS11Q 21:10 the fortunes of Zion, we were like dreamers. Then our mouth was filled with laughter and our tongue with
+PSALMS11Q 21:11 singing. Then they said among the nations, "The LORD has done great things with
+PSALMS11Q 21:12 these." The LORD has done great things with us; we were glad.
+PSALMS11Q 21:13 Restore, O LORD, our fortunes like the streams in the Negev. Those who sow
+PSALMS11Q 21:14 in tears shall reap with singing. He who goes out weeping, carrying the seed-bag,
+PSALMS11Q 21:15 shall surely come in with singing, carrying his sheaves.
+PSALMS11Q 21:16 A song of ascents, of Solomon. If the LORD does not build a house, it is in vain;
+PSALMS11Q 22:1 at your table. Behold, thus shall the man who fears the LORD be blessed. May the LORD bless you
+PSALMS11Q 22:2 from Zion, and may you see the good of Jerusalem all the days of your life. And may you see children
+PSALMS11Q 22:3 of your children. Peace upon Israel.
+PSALMS11Q 22:4 A song of ascents. Many times they have afflicted me from my youth — let Israel now say — many times
+PSALMS11Q 22:5 they have afflicted me from my youth, yet they have not prevailed against me. Plowers plowed upon my back;
+PSALMS11Q 22:6 they made their furrows long. The LORD is righteous; He has cut the cords of the wicked. Let them be ashamed
+PSALMS11Q 22:7 and turned back, all who hate Zion. Let them be like grass on the rooftops, which withers before it is pulled up,
+PSALMS11Q 22:8 with which the reaper does not fill his hand nor the binder of sheaves his bosom, and those who pass by do not say,
+PSALMS11Q 22:9 "The blessing of the LORD your God be upon you; we bless you in the name of the LORD."
+PSALMS11Q 22:10 A song of ascents. Out of the depths, O Lord,
+PSALMS11Q 22:11 I have called to You. Lord, hear my voice; let Your ears be attentive to me,
+PSALMS11Q 22:12 to the voice of my supplications. If You keep iniquities, O LORD, Lord, who shall stand? For with You is forgiveness,
+PSALMS11Q 22:13 so that You may be feared. I have waited for the LORD; my soul has waited, and for His word I have hoped. Wait,
+PSALMS11Q 22:14 my soul, for the Lord, more than watchmen for the morning, watchmen for the morning. Let Israel hope
+PSALMS11Q 22:15 in the LORD, for with the LORD is mercy, and with Him is abundant redemption. He shall redeem
+PSALMS11Q 22:16 Israel from all its iniquities.
+PSALMS11Q 22:17 A song of ascents, of David. LORD, my heart is not haughty and my eyes are not raised high.
+PSALMS11Q 23:1 to Your resting place, You and the ark of Your strength. Let Your priests be clothed with righteousness, and let Your faithful ones
+PSALMS11Q 23:2 sing for joy. For the sake of David Your servant, do not turn away the face of Your anointed. The LORD swore
+PSALMS11Q 23:3 to David in truth; He will not turn from it: "Of the fruit of your body I will set
+PSALMS11Q 23:4 upon a throne for you. If your sons keep My covenant and this testimony of Mine
+PSALMS11Q 23:5 that I teach them, their sons also shall forever go up to a throne for you." For the LORD chose
+PSALMS11Q 23:6 Zion; He desired it for His dwelling. "This is My resting place forever and ever; here
+PSALMS11Q 23:7 I will sit, for I have desired it. I will abundantly bless its provision; I will satisfy its poor with
+PSALMS11Q 23:8 bread. Its priests I will clothe with salvation, and its faithful ones shall sing for joy. There I will make a horn sprout
+PSALMS11Q 23:9 for David; I have prepared a lamp for My anointed. His enemies I will clothe with shame, and upon him
+PSALMS11Q 23:10 his crown shall shine."
+PSALMS11Q 23:11 Blessed are those whose way is blameless, who walk in the law of the LORD.
+PSALMS11Q 23:12 Blessed are those who keep His testimonies; at all times they seek Him.
+PSALMS11Q 23:13 They also do no iniquity; they walk in His ways.
+PSALMS11Q 23:14 You have commanded Your precepts to be kept diligently.
+PSALMS11Q 23:15 Oh that my ways were established to keep Your truth!
+PSALMS11Q 23:16 Then I shall not be ashamed when I look upon all Your commandments.
+PSALMS11Q 24:1 I will meditate on Your precepts and look upon Your paths.
+PSALMS11Q 24:2 I will delight in Your statutes; I will not forget Your words.
+PSALMS11Q 24:3 Deal bountifully with Your servant, that I may live and keep Your words.
+PSALMS11Q 24:4 Open my eyes, that I may behold wonders from Your law.
+PSALMS11Q 24:5 I am a sojourner on the earth; do not hide Your commandments from me.
+PSALMS11Q 24:6 My soul is crushed with longing for Your judgments at all times.
+PSALMS11Q 24:7 You rebuke the insolent, accursed ones who stray from Your commandments.
+PSALMS11Q 24:8 Roll away from me reproach and contempt, for I have kept Your testimonies.
+PSALMS11Q 24:9 Princes also sat and spoke against me; Your servant meditates on Your statutes.
+PSALMS11Q 24:10 Your testimonies also are my delight, the men of my counsel.
+PSALMS11Q 24:11 My soul clings to the dust; give me life according to Your word.
+PSALMS11Q 24:12 I have told of my ways and You answered me; teach me Your statutes.
+PSALMS11Q 24:13 Make me understand the way of Your precepts, and I will meditate on Your wonders.
+PSALMS11Q 24:14 My soul melts away from sorrow; raise me up according to Your word.
+PSALMS11Q 25:1 Turn my eyes from looking at vanity; according to Your word be gracious to me.
+PSALMS11Q 25:2 Establish for Your servant Your promise, which is for fearing You.
+PSALMS11Q 25:3 Turn away my reproach, which I dread, for Your judgments are good.
+PSALMS11Q 25:4 Behold, I have longed for Your precepts; in Your righteousness be gracious to me.
+PSALMS11Q 25:5 May the mercy of the LORD come to me, Your salvation according to Your promise.
+PSALMS11Q 25:6 And I will answer him who reproaches me with a word, for I have trusted in Your word.
+PSALMS11Q 25:7 Do not take the word of truth utterly from my mouth, for I have hoped in Your words.
+PSALMS11Q 25:8 I will keep Your law continually, forever. And I will walk in a broad place,
+PSALMS11Q 25:9 for I have sought Your precepts.
+PSALMS11Q 25:10 I will speak of Your testimonies before kings and not be ashamed.
+PSALMS11Q 25:11 I will delight in Your commandments, which I have loved.
+PSALMS11Q 25:12 I will lift my palms toward Your commandments, which I have loved, and I will meditate on Your statutes.
+PSALMS11Q 25:13 Remember Your word to Your servant, on which You made me hope.
+PSALMS11Q 26:1 I have considered my ways and turned my feet to Your testimonies.
+PSALMS11Q 26:2 I hastened and did not delay to keep Your commandments.
+PSALMS11Q 26:3 The cords of the wicked have bound me; Your law I have not forgotten.
+PSALMS11Q 26:4 At midnight I rise to give thanks to You for Your righteous judgments.
+PSALMS11Q 26:5 I am a companion of all who fear You and of those who keep Your precepts.
+PSALMS11Q 26:6 Your mercy, O LORD, fills the earth; teach me Your statute.
+PSALMS11Q 26:7 You have done good with Your servant, O LORD, according to Your word.
+PSALMS11Q 26:8 Teach me good judgment and knowledge, for I have believed in Your commandments.
+PSALMS11Q 26:9 Before I was afflicted I went astray, but now I have kept Your promise.
+PSALMS11Q 26:10 You are good, O Lord, and do good; teach me Your statutes.
+PSALMS11Q 26:11 The insolent have smeared me with falsehood; I with all my heart keep Your precepts.
+PSALMS11Q 26:12 Their heart is gross like fat; I — Your law is my delight.
+PSALMS11Q 26:13 It is good for me that I was afflicted, so that I might learn Your statutes.
+PSALMS11Q 26:14 Your law of Your mouth is better to me than thousands of gold and silver.
+PSALMS11Q 26:15 Your hands have made me and established me; make me understand, that I may learn Your commandments.
+PSALMS11Q 27:1 My eyes fail for Your promise, saying, "When will You comfort me?"
+PSALMS11Q 27:2 For You have made me like a wineskin in smoke; Your mercy I have not forgotten.
+PSALMS11Q 27:3 How many are the days of Your servant? When will You execute judgment on my pursuers?
+PSALMS11Q 27:4 The insolent have dug pits for me, which are not according to Your law.
+PSALMS11Q 27:5 All Your commandments are faithfulness; they pursue me with falsehood; help me.
+PSALMS11Q 27:6 They have almost consumed me from the earth, but I have not forsaken Your precepts.
+PSALMS11Q 27:7 According to Your mercy be gracious to me, and I will keep the testimony of Your mouth.
+PSALMS11Q 27:8 Forever, O LORD, Your word stands firm in heaven.
+PSALMS11Q 27:9 To generation and generation is Your faithfulness; You established the earth and it stands.
+PSALMS11Q 27:10 By Your judgments they stand today, for all are Your servants.
+PSALMS11Q 27:11 Unless Your law had been my delight, I would have perished in my affliction.
+PSALMS11Q 27:12 Forever I will not forget Your precepts, for by them You have given me life.
+PSALMS11Q 27:13 I am Yours; save me, for I have sought Your precepts.
+PSALMS11Q 27:14 The wicked wait for me to destroy me; Your testimonies I consider.
+PSALMS11Q 27:15 To all perfection I have seen an end; Your commandment is exceedingly broad.
+PSALMS11Q 28:1 Your word is a lamp to my foot and a light to my paths.
+PSALMS11Q 28:2 I have sworn and will confirm it, to do Your righteous judgment.
+PSALMS11Q 28:3 I am afflicted exceedingly; O LORD, according to Your promise be gracious to me.
+PSALMS11Q 28:4 Accept, O LORD, the freewill offerings of my mouth, and teach me from Your judgments.
+PSALMS11Q 28:5 My soul is in my palm continually, yet Your law I have not forgotten.
+PSALMS11Q 28:6 The wicked have laid a snare for me, yet I have not strayed from Your precepts.
+PSALMS11Q 28:7 I have inherited Your testimonies forever, for they are the joy of my heart.
+PSALMS11Q 28:8 I have inclined my heart to do Your statutes forever, to the end.
+PSALMS11Q 28:9 I hate the double-minded, but Your law I love.
+PSALMS11Q 28:10 You are my hiding place and my shield; I have hoped in Your word.
+PSALMS11Q 28:11 Depart from me, evildoers, that I may keep the commandments of my God.
+PSALMS11Q 28:12 Uphold me according to Your promise, that I may live, and do not put me to shame in my hope.
+PSALMS11Q 28:13 Support me, that I may be saved, and I will regard Your statutes continually.
+PSALMS11Q 28:14 You have rejected all who stray from Your statutes, for their deceit is falsehood.
+PSALMS11Q 28:15 I reckon all the wicked of the earth as dross; therefore I love all Your testimonies.
+PSALMS11Q 28:16 My flesh trembles for fear of You, and I am afraid of Your judgments.
+PSALMS11Q 29:1 Therefore I esteem all Your precepts right; I hate every false path.
+PSALMS11Q 29:2 Streams of honey are Your testimonies; therefore my soul has kept them.
+PSALMS11Q 29:3 The opening of Your words gives light, making the simple understand.
+PSALMS11Q 29:4 I opened my mouth and panted, for I longed for Your commandments.
+PSALMS11Q 29:5 Turn to me and be gracious to me, as is Your judgment toward those who love Your name.
+PSALMS11Q 29:6 Establish my steps by Your promise, and let no iniquity rule over me.
+PSALMS11Q 29:7 Redeem me from the oppression of man, and I will keep Your precepts.
+PSALMS11Q 29:8 Make Your face shine upon Your servant, and teach me Your statutes.
+PSALMS11Q 29:9 Streams of water run down my eyes, because they have not kept Your law.
+PSALMS11Q 29:10 You are righteous, O LORD, and upright are Your judgments.
+PSALMS11Q 29:11 You have commanded Your testimonies in righteousness and exceedingly in faithfulness.
+PSALMS11Q 29:12 My zeal consumes me, for my adversaries have forgotten Your words.
+PSALMS11Q 29:13 Your promise is exceedingly refined, and Your servant loves it.
+PSALMS11Q 29:14 I am small and despised; Your precepts I have not forgotten.
+PSALMS11Q 29:15 Your righteousness is righteousness forever, and Your law is truth.
+PSALMS11Q 30:1 Those who pursue wickedness draw near; they are far from Your law.
+PSALMS11Q 30:2 You are near, O LORD, and all Your commandments are truth.
+PSALMS11Q 30:3 Of old I have known from Your knowledge that forever You have established me.
+PSALMS11Q 30:4 See my affliction and rescue me, for Your law I have not forgotten.
+PSALMS11Q 30:5 Plead my cause and redeem me; according to Your promise give me life.
+PSALMS11Q 30:6 Salvation is far from the wicked, for they have not sought Your statutes.
+PSALMS11Q 30:7 Your mercies are many, O LORD; according to Your judgments be gracious to me.
+PSALMS11Q 30:8 Many are my pursuers and my adversaries; from Your testimonies I have not turned aside.
+PSALMS11Q 30:9 I saw the treacherous and was disgusted, who Your promise
+PSALMS11Q 30:10 they have not kept.
+PSALMS11Q 30:11 See that I have loved Your precepts; O LORD, according to Your promise be gracious to me.
+PSALMS11Q 30:12 The head of Your word is truth, and forever is every righteous judgment.
+PSALMS11Q 30:13 Princes pursue me without cause, but my heart fears Your words.
+PSALMS11Q 30:14 I rejoice over Your promise like one who finds great spoil.
+PSALMS11Q 30:15 I hate and abhor falsehood; Your law I love.
+PSALMS11Q 30:16 Seven times a day I praise You for Your judgments of
+PSALMS11Q 30:17 righteousness.
+PSALMS11Q 31:1 Let my lips pour forth praise to You, for You teach me Your statutes.
+PSALMS11Q 31:2 Let my tongue answer Your promise, for all Your commandments are righteousness.
+PSALMS11Q 31:3 Let Your hand be to help me, for I have chosen Your precepts.
+PSALMS11Q 31:4 I have longed for Your salvation, O LORD, and Your law is my delight.
+PSALMS11Q 31:5 Let my soul live and praise You, and let Your judgments help me.
+PSALMS11Q 31:6 I have strayed like a lost sheep; seek Your servant, for Your testimonies I have not forgotten.
+PSALMS11Q 31:7 Praise, O servants of the LORD, praise the name of the LORD. Hallelujah.
+PSALMS11Q 31:8 And exalt the LORD, you who stand in the house of
+PSALMS11Q 31:9 the LORD, in the courts of the house of our God and in your midst, O Jerusalem.
+PSALMS11Q 31:10 Praise the LORD, for He is good; sing to His name, for it is pleasant. For Jacob
+PSALMS11Q 31:11 He chose for Himself, Israel for His treasured possession. I know that the LORD is great,
+PSALMS11Q 31:12 and our God is above all gods. Whatever the LORD pleased He did
+PSALMS11Q 31:13 in heaven and on earth — to do, He will do; there is none like the LORD, there is none like the LORD,
+PSALMS11Q 31:14 and none who does like the King of gods, in the seas and in all deeps. He raises
+PSALMS11Q 31:15 clouds from the end of the earth; He makes lightnings for the rain; He brings out wind
+PSALMS11Q 31:16 from His treasuries. He struck the firstborn of Egypt, from man to beast. He sent
+PSALMS11Q 31:17 signs and wonders in your midst, O Egypt, [...].
+PSALMS11Q 32:1 to them, and they do not hear, and there is no breath in their mouths. Like them shall their makers be, and all
+PSALMS11Q 32:2 who trust in them. House of Israel, bless the LORD; house of Aaron,
+PSALMS11Q 32:3 bless the LORD. House of Levi, bless the LORD; you who fear
+PSALMS11Q 32:4 the LORD, bless the LORD. May the LORD bless you from Zion, who dwells in
+PSALMS11Q 32:5 Jerusalem. Hallelujah.
+PSALMS11Q 32:6 Give thanks to the LORD, for He is good, for His mercy endures forever. Give thanks to the God of gods,
+PSALMS11Q 32:7 for His mercy endures forever. Give thanks to the Lord of lords, for His mercy endures forever.
+PSALMS11Q 32:8 To Him who alone does great wonders, for His mercy endures forever. To Him who made the heavens
+PSALMS11Q 32:9 with understanding, for His mercy endures forever. To Him who spread out the earth upon the waters, for
+PSALMS11Q 32:10 His mercy endures forever. To Him who made great lights, for His mercy endures forever: the
+PSALMS11Q 32:11 sun and the moon — for His mercy endures forever — the sun for dominion by day,
+PSALMS11Q 32:12 for His mercy endures forever; moon and stars for dominion by night, for His mercy endures forever.
+PSALMS11Q 32:13 To Him who struck Egypt in their firstborn, for His mercy endures forever, and brought Israel out
+PSALMS11Q 32:14 from among them, for His mercy endures forever, with a strong hand and an outstretched arm, for
+PSALMS11Q 32:15 His mercy endures forever. To Him who divided the Red Sea in pieces, for His mercy endures forever, and made
+PSALMS11Q 32:16 Israel pass through its midst, for His mercy endures forever. He shook off Pharaoh and his army in the Red
+PSALMS11Q 32:17 Sea, for His mercy endures forever. To Him who led His people in the wilderness, for His mercy endures forever,
+PSALMS11Q 33:1 for His mercy endures forever. Give thanks to the LORD, for He is good, for His mercy endures forever. The sound of
+PSALMS11Q 33:2 singing and salvation is in the tents of the righteous; the right hand of the LORD does valiantly. The right hand of
+PSALMS11Q 33:3 the LORD is exalted; the right hand of the LORD does mightily. It is better to trust
+PSALMS11Q 33:4 in the LORD than to trust in man. It is better to take refuge in the LORD than to trust
+PSALMS11Q 33:5 in princes; it is better to trust in the LORD than to trust in a thousand people. Give thanks
+PSALMS11Q 33:6 to the LORD, for He is good, for His mercy endures forever. Hallelujah.
+PSALMS11Q 33:7 A prayer of David. I will exalt You, O LORD, my God the King,
+PSALMS11Q 33:8 and bless Your name forever and ever. Blessed be the LORD and blessed be His name
+PSALMS11Q 33:9 forever and ever. Every day I will bless You and praise Your name forever and ever.
+PSALMS11Q 33:10 Blessed be the LORD and blessed be His name forever and ever. Great is the LORD and exceedingly to be praised;
+PSALMS11Q 33:11 of His greatness there is no searching. Blessed be the LORD and blessed be His name forever and ever.
+PSALMS11Q 33:12 Generation to generation shall praise Your works and declare Your mighty acts. Blessed be the LORD
+PSALMS11Q 33:13 and blessed be His name forever and ever. The glorious splendor of Your majesty they shall speak, and Your wonders
+PSALMS11Q 33:14 I will meditate on. Blessed be the LORD and blessed be His name forever and ever. And the might of
+PSALMS11Q 33:15 Your awesome deeds they shall say, and Your greatness I will recount. Blessed be the LORD
+PSALMS11Q 33:16 and blessed be His name forever and ever. The memory of Your abundant goodness they shall pour forth, and Your righteousness they shall sing of.
+PSALMS11Q 34:1 and blessed be His name forever and ever. Your kingdom is a kingdom of all ages, and Your dominion
+PSALMS11Q 34:2 is in every generation and generation. Blessed be the LORD and blessed be His name forever and ever. Faithful is
+PSALMS11Q 34:3 God in His words and gracious in all His works. Blessed be the LORD and blessed be
+PSALMS11Q 34:4 His name forever and ever. The LORD upholds all who fall and raises up all who are
+PSALMS11Q 34:5 bowed down. Blessed be the LORD and blessed be His name forever and ever. The eyes of
+PSALMS11Q 34:6 all look to You in hope, and You give them their food in its season.
+PSALMS11Q 34:7 Blessed be the LORD and blessed be His name forever and ever. You open
+PSALMS11Q 34:8 Your hand and satisfy every living thing with favor. Blessed be the LORD and blessed be His name
+PSALMS11Q 34:9 forever and ever. The LORD is righteous in all His ways and gracious in all
+PSALMS11Q 34:10 His works. Blessed be the LORD and blessed be His name forever and ever. Near is the LORD
+PSALMS11Q 34:11 — blessed be the LORD and blessed be His name forever and ever — to those who call on Him in truth. Blessed be the LORD
+PSALMS11Q 34:12 and blessed be His name forever and ever. The desire of those who fear Him He does, and their cry
+PSALMS11Q 34:13 He hears and saves them. Blessed be the LORD and blessed be His name forever and ever.
+PSALMS11Q 34:14 The LORD guards all who fear Him, and all the wicked He will destroy.
+PSALMS11Q 34:15 Blessed be the LORD and blessed be His name forever and ever.
+PSALMS11Q 34:16 My mouth shall speak the praise of the LORD, and all flesh shall bless His holy name.
+PSALMS11Q 34:17 Blessed be the LORD and blessed be His name forever and ever. This is for a memorial
+PSALMS11Q 34:18 [...] to [...] to [...] to [...].
+PSALMS11Q 35:1 Sheol, you are there. If I take the wings of the dawn, if I dwell at the far end of the sea, there
+PSALMS11Q 35:2 your hand will lead me, and your right hand will hold me. And I said, Surely darkness will cover me,
+PSALMS11Q 35:3 and night will be light around me. Even darkness is not dark to you, and night
+PSALMS11Q 35:4 shines like the day; darkness is as light. For you formed my inward parts; you wove me in my mother's
+PSALMS11Q 35:5 womb. I thank you, for you are awesome; wonders, wonderful are your works,
+PSALMS11Q 35:6 and my soul knows it very well. My frame was not hidden from you, when I was made
+PSALMS11Q 35:7 in secret, intricately woven in the depths of the earth. Your eyes saw my unformed substance, and in
+PSALMS11Q 35:8 your book all of them were written: the days that were formed, when as yet there was not one
+PSALMS11Q 35:9 of them. And to me, how precious are your thoughts, O God; how vast is the sum of them!
+PSALMS11Q 35:10 If I count them, they are more than the sand; I awake, and I am still with you. If only
+PSALMS11Q 35:11 you would slay the wicked, O God; men of blood, depart from me,
+PSALMS11Q 35:12 who speak against you with evil intent; they have taken your name in vain. Do I not hate those who hate you,
+PSALMS11Q 35:13 O LORD, and loathe those who rise up against you? [...] I contend with them.
+PSALMS11Q 35:14 With complete hatred I hate them; they have become enemies to me. Search me,
+PSALMS11Q 35:15 O God, and know my heart; test me and know my thoughts. And see if there is a grievous way
+PSALMS11Q 35:16 in me, and lead me in the way everlasting.
+PSALMS11Q 35:17 By the rivers of Babylon, there we sat down and wept, when we remembered Zion.
+PSALMS11Q 36:1 and dash your little ones against the rock. Of David. I thank you,
+PSALMS11Q 36:2 O LORD, with all my heart; before the LORD God I sing praise to you. I bow down
+PSALMS11Q 36:3 toward your holy temple and thank your name for your steadfast love and your faithfulness,
+PSALMS11Q 36:4 for you have exalted above all your name, your word. On the day I called, you answered me;
+PSALMS11Q 36:5 you made me bold with strength in my soul. All the kings of the earth shall thank you, O LORD, for they have heard
+PSALMS11Q 36:6 the words of your mouth. And they shall sing of the ways of the LORD, for great is the glory of the LORD.
+PSALMS11Q 36:7 For the LORD is high, yet he regards the lowly, and the proud he knows from afar. If I walk
+PSALMS11Q 36:8 in the midst of trouble, you preserve my life; against the anger of my enemies you stretch out your hand, and your right hand saves me.
+PSALMS11Q 36:9 Your right hand. The LORD will fulfill his purpose for me; O LORD, your steadfast love endures forever;
+PSALMS11Q 36:10 do not forsake the works of your hands.
+PSALMS11Q 37:1 Hallelujah. The LORD reigns; he is robed in majesty; the LORD is robed, he has girded himself with strength. Indeed,
+PSALMS11Q 37:2 the world is established; it shall never be moved. Your throne is established from of old; you are from everlasting. The floods have lifted up,
+PSALMS11Q 38:1 and let him reprove me; it is oil for the head; let my head not refuse it, for still my prayer is
+PSALMS11Q 38:2 against their evil deeds. Their judges are thrown down by the hands of the rock, and they shall hear
+PSALMS11Q 38:3 my words, for they are pleasant. As when one plows and breaks up the earth, our bones are scattered at the mouth of
+PSALMS11Q 38:4 Sheol. For to you, O LORD my Lord, are my eyes; in you I take refuge; do not
+PSALMS11Q 38:5 pour out my soul. Keep me from the trap they have laid for me and from the snares of evildoers.
+PSALMS11Q 38:6 Let the wicked fall into their own nets, while I pass by safely.
+PSALMS11Q 38:7 A Song of Ascents, of David. Behold, how good and how
+PSALMS11Q 38:8 pleasant it is when brothers dwell together in unity! It is like the good oil on the head,
+PSALMS11Q 38:9 running down on the beard, the beard of Aaron, running down on the collar of his robes. It is like the dew of Hermon,
+PSALMS11Q 38:10 which falls on the mountains of Zion; for there the LORD has commanded the blessing, life
+PSALMS11Q 38:11 forevermore. Peace be upon Israel.
+PSALMS11Q 38:12 Blessed be the LORD, my rock, who trains my hands for war and my fingers for battle,
+PSALMS11Q 38:13 my steadfast love and my fortress, my stronghold and my deliverer, my shield, in whom I take refuge, who subdues
+PSALMS11Q 38:14 peoples under me. O God, what is man, that you know him, the son of man, that you
+PSALMS11Q 38:15 think of him? Man is like a breath; his days are like a passing shadow. O God, bow
+PSALMS11Q 38:16 your heavens and come down; touch the mountains, and they smoke. Flash forth lightning and scatter them; send out your arrows
+PSALMS11Q 38:17 and rout them. Stretch out your hand from on high; rescue me and deliver me.
+PSALMS11Q 39:1 Blessed are the people to whom such blessings fall; blessed are the people whose
+PSALMS11Q 39:2 God is the LORD.
+PSALMS11Q 40:1 to me. I look to the right and see, and there is no one who knows me; refuge has failed me; there is no
+PSALMS11Q 40:2 one who cares for my soul. I cry to you, O LORD; I say, You are my refuge,
+PSALMS11Q 40:3 my portion in the land of the living. Attend to my cry, for I am brought very low;
+PSALMS11Q 40:4 deliver me from my persecutors, for they are too strong for me. Bring my soul out of prison, that I may thank
+PSALMS11Q 40:5 your name; the righteous [...] will surround me, for you will deal bountifully with me.
+PSALMS11Q 40:6 A Psalm of David. O LORD, hear my prayer;
+PSALMS11Q 40:7 give ear to my pleas; in your faithfulness answer me, in your righteousness. And do not
+PSALMS11Q 40:8 enter into judgment with your servant, for no one living is righteous before you. For
+PSALMS11Q 40:9 the enemy has pursued my soul; he has crushed my life to the ground; he has made me sit in darkness
+PSALMS11Q 40:10 like those long dead. And my spirit faints within me; my heart within me is appalled.
+PSALMS11Q 40:11 I remember the days of old; I meditate on all that you have done; on the work of your hands
+PSALMS11Q 40:12 I ponder. I stretch out my hands to you; my soul thirsts for you like a parched land. Selah.
+PSALMS11Q 40:13 Answer me quickly, O LORD; my spirit fails. Do not hide your face from me,
+PSALMS11Q 40:14 lest I be like those who go down to the pit. Let me hear in the morning of your steadfast love,
+PSALMS11Q 40:15 for in you I trust. Make me know the way I should go, for to you I lift up my soul.
+PSALMS11Q 41:1 to execute vengeance on the nations and punishments on the peoples, to bind their kings
+PSALMS11Q 41:2 with chains and their nobles with fetters of iron, to execute on them the judgment written;
+PSALMS11Q 41:3 this is honor for all his faithful ones, for the sons of Israel, his holy people. Hallelujah.
+PSALMS11Q 41:4 Praise God in his sanctuary; praise him in his mighty heavens. Praise him
+PSALMS11Q 41:5 for his mighty deeds; praise him according to his excellent greatness. Praise him with trumpet sound; praise him
+PSALMS11Q 41:6 with lute and harp. Praise him with tambourine and dance; praise him with strings and pipe.
+PSALMS11Q 41:7 Praise him with sounding cymbals; praise him with loud clashing cymbals. Let every breathing thing
+PSALMS11Q 41:8 praise the LORD. Hallelujah.
+PSALMS11Q 41:9 [...] and the man who touches them shall be filled with iron
+PSALMS11Q 42:1 and a shaft of wood, and they shall be burned with fire on the Sabbath.
+PSALMS11Q 42:2 To the choirmaster, a Psalm of David. Deliver me, O LORD,
+PSALMS11Q 42:3 from evil men; preserve me from violent men, who plan evil things in their hearts; all
+PSALMS11Q 42:4 day long they stir up wars. They sharpen their tongues like a serpent; adders' venom is under
+PSALMS11Q 42:5 their lips. Selah. Guard me, O LORD, from the hands of the wicked; preserve me from violent men.
+PSALMS11Q 43:1 O LORD, who stand in the house of the LORD by night. Lift up your hands to the holy place and bless
+PSALMS11Q 43:2 the name of the LORD. May the LORD bless you from Zion, he who made heaven and earth.
+PSALMS11Q 44:1 even your arrows flashed abroad. The crash of your thunder was in the whirlwind; your lightnings lit up
+PSALMS11Q 44:2 the world; the earth trembled and shook. Your way was through the sea, your path through the great waters,
+PSALMS11Q 44:3 yet your footprints were unseen. You led your people like a flock by the hand of Moses and Aaron.
+PSALMS11Q 44:4 [...]
+PSALMS11Q 44:5 A Maskil of Asaph. Give ear, O my people, to my teaching; incline your ears to the words of my mouth.
+PSALMS11Q 45:1 I hate and abhor falsehood, but your law I love.
+PSALMS11Q 45:2 Seven times a day I praise you for your righteous judgments.
+PSALMS11Q 45:3 Great peace have those who love your law; nothing can make them stumble.
+PSALMS11Q 46:1 Give thanks to the LORD, for he is good; for his steadfast love endures forever. The sound of glad songs of salvation
+PSALMS11Q 46:2 is in the tents of the righteous; the right hand of the LORD does valiantly. The right hand of the LORD is exalted.
+PSALMS11Q 47:1 the wicked together, while I pass by safely.
+PSALMS11Q 47:2 A Song of Ascents, of David. Behold, how good and how pleasant it is when brothers dwell
+PSALMS11Q 47:3 together in unity! It is like the good oil on the head, running down on the beard, the beard of Aaron,
+PSALMS11Q 47:4 running down on the collar of his robes. It is like the dew of Hermon, which falls on the mountains of Zion; for there the LORD has commanded
+PSALMS11Q 47:5 the blessing, life forevermore. Peace be upon Israel.
+PSALMS11Q 47:6 Blessed be the LORD, my rock, who trains my hands for war and my fingers
+PSALMS11Q 47:7 for battle, my steadfast love and my fortress, my stronghold and my deliverer, my shield, in whom I take refuge, who subdues
+PSALMS11Q 47:8 peoples under me. [...]
+PSALMS11Q 47:9 [...] [...]
+PSALMS11Q 48:1 [...] [...] and words of hatred surround me,
+PSALMS11Q 48:2 and they attack me without cause. In return for my love they accuse me, but I give myself to prayer.
+PSALMS11Q 49:1 [...] [...]
