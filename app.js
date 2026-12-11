@@ -296,6 +296,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
@@ -303,8 +304,8 @@ function renderHome(){
     const chips = Object.entries(work.versions).map(([versionId, v]) =>
       `<a class="chip" href="${readHash(workId, versionId, work.defaultBook, 1)}">${esc(v.short)} <small>${esc(v.lang)}</small></a>`
     ).join("");
-    return `<section class="book-card">
-      <div class="glyph" aria-hidden="true">${work.glyph}</div>
+    return `<section class="book-card" data-tradition="${esc(work.tradition)}" data-search="${esc((work.title+" "+work.tradition+" "+work.blurb).toLowerCase())}">
+      <a class="cover" style="background:${COVER_COLORS[workId]||"#334155"}" href="${readHash(workId, Object.keys(work.versions)[0], work.defaultBook, 1)}" aria-label="Read ${esc(work.title)}"><span class="glyph" aria-hidden="true">${work.glyph}</span><span class="cover-title">${esc(work.title)}</span></a>
       <div class="tradition">${esc(work.tradition)}</div>
       <h2>${esc(work.title)}</h2>
       <p>${esc(work.blurb)}</p>
@@ -312,11 +313,12 @@ function renderHome(){
       <div class="version-chips">${chips}</div>
     </section>`;
   }).join("");
-  const coming = COMING.map(c => `<section class="book-card soon">
-      <div class="glyph" aria-hidden="true">${c.glyph}</div>
+  const coming = COMING.map(c => `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">
+      <div class="cover" style="background:#6b7280"><span class="glyph" aria-hidden="true">${c.glyph}</span><span class="cover-title">${esc(c.title)}</span></div>
       <div class="tradition">${esc(c.tradition)} · coming</div>
       <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>
     </section>`).join("");
+  const traditions = ["All", ...new Set([...Object.values(WORKS).map(w=>w.tradition), ...COMING.map(c=>c.tradition)])];
   app.innerHTML = `
     <div class="hero">
       <div class="kicker">Every tradition · Full text · Free</div>
@@ -330,11 +332,39 @@ function renderHome(){
       ${last ? `<div class="continue-bar"><span class="where">Continue reading<br><b>${esc(last.label)}</b></span>
         <a class="btn ghost" href="${esc(last.hash)}">Continue</a></div>` : ""}
     </div>
+    <div class="utility-bar">
+      <input id="shelf-filter" type="search" placeholder="Filter the shelf — title, tradition, topic…" aria-label="Filter the shelf">
+      <div class="filter-pills">${traditions.map((t,i)=>`<button type="button" data-filter="${esc(t)}" aria-pressed="${i===0}">${esc(t)}</button>`).join("")}</div>
+    </div>
     <div class="shelf-label">On the shelf now</div>
-    <div class="shelf">${cards}</div>
+    <div class="shelf" id="shelf-grid">${cards}</div>
+    <p class="no-results" id="no-results" hidden>No books match — <button type="button" id="reset-filters">reset filters</button></p>
     <div class="shelf-label">Next shelves</div>
     <div class="shelf">${coming}</div>`;
   $("#hero-random").addEventListener("click", randomPassage);
+  let activeTradition = "All";
+  const applyFilter = () => {
+    const q = $("#shelf-filter").value.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll(".book-card").forEach(card => {
+      const ok = (activeTradition === "All" || card.dataset.tradition === activeTradition)
+        && (!q || card.dataset.search.includes(q));
+      card.style.display = ok ? "" : "none";
+      if (ok) shown++;
+    });
+    $("#no-results").hidden = shown > 0;
+  };
+  $("#shelf-filter").addEventListener("input", applyFilter);
+  document.querySelectorAll("[data-filter]").forEach(btn => btn.addEventListener("click", () => {
+    activeTradition = btn.dataset.filter;
+    document.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+    applyFilter();
+  }));
+  $("#reset-filters").addEventListener("click", () => {
+    $("#shelf-filter").value = ""; activeTradition = "All";
+    document.querySelectorAll("[data-filter]").forEach((b,i) => b.setAttribute("aria-pressed", String(i===0)));
+    applyFilter();
+  });
   window.scrollTo(0, 0);
 }
 
@@ -651,10 +681,10 @@ document.addEventListener("keydown", e => {
 });
 $("#btn-random").addEventListener("click", randomPassage);
 $("#btn-theme").addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
   store.set("holy-shelf-theme", next);
 });
-if (store.get("holy-shelf-theme", "dark") === "light") document.documentElement.dataset.theme = "light";
+document.documentElement.dataset.theme = store.get("holy-shelf-theme", "light");
 document.documentElement.style.setProperty("--read-size", store.get("holy-shelf-font", 1.16) + "rem");
 route();
