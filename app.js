@@ -380,7 +380,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
   const bookOptions = parsed.order.map(c =>
     `<option value="${c}"${c===code?" selected":""}>${esc(bookName(workId,c))}</option>`).join("");
   const chapterOptions = chapterNums.map(n =>
-    `<option value="${n}"${n===chapter?" selected":""}>${workId==="quran" ? "Surah" : "Chapter"} ${n}</option>`).join("");
+    `<option value="${n}"${n===chapter?" selected":""}>${workId==="quran" ? "Surah" : workId==="talmud" ? "Daf" : "Chapter"} ${n}</option>`).join("");
 
   const sub = bookSub(workId, code);
   app.innerHTML = `
@@ -393,7 +393,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
       <label>Version<select id="ctl-version">${versionOptions}</select></label>
       <label>Compare<select id="ctl-compare">${compareOptions}</select></label>
       <label>${workId==="quran" ? "Surah" : "Book"}<select id="ctl-book">${bookOptions}</select></label>
-      ${chapterNums.length > 1 ? `<label>Chapter<select id="ctl-chapter">${chapterOptions}</select></label>` : ""}
+      ${chapterNums.length > 1 ? `<label>${workId==="talmud" ? "Daf (page)" : "Chapter"}<select id="ctl-chapter">${chapterOptions}</select></label>` : ""}
       <span class="spacer"></span>
       <button class="ctl-btn" id="ctl-books" type="button" aria-expanded="false">All ${workId==="quran" ? "surahs" : "books"}</button>
       <button class="ctl-btn" id="ctl-smaller" type="button" aria-label="Smaller text">A−</button>
@@ -410,7 +410,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
     </div>
     <article class="chapter-card">
       <h2>${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h2>
-      <p class="chapter-note">Tap a verse number to bookmark it.</p>
+      <p class="chapter-note">${workId==="talmud" ? "Talmud pages (dapim) start at 2a — page 1 was the title page in printed editions, so no chapter is missing. " : ""}Tap a verse number to bookmark it.</p>
       <div id="chapter-body" class="verses"><div class="loading">Loading…</div></div>
     </article>
     <nav class="chapter-nav">
