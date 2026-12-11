@@ -129,3 +129,12 @@ English translations, Copyright (c) Baha'i International Community,
 reproduced under its blanket permission for non-commercial use with
 the copyright notice attached and text unmodified, via Project
 Gutenberg eBooks #16523 and #16941. Rebuilt by `tools/build_shelf4.py`.
+
+## Sikh shelf
+
+Japji (Mul Mantar + 38 pauris + closing slok), Rahiras and Sohila
+from the Guru Granth Sahib, translated by Max Arthur Macauliffe,
+The Sikh Religion vol. 1 (Oxford, 1909), public domain, via
+Wikisource; translator footnotes omitted. The full Granth's modern
+English translations remain in copyright, so the shelf starts with
+the daily prayers. Rebuilt by `tools/build_shelf5.py`.

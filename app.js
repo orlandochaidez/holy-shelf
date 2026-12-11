@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -194,10 +194,21 @@ const WORKS = {
         files:["data/bahai-hidden-words.txt"],
         source:"The Hidden Words of Bahá'u'lláh, translated by Shoghi Effendi. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16941. Chapter 1 from the Arabic, chapter 2 from the Persian."}
     }
+  },
+  sikh:{
+    title:"Sikh Shelf", tradition:"Sikhism", glyph:"☬",
+    blurb:"The daily prayers that open the Guru Granth Sahib — Guru Nanak's Japji in the morning, Rahiras in the evening, Sohila at night.",
+    meta:"Japji · Rahiras · Sohila · English",
+    defaultBook:"JAPJI",
+    versions:{
+      macauliffe:{label:"English — Macauliffe (1909)",short:"Macauliffe",lang:"English",
+        files:["data/sikh-daily-prayers-macauliffe.txt"],
+        source:"Japji, Rahiras and Sohila from the Guru Granth Sahib, translated by Max Arthur Macauliffe, The Sikh Religion vol. 1 (Oxford, 1909), public domain, via Wikisource. Translator footnotes omitted."}
+    }
   }
 };
 const COMING = [
-  {glyph:"☬",title:"Sikh Shelf",tradition:"Sikhism",blurb:"The Guru Granth Sahib and the Japji Sahib in English translation."},
+  {glyph:"🔥",title:"Avesta",tradition:"Zoroastrianism",blurb:"The Zoroastrian scriptures in Darmesteter's translation."},
   {glyph:"☯",title:"I Ching & Analects",tradition:"Confucianism",blurb:"The Book of Changes and Confucius in Legge's translations."},
   {glyph:"👁",title:"Book of Enoch",tradition:"Ancient",blurb:"The Enoch literature and Jubilees — the books that didn't make the Bible."}
 ];
@@ -322,7 +333,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
