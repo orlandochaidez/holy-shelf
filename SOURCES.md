@@ -111,3 +111,11 @@ Steinsaltz and the Hebrew/Aramaic original, both CC BY-NC. Chapters are
 dapim (pages); the a and b sides are merged in sequence with [2a]/[2b]
 markers. Stored base64-gzipped per tractate (~63 MB plain) and loaded
 one tractate at a time. Rebuilt by `tools/build_talmud.py`.
+
+## Jerusalem Talmud
+
+All 39 tractates via Sefaria (sefaria.org), edition and translation by
+Heinrich W. Guggenheimer (De Gruyter, 1999–2015), CC BY, English and
+Hebrew. Chapters are perakim; translator footnotes stripped. Stored
+base64-gzipped per tractate, loaded one at a time. Rebuilt by
+`tools/build_yerushalmi.py`.
