@@ -219,3 +219,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 18 (2026-12-11)
 - Buddhist Suttas, Rhys Davids 1881 (SBE XI), public domain, OCR via Internet Archive.
+
+## Shelf 19 (2026-12-11)
+- Jataka Tales vols. 1–2, Cowell ed. 1895, public domain, OCR via Internet Archive.
