@@ -177,3 +177,4 @@ translation from the Hebrew (AI-assisted), brackets = restored.
 War Scroll (1QM) complete, same method and sources as 1QS.
 Thanksgiving Hymns (1QHa) complete, same method and sources.
 Damascus Document (CD) complete, same method and sources.
+Pesharim (1QpHab, 4Q169, 4Q171, 4Q161) complete, same method and sources.
