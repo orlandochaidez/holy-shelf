@@ -194,3 +194,8 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Shelf 11 (2026-12-11)
 - Mahabharata, Ganguli 1883-1896, public domain, sacred-texts scan via Internet Archive; lazy per-parva.
 - Ramayana, Griffith 1870-1874, Project Gutenberg #24869, public domain in the USA.
+
+## Shelf 12 (2026-12-11)
+- Prose Edda, Anderson 1879, Project Gutenberg #18947, public domain.
+- Book of Jubilees, Charles 1917, public domain in the USA, OCR via Internet Archive.
+- Pistis Sophia, Horner 1924, Project Gutenberg #76266, public domain in the USA.

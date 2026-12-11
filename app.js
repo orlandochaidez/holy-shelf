@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",RAMAYANA:"Ramayana",PARVA1:"Book 1: Adi Parva",PARVA2:"Book 2: Sabha Parva",PARVA3:"Book 3: Vana Parva",PARVA4:"Book 4: Virata Parva",PARVA5:"Book 5: Udyoga Parva",PARVA6:"Book 6: Bhishma Parva",PARVA7:"Book 7: Drona Parva",PARVA8:"Book 8: Karna Parva",PARVA9:"Book 9: Shalya Parva",PARVA10:"Book 10: Sauptika Parva",PARVA11:"Book 11: Stri Parva",PARVA12:"Book 12: Santi Parva",PARVA13:"Book 13: Anusasana Parva",PARVA14:"Book 14: Aswamedha Parva",PARVA15:"Book 15: Asramavasika Parva",PARVA16:"Book 16: Mausala Parva",PARVA17:"Book 17: Mahaprasthanika Parva",PARVA18:"Book 18: Svargarohanika Parva",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",RAMAYANA:"Ramayana",PROSEEDDA:"Prose Edda",JUBILEES:"Book of Jubilees",PISTIS:"Pistis Sophia",PARVA1:"Book 1: Adi Parva",PARVA2:"Book 2: Sabha Parva",PARVA3:"Book 3: Vana Parva",PARVA4:"Book 4: Virata Parva",PARVA5:"Book 5: Udyoga Parva",PARVA6:"Book 6: Bhishma Parva",PARVA7:"Book 7: Drona Parva",PARVA8:"Book 8: Karna Parva",PARVA9:"Book 9: Shalya Parva",PARVA10:"Book 10: Sauptika Parva",PARVA11:"Book 11: Stri Parva",PARVA12:"Book 12: Santi Parva",PARVA13:"Book 13: Anusasana Parva",PARVA14:"Book 14: Aswamedha Parva",PARVA15:"Book 15: Asramavasika Parva",PARVA16:"Book 16: Mausala Parva",PARVA17:"Book 17: Mahaprasthanika Parva",PARVA18:"Book 18: Svargarohanika Parva",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -341,6 +341,24 @@ const WORKS = {
     versions:{griffith:{label:"English verse — Griffith (1870-74)",short:"Griffith",lang:"English",
       files:["data/hindu-ramayana-griffith.txt"],
       source:"The Ramayan of Valmiki, translated by Ralph T. H. Griffith (1870-1874), Project Gutenberg #24869, public domain in the USA. Books I-VI."}}},
+  proseedda:{title:"Prose Edda",tradition:"Norse",glyph:"⚡",
+    blurb:"Snorri's handbook of Norse myth — Gylfi's fooling, the making of the world, and why the sea is salt.",
+    meta:"36 chapters · English",defaultBook:"PROSEEDDA",
+    versions:{anderson:{label:"English — R. B. Anderson (1879)",short:"Anderson",lang:"English",
+      files:["data/norse-prose-edda-anderson.txt"],
+      source:"The Younger Edda, translated by Rasmus B. Anderson (1879), Project Gutenberg #18947, public domain."}}},
+  jubilees:{title:"Book of Jubilees",tradition:"Ancient",glyph:"🕊",
+    blurb:"Genesis retold by an angel of the presence — creation to Exodus on a 364-day calendar, kept whole in Ethiopia.",
+    meta:"50 chapters · English",defaultBook:"JUBILEES",
+    versions:{charles:{label:"English — R. H. Charles (1917)",short:"Charles",lang:"English",
+      files:["data/ancient-jubilees-charles.txt"],
+      source:"The Book of Jubilees, translated by R. H. Charles (1917), public domain in the USA. OCR via Internet Archive."}}},
+  gnostic:{title:"Pistis Sophia",tradition:"Gnostic",glyph:"📜",
+    blurb:"The great Gnostic gospel — the risen Jesus teaching the mysteries, and Sophia's fall and repentances.",
+    meta:"English",defaultBook:"PISTIS",
+    versions:{horner:{label:"English — George Horner (1924)",short:"Horner",lang:"English",
+      files:["data/gnostic-pistis-sophia-horner.txt"],
+      source:"Pistis Sophia, literally translated from the Coptic by George Horner (1924), Project Gutenberg #76266, public domain in the USA."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
     blurb:"Our own translation, from the Hebrew — twelve scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, Sabbath Songs, Melchizedek, Copper Scroll, and four commentaries.",
     meta:"12 scrolls complete · Hebrew + our English",defaultBook:"1QS",
@@ -354,9 +372,9 @@ const WORKS = {
     }}
 };
 const COMING = [
-  {glyph:"📜",title:"Nag Hammadi",tradition:"Gnostic",blurb:"The buried Gnostic gospels."},
-  {glyph:"⚡",title:"Prose Edda",tradition:"Norse",blurb:"Snorri's handbook of Norse myth."},
-  {glyph:"🕊",title:"Book of Jubilees",tradition:"Ancient",blurb:"Genesis retold by an angel."}
+  {glyph:"🕉",title:"Atharvaveda",tradition:"Hinduism",blurb:"Spells, charms and healing hymns."},
+  {glyph:"🔥",title:"Yasna & Gathas",tradition:"Zoroastrianism",blurb:"Zarathushtra's own hymns."},
+  {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
 const app = document.getElementById("app");
@@ -519,6 +537,9 @@ const ES_WORKS = {
   rigveda:["Rigveda","Los himnos más antiguos de la India."],
   mahabharata:["Mahabharata","La epopeya más larga jamás escrita — los 18 libros."],
   ramayana:["Ramayana","El exilio de Rama y la guerra por Lanka."],
+  proseedda:["Edda en prosa","El manual de Snorri sobre el mito nórdico."],
+  jubilees:["Libro de los Jubileos","Génesis contado por un ángel."],
+  gnostic:["Pistis Sophia","El gran evangelio gnóstico."],
   dss:["Rollos del Mar Muerto","Nuestra propia traducción del hebreo — la Regla de la Comunidad."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
@@ -547,7 +568,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309",proseedda:"#0e7490",jubilees:"#57534e",gnostic:"#6d28d9"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
