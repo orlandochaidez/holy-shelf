@@ -174,3 +174,4 @@ courts, text via Internet Archive EPUB. Rebuilt by
 Community Rule (1QS) column 1: Hebrew transcription via ETCBC dss
 dataset (Abegg), CC BY-NC 4.0; English is the Holy Shelf's own
 translation from the Hebrew (AI-assisted), brackets = restored.
+War Scroll (1QM) complete, same method and sources as 1QS.
