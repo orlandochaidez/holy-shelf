@@ -235,3 +235,8 @@ html[data-theme="light"] .btn{color:#fff}
   transition:opacity .25s,transform .25s;z-index:50;box-shadow:var(--shadow);
 }
 #toast.show{opacity:1;transform:translate(-50%,0)}
+
+.flip-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.flip-track::-webkit-scrollbar{display:none}
+.flip-page{min-width:100%;scroll-snap-align:start;padding:6px 10px 26px;position:relative}
+.flip-num{text-align:center;color:var(--faint);font-size:.85rem;margin-top:18px}

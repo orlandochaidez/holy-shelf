@@ -421,9 +421,15 @@ async function downloadEpub(workId, versionId, onlyCode){
   files.push({name:"META-INF/container.xml",data:enc.encode(
     `<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`)});
   const blob=zipStore(files);
+  const filename=title.replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")+".epub";
+  const file=new File([blob],filename,{type:"application/epub+zip"});
+  if (navigator.canShare && navigator.canShare({files:[file]})){
+    try{ await navigator.share({files:[file],title}); return; }
+    catch(e){ if (e && e.name==="AbortError") return; }
+  }
   const a=document.createElement("a");
   a.href=URL.createObjectURL(blob);
-  a.download=title.replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")+".epub";
+  a.download=filename;
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(()=>URL.revokeObjectURL(a.href), 30000);
   toast("Book ready — save it to Apple Books");
@@ -490,7 +496,8 @@ async function renderReader(workId, versionId, code, chapter, verse){
       <button class="ctl-btn" id="ctl-smaller" type="button" aria-label="Smaller text">A−</button>
       <button class="ctl-btn" id="ctl-bigger" type="button" aria-label="Bigger text">A+</button>
       <button class="ctl-btn" id="ctl-bookmark" type="button">🔖 Chapter</button>
-      <button class="ctl-btn" id="ctl-epub" type="button">⬇ EPUB${version.bookFiles ? " (this tractate)" : ""}</button>
+      <button class="ctl-btn" id="ctl-mode" type="button">${store.get("holy-shelf-mode","scroll")==="flip" ? "↕ Scroll" : "📖 Flip"}</button>
+      <button class="ctl-btn" id="ctl-epub" type="button">⬆ Share / Books${version.bookFiles ? " (this tractate)" : ""}</button>
     </div>
     <div class="books-panel" id="books-panel" hidden>
       <h3>${esc(work.title)} — ${esc(version.short)}</h3>
@@ -532,6 +539,12 @@ async function renderReader(workId, versionId, code, chapter, verse){
   $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
   $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
   $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, code));
+  $("#ctl-mode").addEventListener("click", async e => {
+    const next = store.get("holy-shelf-mode","scroll")==="flip" ? "scroll" : "flip";
+    store.set("holy-shelf-mode", next);
+    e.currentTarget.textContent = next==="flip" ? "↕ Scroll" : "📖 Flip";
+    await paintChapter(workId, versionId, code, chapter, readerState.compareId, verse);
+  });
   $("#ctl-bookmark").addEventListener("click", () => {
     toggleBookmark({id:`${workId}/${versionId}/${code}/${chapter}`,
       label, hash:readHash(workId, versionId, code, chapter)});
@@ -579,6 +592,33 @@ async function paintChapter(workId, versionId, code, chapter, compareId, highlig
         </div>`).join("") +
         `<p class="source-line">${esc(work.versions[compareId].source)}</p>`;
     }
+  }
+
+  if (!compareId && store.get("holy-shelf-mode","scroll")==="flip"){
+    const nodes=[...body.querySelectorAll(".verse")];
+    const pages=[]; let page=[], chars=0;
+    for (const node of nodes){
+      const len=node.textContent.length;
+      if (page.length && chars+len>1500){ pages.push(page); page=[]; chars=0; }
+      page.push(node); chars+=len;
+    }
+    if (page.length) pages.push(page);
+    body.innerHTML="";
+    const track=document.createElement("div"); track.className="flip-track";
+    pages.forEach((pg,i)=>{
+      const el=document.createElement("div"); el.className="flip-page";
+      pg.forEach(node=>el.appendChild(node));
+      const num=document.createElement("div"); num.className="flip-num";
+      num.textContent=`${i+1} / ${pages.length}`;
+      el.appendChild(num); track.appendChild(el);
+    });
+    body.appendChild(track);
+    track.addEventListener("click", e=>{
+      if (e.target.closest("button")) return;
+      const r=track.getBoundingClientRect(), x=e.clientX-r.left;
+      const dir = x>r.width*0.6 ? 1 : x<r.width*0.4 ? -1 : 0;
+      if (dir) track.scrollBy({left:dir*r.width,behavior:"smooth"});
+    });
   }
   body.querySelectorAll("[data-bookmark]").forEach(btn => {
     btn.addEventListener("click", () => {
