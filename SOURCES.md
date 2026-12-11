@@ -190,3 +190,7 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 - Kojiki selections, Chamberlain 1882, public domain, OCR via Internet Archive.
 - Jaina Sutras, Jacobi 1884/1895 (SBE XXII & XLV), public domain, OCR via Internet Archive.
 - Rigveda, Griffith 1896, public domain, text via Wikisource.
+
+## Shelf 11 (2026-12-11)
+- Mahabharata, Ganguli 1883-1896, public domain, sacred-texts scan via Internet Archive; lazy per-parva.
+- Ramayana, Griffith 1870-1874, Project Gutenberg #24869, public domain in the USA.

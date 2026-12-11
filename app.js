@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",RAMAYANA:"Ramayana",PARVA1:"Book 1: Adi Parva",PARVA2:"Book 2: Sabha Parva",PARVA3:"Book 3: Vana Parva",PARVA4:"Book 4: Virata Parva",PARVA5:"Book 5: Udyoga Parva",PARVA6:"Book 6: Bhishma Parva",PARVA7:"Book 7: Drona Parva",PARVA8:"Book 8: Karna Parva",PARVA9:"Book 9: Shalya Parva",PARVA10:"Book 10: Sauptika Parva",PARVA11:"Book 11: Stri Parva",PARVA12:"Book 12: Santi Parva",PARVA13:"Book 13: Anusasana Parva",PARVA14:"Book 14: Aswamedha Parva",PARVA15:"Book 15: Asramavasika Parva",PARVA16:"Book 16: Mausala Parva",PARVA17:"Book 17: Mahaprasthanika Parva",PARVA18:"Book 18: Svargarohanika Parva",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -329,6 +329,18 @@ const WORKS = {
     versions:{griffith:{label:"English — Ralph Griffith (1896)",short:"Griffith",lang:"English",
       files:["data/hindu-rigveda-griffith.txt"],
       source:"The Hymns of the Rigveda, translated by Ralph T. H. Griffith (1896), public domain. Text via Wikisource."}}},
+  mahabharata:{title:"Mahabharata",tradition:"Hinduism",glyph:"🏹",
+    blurb:"The longest epic ever written — the Pandavas, the dice game, the Gita, and the war at Kurukshetra, all 18 books.",
+    meta:"18 books · English",defaultBook:"PARVA1",
+    versions:{ganguli:{label:"English — K. M. Ganguli",short:"Ganguli",lang:"English",
+      bookOrder:["PARVA1", "PARVA2", "PARVA3", "PARVA4", "PARVA5", "PARVA6", "PARVA7", "PARVA8", "PARVA9", "PARVA10", "PARVA11", "PARVA12", "PARVA13", "PARVA14", "PARVA15", "PARVA16", "PARVA17", "PARVA18"],bookFiles:{PARVA1:"data/hindu-mahabharata-parva1.txt",PARVA2:"data/hindu-mahabharata-parva2.txt",PARVA3:"data/hindu-mahabharata-parva3.txt",PARVA4:"data/hindu-mahabharata-parva4.txt",PARVA5:"data/hindu-mahabharata-parva5.txt",PARVA6:"data/hindu-mahabharata-parva6.txt",PARVA7:"data/hindu-mahabharata-parva7.txt",PARVA8:"data/hindu-mahabharata-parva8.txt",PARVA9:"data/hindu-mahabharata-parva9.txt",PARVA10:"data/hindu-mahabharata-parva10.txt",PARVA11:"data/hindu-mahabharata-parva11.txt",PARVA12:"data/hindu-mahabharata-parva12.txt",PARVA13:"data/hindu-mahabharata-parva13.txt",PARVA14:"data/hindu-mahabharata-parva14.txt",PARVA15:"data/hindu-mahabharata-parva15.txt",PARVA16:"data/hindu-mahabharata-parva16.txt",PARVA17:"data/hindu-mahabharata-parva17.txt",PARVA18:"data/hindu-mahabharata-parva18.txt"},
+      source:"Mahabharata, translated by Kisari Mohan Ganguli (1883-1896), public domain. Scanned at sacred-texts.com; books load one at a time."}}},
+  ramayana:{title:"Ramayana",tradition:"Hinduism",glyph:"🪔",
+    blurb:"Rama's exile, Sita's abduction, Hanuman's leap, and the war for Lanka — in Griffith's English verse.",
+    meta:"493 cantos · English verse",defaultBook:"RAMAYANA",
+    versions:{griffith:{label:"English verse — Griffith (1870-74)",short:"Griffith",lang:"English",
+      files:["data/hindu-ramayana-griffith.txt"],
+      source:"The Ramayan of Valmiki, translated by Ralph T. H. Griffith (1870-1874), Project Gutenberg #24869, public domain in the USA. Books I-VI."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
     blurb:"Our own translation, from the Hebrew — twelve scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, Sabbath Songs, Melchizedek, Copper Scroll, and four commentaries.",
     meta:"12 scrolls complete · Hebrew + our English",defaultBook:"1QS",
@@ -342,9 +354,9 @@ const WORKS = {
     }}
 };
 const COMING = [
-  {glyph:"🏹",title:"Mahabharata",tradition:"Hinduism",blurb:"The longest epic ever written, Ganguli translation."},
-  {glyph:"🪔",title:"Ramayana",tradition:"Hinduism",blurb:"Rama's exile and the war for Sita."},
-  {glyph:"📜",title:"Nag Hammadi",tradition:"Gnostic",blurb:"The buried Gnostic gospels."}
+  {glyph:"📜",title:"Nag Hammadi",tradition:"Gnostic",blurb:"The buried Gnostic gospels."},
+  {glyph:"⚡",title:"Prose Edda",tradition:"Norse",blurb:"Snorri's handbook of Norse myth."},
+  {glyph:"🕊",title:"Book of Jubilees",tradition:"Ancient",blurb:"Genesis retold by an angel."}
 ];
 
 const app = document.getElementById("app");
@@ -505,6 +517,8 @@ const ES_WORKS = {
   shinto:["Kojiki","La crónica más antigua de Japón — Amaterasu, la diosa del sol."],
   jain:["Sutras jainistas","Los sermones de Mahavira — la no violencia total."],
   rigveda:["Rigveda","Los himnos más antiguos de la India."],
+  mahabharata:["Mahabharata","La epopeya más larga jamás escrita — los 18 libros."],
+  ramayana:["Ramayana","El exilio de Rama y la guerra por Lanka."],
   dss:["Rollos del Mar Muerto","Nuestra propia traducción del hebreo — la Regla de la Comunidad."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
@@ -533,7 +547,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
