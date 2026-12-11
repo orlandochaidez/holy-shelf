@@ -372,6 +372,7 @@ const WORKS = {
     }}
 };
 const COMING = [
+  {glyph:"🍕",title:"The Pizza Bible",tradition:"Pizza",link:"#\/pizza",color:"#b91c1c",blurb:"Tony Gemignani's master class — nine styles, 75+ recipes. In copyright, so this one's a buy link, not a free text."},
   {glyph:"🕉",title:"Atharvaveda",tradition:"Hinduism",blurb:"Spells, charms and healing hymns."},
   {glyph:"🔥",title:"Yasna & Gathas",tradition:"Zoroastrianism",blurb:"Zarathushtra's own hymns."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
@@ -585,11 +586,13 @@ function renderHome(){
       <div class="version-chips">${chips}</div>
     </section>`;
   }).join("");
-  const coming = COMING.map(c => `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">
-      <div class="cover" style="background:#6b7280"><span class="glyph" aria-hidden="true">${c.glyph}</span><span class="cover-title">${esc(c.title)}</span></div>
-      <div class="tradition">${esc(tradName(c.tradition))} · ${t("coming")}</div>
-      <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>
-    </section>`).join("");
+  const coming = COMING.map(c => {
+    const cover = `<div class="cover" style="background:${c.color || "#6b7280"}"><span class="glyph" aria-hidden="true">${c.glyph}</span><span class="cover-title">${esc(c.title)}</span></div>`;
+    const inner = `${cover}
+      <div class="tradition">${esc(tradName(c.tradition))} · ${c.link ? "buy the book" : t("coming")}</div>
+      <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>`;
+    return `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">${c.link ? `<a href="${c.link}" style="text-decoration:none;color:inherit">${inner}</a>` : inner}</section>`;
+  }).join("");
   const traditions = ["All", ...new Set([...Object.values(WORKS).map(w=>w.tradition), ...COMING.map(c=>c.tradition)])];
   app.innerHTML = `
     <div class="hero">
@@ -1031,6 +1034,29 @@ async function randomPassage(){
 }
 
 /* ---------- router / chrome ---------- */
+function renderPizza(){
+  document.title = "The Pizza Bible — The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🍕 Pizza · In copyright · Buy the book</div>
+      <h1>The Pizza Bible</h1>
+      <p class="lede">By Tony Gemignani — 12-time world pizza champion of Tony's Pizza
+      Napoletana in San Francisco. The world's favorite pizza styles, from Neapolitan,
+      deep-dish, wood-fired, Sicilian, calzones and focaccia to New York, New Haven,
+      Detroit, and more: nine regional styles, 75+ recipes, starters, dough, and how
+      to rig a home oven like a pro.</p>
+      <p class="lede">This one is a living author's book (Ten Speed Press, 2014), so unlike
+      the rest of the shelf we can't host the text — go buy it and support the man.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://www.amazon.com/dp/1607746050" target="_blank" rel="noopener">Buy on Amazon</a>
+        <a class="btn ghost" href="https://tonyspizzanapoletana.com/tonys-books/" target="_blank" rel="noopener">Tony's books page</a>
+        <a class="btn ghost" href="https://tonyspizzanapoletana.com/about/" target="_blank" rel="noopener">Tony's Pizza Napoletana</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1038,6 +1064,8 @@ function route(){
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "read" && parts.length >= 5){
     renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
+  } else if (parts[0] === "pizza"){
+    renderPizza();
   } else if (parts[0] === "search"){
     renderSearch(params);
   } else if (parts[0] === "bookmarks"){
