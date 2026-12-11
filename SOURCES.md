@@ -185,3 +185,8 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 - Vendidad (Avesta), Darmesteter 1880/1895, public domain, OCR via Internet Archive (Holy-Books Book3-Vendidad).
 - I Ching, Legge 1882, public domain; text via PlayfulProcess recursive-iching (CC BY-SA 4.0 curation).
 - Popol Vuh, Spence 1908 retelling, Project Gutenberg #56550, public domain in the USA.
+
+## Shelf 10 (2026-12-11)
+- Kojiki selections, Chamberlain 1882, public domain, OCR via Internet Archive.
+- Jaina Sutras, Jacobi 1884/1895 (SBE XXII & XLV), public domain, OCR via Internet Archive.
+- Rigveda, Griffith 1896, public domain, text via Wikisource.

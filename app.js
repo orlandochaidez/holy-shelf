@@ -3,7 +3,7 @@
    BOOK chapter:verse text   (see SOURCES.md for sources and licenses) */
 
 const BOOK_NAMES = {
-  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",
+  "1NEPHI":"1 Nephi","2NEPHI":"2 Nephi",JACOB:"Jacob",ENOS:"Enos",JAROM:"Jarom",OMNI:"Omni",WORDS:"Words of Mormon",MOSIAH:"Mosiah",ALMA:"Alma",HELAMAN:"Helaman","3NEPHI":"3 Nephi","4NEPHI":"4 Nephi",MORMON:"Mormon",ETHER:"Ether",MORONI:"Moroni",AQDAS:"Kitáb-i-Aqdas",HIDDEN:"The Hidden Words",JAPJI:"Japji Sahib",RAHIRAS:"Rahiras Sahib",SOHILA:"Sohila Sahib",ANALECTS:"Analects",ENOCH:"1 Enoch",EDDA:"Poetic Edda",DEAD:"Book of the Dead",GILGAMESH:"Gilgamesh",KYBALION:"Kybalion","1QS":"Community Rule (1QS)","1QM":"War Scroll (1QM)","1QH":"Thanksgiving Hymns (1QH)",CD:"Damascus Document (CD)",PHAB:"Habakkuk Commentary (1QpHab)",PNAH:"Nahum Pesher (4Q169)",PPS:"Psalms Pesher (4Q171)",PISA:"Isaiah Pesher (4Q161)",TEMPLE:"Temple Scroll (11Q19)",SHIROT:"Songs of the Sabbath Sacrifice",MELCH:"Melchizedek (11Q13)",COPPER:"Copper Scroll (3Q15)",SCIENCEHEALTH:"Science and Health",MEDITATIONS:"Meditations",SECRETDOCTRINE:"Secret Doctrine",URANTIA:"Urantia Book",VENDIDAD:"Vendidad",ICHING:"I Ching",POPOL:"Popol Vuh",KOJIKI:"Kojiki",JAIN:"Jain Sutras",RIGVEDA:"Rigveda",
   GEN:"Genesis",EXO:"Exodus",LEV:"Leviticus",NUM:"Numbers",DEU:"Deuteronomy",
   JOS:"Joshua",JDG:"Judges",RUT:"Ruth","1SA":"1 Samuel","2SA":"2 Samuel",
   "1KI":"1 Kings","2KI":"2 Kings","1CH":"1 Chronicles","2CH":"2 Chronicles",
@@ -311,6 +311,24 @@ const WORKS = {
     versions:{spence:{label:"English — Lewis Spence (1908)",short:"Spence",lang:"English",
       files:["data/maya-popol-vuh-spence.txt"],
       source:"The Popol Vuh: mythic and heroic sagas of the Kiches, retold by Lewis Spence (1908), Project Gutenberg #56550, public domain in the USA. A retelling/study, not a literal translation."}}},
+  shinto:{title:"Kojiki",tradition:"Shinto",glyph:"⛩",
+    blurb:"Japan's oldest chronicle — Izanagi and Izanami, Amaterasu the sun goddess, and the eight-headed serpent.",
+    meta:"Selections · English",defaultBook:"KOJIKI",
+    versions:{chamberlain:{label:"English — Chamberlain (1882)",short:"Chamberlain",lang:"English",
+      files:["data/shinto-kojiki-chamberlain.txt"],
+      source:"The Kojiki, translated by Basil Hall Chamberlain (1882), selections Parts I-IV, public domain. OCR via Internet Archive."}}},
+  jain:{title:"Jain Sutras",tradition:"Jainism",glyph:"🪷",
+    blurb:"The sermons of Mahavira — non-violence toward every living thing, carried to its furthest conclusion.",
+    meta:"4 sutras · English",defaultBook:"JAIN",
+    versions:{jacobi:{label:"English — Hermann Jacobi",short:"Jacobi",lang:"English",
+      files:["data/jain-sutras-jacobi.txt"],
+      source:"Jaina Sutras, translated by Hermann Jacobi (Sacred Books of the East XXII & XLV, 1884/1895), public domain. OCR via Internet Archive."}}},
+  rigveda:{title:"Rigveda",tradition:"Hinduism",glyph:"🕉",
+    blurb:"The oldest hymns of India — over a thousand songs to Agni, Indra, Soma and the dawn, three thousand years old.",
+    meta:"1,026 hymns · English",defaultBook:"RIGVEDA",
+    versions:{griffith:{label:"English — Ralph Griffith (1896)",short:"Griffith",lang:"English",
+      files:["data/hindu-rigveda-griffith.txt"],
+      source:"The Hymns of the Rigveda, translated by Ralph T. H. Griffith (1896), public domain. Text via Wikisource."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
     blurb:"Our own translation, from the Hebrew — twelve scrolls complete: Community Rule, War Scroll, Thanksgiving Hymns, Damascus Document, Temple Scroll, Sabbath Songs, Melchizedek, Copper Scroll, and four commentaries.",
     meta:"12 scrolls complete · Hebrew + our English",defaultBook:"1QS",
@@ -324,9 +342,9 @@ const WORKS = {
     }}
 };
 const COMING = [
-  {glyph:"⛩",title:"Kojiki",tradition:"Shinto",blurb:"Japan's oldest chronicle of gods and emperors."},
-  {glyph:"🪷",title:"Jain Agamas",tradition:"Jainism",blurb:"The sermons of Mahavira."},
-  {glyph:"🕉",title:"Rigveda",tradition:"Hinduism",blurb:"The oldest hymns of India."}
+  {glyph:"🏹",title:"Mahabharata",tradition:"Hinduism",blurb:"The longest epic ever written, Ganguli translation."},
+  {glyph:"🪔",title:"Ramayana",tradition:"Hinduism",blurb:"Rama's exile and the war for Sita."},
+  {glyph:"📜",title:"Nag Hammadi",tradition:"Gnostic",blurb:"The buried Gnostic gospels."}
 ];
 
 const app = document.getElementById("app");
@@ -484,6 +502,9 @@ const ES_WORKS = {
   zoroastrian:["El Avesta","El Vendidad completo — la ley de Ahura Mazda contra los demonios."],
   iching:["I Ching","El Libro de los Cambios — los 64 hexagramas."],
   maya:["Popol Vuh","La epopeya maya de la creación — los Gemelos Héroes y Xibalbá."],
+  shinto:["Kojiki","La crónica más antigua de Japón — Amaterasu, la diosa del sol."],
+  jain:["Sutras jainistas","Los sermones de Mahavira — la no violencia total."],
+  rigveda:["Rigveda","Los himnos más antiguos de la India."],
   dss:["Rollos del Mar Muerto","Nuestra propia traducción del hebreo — la Regla de la Comunidad."]
 };
 const ES_TRAD = {"Christianity":"Cristianismo","Judaism":"Judaísmo","Islam":"Islam",
@@ -512,7 +533,7 @@ function toggleBookmark(entry){
 }
 
 /* ---------- home ---------- */
-const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d"};
+const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c"};
 function renderHome(){
   document.title = "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
