@@ -294,15 +294,15 @@ const WORKS = {
       files:["data/stoic-meditations-long.txt"],
       source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}},
   dss:{title:"Dead Sea Scrolls",tradition:"Ancient",glyph:"🏜",
-    blurb:"Our own translation, from the Hebrew — starting with the Community Rule (1QS), the rulebook of the sons of light. Pilot: column 1, more columns coming.",
-    meta:"Community Rule col. 1 · Hebrew + our English",defaultBook:"1QS",
+    blurb:"Our own translation, from the Hebrew — the Community Rule (1QS) complete, all 11 columns — the rulebook of the sons of light.",
+    meta:"Community Rule complete · Hebrew + our English",defaultBook:"1QS",
     versions:{
       english:{label:"English — Holy Shelf translation",short:"Holy Shelf",lang:"English",
         files:["data/dss-community-rule-english.txt"],
-        source:"Community Rule (1QS) column 1, translated from the Hebrew for The Holy Shelf (AI-assisted). Brackets mark words restored where the scroll is damaged. Hebrew transcription via the ETCBC dss dataset (Abegg), CC BY-NC 4.0."},
+        source:"Community Rule (1QS) complete, translated from the Hebrew for The Holy Shelf (AI-assisted). Brackets mark words restored where the scroll is damaged. Hebrew transcription via the ETCBC dss dataset (Abegg), CC BY-NC 4.0."},
       hebrew:{label:"Hebrew — 1QS",short:"Hebrew",lang:"Hebrew",rtl:true,
         files:["data/dss-community-rule-hebrew.txt"],
-        source:"Community Rule (1QS) column 1, Hebrew transcription via the ETCBC dss dataset (M. G. Abegg Jr.), CC BY-NC 4.0. Brackets mark restored letters."}
+        source:"Community Rule (1QS) complete, Hebrew transcription via the ETCBC dss dataset (M. G. Abegg Jr.), CC BY-NC 4.0. Brackets mark restored letters."}
     }}
 };
 const COMING = [
