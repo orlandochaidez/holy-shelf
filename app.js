@@ -140,12 +140,26 @@ const WORKS = {
       hebrew:{label:"Hebrew — Romm Vilna 1913",short:"Hebrew",files:["data/mishnah-hebrew.txt"],lang:"Hebrew",rtl:true,
         source:"Hebrew Mishnah, ed. Romm, Vilna 1913. Public domain, via Sefaria (sefaria.org)."}
     }
+  },
+  talmud:{
+    title:"The Talmud", tradition:"Judaism", glyph:"📜",
+    blurb:"The Babylonian Talmud complete — 37 tractates, 2,684 pages of law, argument, stories, and debate built around the Mishnah. English with Steinsaltz commentary, and the Hebrew/Aramaic original. Tractates load one at a time.",
+    meta:"37 tractates · 2,684 dapim · English + Hebrew/Aramaic",
+    defaultBook:"BERAKHOT",
+    versions:{
+      english:{label:"English — Steinsaltz",short:"English",lang:"English",bookOrder:["BERAKHOT", "SHABBAT", "ERUVIN", "PESACHIM", "YOMA", "SUKKAH", "BEITZAH", "ROSH_HASHANAH", "TAANIT", "MEGILLAH", "MOED_KATAN", "CHAGIGAH", "YEVAMOT", "KETUBOT", "NEDARIM", "NAZIR", "SOTAH", "GITTIN", "KIDDUSHIN", "BAVA_KAMMA", "BAVA_METZIA", "BAVA_BATRA", "SANHEDRIN", "MAKKOT", "SHEVUOT", "AVODAH_ZARAH", "HORAYOT", "ZEVACHIM", "MENACHOT", "CHULLIN", "BEKHOROT", "ARAKHIN", "TEMURAH", "KERITOT", "MEILAH", "TAMID", "NIDDAH"],
+        bookFiles:{BERAKHOT:"data/talmud-en-berakhot.b64.txt", SHABBAT:"data/talmud-en-shabbat.b64.txt", ERUVIN:"data/talmud-en-eruvin.b64.txt", PESACHIM:"data/talmud-en-pesachim.b64.txt", YOMA:"data/talmud-en-yoma.b64.txt", SUKKAH:"data/talmud-en-sukkah.b64.txt", BEITZAH:"data/talmud-en-beitzah.b64.txt", ROSH_HASHANAH:"data/talmud-en-rosh-hashanah.b64.txt", TAANIT:"data/talmud-en-taanit.b64.txt", MEGILLAH:"data/talmud-en-megillah.b64.txt", MOED_KATAN:"data/talmud-en-moed-katan.b64.txt", CHAGIGAH:"data/talmud-en-chagigah.b64.txt", YEVAMOT:"data/talmud-en-yevamot.b64.txt", KETUBOT:"data/talmud-en-ketubot.b64.txt", NEDARIM:"data/talmud-en-nedarim.b64.txt", NAZIR:"data/talmud-en-nazir.b64.txt", SOTAH:"data/talmud-en-sotah.b64.txt", GITTIN:"data/talmud-en-gittin.b64.txt", KIDDUSHIN:"data/talmud-en-kiddushin.b64.txt", BAVA_KAMMA:"data/talmud-en-bava-kamma.b64.txt", BAVA_METZIA:"data/talmud-en-bava-metzia.b64.txt", BAVA_BATRA:"data/talmud-en-bava-batra.b64.txt", SANHEDRIN:"data/talmud-en-sanhedrin.b64.txt", MAKKOT:"data/talmud-en-makkot.b64.txt", SHEVUOT:"data/talmud-en-shevuot.b64.txt", AVODAH_ZARAH:"data/talmud-en-avodah-zarah.b64.txt", HORAYOT:"data/talmud-en-horayot.b64.txt", ZEVACHIM:"data/talmud-en-zevachim.b64.txt", MENACHOT:"data/talmud-en-menachot.b64.txt", CHULLIN:"data/talmud-en-chullin.b64.txt", BEKHOROT:"data/talmud-en-bekhorot.b64.txt", ARAKHIN:"data/talmud-en-arakhin.b64.txt", TEMURAH:"data/talmud-en-temurah.b64.txt", KERITOT:"data/talmud-en-keritot.b64.txt", MEILAH:"data/talmud-en-meilah.b64.txt", TAMID:"data/talmud-en-tamid.b64.txt", NIDDAH:"data/talmud-en-niddah.b64.txt"},
+        source:"Babylonian Talmud, William Davidson Edition, English with commentary by Rabbi Adin Even-Israel Steinsaltz, CC BY-NC, via Sefaria (sefaria.org). Chapters are dapim (pages); [2a]/[2b] mark the two sides. Non-commercial use with attribution."},
+      hebrew:{label:"Hebrew/Aramaic — Davidson",short:"Hebrew",lang:"Hebrew / Aramaic",rtl:true,bookOrder:["BERAKHOT", "SHABBAT", "ERUVIN", "PESACHIM", "YOMA", "SUKKAH", "BEITZAH", "ROSH_HASHANAH", "TAANIT", "MEGILLAH", "MOED_KATAN", "CHAGIGAH", "YEVAMOT", "KETUBOT", "NEDARIM", "NAZIR", "SOTAH", "GITTIN", "KIDDUSHIN", "BAVA_KAMMA", "BAVA_METZIA", "BAVA_BATRA", "SANHEDRIN", "MAKKOT", "SHEVUOT", "AVODAH_ZARAH", "HORAYOT", "ZEVACHIM", "MENACHOT", "CHULLIN", "BEKHOROT", "ARAKHIN", "TEMURAH", "KERITOT", "MEILAH", "TAMID", "NIDDAH"],
+        bookFiles:{BERAKHOT:"data/talmud-he-berakhot.b64.txt", SHABBAT:"data/talmud-he-shabbat.b64.txt", ERUVIN:"data/talmud-he-eruvin.b64.txt", PESACHIM:"data/talmud-he-pesachim.b64.txt", YOMA:"data/talmud-he-yoma.b64.txt", SUKKAH:"data/talmud-he-sukkah.b64.txt", BEITZAH:"data/talmud-he-beitzah.b64.txt", ROSH_HASHANAH:"data/talmud-he-rosh-hashanah.b64.txt", TAANIT:"data/talmud-he-taanit.b64.txt", MEGILLAH:"data/talmud-he-megillah.b64.txt", MOED_KATAN:"data/talmud-he-moed-katan.b64.txt", CHAGIGAH:"data/talmud-he-chagigah.b64.txt", YEVAMOT:"data/talmud-he-yevamot.b64.txt", KETUBOT:"data/talmud-he-ketubot.b64.txt", NEDARIM:"data/talmud-he-nedarim.b64.txt", NAZIR:"data/talmud-he-nazir.b64.txt", SOTAH:"data/talmud-he-sotah.b64.txt", GITTIN:"data/talmud-he-gittin.b64.txt", KIDDUSHIN:"data/talmud-he-kiddushin.b64.txt", BAVA_KAMMA:"data/talmud-he-bava-kamma.b64.txt", BAVA_METZIA:"data/talmud-he-bava-metzia.b64.txt", BAVA_BATRA:"data/talmud-he-bava-batra.b64.txt", SANHEDRIN:"data/talmud-he-sanhedrin.b64.txt", MAKKOT:"data/talmud-he-makkot.b64.txt", SHEVUOT:"data/talmud-he-shevuot.b64.txt", AVODAH_ZARAH:"data/talmud-he-avodah-zarah.b64.txt", HORAYOT:"data/talmud-he-horayot.b64.txt", ZEVACHIM:"data/talmud-he-zevachim.b64.txt", MENACHOT:"data/talmud-he-menachot.b64.txt", CHULLIN:"data/talmud-he-chullin.b64.txt", BEKHOROT:"data/talmud-he-bekhorot.b64.txt", ARAKHIN:"data/talmud-he-arakhin.b64.txt", TEMURAH:"data/talmud-he-temurah.b64.txt", KERITOT:"data/talmud-he-keritot.b64.txt", MEILAH:"data/talmud-he-meilah.b64.txt", TAMID:"data/talmud-he-tamid.b64.txt", NIDDAH:"data/talmud-he-niddah.b64.txt"},
+        source:"Babylonian Talmud, Hebrew/Aramaic original, William Davidson Edition, CC BY-NC, via Sefaria (sefaria.org). Chapters are dapim (pages); [2a]/[2b] mark the two sides."}
+    }
   }
 };
 const COMING = [
-  {glyph:"📜",title:"The Talmud",tradition:"Judaism",blurb:"Babylonian Talmud — the giant commentary on the Mishnah, via Sefaria's open library. The biggest shelf yet."},
   {glyph:"☬",title:"Sikh Shelf",tradition:"Sikhism",blurb:"The Guru Granth Sahib and the Japji Sahib in English translation."},
-  {glyph:"✶",title:"Bahá'í Shelf",tradition:"Bahá'í Faith",blurb:"The Kitáb-i-Aqdas and The Hidden Words of Bahá'u'lláh."}
+  {glyph:"✶",title:"Bahá'í Shelf",tradition:"Bahá'í Faith",blurb:"The Kitáb-i-Aqdas and The Hidden Words of Bahá'u'lláh."},
+  {glyph:"🕍",title:"Latter-day Saint Shelf",tradition:"Latter-day Saints",blurb:"Book of Mormon, Doctrine & Covenants, and Pearl of Great Price."}
 ];
 
 const app = document.getElementById("app");
@@ -159,17 +173,18 @@ function toast(msg){
 }
 
 /* ---------- data ---------- */
-async function loadVersion(workId, versionId){
-  const key = workId + "/" + versionId;
-  if (cache.has(key)) return cache.get(key);
-  const version = WORKS[workId].versions[versionId];
-  const parts = await Promise.all(version.files.map(async f => {
-    const res = await fetch(f);
-    if (!res.ok) throw new Error("Could not load " + f + " (" + res.status + ")");
-    return res.text();
-  }));
-  const text = parts.join("");
-  const books = new Map(); const order = [];
+async function fetchTextFile(f){
+  const res = await fetch(f);
+  if (!res.ok) throw new Error("Could not load " + f + " (" + res.status + ")");
+  const text = await res.text();
+  if (!f.endsWith(".b64.txt")) return text;
+  const bin = atob(text.replace(/\s+/g, ""));
+  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+  const stream = new Blob([bytes]).stream()
+    .pipeThrough(new DecompressionStream("gzip"));
+  return await new Response(stream).text();
+}
+function parseInto(parsed, text){
   for (const line of text.split("\n")){
     if (!line || line[0] === "#") continue;
     const sp1 = line.indexOf(" ");
@@ -179,16 +194,34 @@ async function loadVersion(workId, versionId){
     const ref = line.slice(sp1 + 1, sp2);
     const colon = ref.indexOf(":");
     const chapter = +ref.slice(0, colon), verse = +ref.slice(colon + 1);
-    let book = books.get(code);
-    if (!book){ book = {code, chapters:new Map()}; books.set(code, book); order.push(code); }
+    let book = parsed.books.get(code);
+    if (!book){ book = {code, chapters:new Map()}; parsed.books.set(code, book);
+      if (!parsed.order.includes(code)) parsed.order.push(code); }
     let ch = book.chapters.get(chapter);
     if (!ch){ ch = []; book.chapters.set(chapter, ch); }
     ch.push({v:verse, text:line.slice(sp2 + 1)});
   }
-  let bookOrder = order;
-  if (workId === "tanakh") bookOrder = TANAKH_ORDER.filter(c => books.has(c));
-  const parsed = {books, order:bookOrder};
-  cache.set(key, parsed);
+}
+async function loadVersion(workId, versionId, onlyBook){
+  const key = workId + "/" + versionId;
+  const version = WORKS[workId].versions[versionId];
+  let parsed = cache.get(key);
+  if (!parsed){
+    parsed = {books:new Map(), order: version.bookOrder ? [...version.bookOrder] : []};
+    cache.set(key, parsed);
+  }
+  if (version.bookFiles){
+    const codes = onlyBook ? [onlyBook] : version.bookOrder;
+    for (const code of codes){
+      if (parsed.books.has(code) || !version.bookFiles[code]) continue;
+      parseInto(parsed, await fetchTextFile(version.bookFiles[code]));
+    }
+    return parsed;
+  }
+  if (parsed.books.size) return parsed;
+  const parts = await Promise.all(version.files.map(fetchTextFile));
+  parseInto(parsed, parts.join(""));
+  if (workId === "tanakh") parsed.order = TANAKH_ORDER.filter(c => parsed.books.has(c));
   return parsed;
 }
 
@@ -198,6 +231,9 @@ function bookName(workId, code){
     const s = SURAH_NAMES[n - 1];
     return s ? `${n}. ${s[0]}` : code;
   }
+  if (workId === "talmud")
+    return "Talmud " + code.toLowerCase().replace(/_/g, " ")
+      .replace(/\b\w/g, c => c.toUpperCase());
   return BOOK_NAMES[code] || code;
 }
 function bookSub(workId, code){
@@ -288,13 +324,13 @@ async function renderReader(workId, versionId, code, chapter, verse){
   document.title = `${refLabel(workId, code, chapter)} · ${version.short} · The Holy Shelf`;
   app.innerHTML = `<div class="loading">Opening ${esc(work.title)} — ${esc(version.label)}…</div>`;
   let parsed;
-  try{ parsed = await loadVersion(workId, versionId); }
+  try{ parsed = await loadVersion(workId, versionId, code); }
   catch(e){
     app.innerHTML = `<div class="error-box"><b>That shelf would not open.</b><br>${esc(e.message)}<br>
       <a href="#/">Back to the shelf</a></div>`;
     return;
   }
-  if (!parsed.books.has(code)) code = parsed.order[0];
+  if (!parsed.books.has(code)){ code = parsed.order[0]; parsed = await loadVersion(workId, versionId, code); }
   const book = parsed.books.get(code);
   const chapterNums = [...book.chapters.keys()].sort((a,b)=>a-b);
   if (!book.chapters.has(chapter)) chapter = chapterNums[0];
@@ -399,14 +435,14 @@ async function paintChapter(workId, versionId, code, chapter, compareId, highlig
   const body = $("#chapter-body");
   if (!body) return;
   const work = WORKS[workId];
-  const parsed = await loadVersion(workId, versionId);
+  const parsed = await loadVersion(workId, versionId, code);
   const verses = parsed.books.get(code).chapters.get(chapter) || [];
   const rtl = !!work.versions[versionId].rtl;
   if (!compareId){
     body.innerHTML = verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
   } else {
     let other = null;
-    try{ other = await loadVersion(workId, compareId); }catch(e){ /* fall through */ }
+    try{ other = await loadVersion(workId, compareId, code); }catch(e){ /* fall through */ }
     const otherVerses = other && other.books.has(code) && other.books.get(code).chapters.has(chapter)
       ? other.books.get(code).chapters.get(chapter) : null;
     if (!otherVerses){
@@ -485,7 +521,8 @@ async function runSearch(q, scope){
   const targets = [];
   for (const [workId, work] of Object.entries(WORKS))
     for (const versionId of Object.keys(work.versions))
-      if (scope === "all" || scope === workId + "/" + versionId) targets.push([workId, versionId]);
+      if (scope === workId + "/" + versionId) targets.push([workId, versionId]);
+      else if (scope === "all" && !work.versions[versionId].bookFiles) targets.push([workId, versionId]);
   const needle = normalize(q);
   const results = [];
   for (const [workId, versionId] of targets){
@@ -551,8 +588,11 @@ async function randomPassage(){
   const versionId = versionIds[Math.floor(Math.random() * versionIds.length)];
   toast("Opening a random passage…");
   try{
-    const parsed = await loadVersion(workId, versionId);
-    const code = parsed.order[Math.floor(Math.random() * parsed.order.length)];
+    const version = WORKS[workId].versions[versionId];
+    let parsed = await loadVersion(workId, versionId,
+      version.bookOrder ? version.bookOrder[Math.floor(Math.random() * version.bookOrder.length)] : undefined);
+    const loaded = parsed.order.filter(c => parsed.books.has(c));
+    const code = loaded[Math.floor(Math.random() * loaded.length)];
     const chapters = [...parsed.books.get(code).chapters.keys()];
     const chapter = chapters[Math.floor(Math.random() * chapters.length)];
     const verses = parsed.books.get(code).chapters.get(chapter);

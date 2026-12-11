@@ -102,3 +102,12 @@ All 63 tractates, via Sefaria (sefaria.org):
 - **Hebrew** — ed. Romm, Vilna 1913. Public domain.
 
 These shelves are rebuilt by `tools/build_shelf3.py`.
+
+## The Talmud
+
+Babylonian Talmud, all 37 tractates, via Sefaria (sefaria.org), William
+Davidson Edition: English with commentary by Rabbi Adin Even-Israel
+Steinsaltz and the Hebrew/Aramaic original, both CC BY-NC. Chapters are
+dapim (pages); the a and b sides are merged in sequence with [2a]/[2b]
+markers. Stored base64-gzipped per tractate (~63 MB plain) and loaded
+one tractate at a time. Rebuilt by `tools/build_talmud.py`.
