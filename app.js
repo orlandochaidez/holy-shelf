@@ -549,6 +549,7 @@ const COMING = [
   {glyph:"🗼",title:"Jehovah's Witnesses — the basics",tradition:"Jehovah's Witnesses",link:"#\/jw",color:"#4a6da7",blurb:"Their translation is in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🏺",title:"Nag Hammadi — the basics",tradition:"Gnosticism",link:"#\/nag-hammadi",color:"#6d28d9",blurb:"English translations are in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🔥",title:"Pentecostalism — the basics",tradition:"Pentecostal",link:"#\/pentecostal",color:"#b91c1c",blurb:"No single holy book beyond the Bible, so a plain summary + links."},
+  {glyph:"🕊",title:"Mennonites — the basics",tradition:"Mennonite",link:"#\/mennonite",color:"#44403c",blurb:"Anabaptist pacifists — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1406,6 +1407,36 @@ function renderPentecostal(){
   window.scrollTo(0, 0);
 }
 
+function renderMennonite(){
+  document.title = "Mennonites — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🕊 Mennonite · Summary + links</div>
+      <h1>Mennonites — the basics</h1>
+      <p class="lede">Born in the Radical Reformation of the 1520s, named for
+      <b>Menno Simons</b>, a Dutch priest who left the Catholic Church. Their core
+      idea: baptism is for <b>believing adults</b>, not babies — which got thousands
+      of them drowned, burned, and beheaded by both Catholics and other Protestants.
+      The <b>Martyrs Mirror</b> on this shelf is largely their story.</p>
+      <p class="lede"><b>What they learn:</b> the Bible read plainly, discipleship
+      over doctrine, <b>nonresistance</b> — no war, no violence, love your enemies
+      literally. Separation from the state, simple living, mutual aid: when disaster
+      hits, Mennonite Central Committee shows up with relief before governments do.
+      Their confessions — <b>Schleitheim (1527)</b> and <b>Dordrecht (1632)</b> —
+      are short and readable.</p>
+      <p class="lede">About 2 million worldwide. The spectrum runs from Old Order
+      horse-and-buggy communities (cousins of the Amish, who split from them in 1693)
+      to fully modern urban churches. The thread through all of it: peace as a way
+      of life, not just a belief.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Mennonites" target="_blank" rel="noopener">Wikipedia: Mennonites</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Schleitheim_Confession" target="_blank" rel="noopener">Wikipedia: Schleitheim Confession</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1415,6 +1446,8 @@ function route(){
     renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
   } else if (parts[0] === "pentecostal"){
     renderPentecostal();
+  } else if (parts[0] === "mennonite"){
+    renderMennonite();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
