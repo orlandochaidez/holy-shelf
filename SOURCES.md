@@ -274,3 +274,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 37 (2026-12-13)
 - Lucretius, On the Nature of Things (Leonard), public domain (PG #785).
+
+## Shelf 38 (2026-12-13)
+- Stoics: Epictetus Enchiridion (PG #45109) + Seneca Minor Dialogues (PG #64576), PD.
