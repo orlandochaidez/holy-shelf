@@ -271,3 +271,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 36 (2026-12-13)
 - Wesley's Standard Sermons, public domain, OCR via Internet Archive.
+
+## Shelf 37 (2026-12-13)
+- Lucretius, On the Nature of Things (Leonard), public domain (PG #785).
