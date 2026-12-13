@@ -516,6 +516,7 @@ const COMING = [
   {glyph:"🍕",title:"The Pizza Bible",tradition:"Pizza",link:"#\/pizza",color:"#b91c1c",blurb:"Tony Gemignani's master class — nine styles, 75+ recipes. In copyright, so this one's a buy link, not a free text."},
   {glyph:"🌋",title:"Scientology — the basics",tradition:"Scientology",link:"#\/scientology",color:"#0369a1",blurb:"In copyright, so a plain summary + links instead of a free text."},
   {glyph:"🗼",title:"Jehovah's Witnesses — the basics",tradition:"Jehovah's Witnesses",link:"#\/jw",color:"#4a6da7",blurb:"Their translation is in copyright, so a plain summary + links instead of a free text."},
+  {glyph:"🏺",title:"Nag Hammadi — the basics",tradition:"Gnosticism",link:"#\/nag-hammadi",color:"#6d28d9",blurb:"English translations are in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1299,6 +1300,43 @@ function renderJW(){
   window.scrollTo(0, 0);
 }
 
+function renderNagHammadi(){
+  document.title = "Nag Hammadi — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🏺 Gnosticism · In copyright · Summary + links</div>
+      <h1>Nag Hammadi — the basics</h1>
+      <p class="lede">In December 1945, an Egyptian farmer digging for fertilizer near
+      the town of <b>Nag Hammadi</b> struck a sealed clay jar holding 13 leather-bound
+      books — 52 ancient texts in <b>Coptic</b>, translated from Greek originals of the
+      100s–300s AD. They are the scriptures of the <b>Gnostics</b>, early Christians
+      whose version of the faith was declared heresy and whose books were ordered
+      destroyed; someone buried these instead. Some pages were burned for kindling
+      before scholars got to them.</p>
+      <p class="lede"><b>What's inside:</b> the <b>Gospel of Thomas</b> — 114 sayings of
+      Jesus with no miracles, no crucifixion, no resurrection story; the
+      <b>Gospel of Philip</b>, with Mary Magdalene as Jesus' closest companion; the
+      <b>Gospel of Truth</b>; the <b>Apocryphon of John</b>, a secret creation story
+      where the God of Genesis is a flawed lesser being, the Demiurge; and
+      <b>Thunder, Perfect Mind</b>, a poem spoken by a divine female voice:
+      "I am the first and the last."</p>
+      <p class="lede"><b>What they learn:</b> the material world is a prison made by an
+      ignorant creator; a divine spark of the true, unknowable God is trapped in each
+      person; salvation comes not by faith or sacrifice but by <b>gnosis</b> — secret
+      knowledge of who you really are and where you came from. Jesus, in these texts,
+      is mostly a revealer of that knowledge.</p>
+      <p class="lede">The Coptic originals are ancient and free, but every published
+      English translation is in copyright, so unlike the rest of the shelf we can't
+      host the texts yet. This summary is our own words.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Nag_Hammadi_library" target="_blank" rel="noopener">Wikipedia: Nag Hammadi library</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Gospel_of_Thomas" target="_blank" rel="noopener">Wikipedia: Gospel of Thomas</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1306,6 +1344,8 @@ function route(){
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "read" && parts.length >= 5){
     renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
+  } else if (parts[0] === "nag-hammadi"){
+    renderNagHammadi();
   } else if (parts[0] === "jw"){
     renderJW();
   } else if (parts[0] === "scientology"){
