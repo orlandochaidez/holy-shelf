@@ -662,19 +662,16 @@ function renderHome(){
       `<a class="chip" href="${readHash(workId, versionId, work.defaultBook, 1)}">${esc(v.short)} <small>${esc(v.lang)}</small></a>`
     ).join("");
     return `<section class="book-card" data-tradition="${esc(work.tradition)}" data-search="${esc((work.title+" "+work.tradition+" "+work.blurb).toLowerCase())}">
-      <a class="cover" style="background:${COVER_COLORS[workId]||"#334155"}" href="${readHash(workId, Object.keys(work.versions)[0], work.defaultBook, 1)}" aria-label="Read ${esc(work.title)}"><span class="glyph" aria-hidden="true">${work.glyph}</span><span class="cover-title">${esc(workTitle(workId, work))}</span></a>
-      <div class="tradition">${esc(tradName(work.tradition))}</div>
+      <a class="cover" style="background:${COVER_COLORS[workId]||"#334155"}" href="${readHash(workId, Object.keys(work.versions)[0], work.defaultBook, 1)}" aria-label="Read ${esc(work.title)}"><span class="glyph" aria-hidden="true">${work.glyph}</span><span class="cover-title">${esc(workTitle(workId, work))}</span><span class="cover-trad">${esc(tradName(work.tradition))}</span></a>
       <h2>${esc(workTitle(workId, work))}</h2>
-      <p>${esc(workBlurb(workId, work))}</p>
-      <div class="meta">${esc(work.meta)}</div>
-      <div class="version-chips">${chips}</div>
+      <div class="tradition">${esc(tradName(work.tradition))}</div>
     </section>`;
   }).join("");
   const coming = COMING.map(c => {
     const cover = `<div class="cover" style="background:${c.color || "#6b7280"}"><span class="glyph" aria-hidden="true">${c.glyph}</span><span class="cover-title">${esc(c.title)}</span></div>`;
     const inner = `${cover}
-      <div class="tradition">${esc(tradName(c.tradition))} · ${c.link ? "buy the book" : t("coming")}</div>
-      <h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>`;
+      <h2>${esc(c.title)}</h2>
+      <div class="tradition">${esc(tradName(c.tradition))} · ${c.link ? "buy the book" : t("coming")}</div>`;
     return `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">${c.link ? `<a href="${c.link}" style="text-decoration:none;color:inherit">${inner}</a>` : inner}</section>`;
   }).join("");
   const traditions = ["All", ...new Set([...Object.values(WORKS).map(w=>w.tradition), ...COMING.map(c=>c.tradition)])];
@@ -694,6 +691,8 @@ function renderHome(){
       <input id="shelf-filter" type="search" placeholder="${t("Filter the shelf — title, tradition, topic…")}" aria-label="Filter the shelf">
       <div class="filter-pills">${traditions.map((t,i)=>`<button type="button" data-filter="${esc(t)}" aria-pressed="${i===0}">${esc(t === "All" ? t("All") : tradName(t))}</button>`).join("")}</div>
     </div>
+    <div class="shelf-label">${t("Start here")}</div>
+    <div class="shelf featured">${["bible","tanakh","quran","talmud","dss","hindu"].filter(id=>WORKS[id]).map(id=>{const w=WORKS[id];return `<section class="book-card" data-tradition="${esc(w.tradition)}" data-search="${esc((w.title+" "+w.tradition).toLowerCase())}"><a class="cover" style="background:${COVER_COLORS[id]||"#334155"}" href="${readHash(id, Object.keys(w.versions)[0], w.defaultBook, 1)}" aria-label="Read ${esc(w.title)}"><span class="glyph" aria-hidden="true">${w.glyph}</span><span class="cover-title">${esc(workTitle(id, w))}</span><span class="cover-trad">${esc(tradName(w.tradition))}</span></a><h2>${esc(workTitle(id, w))}</h2><div class="tradition">${esc(tradName(w.tradition))}</div></section>`;}).join("")}</div>
     <div class="shelf-label">${t("On the shelf now")}</div>
     <div class="shelf" id="shelf-grid">${cards}</div>
     <p class="no-results" id="no-results" hidden>${t("No books match —")} <button type="button" id="reset-filters">${t("reset filters")}</button></p>
