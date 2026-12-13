@@ -250,3 +250,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 29 (2026-12-13)
 - Paradise of the Holy Fathers, Budge 1907, public domain, OCR via Internet Archive.
+
+## Shelf 30 (2026-12-13)
+- The Sikh Religion, Macauliffe 6 vols (1909), public domain, OCR via Internet Archive.
