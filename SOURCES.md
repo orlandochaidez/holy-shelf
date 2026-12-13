@@ -231,3 +231,7 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 22 (2026-12-11)
 - Vinaya Texts (SBE XIII, XVII, XX, 1881–85), public domain, OCR via Internet Archive.
+
+## Shelf 23 (2026-12-12)
+- Luther's Small Catechism, Smith translation, public domain (PG #1670).
+- Scientology: summary card only (own words + links); Hubbard texts in copyright.
