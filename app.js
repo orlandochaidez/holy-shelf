@@ -662,7 +662,7 @@ function toggleBookmark(entry){
 /* ---------- home ---------- */
 const COVER_COLORS={bible:"#7c2d12",tanakh:"#1e3a5f",quran:"#14532d",buddhist:"#b45309",rastafari:"#166534",hindu:"#9a3412",taoist:"#334155",mishnah:"#4c1d95",talmud:"#581c87",yerushalmi:"#155e75",lds:"#0f4c5c",bahai:"#9d4edd",sikh:"#ea580c",confucian:"#b91c1c",enoch:"#1f2937",norse:"#0e7490",egyptian:"#a16207",mesopotamian:"#7c2d12",hermetic:"#6d28d9",christianscience:"#0369a1",urantia:"#111827",theosophy:"#831843",stoic:"#57534e",dss:"#92400e",zoroastrian:"#b91c1c",iching:"#111827",maya:"#15803d",shinto:"#dc2626",jain:"#f59e0b",rigveda:"#ea580c",mahabharata:"#7c2d12",ramayana:"#b45309",proseedda:"#0e7490",jubilees:"#57534e",gnostic:"#6d28d9",atharvaveda:"#9a3412",yasna:"#b91c1c",yajurveda:"#7c2d12",samaveda:"#b45309",legends:"#92400e",lotus:"#be185d",suttanipata:"#b45309",suttas:"#92400e",jataka:"#a16207",milinda:"#7c2d12",mahayana:"#9a3412",vinaya:"#57534e"};
 function renderHome(){
-  document.title = "The Holy Shelf";
+  document.title = LANG === "es" ? "La Estantería Sagrada" : "The Holy Shelf";
   const last = store.get("holy-shelf-last", null);
   const cards = Object.entries(WORKS).map(([workId, work]) => {
     const chips = Object.entries(work.versions).map(([versionId, v]) =>
@@ -685,7 +685,7 @@ function renderHome(){
   app.innerHTML = `
     <div class="hero">
       <div class="kicker">${t("Every tradition · Full text · Free")}</div>
-      <h1>The Holy Shelf</h1>
+      <h1>${LANG === "es" ? "La Estantería Sagrada" : "The Holy Shelf"}</h1>
       <p>${t("The holiest, dopest library on the internet: complete sacred texts,\n      side-by-side versions, full-text search — presented neutrally and unedited.")}</p>
       <div class="hero-actions">
         <button class="btn" id="hero-random" type="button">${t("✦ Open a random passage")}</button>
@@ -846,7 +846,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
   const sub = bookSub(workId, code);
   app.innerHTML = `
     <div class="reader-head">
-      <div class="crumbs"><a href="#/">The Holy Shelf</a> · ${esc(work.tradition)} · ${esc(version.label)}</div>
+      <div class="crumbs"><a href="#/">${LANG === "es" ? "La Estantería Sagrada" : "The Holy Shelf"}</a> · ${esc(work.tradition)} · ${esc(version.label)}</div>
       <h1 class="reader-title">${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h1>
       <p class="reader-sub">${sub ? esc(sub) + " · " : ""}${esc(work.title)} — ${esc(version.lang)}</p>
     </div>
@@ -1180,7 +1180,10 @@ function paintChrome(){
     a.textContent = t(a.getAttribute("href") === "#/search" ? "Search" : "Bookmarks");
   });
   document.documentElement.lang = LANG;
+  const brand = document.querySelector(".brand");
+  if (brand) brand.innerHTML = `<span class="brand-mark" aria-hidden="true">✦</span> ${LANG === "es" ? "La Estantería Sagrada" : "The Holy Shelf"}`;
 }
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 syncLangUrl();
 $("#btn-lang").addEventListener("click", () => {
   LANG = LANG === "es" ? "en" : "es";
