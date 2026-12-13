@@ -238,3 +238,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 24 (2026-12-13)
 - Martyrs Mirror, van Braght 1660, English 1886, public domain, OCR via Internet Archive.
+
+## Shelf 25 (2026-12-13)
+- Upanishads complete, Max Muller SBE I + XV, public domain, OCR via Internet Archive.
