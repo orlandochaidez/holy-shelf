@@ -280,3 +280,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 39 (2026-12-13)
 - Confucian Four Books (Legge), public domain, OCR via Internet Archive.
+
+## Shelf 40 (2026-12-13)
+- Book of Odes / She King (Legge), public domain, OCR via Internet Archive.
