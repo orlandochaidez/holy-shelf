@@ -244,3 +244,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 26 (2026-12-13)
 - Ausbund (1564), German, public domain, OCR via Internet Archive.
+
+## Shelf 27 (2026-12-13)
+- Ginza Rabba: our English (AI-assisted) from Lidzbarski German 1925 (public domain), German included for compare. OCR via Internet Archive.
