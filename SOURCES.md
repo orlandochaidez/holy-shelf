@@ -253,3 +253,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 30 (2026-12-13)
 - The Sikh Religion, Macauliffe 6 vols (1909), public domain, OCR via Internet Archive.
+
+## Shelf 31 (2026-12-13)
+- Journal of George Fox, 2 vols, public domain (PG #75559/#75590).
