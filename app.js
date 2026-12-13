@@ -1186,12 +1186,11 @@ function renderScientology(){
       to people today and are addressed in advanced auditing. The Church neither
       confirms nor discusses these materials publicly and describes its teachings as
       a path of spiritual practice; critics and many former members describe the
-      organization very differently. Both sides are linked below — read and decide.</p>
+      organization very differently. Wikipedia is linked below; for the Church's own side, go to their website at scientology.com — read both and decide.</p>
       <p class="lede">Hubbard's books are all in copyright, so unlike the rest of the
       shelf we can't host the texts. This summary is our own words.</p>
       <div class="hero-actions">
         <a class="btn" href="https://en.wikipedia.org/wiki/Scientology" target="_blank" rel="noopener">Wikipedia: Scientology</a>
-        <a class="btn ghost" href="https://www.scientology.org" target="_blank" rel="noopener">Church of Scientology</a>
         <a class="btn ghost" href="https://en.wikipedia.org/wiki/Xenu" target="_blank" rel="noopener">Wikipedia: Xenu</a>
       </div>
       <p class="lede"><a href="#/">← Back to the shelf</a></p>
