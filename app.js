@@ -529,6 +529,7 @@ const COMING = [
   {glyph:"🌋",title:"Scientology — the basics",tradition:"Scientology",link:"#\/scientology",color:"#0369a1",blurb:"In copyright, so a plain summary + links instead of a free text."},
   {glyph:"🗼",title:"Jehovah's Witnesses — the basics",tradition:"Jehovah's Witnesses",link:"#\/jw",color:"#4a6da7",blurb:"Their translation is in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🏺",title:"Nag Hammadi — the basics",tradition:"Gnosticism",link:"#\/nag-hammadi",color:"#6d28d9",blurb:"English translations are in copyright, so a plain summary + links instead of a free text."},
+  {glyph:"🔥",title:"Pentecostalism — the basics",tradition:"Pentecostal",link:"#\/pentecostal",color:"#b91c1c",blurb:"No single holy book beyond the Bible, so a plain summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1351,6 +1352,38 @@ function renderNagHammadi(){
   window.scrollTo(0, 0);
 }
 
+function renderPentecostal(){
+  document.title = "Pentecostalism — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🔥 Pentecostal · Summary + links</div>
+      <h1>Pentecostalism — the basics</h1>
+      <p class="lede">The fastest-growing branch of Christianity on Earth — about
+      600 million people — born in 1906 at a run-down mission on <b>Azusa Street</b>
+      in Los Angeles, led by <b>William J. Seymour</b>, a Black preacher and the son
+      of formerly enslaved people. Black, white, Latino, and Asian worshipers prayed
+      together there years before that was normal anywhere else in America.</p>
+      <p class="lede"><b>What they learn:</b> the Bible is the authority, and the
+      <b>Holy Spirit</b> still moves like He did at Pentecost in Acts 2 — speaking in
+      <b>tongues</b>, prophecy, divine healing, miracles today, not just back then.
+      Most teach a born-again conversion, water baptism, and a second experience
+      called the <b>baptism in the Holy Spirit</b>, with tongues as the sign. Worship
+      is loud, musical, hands raised, whole-body. Many expect Jesus to return soon.</p>
+      <p class="lede">There's no Pentecostal holy book beyond the Bible itself — it's
+      a movement, not a text tradition. Its close cousin, the charismatic movement,
+      carried the same gifts into Catholic, Anglican, and mainline churches from the
+      1960s on. Critics question some healing claims and prosperity-gospel preachers;
+      supporters point to transformed lives and explosive growth across Latin America,
+      Africa, and Asia. Read both sides below.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Pentecostalism" target="_blank" rel="noopener">Wikipedia: Pentecostalism</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Azusa_Street_Revival" target="_blank" rel="noopener">Wikipedia: Azusa Street Revival</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1358,6 +1391,8 @@ function route(){
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "read" && parts.length >= 5){
     renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
+  } else if (parts[0] === "pentecostal"){
+    renderPentecostal();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
