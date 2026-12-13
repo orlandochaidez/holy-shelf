@@ -556,7 +556,14 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 /* ---------- i18n ---------- */
-let LANG = store.get("holy-shelf-lang", "en");
+let LANG = new URLSearchParams(location.search).get("lang") || store.get("holy-shelf-lang", "en");
+if (LANG !== "es") LANG = "en";
+store.set("holy-shelf-lang", LANG);
+function syncLangUrl(){
+  const url = new URL(location.href);
+  if (LANG === "es") url.searchParams.set("lang", "es"); else url.searchParams.delete("lang");
+  history.replaceState(null, "", url);
+}
 const ES = {
   "Random":"Aleatorio","Bookmarks":"Marcadores","Search":"Buscar","Theme":"Tema",
   "Every tradition · Full text · Free":"Toda tradición · Texto completo · Gratis",
@@ -1174,9 +1181,11 @@ function paintChrome(){
   });
   document.documentElement.lang = LANG;
 }
+syncLangUrl();
 $("#btn-lang").addEventListener("click", () => {
   LANG = LANG === "es" ? "en" : "es";
   store.set("holy-shelf-lang", LANG);
+  syncLangUrl();
   paintChrome(); route();
 });
 paintChrome();
