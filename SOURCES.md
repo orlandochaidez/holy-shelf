@@ -235,3 +235,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Shelf 23 (2026-12-12)
 - Luther's Small Catechism, Smith translation, public domain (PG #1670).
 - Scientology: summary card only (own words + links); Hubbard texts in copyright.
+
+## Shelf 24 (2026-12-13)
+- Martyrs Mirror, van Braght 1660, English 1886, public domain, OCR via Internet Archive.
