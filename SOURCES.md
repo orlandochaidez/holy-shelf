@@ -283,3 +283,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 40 (2026-12-13)
 - Book of Odes / She King (Legge), public domain, OCR via Internet Archive.
+
+## Shelf 41 (2026-12-13)
+- Ellen G. White, Steps to Christ (1892), public domain, OCR via Internet Archive.
