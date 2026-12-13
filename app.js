@@ -567,8 +567,7 @@ function syncLangUrl(){
 const ES = {
   "Random":"Aleatorio","Bookmarks":"Marcadores","Search":"Buscar","Theme":"Tema",
   "Every tradition · Full text · Free":"Toda tradición · Texto completo · Gratis",
-  "The holiest, dopest library on the internet: complete sacred texts,\n      side-by-side versions, full-text search — presented neutrally and unedited.":
-  "La biblioteca más sagrada de internet: textos sagrados completos, versiones lado a lado, búsqueda de texto completo — presentado neutral y sin editar.",
+  "Complete sacred texts, free to read — neutral and unedited.":"Textos sagrados completos, gratis — neutral y sin editar.",
   "✦ Open a random passage":"✦ Abrir un pasaje al azar",
   "Search every shelf":"Buscar en todo el estante",
   "Continue reading":"Seguir leyendo","Continue":"Continuar",
@@ -686,7 +685,7 @@ function renderHome(){
     <div class="hero">
       <div class="kicker">${t("Every tradition · Full text · Free")}</div>
       <h1>${LANG === "es" ? "El Estante Sagrado" : "The Holy Shelf"}</h1>
-      <p>${t("The holiest, dopest library on the internet: complete sacred texts,\n      side-by-side versions, full-text search — presented neutrally and unedited.")}</p>
+      <p>${t("Complete sacred texts, free to read — neutral and unedited.")}</p>
       <div class="hero-actions">
         <button class="btn" id="hero-random" type="button">${t("✦ Open a random passage")}</button>
         <a class="btn ghost" href="#/search">${t("Search every shelf")}</a>
