@@ -268,3 +268,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 35 (2026-12-13)
 - Book of Common Prayer 1662, public domain (PG #29622).
+
+## Shelf 36 (2026-12-13)
+- Wesley's Standard Sermons, public domain, OCR via Internet Archive.
