@@ -241,3 +241,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 25 (2026-12-13)
 - Upanishads complete, Max Muller SBE I + XV, public domain, OCR via Internet Archive.
+
+## Shelf 26 (2026-12-13)
+- Ausbund (1564), German, public domain, OCR via Internet Archive.
