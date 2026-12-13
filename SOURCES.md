@@ -265,3 +265,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 34 (2026-12-13)
 - Westminster Confession + Catechisms, 1732 ed., public domain, OCR via Internet Archive.
+
+## Shelf 35 (2026-12-13)
+- Book of Common Prayer 1662, public domain (PG #29622).
