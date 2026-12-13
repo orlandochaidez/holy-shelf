@@ -491,6 +491,7 @@ const WORKS = {
 const COMING = [
   {glyph:"🍕",title:"The Pizza Bible",tradition:"Pizza",link:"#\/pizza",color:"#b91c1c",blurb:"Tony Gemignani's master class — nine styles, 75+ recipes. In copyright, so this one's a buy link, not a free text."},
   {glyph:"🌋",title:"Scientology — the basics",tradition:"Scientology",link:"#\/scientology",color:"#0369a1",blurb:"In copyright, so a plain summary + links instead of a free text."},
+  {glyph:"🗼",title:"Jehovah's Witnesses — the basics",tradition:"Jehovah's Witnesses",link:"#\/jw",color:"#4a6da7",blurb:"Their translation is in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1234,6 +1235,43 @@ function renderScientology(){
   window.scrollTo(0, 0);
 }
 
+function renderJW(){
+  document.title = "Jehovah's Witnesses — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🗼 Jehovah's Witnesses · In copyright · Summary + links</div>
+      <h1>Jehovah's Witnesses — the basics</h1>
+      <p class="lede">A Christian movement that began in the 1870s in Pennsylvania with
+      <b>Charles Taze Russell</b> and his Bible study group; the name Jehovah's Witnesses
+      was adopted in 1931 under Joseph Rutherford. About 9 million active members
+      worldwide, known for door-to-door preaching and the magazines
+      <i>The Watchtower</i> and <i>Awake!</i></p>
+      <p class="lede"><b>What they learn:</b> God's name is <b>Jehovah</b> and should be
+      used; Jesus is God's Son and first creation, not part of a Trinity; the Holy
+      Spirit is God's active force. The soul is not immortal — the dead are unconscious
+      until resurrection. A small group of 144,000 will rule in heaven with Christ;
+      everyone else faithful hopes to live forever on a restored paradise Earth.
+      Satan rules the present world system, which God will soon replace at
+      <b>Armageddon</b>. They stay politically neutral — no voting, no military service,
+      no saluting flags — and decline blood transfusions on biblical grounds. Holidays
+      like Christmas and birthdays aren't celebrated; the one annual observance is the
+      Memorial of Christ's death.</p>
+      <p class="lede">Their Bible is the <b>New World Translation</b> (1950–2013), which
+      restores the name Jehovah throughout and translates key verses their way — John 1:1
+      reads "the Word was a god." It's in copyright, so unlike the rest of the shelf we
+      can't host it. Critics and former members describe the organization and its
+      disfellowshipping practice very differently from how the Witnesses describe
+      themselves. Wikipedia is linked below; for their own side, go to their website
+      at jw.org — read both and decide.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Jehovah%27s_Witnesses" target="_blank" rel="noopener">Wikipedia: Jehovah's Witnesses</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/New_World_Translation" target="_blank" rel="noopener">Wikipedia: New World Translation</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1241,6 +1279,8 @@ function route(){
   const parts = path.split("/").filter(Boolean);
   if (parts[0] === "read" && parts.length >= 5){
     renderReader(parts[1], parts[2], parts[3], +parts[4] || 1, params.get("v") ? +params.get("v") : null);
+  } else if (parts[0] === "jw"){
+    renderJW();
   } else if (parts[0] === "scientology"){
     renderScientology();
   } else if (parts[0] === "pizza"){
