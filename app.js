@@ -696,7 +696,7 @@ function renderHome(){
     </div>
     <div class="utility-bar">
       <input id="shelf-filter" type="search" placeholder="${t("Filter the shelf — title, tradition, topic…")}" aria-label="Filter the shelf">
-      <div class="filter-pills">${traditions.map((t,i)=>`<button type="button" data-filter="${esc(t)}" aria-pressed="${i===0}">${esc(t === "All" ? t("All") : tradName(t))}</button>`).join("")}</div>
+      <div class="filter-pills">${traditions.map((tr,i)=>`<button type="button" data-filter="${esc(tr)}" aria-pressed="${i===0}">${esc(tr === "All" ? t("All") : tradName(tr))}</button>`).join("")}</div>
     </div>
     <div class="shelf-label">${t("Start here")}</div>
     <div class="shelf featured">${["bible","tanakh","quran","talmud","dss","hindu"].filter(id=>WORKS[id]).map(id=>{const w=WORKS[id];return `<section class="book-card" data-tradition="${esc(w.tradition)}" data-search="${esc((w.title+" "+w.tradition).toLowerCase())}"><a class="cover" style="background:${COVER_COLORS[id]||"#334155"}" href="${readHash(id, Object.keys(w.versions)[0], w.defaultBook, 1)}" aria-label="Read ${esc(w.title)}"><span class="glyph" aria-hidden="true">${w.glyph}</span><span class="cover-title">${esc(workTitle(id, w))}</span><span class="cover-trad">${esc(tradName(w.tradition))}</span></a><h2>${esc(workTitle(id, w))}</h2><div class="tradition">${esc(tradName(w.tradition))}</div></section>`;}).join("")}</div>
