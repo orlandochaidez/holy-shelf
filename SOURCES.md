@@ -262,3 +262,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 33 (2026-12-13)
 - Pilgrim's Progress, Bunyan 1678, public domain (PG #131).
+
+## Shelf 34 (2026-12-13)
+- Westminster Confession + Catechisms, 1732 ed., public domain, OCR via Internet Archive.
