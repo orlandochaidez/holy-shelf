@@ -247,3 +247,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 27 (2026-12-13)
 - Ginza Rabba: our English (AI-assisted) from Lidzbarski German 1925 (public domain), German included for compare. OCR via Internet Archive.
+
+## Shelf 29 (2026-12-13)
+- Paradise of the Holy Fathers, Budge 1907, public domain, OCR via Internet Archive.
