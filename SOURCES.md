@@ -256,3 +256,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 31 (2026-12-13)
 - Journal of George Fox, 2 vols, public domain (PG #75559/#75590).
+
+## Shelf 32 (2026-12-13)
+- Nihongi, Aston 2 vols (1896), public domain, OCR via Internet Archive.
