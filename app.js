@@ -562,6 +562,7 @@ const COMING = [
   {glyph:"🏺",title:"Nag Hammadi — the basics",tradition:"Gnosticism",link:"#\/nag-hammadi",color:"#6d28d9",blurb:"English translations are in copyright, so a plain summary + links instead of a free text."},
   {glyph:"🔥",title:"Pentecostalism — the basics",tradition:"Pentecostal",link:"#\/pentecostal",color:"#b91c1c",blurb:"No single holy book beyond the Bible, so a plain summary + links."},
   {glyph:"🕊",title:"Mennonites — the basics",tradition:"Mennonite",link:"#\/mennonite",color:"#44403c",blurb:"Anabaptist pacifists — no holy book beyond the Bible, so a plain summary + links."},
+  {glyph:"💧",title:"Baptists — the basics",tradition:"Baptist",link:"#\/baptist",color:"#1e40af",blurb:"Believer's baptism and soul liberty — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1451,6 +1452,37 @@ function renderMennonite(){
   window.scrollTo(0, 0);
 }
 
+function renderBaptist(){
+  document.title = "Baptists — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">💧 Baptist · Summary + links</div>
+      <h1>Baptists — the basics</h1>
+      <p class="lede">Born around 1609 among English Separatists in Amsterdam, shaped
+      by <b>John Smyth</b> and <b>Thomas Helwys</b>. Two ideas define them:
+      <b>believer's baptism</b> — only people who profess faith get baptized, by
+      immersion — and <b>soul liberty</b> — no government or church can force
+      anyone's conscience. Helwys told King James exactly that in 1612 and died in
+      prison for it.</p>
+      <p class="lede"><b>What they learn:</b> the Bible alone, every local church
+      independent, no bishops over them. That independence is why Baptists range
+      from tiny country churches to megachurches, and why they split and multiply
+      constantly. About 100 million worldwide; in the US they're the largest
+      Protestant family, and Black Baptist churches carried the civil rights
+      movement — Martin Luther King Jr. was a Baptist preacher.</p>
+      <p class="lede">Their classic book is already on this shelf:
+      <b>The Pilgrim's Progress</b> by John Bunyan, a Baptist tinker who wrote it
+      in prison for preaching without a license. The <b>1689 London Baptist
+      Confession</b> is their Westminster-style statement of faith.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Baptists" target="_blank" rel="noopener">Wikipedia: Baptists</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/1689_Baptist_Confession_of_Faith" target="_blank" rel="noopener">Wikipedia: 1689 Confession</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1462,6 +1494,8 @@ function route(){
     renderPentecostal();
   } else if (parts[0] === "mennonite"){
     renderMennonite();
+  } else if (parts[0] === "baptist"){
+    renderBaptist();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
