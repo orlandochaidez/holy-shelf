@@ -259,3 +259,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 32 (2026-12-13)
 - Nihongi, Aston 2 vols (1896), public domain, OCR via Internet Archive.
+
+## Shelf 33 (2026-12-13)
+- Pilgrim's Progress, Bunyan 1678, public domain (PG #131).
