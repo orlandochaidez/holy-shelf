@@ -277,3 +277,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 38 (2026-12-13)
 - Stoics: Epictetus Enchiridion (PG #45109) + Seneca Minor Dialogues (PG #64576), PD.
+
+## Shelf 39 (2026-12-13)
+- Confucian Four Books (Legge), public domain, OCR via Internet Archive.
