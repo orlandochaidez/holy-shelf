@@ -81,7 +81,8 @@ const WORKS = {
       pickthall:{label:"Pickthall English",short:"Pickthall",files:["data/quran-pickthall.txt"],lang:"English · 1930",
         source:"English translation by Mohammed Marmaduke William Pickthall (1930), via the Tanzil Project and AlQuran Cloud, non-commercial use with credit."},
       arabic:{label:"Arabic — Uthmani",short:"Arabic",files:["data/quran-arabic-uthmani.txt"],lang:"Arabic",rtl:true,
-        source:"Arabic Uthmani text from the Tanzil Project (tanzil.net), CC BY 3.0, copied verbatim via AlQuran Cloud. The Arabic text must not be changed; keep this attribution."}
+        source:"Arabic Uthmani text from the Tanzil Project (tanzil.net), CC BY 3.0, copied verbatim via AlQuran Cloud. The Arabic text must not be changed; keep this attribution."},
+      spanish:{label:"Español — García Bravo",short:"Español",files:["data/quran-spanish.txt"],lang:"Spanish · 1907",source:"El Corán, trad. Joaquín García Bravo (1907). Dominio público."}
     }
   },
   buddhist:{
@@ -117,7 +118,8 @@ const WORKS = {
       gita:{label:"Bhagavad Gita — Arnold",short:"Bhagavad Gita",files:["data/hindu-bhagavad-gita-arnold.txt"],lang:"English verse · 1885",
         source:"Bhagavad Gita (The Song Celestial), verse translation by Sir Edwin Arnold (1885). Public domain in the USA, via Project Gutenberg eBook #2388. Stanzas are numbered as verses."},
       upanishads:{label:"Upanishads — Paramananda",short:"Upanishads",files:["data/hindu-upanishads-paramananda.txt"],lang:"English · 1919",
-        source:"Isa, Katha, and Kena Upanishads, translated by Swami Paramananda (1919). Public domain in the USA, via Project Gutenberg eBook #3283. Translation verses only; the translator's commentary and introductions are omitted."}
+        source:"Isa, Katha, and Kena Upanishads, translated by Swami Paramananda (1919). Public domain in the USA, via Project Gutenberg eBook #3283. Translation verses only; the translator's commentary and introductions are omitted."},
+      spanish:{label:"Bhagavad Gita — Español",short:"Gita ES",files:["data/hindu-spanish.txt"],lang:"Spanish · 1910",source:"Bhagavad Gita, trad. José Roviralta Borrell (1910). Dominio público."}
     }
   },
   taoist:{
@@ -180,7 +182,8 @@ const WORKS = {
     versions:{
       bom:{label:"Book of Mormon (1830)",short:"Book of Mormon",lang:"English",
         files:["data/lds-book-of-mormon.txt"],
-        source:"The Book of Mormon (1830), Project Gutenberg eBook #17, public domain in the USA."}
+        source:"The Book of Mormon (1830), Project Gutenberg eBook #17, public domain in the USA."},
+      spanish:{label:"El Libro de Mormón (1886)",short:"Español",lang:"Spanish",files:["data/lds-spanish.txt"],source:"Primera edición completa en español (1886). Dominio público."}
     }
   },
   bahai:{
@@ -295,7 +298,7 @@ const WORKS = {
     meta:"12 books · English",defaultBook:"MEDITATIONS",
     versions:{long:{label:"English — George Long (1862)",short:"Long",lang:"English",
       files:["data/stoic-meditations-long.txt"],
-      source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."}}},
+      source:"Meditations of Marcus Aurelius, translated by George Long (1862), Project Gutenberg eBook #2680, public domain in the USA."},spanish:{label:"Español — Díaz de Miranda",short:"ES",lang:"Spanish",files:["data/stoic-meditations-spanish.txt"],source:"Marco Aurelio, Meditaciones, trad. Jacinto Díaz de Miranda (1785). Dominio público."}}},
   zoroastrian:{title:"The Avesta",tradition:"Zoroastrianism",glyph:"🔥",
     blurb:"The Vendidad complete — Ahura Mazda's law against the demons: the sixteen lands, purity, dogs, and the dead.",
     meta:"22 Fargards · English",defaultBook:"VENDIDAD",
@@ -517,14 +520,14 @@ const WORKS = {
     meta:"c. 55 BC · English",defaultBook:"LUCRETIUS",
     versions:{english:{label:"English (Leonard)",short:"Leonard",lang:"English",
       files:["data/epicurean-lucretius-1.txt","data/epicurean-lucretius-2.txt"],
-      source:"Lucretius, On the Nature of Things, trans. William Ellery Leonard (1916), public domain. Project Gutenberg #785."}}},
+      source:"Lucretius, On the Nature of Things, trans. William Ellery Leonard (1916), public domain. Project Gutenberg #785.",spanish:{label:"Español — Marchena",short:"ES",lang:"Spanish",files:["data/epicurean-spanish.txt"],source:"Lucrecio, De la naturaleza de las cosas, trad. José Marchena (1791). Dominio público."}}}},
   stoic:{title:"The Stoics",tradition:"Stoic",glyph:"🏛",
     blurb:"Epictetus the slave and Seneca the senator — control what you can, accept what you can't, fear nothing.",
     meta:"1st c. AD · English",defaultBook:"EPICTETUS",
     bookOrder:["EPICTETUS","SENECA"],
     versions:{english:{label:"English",short:"EN",lang:"English",
       files:["data/stoic-epictetus.txt","data/stoic-seneca.txt"],
-      source:"Epictetus, Enchiridion (Higginson, PG #45109); Seneca, Minor Dialogues (Stewart, PG #64576). Public domain."}}},
+      source:"Epictetus, Enchiridion (Higginson, PG #45109); Seneca, Minor Dialogues (Stewart, PG #64576). Public domain."},spanish:{label:"Español — Enquiridión",short:"ES",lang:"Spanish",files:["data/stoic-spanish.txt"],source:"Epicteto, Enquiridión, trad. Antonio Brum (1669). Dominio público. Solo Epicteto."}}},
   confucian:{title:"Confucian Four Books",tradition:"Confucian",glyph:"儒",
     blurb:"Analects, Great Learning, Doctrine of the Mean, and Mencius — the core curriculum of China for 700 years.",
     meta:"Legge · English",defaultBook:"FOURBOOKS",

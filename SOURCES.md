@@ -310,3 +310,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Constitutions (2026-12-14)
 - Own translation from Spanish autograph (1556) via IA obrascompletasde00igna OCR. 827 paras; batch 1 [1]-[150] shelved EN+ES.
+
+## Spanish expansion batch 1 (2026-12-14)
+- Ejercicios espirituales (original, 1833 ed.), Qur'an García Bravo 1907, Gita Roviralta 1910, Lucrecio Marchena 1791, Libro de Mormón 1886, Meditaciones Díaz de Miranda 1785, Enquiridión Brum 1669. All PD. Tao Montagne 1916 held (Mexico life+100 caveat).
