@@ -295,3 +295,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 46 (2026-12-13)
 - Hermetica (Mead vols 1-2), public domain, OCR via Internet Archive.
+
+## Shelf 47 (2026-12-13)
+- Bundahishn (West, SBE V), public domain, OCR via Internet Archive.
