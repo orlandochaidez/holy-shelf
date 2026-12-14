@@ -560,7 +560,7 @@ const WORKS = {
     meta:"1794 · English",defaultBook:"PAINE",
     versions:{english:{label:"English (1794)",short:"1794",lang:"English",
       files:["data/deist-paine-age-reason-1.txt","data/deist-paine-age-reason-2.txt"],
-      source:"Thomas Paine, The Age of Reason (1794), public domain. Project Gutenberg #3743."}}},
+      source:"Thomas Paine, The Age of Reason (1794), public domain. Project Gutenberg #3743."},spanish:{label:"Español (nuestro)",short:"ES",lang:"Spanish",files:["data/deist-paine-age-reason-spanish-1.txt","data/deist-paine-age-reason-spanish-2.txt"],source:"Traducción del Estante Sagrado, asistida por IA."}}},
   hermetica:{title:"The Hermetica",tradition:"Hermetic",glyph:"☿",
     blurb:"Wisdom texts of Hermes Trismegistus — Egyptian-Greek gnosis that electrified the Renaissance.",
     meta:"Mead · English",defaultBook:"HERMES1",
