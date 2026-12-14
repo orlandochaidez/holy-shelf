@@ -267,12 +267,13 @@ const WORKS = {
   mesopotamian:{
     title:"Epic of Gilgamesh", tradition:"Mesopotamian", glyph:"🏺",
     blurb:"The oldest epic on Earth — Gilgamesh and Enkidu, the cedar forest, and the search for life that does not end, in its Old Babylonian version.",
-    meta:"Pennsylvania & Yale tablets · English",
+    meta:"Pennsylvania & Yale tablets · English + Español",
     defaultBook:"GILGAMESH",
     versions:{
       jastrow:{label:"English — Jastrow & Clay",short:"Jastrow",lang:"English",
         files:["data/mesopotamian-gilgamesh-jastrow.txt"],
-        source:"An Old Babylonian Version of the Gilgamesh Epic, translated by Morris Jastrow Jr. and Albert T. Clay, Project Gutenberg eBook #11000, public domain in the USA."}
+        source:"An Old Babylonian Version of the Gilgamesh Epic, translated by Morris Jastrow Jr. and Albert T. Clay, Project Gutenberg eBook #11000, public domain in the USA. Translator footnotes omitted."},
+      spanish:{label:"Gilgamesh — Español (nuestro)",short:"ES",lang:"Spanish",files:["data/mesopotamian-gilgamesh-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Jastrow y Clay, asistida por IA."}
     }
   },
   hermetic:{title:"The Kybalion",tradition:"Hermetic",glyph:"🔱",
