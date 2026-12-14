@@ -301,3 +301,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 48 (2026-12-13)
 - Swedenborg, Heaven and Hell, public domain, OCR via Internet Archive.
+
+## Shelf 49 (2026-12-13)
+- Baltimore Catechism explained (Kinkead), public domain, OCR via IA.
