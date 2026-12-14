@@ -338,3 +338,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Small Catechism Spanish (2026-12-14)
 - English rebuilt with real structure from PG #1670 (Smith, PD): 6 chief parts + 3 appendices, 177 rows; translator contact junk stripped. Spanish: own translation from Smith, AI-assisted.
+
+## Sikh daily prayers Spanish (2026-12-14)
+- Own translation from Macauliffe 1909 English (PD, via Wikisource), AI-assisted. Japji/Rahiras/Sohila, 56 rows. English cleaned same day: Wikisource nav junk in Rahiras/Sohila titles, embedded footnote numbers/text in Japji 1:8-1:13, HTML tails stripped.

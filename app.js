@@ -207,12 +207,13 @@ const WORKS = {
   sikh:{
     title:"Sikh Shelf", tradition:"Sikhism", glyph:"☬",
     blurb:"The daily prayers — Japji, Rahiras, Sohila — plus Macauliffe's complete six-volume Sikh Religion: the Gurus, their writings, and the Granth.",
-    meta:"Daily prayers + 6 volumes · English",
+    meta:"Daily prayers + 6 volumes · English + Español",
     defaultBook:"JAPJI",
     versions:{
       macauliffe:{label:"English — Macauliffe (1909)",short:"Macauliffe",lang:"English",
         files:["data/sikh-daily-prayers-macauliffe.txt"],
         source:"Japji, Rahiras and Sohila from the Guru Granth Sahib, translated by Max Arthur Macauliffe, The Sikh Religion vol. 1 (Oxford, 1909), public domain, via Wikisource. Translator footnotes omitted."},
+      spanish:{label:"Oraciones diarias — Español (nuestro)",short:"ES",lang:"Spanish",files:["data/sikh-daily-prayers-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Macauliffe (1909), asistida por IA."},
       complete:{label:"The Sikh Religion — all 6 volumes",short:"6 volumes",lang:"English",
         files:["data/sikh-macauliffe-vol1.txt","data/sikh-macauliffe-vol2.txt","data/sikh-macauliffe-vol3.txt","data/sikh-macauliffe-vol4.txt","data/sikh-macauliffe-vol5.txt","data/sikh-macauliffe-vol6.txt"],
         source:"The Sikh Religion: Its Gurus, Sacred Writings and Authors, by Max Arthur Macauliffe (1909), all six volumes, public domain. OCR via Internet Archive."}
