@@ -316,3 +316,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Spanish expansion batch 2 (2026-12-14)
 - Torres Amat Bible, Westminster 1880, BCP 1864 (no Psalter), Wesley 1891, D&C Extractos 1887 (selections), Eddas 1856, Secret Doctrine 1895, Popol Vuh Ximénez. Kybalion 1929 held (Spain life+80 till 2029).
+
+## Diamond Sutra Spanish (2026-12-14)
+- Own translation from Gemmell 1912 English (PG #64623, PD), AI-assisted. 32 chapters, 95 verses.

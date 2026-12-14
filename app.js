@@ -95,7 +95,8 @@ const WORKS = {
         source:"Dhammapada, translated from Pali by F. Max Müller (Sacred Books of the East vol. X, 1881). Public domain, via Project Gutenberg eBook #2017. Verse numbering is the traditional continuous 1–423; verse pairs Müller printed together appear under both numbers."},
       spanish:{label:"Dhammapada — Español (nuestro)",short:"Dhammapada ES",files:["data/buddhist-dhammapada-spanish.txt"],lang:"Spanish",source:"Traducción del Estante Sagrado desde el inglés de Müller (1881), asistida por IA."},
       diamond:{label:"Diamond Sutra — Gemmell",short:"Diamond Sutra",files:["data/buddhist-diamond-sutra-gemmell.txt"],lang:"English · 1912",
-        source:"The Diamond Sutra (Chin-Kang-Ching), translated from the Chinese of Kumarajiva by William Gemmell (1912). Public domain in the USA, via Project Gutenberg eBook #64623. Translator footnotes omitted; paragraphs are numbered as verses. Chapters 3 and 4 are labelled together in the source."}
+        source:"The Diamond Sutra (Chin-Kang-Ching), translated from the Chinese of Kumarajiva by William Gemmell (1912). Public domain in the USA, via Project Gutenberg eBook #64623. Translator footnotes omitted; paragraphs are numbered as verses. Chapters 3 and 4 are labelled together in the source."},
+      diamondSpanish:{label:"Sutra del Diamante — Español (nuestro)",short:"Diamante ES",files:["data/buddhist-diamond-sutra-spanish.txt"],lang:"Spanish",source:"Traducción del Estante Sagrado desde el inglés de Gemmell (1912), asistida por IA."}
     }
   },
   rasta:{
