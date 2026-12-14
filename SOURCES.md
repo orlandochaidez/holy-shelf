@@ -322,3 +322,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Lotus Sutra English cleanup (2026-12-14)
 - Kern 1884 (SBE XXI, PD) clean text replacing OCR import that contained IA webpage junk, intro, and ads. Real 27 chapters, 1,603 paragraph-verses, ~95k words.
+
+## Lotus Sutra Spanish (2026-12-14)
+- Own translation from Kern 1884 English (PD), AI-assisted, 15 chunks. 27 chapters, 1,603 verses, ~98k words, split in 2 data files.
