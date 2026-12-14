@@ -1,0 +1,424 @@
+# Dhammapada — traducción del Estante Sagrado desde el inglés de Müller (1881), asistida por IA.
+DHP 1:1 Todo lo que somos es resultado de lo que hemos pensado: está fundado en nuestros pensamientos, está hecho de nuestros pensamientos. Si un hombre habla o actúa con un pensamiento malo, el dolor lo sigue, como la rueda sigue la pata del buey que tira del carro.
+DHP 1:2 Todo lo que somos es resultado de lo que hemos pensado: está fundado en nuestros pensamientos, está hecho de nuestros pensamientos. Si un hombre habla o actúa con un pensamiento puro, la felicidad lo sigue, como una sombra que nunca lo abandona.
+DHP 1:3 «Me maltrató, me golpeó, me venció, me robó»: en quienes guardan tales pensamientos, el odio nunca cesará.
+DHP 1:4 «Me maltrató, me golpeó, me venció, me robó»: en quienes no guardan tales pensamientos, el odio cesará.
+DHP 1:5 Porque el odio no cesa con odio en ningún tiempo: el odio cesa con amor; esta es una regla antigua.
+DHP 1:6 El mundo no sabe que todos debemos llegar a un fin aquí; pero quienes lo saben, sus disputas cesan al instante.
+DHP 1:7 Quien vive buscando solo placeres, con los sentidos sin control, desmedido en su comida, ocioso y débil, Mara (el tentador) ciertamente lo derribará, como el viento derriba un árbol débil.
+DHP 1:8 Quien vive sin buscar placeres, con los sentidos bien controlados, moderado en su comida, fiel y fuerte, a él Mara ciertamente no lo derribará, así como el viento no derriba una montaña rocosa.
+DHP 1:9 Quien desea ponerse la vestidura amarilla sin haberse limpiado del pecado, quien desprecia la templanza y la verdad, es indigno de la vestidura amarilla.
+DHP 1:10 Pero quien se ha limpiado del pecado, está bien cimentado en todas las virtudes y respeta también la templanza y la verdad, él es en verdad digno de la vestidura amarilla.
+DHP 1:11 Quienes imaginan la verdad en lo que no es verdad, y ven lo que no es verdad en la verdad, nunca llegan a la verdad, sino que siguen deseos vanos.
+DHP 1:12 Quienes conocen la verdad en la verdad, y lo que no es verdad en lo que no es verdad, llegan a la verdad y siguen deseos verdaderos.
+DHP 1:13 Como la lluvia penetra una casa mal techada, la pasión penetrará una mente que no reflexiona.
+DHP 1:14 Como la lluvia no penetra una casa bien techada, la pasión no penetrará una mente que reflexiona bien.
+DHP 1:15 El que hace el mal se lamenta en este mundo y se lamenta en el otro; se lamenta en ambos. Se lamenta y sufre cuando ve el mal de su propia obra.
+DHP 1:16 El hombre virtuoso se alegra en este mundo y se alegra en el otro; se alegra en ambos. Se alegra y se regocija cuando ve la pureza de su propia obra.
+DHP 1:17 El que hace el mal sufre en este mundo y sufre en el otro; sufre en ambos. Sufre cuando piensa en el mal que ha hecho; sufre más cuando va por el camino del mal.
+DHP 1:18 El hombre virtuoso es feliz en este mundo y es feliz en el otro; es feliz en ambos. Es feliz cuando piensa en el bien que ha hecho; es aún más feliz cuando va por el camino del bien.
+DHP 1:19 El hombre descuidado, aunque pueda recitar una gran parte (de la ley), pero no la practica, no tiene parte en el sacerdocio, sino que es como un vaquero que cuenta las vacas de otros.
+DHP 1:20 El seguidor de la ley, aunque pueda recitar solo una pequeña parte (de la ley), pero, habiendo abandonado la pasión, el odio y la necedad, posee verdadero conocimiento y serenidad de mente, él, sin cuidar nada de este mundo ni del que ha de venir, tiene en verdad parte en el sacerdocio.
+DHP 2:21 La diligencia es el camino de la inmortalidad (nirvana), el descuido el camino de la muerte. Los que son diligentes no mueren; los que son descuidados ya están como muertos.
+DHP 2:22 Los que han avanzado en la diligencia, habiendo comprendido esto con claridad, se deleitan en la diligencia y se regocijan en el conocimiento de los ariyas (los elegidos).
+DHP 2:23 Estas personas sabias, meditativas, firmes, siempre dotadas de grandes poderes, alcanzan el nirvana, la felicidad más alta.
+DHP 2:24 Si una persona diligente se ha despertado, si no es olvidadiza, si sus actos son puros, si actúa con consideración, si se refrena y vive conforme a la ley, entonces su gloria aumentará.
+DHP 2:25 Despertándose, con diligencia, con refrenamiento y control, el hombre sabio puede hacerse una isla que ninguna inundación pueda vencer.
+DHP 2:26 Los necios siguen la vanidad, hombres de sabiduría mala. El hombre sabio guarda la diligencia como su mejor joya.
+DHP 2:27 No sigas la vanidad, ni el disfrute del amor y la lujuria. Quien es diligente y meditativo obtiene una alegría abundante.
+DHP 2:28 Cuando el hombre instruido aleja la vanidad con la diligencia, él, el sabio, subiendo a las alturas escalonadas de la sabiduría, mira hacia abajo a los necios; sereno mira a la multitud que se afana, como quien está en una montaña mira hacia abajo a los que están en la llanura.
+DHP 2:29 Diligente entre los descuidados, despierto entre los dormidos, el hombre sabio avanza como un caballo veloz, dejando atrás al caballo débil.
+DHP 2:30 Con diligencia Maghavan (Indra) subió al señorío de los dioses. La gente alaba la diligencia; el descuido siempre es censurado.
+DHP 2:31 Un bhikshu (mendicante) que se deleita en la diligencia, que mira con temor el descuido, se mueve como fuego, quemando todas sus ataduras, pequeñas o grandes.
+DHP 2:32 Un bhikshu (mendicante) que se deleita en la reflexión, que mira con temor el descuido, no puede caer (de su estado perfecto): está cerca del nirvana.
+DHP 3:33 Como un fabricante de flechas endereza su flecha, un hombre sabio endereza su pensamiento tembloroso e inestable, que es difícil de guardar, difícil de contener.
+DHP 3:34 Como un pez sacado de su hogar acuoso y arrojado en tierra seca, nuestro pensamiento tiembla por completo para escapar del dominio de Mara (el tentador).
+DHP 3:35 Es bueno domar la mente, que es difícil de contener y es voluble, corriendo a donde quiere; una mente domada trae felicidad.
+DHP 3:36 Que el hombre sabio guarde sus pensamientos, porque son difíciles de percibir, muy astutos, y corren a donde quieren: los pensamientos bien guardados traen felicidad.
+DHP 3:37 Quienes refrenan su mente, que viaja lejos, se mueve sola, no tiene cuerpo y se esconde en la cámara (del corazón), serán libres de las ataduras de Mara (el tentador).
+DHP 3:38 Si los pensamientos de un hombre son inestables, si no conoce la verdadera ley, si su paz mental está turbada, su conocimiento nunca será perfecto.
+DHP 3:39 Si los pensamientos de un hombre no están dispersos, si su mente no está perpleja, si ha dejado de pensar en el bien o el mal, entonces no hay temor para él mientras está vigilante.
+DHP 3:40 Sabiendo que este cuerpo es (frágil) como una jarra, y haciendo este pensamiento firme como una fortaleza, uno debe atacar a Mara (el tentador) con el arma del conocimiento, debe vigilarlo cuando esté vencido, y nunca debe descansar.
+DHP 3:41 Antes de mucho, ¡ay!, este cuerpo yacerá sobre la tierra, despreciado, sin entendimiento, como un tronco inútil.
+DHP 3:42 Lo que un odiador pueda hacer a otro odiador, o un enemigo a un enemigo, una mente mal dirigida nos hará un daño mayor.
+DHP 3:43 Ni una madre ni un padre harán tanto, ni ningún otro pariente; una mente bien dirigida nos hará un servicio mayor.
+DHP 4:44 ¿Quién vencerá esta tierra, y el mundo de Yama (el señor de los difuntos), y el mundo de los dioses? ¿Quién hallará el camino de la virtud, claramente mostrado, como un hombre hábil halla la flor (correcta)?
+DHP 4:45 El discípulo vencerá la tierra, y el mundo de Yama, y el mundo de los dioses. El discípulo hallará el camino de la virtud, claramente mostrado, como un hombre hábil halla la flor (correcta).
+DHP 4:46 Quien sabe que este cuerpo es como espuma, y ha aprendido que es tan insustancial como un espejismo, romperá la flecha de Mara, con punta de flor, y nunca verá al rey de la muerte.
+DHP 4:47 La muerte se lleva a un hombre que recoge flores y cuya mente está distraída, como una inundación se lleva una aldea dormida.
+DHP 4:48 La muerte somete a un hombre que recoge flores y cuya mente está distraída, antes de que se sacie en sus placeres.
+DHP 4:49 Como la abeja recoge el néctar y se va sin dañar la flor, ni su color ni su aroma, así viva un sabio en su aldea.
+DHP 4:50 No las perversidades de otros, no sus pecados por acción u omisión, sino sus propias malas acciones y negligencias debe notar un sabio.
+DHP 4:51 Como una flor hermosa, llena de color, pero sin aroma, son las palabras bellas pero infructuosas de quien no actúa en consecuencia.
+DHP 4:52 Pero, como una flor hermosa, llena de color y llena de aroma, son las palabras bellas y fructuosas de quien actúa en consecuencia.
+DHP 4:53 Como muchas clases de coronas pueden hacerse de un montón de flores, así muchas cosas buenas puede lograr un mortal una vez que ha nacido.
+DHP 4:54 El aroma de las flores no viaja contra el viento, ni (el de) la madera de sándalo, o de las flores de Tagara y Mallika; pero el olor de las personas buenas viaja incluso contra el viento; un hombre bueno impregna todo lugar.
+DHP 4:55 Madera de sándalo o Tagara, una flor de loto o una Vassiki: entre estas clases de perfumes, el perfume de la virtud es insuperable.
+DHP 4:56 Pobre es el aroma que viene del Tagara y la madera de sándalo; el perfume de quienes poseen virtud se eleva hasta los dioses como el más alto.
+DHP 4:57 De las personas que poseen estas virtudes, que viven sin descuido y que están liberadas por el verdadero conocimiento, Mara, el tentador, nunca halla el camino.
+DHP 4:58 Como sobre un montón de basura arrojado en el camino crecerá el lirio lleno de dulce perfume y deleite, así el discípulo del Buda verdaderamente iluminado resplandece por su conocimiento entre quienes son como basura, entre la gente que camina en la oscuridad.
+DHP 4:59 Como sobre un montón de basura arrojado en el camino crecerá el lirio lleno de dulce perfume y deleite, así el discípulo del Buda verdaderamente iluminado resplandece por su conocimiento entre quienes son como basura, entre la gente que camina en la oscuridad.
+DHP 5:60 Larga es la noche para quien está despierto; larga es una milla para quien está cansado; larga es la vida para los necios que no conocen la verdadera ley.
+DHP 5:61 Si un viajero no se encuentra con uno que sea mejor que él, o su igual, que siga firmemente su viaje solitario; no hay compañía con un necio.
+DHP 5:62 «Estos hijos me pertenecen, y esta riqueza me pertenece»: con tales pensamientos un necio es atormentado. Él mismo no se pertenece a sí mismo; ¿cuánto menos los hijos y la riqueza?
+DHP 5:63 El necio que conoce su necedad es sabio al menos hasta ahí. Pero un necio que se cree sabio, él es llamado necio en verdad.
+DHP 5:64 Si un necio se asocia con un hombre sabio incluso toda su vida, percibirá la verdad tan poco como una cuchara percibe el sabor de la sopa.
+DHP 5:65 Si un hombre inteligente se asocia por un solo minuto con un hombre sabio, pronto percibirá la verdad, como la lengua percibe el sabor de la sopa.
+DHP 5:66 Los necios de poco entendimiento se tienen a sí mismos como sus mayores enemigos, porque hacen malas acciones que deben dar frutos amargos.
+DHP 5:67 Esa acción no está bien hecha de la que un hombre debe arrepentirse, y cuya recompensa recibe llorando y con rostro bañado en lágrimas.
+DHP 5:68 No, esa acción está bien hecha de la que un hombre no se arrepiente, y cuya recompensa recibe con gusto y alegría.
+DHP 5:69 Mientras la mala acción hecha no da fruto, el necio piensa que es como miel; pero cuando madura, entonces el necio sufre aflicción.
+DHP 5:70 Que un necio, mes tras mes, coma su alimento (como un asceta) con la punta de una hoja de hierba Kusa, y aun así no valdrá la decimosexta partícula de quienes han pesado bien la ley.
+DHP 5:71 Una mala acción, como leche recién ordeñada, no se agria (de repente); ardiendo sin llama, como fuego cubierto por cenizas, sigue al necio.
+DHP 5:72 Y cuando la mala acción, después de hacerse conocida, trae tristeza al necio, entonces destruye su buena suerte; más aún, le parte la cabeza.
+DHP 5:73 ¡Que el necio desee una falsa reputación, la precedencia entre los bhikshus, el señorío en los conventos y la adoración entre las demás personas!
+DHP 5:74 «Que tanto el laico como quien ha dejado el mundo piensen que esto lo hice yo; que estén sujetos a mí en todo lo que debe hacerse o no debe hacerse»: así es la mente del necio, y su deseo y su orgullo aumentan.
+DHP 5:75 «Uno es el camino que lleva a la riqueza, otro el camino que lleva al nirvana»; si el bhikshu, discípulo del Buda, ha aprendido esto, no anhelará honores; se esforzará por separarse del mundo.
+DHP 6:76 Si ves a un hombre inteligente que te dice dónde pueden hallarse los verdaderos tesoros, que muestra lo que debe evitarse y da reprimendas, sigue a ese hombre sabio; será mejor, no peor, para quienes lo sigan.
+DHP 6:77 Que amoneste, que enseñe, que prohíba lo indebido: será amado por los buenos y odiado por los malos.
+DHP 6:78 No tengas por amigos a los malhechores, no tengas por amigos a las personas bajas: ten por amigos a las personas virtuosas, ten por amigos a los mejores de los hombres.
+DHP 6:79 Quien bebe de la ley vive feliz con una mente serena: el sabio se regocija siempre en la ley, tal como la predicaron los elegidos (los ariyas).
+DHP 6:80 Los que hacen pozos conducen el agua adonde quieren; los flecheros doblan la flecha; los carpinteros doblan un tronco de madera; las personas sabias se forman a sí mismas.
+DHP 6:81 Como una roca sólida no es sacudida por el viento, las personas sabias no vacilan entre la culpa y la alabanza.
+DHP 6:82 Las personas sabias, después de escuchar las leyes, se vuelven serenas, como un lago profundo, liso y quieto.
+DHP 6:83 Las personas buenas siguen adelante pase lo que pase; los buenos no parlotean anhelando placer; ya los toque la felicidad o la tristeza, las personas sabias nunca se muestran exaltadas ni deprimidas.
+DHP 6:84 Si, ya sea por su propio bien o por el bien de otros, un hombre no desea un hijo, ni riqueza, ni señorío, y si no desea su propio éxito por medios injustos, entonces es bueno, sabio y virtuoso.
+DHP 6:85 Pocos son entre los hombres los que llegan a la otra orilla (se vuelven arhats); las demás personas aquí corren de un lado a otro de la orilla.
+DHP 6:86 Pero quienes, cuando la ley les ha sido bien predicada, siguen la ley, cruzarán el dominio de la muerte, por difícil que sea vencerlo.
+DHP 6:87 Un hombre sabio debe dejar el estado oscuro (de la vida ordinaria) y seguir el estado luminoso (del bhikshu). Después de ir de su hogar a un estado sin hogar, debe buscar en su retiro el gozo donde parecía no haber gozo. Dejando atrás todos los placeres y no llamando nada suyo, el hombre sabio debe purificarse de todas las inquietudes de la mente.
+DHP 6:88 Un hombre sabio debe dejar el estado oscuro (de la vida ordinaria) y seguir el estado luminoso (del bhikshu). Después de ir de su hogar a un estado sin hogar, debe buscar en su retiro el gozo donde parecía no haber gozo. Dejando atrás todos los placeres y no llamando nada suyo, el hombre sabio debe purificarse de todas las inquietudes de la mente.
+DHP 6:89 Aquellos cuya mente está bien fundada en los (siete) elementos del conocimiento, que sin aferrarse a nada se regocijan en la libertad del desapego, cuyos apetitos han sido vencidos y que están llenos de luz, son libres (incluso) en este mundo.
+DHP 7:90 No hay sufrimiento para quien ha terminado su viaje y abandonado el dolor, que se ha liberado por todos lados y se ha quitado todas las ataduras.
+DHP 7:91 Parten con sus pensamientos bien recogidos; no son felices en su morada; como cisnes que han dejado su lago, dejan su casa y su hogar.
+DHP 7:92 Los hombres que no tienen riquezas, que viven de alimento reconocido, que han percibido la libertad vacía e incondicionada (el nirvana): su camino es difícil de comprender, como el de las aves en el aire.
+DHP 7:93 Aquel cuyos apetitos están aquietados, que no está absorto en el gozo, que ha percibido la libertad vacía e incondicionada (el nirvana): su camino es difícil de comprender, como el de las aves en el aire.
+DHP 7:94 Hasta los dioses envidian a aquel cuyos sentidos, como caballos bien domados por el conductor, han sido subyugados, que está libre de orgullo y libre de apetitos.
+DHP 7:95 Tal persona, que cumple su deber, es tolerante como la tierra, como el rayo de Indra; es como un lago sin lodo; no le aguardan nuevos nacimientos.
+DHP 7:96 Su pensamiento es quieto, quietas son su palabra y su acción, cuando ha obtenido la libertad por el verdadero conocimiento, cuando así se ha vuelto un hombre quieto.
+DHP 7:97 El hombre que está libre de credulidad, pero conoce lo no creado, que ha cortado todos los lazos, apartado todas las tentaciones y renunciado a todos los deseos, es el más grande de los hombres.
+DHP 7:98 En una aldea o en un bosque, en el agua profunda o en la tierra seca, dondequiera que moren personas venerables (arhanta), ese lugar es deleitoso.
+DHP 7:99 Los bosques son deleitosos; donde el mundo no halla deleite, allí hallarán deleite los que no tienen pasiones, pues no buscan placeres.
+DHP 8:100 Aunque un discurso sea de mil (palabras), pero esté hecho de palabras sin sentido, una palabra con sentido es mejor, la cual, si un hombre la escucha, se aquieta.
+DHP 8:101 Aunque una gatha (poema) sea de mil (palabras), pero esté hecha de palabras sin sentido, una palabra de una gatha es mejor, la cual, si un hombre la escucha, se aquieta.
+DHP 8:102 Aunque un hombre recite cien gathas hechas de palabras sin sentido, una palabra de la ley es mejor, la cual, si un hombre la escucha, se aquieta.
+DHP 8:103 Si un hombre vence en batalla a mil veces mil hombres, y si otro se vence a sí mismo, este es el mayor de los conquistadores.
+DHP 8:104 Vencerse a uno mismo es mejor que vencer a todas las demás personas; ni siquiera un dios, un gandharva, ni Mara con Brahma podrían convertir en derrota la victoria de un hombre que se ha vencido a sí mismo y vive siempre con dominio de sí.
+DHP 8:105 Vencerse a uno mismo es mejor que vencer a todas las demás personas; ni siquiera un dios, un gandharva, ni Mara con Brahma podrían convertir en derrota la victoria de un hombre que se ha vencido a sí mismo y vive siempre con dominio de sí.
+DHP 8:106 Si un hombre durante cien años sacrifica mes tras mes con mil, y si solo por un momento rinde homenaje a un hombre cuya alma está fundada (en el verdadero conocimiento), mejor es ese homenaje que el sacrificio durante cien años.
+DHP 8:107 Si un hombre durante cien años adora a Agni (el fuego) en el bosque, y si solo por un momento rinde homenaje a un hombre cuya alma está fundada (en el verdadero conocimiento), mejor es ese homenaje que el sacrificio durante cien años.
+DHP 8:108 Todo lo que un hombre sacrifique en este mundo como ofrenda u oblación durante un año entero para ganar mérito, todo ello no vale ni un cuarto (un cuarto de penique); la reverencia mostrada a los justos es mejor.
+DHP 8:109 A quien siempre saluda y constantemente reverencia a los ancianos, cuatro cosas le aumentarán, a saber: la vida, la belleza, la felicidad y el poder.
+DHP 8:110 Pero quien vive cien años, vicioso y sin dominio de sí: mejor es la vida de un día si un hombre es virtuoso y reflexivo.
+DHP 8:111 Y quien vive cien años, ignorante y sin dominio de sí: mejor es la vida de un día si un hombre es sabio y reflexivo.
+DHP 8:112 Y quien vive cien años, ocioso y débil: mejor es la vida de un día si un hombre ha alcanzado una fuerza firme.
+DHP 8:113 Y quien vive cien años sin ver el principio y el fin: mejor es la vida de un día si un hombre ve el principio y el fin.
+DHP 8:114 Y quien vive cien años sin ver el lugar inmortal: mejor es la vida de un día si un hombre ve el lugar inmortal.
+DHP 8:115 Y quien vive cien años sin ver la ley más alta: mejor es la vida de un día si un hombre ve la ley más alta.
+DHP 9:116 Si un hombre quiere apresurarse hacia el bien, debe apartar su pensamiento del mal; si un hombre hace el bien con pereza, su mente se deleita en el mal.
+DHP 9:117 Si un hombre comete un pecado, que no lo haga de nuevo; que no se deleite en el pecado: el dolor es el resultado del mal.
+DHP 9:118 Si un hombre hace el bien, que lo haga de nuevo; que se deleite en ello: la felicidad es el resultado del bien.
+DHP 9:119 Hasta un malhechor ve la felicidad mientras su mala acción no ha madurado; pero cuando su mala acción ha madurado, entonces el malhechor ve el mal.
+DHP 9:120 Hasta un hombre bueno ve días malos mientras su buena acción no ha madurado; pero cuando su buena acción ha madurado, entonces el hombre bueno ve días felices.
+DHP 9:121 Que ningún hombre tome el mal a la ligera, diciendo en su corazón: «No se acercará a mí». Hasta con la caída de gotas de agua se llena un cántaro; el necio se llena de mal, aunque lo junte poco a poco.
+DHP 9:122 Que ningún hombre tome el bien a la ligera, diciendo en su corazón: «No se acercará a mí». Hasta con la caída de gotas de agua se llena un cántaro; el hombre sabio se llena de bien, aunque lo junte poco a poco.
+DHP 9:123 Que un hombre evite las malas acciones, como un mercader, si tiene pocos compañeros y lleva mucha riqueza, evita un camino peligroso; como un hombre que ama la vida evita el veneno.
+DHP 9:124 Quien no tiene herida en la mano puede tocar veneno con la mano; el veneno no afecta a quien no tiene herida; tampoco hay mal para quien no comete mal.
+DHP 9:125 Si un hombre ofende a una persona inofensiva, pura e inocente, el mal recae sobre ese necio, como polvo ligero lanzado contra el viento.
+DHP 9:126 Algunas personas nacen de nuevo; los malhechores van al infierno; las personas justas van al cielo; quienes están libres de todos los deseos mundanos alcanzan el nirvana.
+DHP 9:127 Ni en el cielo, ni en medio del mar, ni si entramos en las grietas de las montañas, se conoce un lugar en todo el mundo donde un hombre pueda librarse de una mala acción.
+DHP 9:128 Ni en el cielo, ni en medio del mar, ni si entramos en las grietas de las montañas, se conoce un lugar en todo el mundo donde la muerte no pueda vencer (al mortal).
+DHP 10:129 Todos los hombres tiemblan ante el castigo, todos los hombres temen a la muerte; recuerda que eres como ellos, y no mates ni causes matanza.
+DHP 10:130 Todos los hombres tiemblan ante el castigo, todos los hombres aman la vida; recuerda que eres como ellos, y no mates ni causes matanza.
+DHP 10:131 Quien, buscando su propia felicidad, castiga o mata a seres que también anhelan la felicidad, no hallará felicidad después de la muerte.
+DHP 10:132 Quien, buscando su propia felicidad, no castiga ni mata a seres que también anhelan la felicidad, hallará felicidad después de la muerte.
+DHP 10:133 No hables con dureza a nadie; aquellos a quienes se les habla te responderán de la misma manera. El habla airada es dolorosa; golpe por golpe te tocará.
+DHP 10:134 Si, como una placa de metal quebrada (gong), no emites sonido, entonces has alcanzado el nirvana; la contienda no es conocida para ti.
+DHP 10:135 Como un vaquero con su vara conduce sus vacas al establo, así la Vejez y la Muerte conducen la vida de los hombres.
+DHP 10:136 Un necio no sabe cuándo comete sus malas acciones; pero el hombre malvado arde por sus propias acciones, como quemado por el fuego.
+DHP 10:137 Quien inflige dolor a personas inocentes e inofensivas pronto llegará a uno de estos diez estados:
+DHP 10:138 Tendrá un sufrimiento cruel, pérdida, lesión del cuerpo, una aflicción pesada o pérdida de la mente,
+DHP 10:139 O una desgracia venida del rey, o una acusación temible, o pérdida de parientes, o destrucción de tesoros,
+DHP 10:140 O el fuego del rayo quemará sus casas; y cuando su cuerpo sea destruido, el necio irá al infierno.
+DHP 10:141 Ni la desnudez, ni el cabello trenzado, ni la suciedad, ni el ayuno, ni acostarse en la tierra, ni frotarse con polvo, ni sentarse inmóvil pueden purificar a un mortal que no ha vencido los deseos.
+DHP 10:142 Quien, aunque vestido con ropa fina, ejerce la tranquilidad, es quieto, subyugado, contenido, casto, y ha dejado de hallar faltas en todos los demás seres, él en verdad es un brahmán, un asceta (sramana), un fraile (bhikshu).
+DHP 10:143 ¿Hay en este mundo algún hombre tan contenido por la humildad que no le importe el reproche, como a un caballo bien adiestrado el látigo?
+DHP 10:144 Como un caballo bien adiestrado al tocarlo el látigo, sean activos y vivaces, y por la fe, por la virtud, por la energía, por la meditación, por el discernimiento del dharma vencerán este gran dolor (del reproche), perfectos en conocimiento y en conducta, y nunca olvidadizos.
+DHP 10:145 Los que hacen pozos conducen el agua (a donde quieren); los flecheros doblan la flecha; los carpinteros doblan un tronco de madera; las personas buenas se forman a sí mismas.
+DHP 11:146 ¿Cómo hay risa, cómo hay alegría, si este mundo siempre está ardiendo? ¿Por qué no buscan una luz, ustedes que están rodeados de oscuridad?
+DHP 11:147 ¡Miren este montón adornado, cubierto de heridas, unido, enfermizo, lleno de muchos pensamientos, que no tiene fuerza ni sostén!
+DHP 11:148 Este cuerpo está gastado, lleno de enfermedad, y es frágil; este montón de corrupción se rompe en pedazos, la vida en verdad termina en la muerte.
+DHP 11:149 Aquellos huesos blancos, como calabazas tiradas en el otoño, ¿qué placer hay en mirarlos?
+DHP 11:150 Después de hacer una fortaleza de los huesos, se cubre de carne y sangre, y allí habitan la vejez y la muerte, el orgullo y el engaño.
+DHP 11:151 Los brillantes carros de los reyes son destruidos, el cuerpo también se acerca a la destrucción, pero la virtud de las personas buenas nunca se acerca a la destrucción: así dicen los buenos a los buenos.
+DHP 11:152 Un hombre que ha aprendido poco envejece como un buey; su carne crece, pero su conocimiento no crece.
+DHP 11:153 Buscando al constructor de esta morada, tendré que recorrer un camino de muchos nacimientos, mientras no lo encuentre; y doloroso es nacer una y otra vez. Pero ahora, constructor de la morada, has sido visto; no volverás a construir esta morada. Todas tus vigas están rotas, tu cumbrera está partida; la mente, al acercarse a lo Eterno (visankhara, nirvana), ha alcanzado la extinción de todos los deseos.
+DHP 11:154 Buscando al constructor de esta morada, tendré que recorrer un camino de muchos nacimientos, mientras no lo encuentre; y doloroso es nacer una y otra vez. Pero ahora, constructor de la morada, has sido visto; no volverás a construir esta morada. Todas tus vigas están rotas, tu cumbrera está partida; la mente, al acercarse a lo Eterno (visankhara, nirvana), ha alcanzado la extinción de todos los deseos.
+DHP 11:155 Los hombres que no han observado la disciplina adecuada, y no han ganado tesoro en su juventud, perecen como garzas viejas en un lago sin peces.
+DHP 11:156 Los hombres que no han observado la disciplina adecuada, y no han ganado tesoro en su juventud, yacen, como arcos rotos, suspirando por el pasado.
+DHP 12:157 Si un hombre se tiene en estima, que se cuide con atención; durante al menos una de las tres vigilias un hombre sabio debe estar atento.
+DHP 12:158 Que cada hombre se dirija primero a sí mismo hacia lo adecuado, luego que enseñe a otros; así un hombre sabio no sufrirá.
+DHP 12:159 Si un hombre se hace a sí mismo como enseña a otros a ser, entonces, estando él mismo bien dominado, puede dominar (a otros); el propio yo es en verdad difícil de dominar.
+DHP 12:160 El yo es el señor del yo, ¿quién más podría ser el señor? Con el yo bien dominado, un hombre encuentra un señor como pocos pueden encontrar.
+DHP 12:161 El mal hecho por uno mismo, nacido de uno mismo, criado por uno mismo, aplasta al necio, como un diamante rompe una piedra preciosa.
+DHP 12:162 Aquel cuya maldad es muy grande se rebaja a sí mismo a ese estado donde su enemigo desea que esté, como una enredadera hace con el árbol que rodea.
+DHP 12:163 Las malas acciones, y las acciones dañinas para nosotros mismos, son fáciles de hacer; lo que es beneficioso y bueno, eso es muy difícil de hacer.
+DHP 12:164 El hombre necio que desprecia la regla del venerable (Arahat), del elegido (Ariya), del virtuoso, y sigue una falsa doctrina, da fruto para su propia destrucción, como los frutos de la caña Katthaka.
+DHP 12:165 Por uno mismo se hace el mal, por uno mismo se sufre; por uno mismo se deja de hacer el mal, por uno mismo uno se purifica. La pureza y la impureza pertenecen a uno mismo, nadie puede purificar a otro.
+DHP 12:166 Que nadie olvide su propio deber por el de otro, por grande que sea; que un hombre, después de discernir su propio deber, esté siempre atento a su deber.
+DHP 13:167 ¡No sigan el dharma malo! ¡No vivan en la irreflexión! ¡No sigan una falsa doctrina! No sean amigos del mundo.
+DHP 13:168 ¡Despierta! ¡No seas perezoso! ¡Sigue el dharma de la virtud! El virtuoso descansa en dicha en este mundo y en el siguiente.
+DHP 13:169 Sigue el dharma de la virtud; no sigas el del pecado. El virtuoso descansa en dicha en este mundo y en el siguiente.
+DHP 13:170 Mira el mundo como una burbuja, míralo como un espejismo: el rey de la muerte no ve a quien así mira el mundo desde arriba.
+DHP 13:171 Ven, mira este mundo reluciente, como un carro real; los necios están sumergidos en él, pero los sabios no lo tocan.
+DHP 13:172 Quien antes era descuidado y después se volvió sobrio, ilumina este mundo, como la luna cuando se libera de las nubes.
+DHP 13:173 Aquel cuyas malas acciones están cubiertas por buenas acciones, ilumina este mundo, como la luna cuando se libera de las nubes.
+DHP 13:174 Este mundo es oscuro, pocos pueden ver aquí; solo unos pocos van al cielo, como aves escapadas de la red.
+DHP 13:175 Los cisnes van por el camino del sol, van por el éter por medio de su poder milagroso; los sabios son conducidos fuera de este mundo, cuando han vencido a Mara y su séquito.
+DHP 13:176 Si un hombre ha transgredido un dharma, y dice mentiras, y se burla de otro mundo, no hay mal que no haga.
+DHP 13:177 Los que no son caritativos no van al mundo de los dioses; solo los necios no alaban la generosidad; un hombre sabio se alegra en la generosidad, y por ella se vuelve bienaventurado en el otro mundo.
+DHP 13:178 Mejor que la soberanía sobre la tierra, mejor que ir al cielo, mejor que el señorío sobre todos los mundos, es la recompensa del primer paso en la santidad.
+DHP 14:179 Aquel cuya conquista no es conquistada de nuevo, en cuya conquista nadie en este mundo entra, ¿por qué sendero puedes conducirlo, al Despertado, al Omnisciente, al que no tiene sendero?
+DHP 14:180 Aquel a quien ningún deseo con sus lazos y venenos puede extraviar, ¿por qué sendero puedes conducirlo, al Despertado, al Omnisciente, al que no tiene sendero?
+DHP 14:181 Incluso los dioses envidian a quienes están despiertos y no son olvidadizos, que se entregan a la meditación, que son sabios, y que se deleitan en el reposo del retiro (del mundo).
+DHP 14:182 Difícil (de obtener) es la concepción de los hombres, difícil es la vida de los mortales, difícil es oír el verdadero dharma, difícil es el nacimiento del Despertado (el logro de la budeidad).
+DHP 14:183 No cometer ningún pecado, hacer el bien, y purificar la propia mente, esa es la enseñanza de (todos) los Despertados.
+DHP 14:184 Los Despertados llaman a la paciencia la penitencia más alta, al sufrimiento paciente el nirvana más alto; porque no es un anacoreta (pravragita) quien golpea a otros, no es un asceta (sramana) quien insulta a otros.
+DHP 14:185 No culpar, no golpear, vivir contenido bajo el dharma, ser moderado en el comer, dormir y sentarse solo, y morar en los pensamientos más altos: esta es la enseñanza de los Despertados.
+DHP 14:186 No hay satisfacción para los deseos, ni siquiera con una lluvia de piezas de oro; quien sabe que los deseos tienen un sabor breve y causan dolor, ese es sabio;
+DHP 14:187 Ni siquiera en los placeres celestiales encuentra satisfacción, el discípulo plenamente despierto se deleita solo en la destrucción de todos los deseos.
+DHP 14:188 Los hombres, impulsados por el miedo, van a muchos refugios, a montañas y bosques, a arboledas y árboles sagrados.
+DHP 14:189 Pero ese no es un refugio seguro, ese no es el mejor refugio; un hombre no se libera de todos los dolores después de haber ido a ese refugio.
+DHP 14:190 Quien toma refugio en el Buda, el dharma y la Comunidad; quien, con clara comprensión, ve las cuatro verdades santas:
+DHP 14:191 Es decir, el dolor, el origen del dolor, la destrucción del dolor, y el óctuple camino santo que lleva a la quietud del dolor;
+DHP 14:192 Ese es el refugio seguro, ese es el mejor refugio; habiendo ido a ese refugio, un hombre se libera de todo dolor.
+DHP 14:193 Una persona sobrenatural (un Buda) no se encuentra fácilmente, no nace en todas partes. Dondequiera que nace tal sabio, esa raza prospera.
+DHP 14:194 Feliz es el surgimiento de los despertados, feliz es la enseñanza del verdadero dharma, feliz es la paz en la Comunidad, feliz es la devoción de quienes están en paz.
+DHP 14:195 Quien rinde homenaje a quienes merecen homenaje, ya sean los despertados (Buda) o sus discípulos, quienes han vencido a la hueste (de males), y cruzado la inundación del dolor, quien rinde homenaje a quienes han encontrado la liberación y no conocen el miedo, su mérito nunca puede ser medido por nadie.
+DHP 14:196 Quien rinde homenaje a quienes merecen homenaje, ya sean los despertados (Buda) o sus discípulos, quienes han vencido a la hueste (de males), y cruzado la inundación del dolor, quien rinde homenaje a quienes han encontrado la liberación y no conocen el miedo, su mérito nunca puede ser medido por nadie.
+DHP 15:197 ¡Vivamos felices entonces, sin odiar a quienes nos odian! ¡Entre hombres que nos odian vivamos libres de odio!
+DHP 15:198 ¡Vivamos felices entonces, libres de dolencias entre los dolientes! ¡Entre hombres que están dolientes vivamos libres de dolencias!
+DHP 15:199 ¡Vivamos felices entonces, libres de codicia entre los codiciosos! ¡Entre hombres codiciosos vivamos libres de codicia!
+DHP 15:200 ¡Vivamos felices entonces, aunque no llamemos nada nuestro! ¡Seremos como los dioses brillantes, alimentándonos de felicidad!
+DHP 15:201 La victoria engendra odio, porque el conquistado es infeliz. Quien ha abandonado tanto la victoria como la derrota, él, el contento, es feliz.
+DHP 15:202 No hay fuego como la pasión; no hay tiro perdedor como el odio; no hay dolor como este cuerpo; no hay felicidad más alta que el descanso.
+DHP 15:203 El hambre es la peor de las enfermedades, el cuerpo el mayor de los dolores; si uno sabe esto verdaderamente, eso es el nirvana, la felicidad más alta.
+DHP 15:204 La salud es el mayor de los dones, el contento la mejor riqueza; la confianza es la mejor de las relaciones, el nirvana la felicidad más alta.
+DHP 15:205 Quien ha probado la dulzura de la soledad y la tranquilidad, está libre de miedo y libre de pecado, mientras prueba la dulzura de beber el dharma.
+DHP 15:206 La vista del elegido (Arya) es buena, vivir con ellos es siempre felicidad; si un hombre no ve a los necios, será verdaderamente feliz.
+DHP 15:207 Quien camina en compañía de necios sufre un largo camino; la compañía con necios, como con un enemigo, es siempre dolorosa; la compañía con los sabios es placer, como encontrarse con parientes.
+DHP 15:208 Por eso, uno debe seguir a los sabios, a los inteligentes, a los instruidos, a los que mucho soportan, a los cumplidores del deber, a los elegidos; uno debe seguir a un hombre bueno y sabio, como la luna sigue el camino de las estrellas.
+DHP 16:209 Quien se entrega a la vanidad, y no se entrega a la meditación, olvidando el verdadero fin (de la vida) y aferrándose al placer, con el tiempo envidiará a quien se ha esforzado en la meditación.
+DHP 16:210 Que ningún hombre busque jamás lo agradable, ni lo desagradable. No ver lo agradable es dolor, y es dolor ver lo desagradable.
+DHP 16:211 Que, por eso, ningún hombre ame nada; la pérdida de lo amado es mala. Quienes no aman nada y no odian nada, no tienen ataduras.
+DHP 16:212 Del placer viene el pesar, del placer viene el miedo; quien está libre del placer no conoce ni el pesar ni el miedo.
+DHP 16:213 Del afecto viene el pesar, del afecto viene el miedo; quien está libre del afecto no conoce ni el pesar ni el miedo.
+DHP 16:214 De la lujuria viene el dolor, de la lujuria viene el temor; quien está libre de la lujuria no conoce ni el dolor ni el temor.
+DHP 16:215 Del amor viene el dolor, del amor viene el temor; quien está libre del amor no conoce ni el dolor ni el temor.
+DHP 16:216 De la codicia viene el dolor, de la codicia viene el temor; quien está libre de la codicia no conoce ni el dolor ni el temor.
+DHP 16:217 Quien posee virtud e inteligencia, quien es justo, dice la verdad y hace lo que le corresponde, a ese el mundo lo tendrá en estima.
+DHP 16:218 En quien ha nacido el deseo de lo Inefable (el nirvana), quien está satisfecho en su mente y cuyos pensamientos no son turbados por el amor, a ese se le llama urdhvamsrotas (llevado hacia arriba por la corriente).
+DHP 16:219 Los parientes, los amigos y los seres queridos saludan al hombre que ha estado lejos por mucho tiempo y regresa a salvo desde lejos.
+DHP 16:220 De igual manera, sus buenas obras reciben a quien ha hecho el bien y ha pasado de este mundo al otro, como los parientes reciben a un amigo a su regreso.
+DHP 17:221 Que el hombre deje la ira, que abandone el orgullo, que venza toda atadura. Ningún sufrimiento alcanza al hombre que no está apegado al nombre ni a la forma, y que nada llama suyo.
+DHP 17:222 Quien contiene la ira que surge como un carro en marcha, a ese lo llamo un verdadero conductor; los demás solo sostienen las riendas.
+DHP 17:223 Que el hombre venza la ira con amor, que venza el mal con el bien; que venza al codicioso con generosidad, al mentiroso con la verdad.
+DHP 17:224 Di la verdad, no te entregues a la ira; da, si se te pide poco; con estos tres pasos te acercarás a los dioses.
+DHP 17:225 Los sabios que no dañan a nadie y que siempre controlan su cuerpo irán al lugar inmutable (el nirvana), donde, una vez llegados, ya no sufrirán más.
+DHP 17:226 Quienes están siempre vigilantes, quienes estudian de día y de noche y se esfuerzan por alcanzar el nirvana, verán llegar a su fin sus pasiones.
+DHP 17:227 Este es un dicho antiguo, oh Atula, no es solo de hoy: «Culpan a quien se sienta en silencio, culpan a quien habla mucho, culpan también a quien dice poco; no hay nadie en la tierra que no sea culpado».
+DHP 17:228 Nunca ha habido, nunca habrá, ni hay ahora, un hombre que sea siempre culpado, ni un hombre que sea siempre alabado.
+DHP 17:229 Pero aquel a quien los que disciernen alaban sin cesar día tras día, como sin mancha, sabio, rico en conocimiento y en virtud, ¿quién se atrevería a culparlo, como a una moneda de oro del río Gambu? Hasta los dioses lo alaban, es alabado incluso por Brahmán.
+DHP 17:230 Pero aquel a quien los que disciernen alaban sin cesar día tras día, como sin mancha, sabio, rico en conocimiento y en virtud, ¿quién se atrevería a culparlo, como a una moneda de oro del río Gambu? Hasta los dioses lo alaban, es alabado incluso por Brahmán.
+DHP 17:231 Cuídate de la ira del cuerpo, y controla tu cuerpo. Deja los pecados del cuerpo, y con tu cuerpo practica la virtud.
+DHP 17:232 Cuídate de la ira de la lengua, y controla tu lengua. Deja los pecados de la lengua, y practica la virtud con tu lengua.
+DHP 17:233 Cuídate de la ira de la mente, y controla tu mente. Deja los pecados de la mente, y practica la virtud con tu mente.
+DHP 17:234 Los sabios que controlan su cuerpo, que controlan su lengua, los sabios que controlan su mente, están en verdad bien controlados.
+DHP 18:235 Ahora eres como una hoja marchita, los mensajeros de la muerte (Yama) se han acercado a ti; estás a la puerta de tu partida, y no tienes provisión para tu viaje.
+DHP 18:236 Hazte una isla, trabaja con empeño, sé sabio. Cuando tus impurezas hayan sido barridas y estés libre de culpa, entrarás en el mundo celestial de los elegidos (los Ariya).
+DHP 18:237 Tu vida ha llegado a su fin, te has acercado a la muerte (Yama), no hay lugar de descanso para ti en el camino, y no tienes provisión para tu viaje.
+DHP 18:238 Hazte una isla, trabaja con empeño, sé sabio. Cuando tus impurezas hayan sido barridas y estés libre de culpa, ya no entrarás de nuevo en el nacimiento y la decadencia.
+DHP 18:239 Que el hombre sabio sople las impurezas de su ser, como el herrero sopla las impurezas de la plata una por una, poco a poco, y de vez en cuando.
+DHP 18:240 Así como la impureza que nace del hierro, al nacer de él, lo destruye; así las propias obras del transgresor lo conducen al camino del mal.
+DHP 18:241 La mancha de las oraciones es no repetirlas; la mancha de las casas, no repararlas; la mancha del cuerpo es la pereza; la mancha del vigilante, la falta de atención.
+DHP 18:242 La mala conducta es la mancha de la mujer, la codicia la mancha del benefactor; manchados están todos los caminos del mal en este mundo y en el otro.
+DHP 18:243 Pero hay una mancha peor que todas las manchas: la ignorancia es la mancha más grande. ¡Oh mendicantes! Despréndanse de esa mancha, y queden sin mancha.
+DHP 18:244 La vida es fácil de vivir para el hombre que no tiene vergüenza, un héroe cuervo, un malhechor, un tipo insultante, atrevido y miserable.
+DHP 18:245 Pero la vida es difícil de vivir para el hombre modesto, que siempre busca lo que es puro, que es desinteresado, tranquilo, sin mancha e inteligente.
+DHP 18:246 Quien destruye la vida, quien dice lo que no es verdad, quien en este mundo toma lo que no se le ha dado, quien va con la mujer de otro hombre;
+DHP 18:247 Y el hombre que se entrega a beber licores embriagantes, ese, incluso en este mundo, desentierra su propia raíz.
+DHP 18:248 Oh hombre, sabe esto: que los que no tienen freno están en un mal estado; cuídate de que la codicia y el vicio no te traigan dolor por mucho tiempo.
+DHP 18:249 El mundo da según su fe o según su gusto: si un hombre se inquieta por la comida y la bebida que se dan a otros, no encontrará descanso ni de día ni de noche.
+DHP 18:250 Aquel en quien ese sentimiento ha sido destruido, y arrancado con todo y raíz, encuentra descanso de día y de noche.
+DHP 18:251 No hay fuego como la pasión, no hay tiburón como el odio, no hay trampa como la necedad, no hay torrente como la codicia.
+DHP 18:252 La falta de los otros se percibe fácilmente, pero la de uno mismo es difícil de percibir; el hombre aventa las faltas de su vecino como paja, pero esconde su propia falta, como el tramposo esconde el dado malo del jugador.
+DHP 18:253 Si un hombre se fija en las faltas de los otros, y está siempre inclinado a ofenderse, sus propias pasiones crecerán, y estará lejos de la destrucción de las pasiones.
+DHP 18:254 No hay camino por el aire, el hombre no es un Samana por los actos exteriores. El mundo se deleita en la vanidad, los Tathagata (los Budas) están libres de vanidad.
+DHP 18:255 No hay camino por el aire, el hombre no es un Samana por los actos exteriores. Ninguna criatura es eterna; pero los despiertos (los Budas) nunca son sacudidos.
+DHP 19:256 Un hombre no es justo si resuelve un asunto con violencia; no, quien distingue entre lo justo y lo injusto, quien es instruido y guía a otros, no con violencia, sino con ley y equidad, y quien está guardado por la ley y es inteligente, a ese se le llama justo.
+DHP 19:257 Un hombre no es justo si resuelve un asunto con violencia; no, quien distingue entre lo justo y lo injusto, quien es instruido y guía a otros, no con violencia, sino con ley y equidad, y quien está guardado por la ley y es inteligente, a ese se le llama justo.
+DHP 19:258 Un hombre no es instruido porque hable mucho; quien es paciente, libre de odio y de temor, a ese se le llama instruido.
+DHP 19:259 Un hombre no es sostén de la ley porque hable mucho; aunque un hombre haya aprendido poco, pero ve la ley en su propio cuerpo, es un sostén de la ley, un hombre que nunca descuida la ley.
+DHP 19:260 Un hombre no es un anciano porque su cabeza sea canosa; su edad puede estar madura, pero se le llama «Viejo en vano».
+DHP 19:261 Aquel en quien hay verdad, virtud, amor, dominio y moderación, quien está libre de impureza y es sabio, a ese se le llama un anciano.
+DHP 19:262 Un hombre envidioso, codicioso y deshonesto no se vuelve respetable solo por hablar mucho, ni por la belleza de su tez.
+DHP 19:263 Aquel en quien todo esto ha sido destruido, y arrancado con todo y raíz, ese, cuando está libre de odio y es sabio, es llamado respetable.
+DHP 19:264 No por la tonsura se vuelve Samana el hombre indisciplinado que dice falsedad; ¿puede ser Samana un hombre que todavía está cautivo por el deseo y la codicia?
+DHP 19:265 Quien siempre aquieta el mal, sea pequeño o grande, a ese se le llama un Samana (un hombre tranquilo), porque ha aquietado todo mal.
+DHP 19:266 Un hombre no es un mendicante (Bhikshu) simplemente porque pide limosna a otros; quien adopta toda la ley es un Bhikshu, no quien solo mendiga.
+DHP 19:267 Quien está por encima del bien y del mal, quien es casto, quien con conocimiento atraviesa el mundo, a ese en verdad se le llama Bhikshu.
+DHP 19:268 Un hombre no es un Muni porque guarde silencio (mona, es decir, mauna), si es necio e ignorante; pero el sabio que, tomando la balanza, elige el bien y evita el mal, ese es un Muni, y por ello es un Muni; quien en este mundo pesa ambos lados es llamado un Muni.
+DHP 19:269 Un hombre no es un Muni porque guarde silencio (mona, es decir, mauna), si es necio e ignorante; pero el sabio que, tomando la balanza, elige el bien y evita el mal, ese es un Muni, y por ello es un Muni; quien en este mundo pesa ambos lados es llamado un Muni.
+DHP 19:270 Un hombre no es un elegido (Ariya) porque daña a las criaturas vivientes; porque tiene piedad de todas las criaturas vivientes, por eso a un hombre se le llama Ariya.
+DHP 19:271 No solo por la disciplina y los votos, no solo por mucho estudio, no por entrar en trance, no por dormir solo, gano la felicidad de la liberación que ningún hombre del mundo puede conocer. Bhikshu, no te confíes mientras no hayas alcanzado la extinción de los deseos.
+DHP 19:272 No solo por la disciplina y los votos, no solo por mucho estudio, no por entrar en trance, no por dormir solo, gano la felicidad de la liberación que ningún hombre del mundo puede conocer. Bhikshu, no te confíes mientras no hayas alcanzado la extinción de los deseos.
+DHP 20:273 El mejor de los caminos es el óctuple; la mejor de las verdades, las cuatro palabras; la mejor de las virtudes, la ausencia de pasión; el mejor de los hombres, quien tiene ojos para ver.
+DHP 20:274 Este es el camino, no hay otro que lleve a la purificación de la inteligencia. ¡Anda por este camino! Todo lo demás es el engaño de Mara (el tentador).
+DHP 20:275 Si andas por este camino, pondrás fin al dolor. El camino fue predicado por mí, cuando hube comprendido cómo quitar las espinas (de la carne).
+DHP 20:276 Tú mismo debes hacer el esfuerzo. Los Tathagata (los Budas) son solo predicadores. Los que piensan y entran en el camino se liberan de la atadura de Mara.
+DHP 20:277 «Todas las cosas creadas perecen»: quien sabe y ve esto se vuelve sereno en el dolor; este es el camino a la pureza.
+DHP 20:278 «Todas las cosas creadas son dolor y pena»: quien sabe y ve esto se vuelve sereno en el dolor; este es el camino que lleva a la pureza.
+DHP 20:279 «Todas las formas son irreales»: quien sabe y ve esto se vuelve sereno en el dolor; este es el camino que lleva a la pureza.
+DHP 20:280 Quien no se levanta cuando es hora de levantarse, quien, aunque joven y fuerte, está lleno de pereza, cuya voluntad y pensamiento son débiles, ese hombre flojo y ocioso nunca encontrará el camino al conocimiento.
+DHP 20:281 Vigilando su palabra, bien dominado en la mente, que el hombre nunca cometa ningún mal con su cuerpo. Que el hombre mantenga claros estos tres caminos de acción, y alcanzará el camino que enseñan los sabios.
+DHP 20:282 Con el empeño se obtiene el conocimiento, con la falta de empeño el conocimiento se pierde; que el hombre que conoce este doble camino de ganancia y pérdida se coloque de tal manera que el conocimiento pueda crecer.
+DHP 20:283 ¡Corta todo el bosque (de la lujuria), no solo un árbol! El peligro sale del bosque (de la lujuria). Cuando hayas cortado tanto el bosque (de la lujuria) como su maleza, entonces, Bhikshus, estarás libre del bosque y serás libre.
+DHP 20:284 Mientras el amor del hombre hacia las mujeres, aun el más pequeño, no sea destruido, su mente estará en atadura, como el becerro que bebe leche está atado a su madre.
+DHP 20:285 Corta el amor propio con tu mano, como un loto de otoño. Cultiva el camino de la paz. El nirvana ha sido mostrado por Sugata (el Buda).
+DHP 20:286 «Aquí viviré en la época de lluvias, aquí en invierno y en verano», así piensa el necio, y no piensa en su muerte.
+DHP 20:287 La muerte viene y se lleva a ese hombre, celebrado por sus hijos y sus rebaños, con la mente distraída, como una inundación se lleva una aldea dormida.
+DHP 20:288 Los hijos no son ayuda, ni un padre, ni los parientes; no hay ayuda de la familia para quien ha sido atrapado por la muerte.
+DHP 20:289 El hombre sabio y bueno que conoce el sentido de esto debe despejar pronto el camino que lleva al nirvana.
+DHP 21:290 Si al dejar un placer pequeño se ve un placer grande, que el sabio deje el placer pequeño y mire hacia el grande.
+DHP 21:291 Quien, causando dolor a otros, desea obtener placer para sí mismo, enredado en los lazos del odio, nunca se liberará del odio.
+DHP 21:292 Se descuida lo que debe hacerse, se hace lo que no debe hacerse; los deseos de las personas indóciles y descuidadas siempre aumentan.
+DHP 21:293 Pero aquellos cuya vigilancia está siempre dirigida a su cuerpo, que no siguen lo que no debe hacerse y que hacen con firmeza lo que debe hacerse: los deseos de esas personas vigilantes y sabias llegarán a su fin.
+DHP 21:294 Un verdadero brahmán pasa sin daño, aunque haya matado a su padre y a su madre, y a dos reyes valientes, aunque haya destruido un reino con todos sus súbditos.
+DHP 21:295 Un verdadero brahmán pasa sin daño, aunque haya matado a su padre y a su madre, y a dos reyes santos, y además a un hombre eminente.
+DHP 21:296 Los discípulos de Gotama (el Buda) están siempre bien despiertos, y sus pensamientos, día y noche, están siempre puestos en el Buda.
+DHP 21:297 Los discípulos de Gotama están siempre bien despiertos, y sus pensamientos, día y noche, están siempre puestos en el dharma.
+DHP 21:298 Los discípulos de Gotama están siempre bien despiertos, y sus pensamientos, día y noche, están siempre puestos en la comunidad.
+DHP 21:299 Los discípulos de Gotama están siempre bien despiertos, y sus pensamientos, día y noche, están siempre puestos en su cuerpo.
+DHP 21:300 Los discípulos de Gotama están siempre bien despiertos, y su mente, día y noche, siempre se deleita en la compasión.
+DHP 21:301 Los discípulos de Gotama están siempre bien despiertos, y su mente, día y noche, siempre se deleita en la meditación.
+DHP 21:302 Es difícil dejar el mundo (hacerse monje), es difícil disfrutar el mundo; difícil es el monasterio, dolorosas son las casas; doloroso es vivir con iguales (compartir todo en común) y el mendicante errante está acosado por el dolor. Por eso, que ningún hombre sea un mendicante errante y no será acosado por el dolor.
+DHP 21:303 Cualquier lugar que elija un hombre fiel, virtuoso, célebre y rico, allí es respetado.
+DHP 21:304 Las personas buenas brillan desde lejos, como las montañas nevadas; las personas malas no se ven, como flechas disparadas de noche.
+DHP 21:305 Solo quien, sin cesar, practica el deber de sentarse solo y dormir solo, dominándose a sí mismo, se regocijará solo en la destrucción de todos los deseos, como si viviera en un bosque.
+DHP 22:306 Quien dice lo que no es va al infierno; también quien, habiendo hecho algo, dice: «No lo he hecho». Después de la muerte, ambos son iguales: son hombres de malas acciones en el otro mundo.
+DHP 22:307 Muchos hombres cuyos hombros están cubiertos con la túnica amarilla son de mala condición y sin dominio de sí; esos malhechores, por sus malas acciones, van al infierno.
+DHP 22:308 Mejor sería tragar una bola de hierro caliente, como fuego llameante, que un hombre malo y sin dominio de sí viviera de la caridad de la tierra.
+DHP 22:309 Cuatro cosas obtiene el hombre descuidado que codicia a la esposa de su vecino: mala reputación, una cama incómoda, en tercer lugar, castigo, y por último, el infierno.
+DHP 22:310 Hay mala reputación y el mal camino (hacia el infierno), está el breve placer del temeroso en brazos de la temerosa, y el rey impone un castigo severo; por eso, que ningún hombre piense en la esposa de su vecino.
+DHP 22:311 Como una hoja de hierba, si se agarra mal, corta el brazo, el ascetismo mal practicado lleva al infierno.
+DHP 22:312 Un acto realizado con descuido, un voto roto y una obediencia vacilante a la disciplina: todo eso no trae una gran recompensa.
+DHP 22:313 Si algo ha de hacerse, que el hombre lo haga, que lo emprenda con vigor. Un peregrino descuidado solo esparce más ampliamente el polvo de sus pasiones.
+DHP 22:314 Una mala acción es mejor no hacerla, porque después el hombre se arrepiente de ella; una buena acción es mejor hacerla, porque, habiéndola hecho, uno no se arrepiente.
+DHP 22:315 Como una fortaleza fronteriza bien guardada, con defensas por dentro y por fuera, así debe guardarse el hombre a sí mismo. Que no se escape ni un momento, porque quienes dejan pasar el momento justo sufren dolor cuando están en el infierno.
+DHP 22:316 Quienes se avergüenzan de lo que no deben avergonzarse, y no se avergüenzan de lo que deben avergonzarse, esos hombres, abrazando doctrinas falsas, entran en el mal camino.
+DHP 22:317 Quienes temen cuando no deben temer, y no temen cuando deben temer, esos hombres, abrazando doctrinas falsas, entran en el mal camino.
+DHP 22:318 Quienes prohíben cuando no hay nada que prohibir, y no prohíben cuando hay algo que prohibir, esos hombres, abrazando doctrinas falsas, entran en el mal camino.
+DHP 22:319 Quienes conocen lo prohibido como prohibido, y lo no prohibido como no prohibido, esos hombres, abrazando la verdadera doctrina, entran en el buen camino.
+DHP 23:320 En silencio soportaré el abuso, como el elefante en la batalla soporta la flecha enviada desde el arco, porque el mundo es de mala índole.
+DHP 23:321 Llevan a la batalla a un elefante domado, el rey monta un elefante domado; el domado es el mejor entre los hombres: quien soporta el abuso en silencio.
+DHP 23:322 Las mulas son buenas si están domadas, y los nobles caballos del Sindhu, y los elefantes de grandes colmillos; pero quien se doma a sí mismo es mejor aún.
+DHP 23:323 Porque con estos animales ningún hombre llega al país no pisado (el nirvana), adonde un hombre domado va sobre un animal domado, es decir, sobre sí mismo bien domado.
+DHP 23:324 El elefante llamado Dhanapalaka, con las sienes manando savia y difícil de contener, no come ni un bocado cuando está atado; el elefante añora la arboleda de los elefantes.
+DHP 23:325 Si un hombre se vuelve gordo y gran comedor, si es dormilón y se revuelca, ese necio, como un cerdo alimentado con desperdicios, nace una y otra vez.
+DHP 23:326 Esta mente mía antes vagaba como quería, como se le antojaba, como le placía; pero ahora la contendré por completo, como el jinete que sostiene el gancho contiene al elefante furioso.
+DHP 23:327 No seas descuidado, vigila tus pensamientos. Sácate del mal camino, como un elefante hundido en el lodo.
+DHP 23:328 Si un hombre encuentra un compañero prudente que camina con él, que es sabio y vive con sobriedad, puede caminar con él, superando todos los peligros, feliz, pero considerado.
+DHP 23:329 Si un hombre no encuentra un compañero prudente que camina con él, que es sabio y vive con sobriedad, que camine solo, como un rey que ha dejado atrás su país conquistado, como un elefante en el bosque.
+DHP 23:330 Es mejor vivir solo; no hay compañía con un necio. Que el hombre camine solo, que no cometa pecado, con pocos deseos, como un elefante en el bosque.
+DHP 23:331 Si surge una ocasión, los amigos son gratos; el disfrute es grato, cualquiera que sea la causa; una buena obra es grata en la hora de la muerte; abandonar todo dolor es grato.
+DHP 23:332 Grato en el mundo es el estado de una madre, grato el estado de un padre, grato el estado de un samana, grato el estado de un brahmán.
+DHP 23:333 Grata es la virtud que dura hasta la vejez, grata es una fe firmemente arraigada; grato es alcanzar la inteligencia, grato es evitar los pecados.
+DHP 24:334 La sed del hombre descuidado crece como una enredadera; corre de vida en vida, como un mono que busca fruta en el bosque.
+DHP 24:335 A quienquiera que venza esta sed feroz, llena de veneno, en este mundo, sus sufrimientos aumentan como la abundante hierba Birana.
+DHP 24:336 De quien vence esta sed feroz, difícil de conquistar en este mundo, caen los sufrimientos como gotas de agua de una hoja de loto.
+DHP 24:337 Esta palabra saludable les digo: «Todos ustedes, cuantos están aquí reunidos, desentierren la raíz de la sed, como quien quiere la raíz fragante de Usira debe desenterrar la hierba Birana, para que Mara (el tentador) no los aplaste una y otra vez, como la corriente aplasta los juncos».
+DHP 24:338 Como un árbol, aunque haya sido cortado, se mantiene firme mientras su raíz esté a salvo y crece de nuevo, así, a menos que se destruyan los alimentadores de la sed, el dolor (de la vida) volverá una y otra vez.
+DHP 24:339 Aquel cuya sed que corre hacia el placer es sumamente fuerte en los treinta y seis canales, las olas se llevarán a ese hombre extraviado, es decir, sus deseos puestos en la pasión.
+DHP 24:340 Los canales corren por todas partes, la enredadera (de la pasión) está brotando; si ves brotar la enredadera, corta su raíz por medio del conocimiento.
+DHP 24:341 Los placeres de una criatura son extravagantes y lujosos; hundidos en la lujuria y buscando placer, los hombres sufren (una y otra vez) el nacimiento y la decadencia.
+DHP 24:342 Los hombres, impulsados por la sed, corren como una liebre atrapada en una trampa; retenidos en grilletes y lazos, sufren dolor por mucho tiempo, una y otra vez.
+DHP 24:343 Los hombres, impulsados por la sed, corren como una liebre atrapada en una trampa; por eso, que el mendicante expulse la sed, esforzándose por la ausencia de pasión para sí mismo.
+DHP 24:344 Quien, habiéndose librado del bosque (de la lujuria) (es decir, después de haber alcanzado el nirvana), se entrega a la vida del bosque (es decir, a la lujuria), y quien, apartado del bosque (es decir, de la lujuria), corre al bosque (es decir, a la lujuria), ¡miren a ese hombre! Aunque libre, corre hacia la esclavitud.
+DHP 24:345 Las personas sabias no llaman fuerte a un grillete hecho de hierro, madera o cáñamo; mucho más fuerte es el cuidado por las piedras preciosas y los anillos, por los hijos y una esposa.
+DHP 24:346 Ese grillete que las personas sabias llaman fuerte arrastra hacia abajo, cede, pero es difícil de deshacer; después de cortarlo por fin, las personas dejan el mundo, libres de cuidados, y dejan atrás los deseos y los placeres.
+DHP 24:347 Quienes son esclavos de las pasiones corren corriente abajo (de los deseos), como una araña corre por la tela que ella misma ha hecho; cuando han cortado esto, por fin, las personas sabias dejan el mundo libres de cuidados, dejando atrás todo afecto.
+DHP 24:348 Deja lo que está antes, deja lo que está detrás, deja lo que está en el medio, cuando vayas a la otra orilla de la existencia; si tu mente está completamente libre, no entrarás de nuevo en el nacimiento y la decadencia.
+DHP 24:349 Si un hombre es sacudido por las dudas, lleno de pasiones fuertes y anhelando solo lo deleitable, su sed crecerá más y más, y en verdad hará fuertes sus grilletes.
+DHP 24:350 Si un hombre se deleita en aquietar las dudas y, reflexionando siempre, se detiene en lo que no es deleitable (la impureza del cuerpo, etc.), ciertamente quitará, más aún, cortará el grillete de Mara.
+DHP 24:351 Quien ha alcanzado la consumación, quien no tiembla, quien está sin sed y sin pecado, ha roto todas las espinas de la vida: este será su último cuerpo.
+DHP 24:352 Quien está sin sed y sin afecto, quien entiende las palabras y su interpretación, quien conoce el orden de las letras (las que están antes y las que están después), ha recibido su último cuerpo; se le llama el gran sabio, el gran hombre.
+DHP 24:353 «He conquistado todo, lo sé todo, en todas las condiciones de la vida estoy libre de mancha; lo he dejado todo y, por la destrucción de la sed, soy libre; habiendo aprendido por mí mismo, ¿a quién enseñaré?»
+DHP 24:354 El don del dharma supera todos los dones; la dulzura del dharma supera toda dulzura; el deleite en el dharma supera todos los deleites; la extinción de la sed vence todo dolor.
+DHP 24:355 Los placeres destruyen al necio, si no busca la otra orilla; el necio, por su sed de placeres, se destruye a sí mismo, como si fuera su propio enemigo.
+DHP 24:356 Los campos se dañan por la maleza, la humanidad se daña por la pasión: por eso, una ofrenda dada a quien no tiene pasión trae gran recompensa.
+DHP 24:357 Los campos se dañan por la maleza, la humanidad se daña por el odio: por eso, una ofrenda dada a quienes no odian trae gran recompensa.
+DHP 24:358 Los campos se dañan por la maleza, la humanidad se daña por la vanidad: por eso, una ofrenda dada a quienes están libres de vanidad trae gran recompensa.
+DHP 24:359 Los campos se dañan por la maleza, la humanidad se daña por la lujuria: por eso, una ofrenda dada a quienes están libres de lujuria trae gran recompensa.
+DHP 25:360 Bueno es el dominio del ojo, bueno es el dominio del oído, bueno es el dominio de la nariz, bueno es el dominio de la lengua.
+DHP 25:361 Bueno es el dominio del cuerpo, bueno es el dominio de la palabra, bueno es el dominio del pensamiento, bueno es el dominio en todas las cosas. El monje, dominado en todas las cosas, se libera de todo dolor.
+DHP 25:362 A quien controla su mano, a quien controla sus pies, a quien controla su palabra, a quien bien se domina, a quien se deleita en su interior, está recogido, solitario y contento, a ese lo llaman monje.
+DHP 25:363 El monje que controla su boca, que habla con sabiduría y con calma, que enseña el significado y la ley, dulce es su palabra.
+DHP 25:364 Quien mora en la ley, se deleita en la ley, medita en la ley y sigue la ley, ese monje nunca se apartará de la verdadera ley.
+DHP 25:365 Que no desprecie lo que ha recibido, ni envidie jamás a otros: el mendicante que envidia a otros no alcanza la paz de la mente.
+DHP 25:366 Al monje que, aunque recibe poco, no desprecia lo que ha recibido, hasta los dioses lo alabarán, si su vida es pura y si no es perezoso.
+DHP 25:367 A quien nunca se identifica con el nombre y la forma, y no se aflige por lo que ya no es, a ese en verdad lo llaman monje.
+DHP 25:368 El monje que actúa con bondad, que está sereno en la doctrina del Buda, alcanzará el lugar quieto (el nirvana), el cese de los deseos naturales, y la felicidad.
+DHP 25:369 ¡Oh monje, vacía esta barca! Si se vacía, irá rápidamente; habiendo cortado la pasión y el odio, irás al nirvana.
+DHP 25:370 Corta los cinco (sentidos), deja los cinco, elévate por encima de los cinco. Al monje que ha escapado de las cinco ataduras lo llaman Oghatinna, «salvado de la inundación».
+DHP 25:371 Medita, oh monje, ¡y no seas descuidado! No dirijas tu pensamiento a lo que da placer, para que por tu descuido no tengas que tragar la bola de hierro (en el infierno), y para que no grites al arder: «Esto es dolor».
+DHP 25:372 Sin conocimiento no hay meditación, sin meditación no hay conocimiento: quien tiene conocimiento y meditación está cerca del nirvana.
+DHP 25:373 El monje que ha entrado en su casa vacía, y cuya mente está tranquila, siente un deleite más que humano cuando ve la ley con claridad.
+DHP 25:374 En cuanto ha considerado el origen y la destrucción de los elementos (khandha) del cuerpo, encuentra la felicidad y la alegría que pertenecen a quienes conocen lo inmortal (el nirvana).
+DHP 25:375 Y este es aquí el comienzo para un monje sabio: vigilancia sobre los sentidos, contentamiento, dominio según la ley; guarda amigos nobles cuya vida sea pura y que no sean perezosos.
+DHP 25:376 Que viva en la caridad, que sea perfecto en sus deberes; entonces, en la plenitud del deleite, pondrá fin al sufrimiento.
+DHP 25:377 Como la planta Vassika suelta sus flores marchitas, así los hombres deben soltar la pasión y el odio, ¡oh monjes!
+DHP 25:378 Al monje cuyo cuerpo, lengua y mente están aquietados, que está recogido y ha rechazado los cebos del mundo, a ese lo llaman quieto.
+DHP 25:379 Levántate por ti mismo, examínate por ti mismo; así, protegido por ti mismo y atento, vivirás feliz, ¡oh monje!
+DHP 25:380 Porque uno mismo es el señor de uno mismo, uno mismo es el refugio de uno mismo; por eso domínate como el mercader domina a un buen caballo.
+DHP 25:381 El monje, lleno de deleite, que está sereno en la doctrina del Buda, alcanzará el lugar quieto (el nirvana), el cese de los deseos naturales, y la felicidad.
+DHP 25:382 Quien, aun siendo un monje joven, se aplica a la doctrina del Buda, ilumina este mundo, como la luna cuando está libre de nubes.
+DHP 26:383 Detén la corriente con valentía, aparta los deseos, ¡oh brahmán! Cuando hayas comprendido la destrucción de todo lo que fue hecho, comprenderás lo que no fue hecho.
+DHP 26:384 Si el brahmán ha alcanzado la otra orilla en ambas leyes (en el dominio y en la contemplación), todas las ataduras desaparecen de quien ha obtenido el conocimiento.
+DHP 26:385 A quien no tiene ni esta ni aquella orilla, ni ambas, a ese, sin miedo y sin cadenas, lo llamo en verdad brahmán.
+DHP 26:386 A quien es reflexivo, sin culpa, firme, cumplidor, sin pasiones, y ha alcanzado el fin más alto, a ese lo llamo en verdad brahmán.
+DHP 26:387 El sol brilla de día, la luna resplandece de noche, el guerrero brilla en su armadura, el brahmán brilla en su meditación; pero el Buda, el Despierto, brilla con esplendor día y noche.
+DHP 26:388 Porque un hombre se ha librado del mal, por eso lo llaman brahmán; porque camina en quietud, por eso lo llaman samana; porque ha apartado sus propias impurezas, por eso lo llaman Pravragita (Pabbagita, un peregrino).
+DHP 26:389 Nadie debe atacar a un brahmán, pero ningún brahmán (si es atacado) debe lanzarse contra su agresor. ¡Ay de quien golpea a un brahmán, más ay de quien se lanza contra su agresor!
+DHP 26:390 No poco le aprovecha a un brahmán contener su mente de los placeres de la vida; cuando todo deseo de dañar haya desaparecido, el dolor cesará.
+DHP 26:391 A ese lo llamo en verdad brahmán: al que no ofende con el cuerpo, la palabra ni el pensamiento, y está dominado en estos tres puntos.
+DHP 26:392 Después de que un hombre ha comprendido una vez la ley tal como la enseñó el Bien Despierto (el Buda), que la venere con cuidado, como el brahmán venera el fuego del sacrificio.
+DHP 26:393 Un hombre no se vuelve brahmán por su cabello trenzado, por su familia o por su nacimiento; en quien hay verdad y rectitud, ese es bendito, ese es un brahmán.
+DHP 26:394 ¿De qué sirve el cabello trenzado, oh necio? ¿De qué el vestido de pieles de cabra? Dentro de ti hay voracidad, pero por fuera te haces limpio.
+DHP 26:395 Al hombre que viste ropas sucias, que está demacrado y cubierto de venas, que vive solo en el bosque y medita, a ese lo llamo en verdad brahmán.
+DHP 26:396 No llamo brahmán a un hombre por su origen o por su madre. Él es en verdad arrogante, y es rico; pero al pobre, que está libre de todo apego, a ese lo llamo en verdad brahmán.
+DHP 26:397 A ese lo llamo en verdad brahmán: al que ha cortado todas las ataduras, que nunca tiembla, es independiente y está sin cadenas.
+DHP 26:398 A ese lo llamo en verdad brahmán: al que ha cortado la correa y la rienda, la cadena con todo lo que le pertenece, que ha roto la barra y está despierto.
+DHP 26:399 A ese lo llamo en verdad brahmán: al que, aunque no ha cometido ofensa alguna, soporta reproches, ataduras y azotes, que tiene la resistencia por fuerza y la fortaleza por ejército.
+DHP 26:400 A ese lo llamo en verdad brahmán: al que está libre de ira, es cumplidor, virtuoso, sin apetito, está dominado y ha recibido su último cuerpo.
+DHP 26:401 A ese lo llamo en verdad brahmán: al que no se aferra a los placeres, como el agua sobre una hoja de loto, como una semilla de mostaza sobre la punta de una aguja.
+DHP 26:402 A ese lo llamo en verdad brahmán: al que, aun aquí, conoce el fin de su sufrimiento, ha dejado su carga y está sin cadenas.
+DHP 26:403 A ese lo llamo en verdad brahmán: aquel cuyo conocimiento es profundo, que posee sabiduría, que conoce el camino correcto y el incorrecto, y ha alcanzado el fin más alto.
+DHP 26:404 A ese lo llamo en verdad brahmán: al que se mantiene apartado tanto de los laicos como de los mendicantes, que no frecuenta casas y tiene pocos deseos.
+DHP 26:405 A ese lo llamo en verdad brahmán: al que no encuentra falta en otros seres, sean débiles o fuertes, y no mata ni hace matar.
+DHP 26:406 A ese lo llamo en verdad brahmán: al que es tolerante con los intolerantes, manso con los que buscan faltas, y libre de pasión entre los apasionados.
+DHP 26:407 A ese lo llamo en verdad brahmán: aquel de quien la ira y el odio, el orgullo y la envidia han caído como una semilla de mostaza de la punta de una aguja.
+DHP 26:408 A ese lo llamo en verdad brahmán: al que pronuncia palabra verdadera, instructiva y libre de dureza, de modo que no ofende a nadie.
+DHP 26:409 A ese lo llamo en verdad brahmán: al que no toma nada en el mundo que no le sea dado, sea largo o corto, pequeño o grande, bueno o malo.
+DHP 26:410 A ese lo llamo en verdad brahmán: al que no alimenta deseos por este mundo ni por el siguiente, no tiene inclinaciones y está sin cadenas.
+DHP 26:411 A ese lo llamo en verdad brahmán: al que no tiene intereses y, cuando ha comprendido (la verdad), no dice «¿Cómo, cómo?», y ha alcanzado la profundidad de lo Inmortal.
+DHP 26:412 A ese lo llamo en verdad brahmán: al que en este mundo está por encima del bien y del mal, por encima de la atadura de ambos, libre de aflicción, de pecado y de impureza.
+DHP 26:413 A ese lo llamo en verdad brahmán: al que es brillante como la luna, puro, sereno, sin perturbación, y en quien toda alegría mundana se ha extinguido.
+DHP 26:414 A ese lo llamo en verdad brahmán: al que ha atravesado este camino cenagoso, el mundo impasable y su vanidad, que ha pasado y alcanzado la otra orilla, es reflexivo, sin engaño, libre de dudas, libre de apego y contento.
+DHP 26:415 A ese lo llamo en verdad brahmán: al que en este mundo, dejando todos los deseos, viaja sin hogar, y en quien toda concupiscencia se ha extinguido.
+DHP 26:416 A ese lo llamo en verdad brahmán: al que, dejando todos los anhelos, viaja sin hogar, y en quien toda codicia se ha extinguido.
+DHP 26:417 A ese lo llamo en verdad brahmán: al que, después de dejar toda atadura a los hombres, se ha elevado por encima de toda atadura a los dioses, y está libre de toda atadura.
+DHP 26:418 A ese lo llamo en verdad brahmán: al que ha dejado lo que da placer y lo que da dolor, que está frío y libre de todo germen (de vida renovada), el héroe que ha conquistado todos los mundos.
+DHP 26:419 A ese lo llamo en verdad brahmán: al que conoce la destrucción y el retorno de los seres en todas partes, que está libre de ataduras, es bienaventurado (Sugata) y despierto (Buda).
+DHP 26:420 A ese lo llamo en verdad brahmán: aquel cuyo camino no conocen los dioses, ni los espíritus (gandharvas), ni los hombres, cuyas pasiones se han extinguido, y que es un arhat (venerable).
+DHP 26:421 A ese lo llamo en verdad brahmán: al que nada llama suyo, sea lo de antes, lo de detrás o lo de en medio, que es pobre y libre del amor del mundo.
+DHP 26:422 A ese lo llamo en verdad brahmán: al varonil, al noble, al héroe, al gran sabio, al conquistador, al impasible, al consumado, al despierto.
+DHP 26:423 A ese lo llamo en verdad brahmán: al que conoce sus moradas anteriores, que ve el cielo y el infierno, ha alcanzado el fin de los nacimientos, es perfecto en conocimiento, un sabio, y cuyas perfecciones son todas perfectas.
