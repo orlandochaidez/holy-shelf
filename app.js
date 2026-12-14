@@ -313,7 +313,7 @@ const WORKS = {
     meta:"64 hexagrams · English",defaultBook:"ICHING",
     versions:{legge:{label:"English — James Legge (1882)",short:"Legge",lang:"English",
       files:["data/confucian-i-ching-legge.txt"],
-      source:"The Yi King, translated by James Legge (Sacred Books of the East XVI, 1882), public domain. Text via PlayfulProcess recursive-iching curation (CC BY-SA 4.0)."}}},
+      source:"The Yi King, translated by James Legge (Sacred Books of the East XVI, 1882), public domain. Text via PlayfulProcess recursive-iching curation (CC BY-SA 4.0)."},spanish:{label:"Español (nuestro)",short:"ES",lang:"Spanish",files:["data/confucian-i-ching-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Legge (1882), asistida por IA."}}},
   maya:{title:"Popol Vuh",tradition:"Maya",glyph:"🌽",
     blurb:"The Maya creation epic — the Hero Twins, the lords of Xibalba, and the making of the maize people.",
     meta:"English retelling",defaultBook:"POPOL",

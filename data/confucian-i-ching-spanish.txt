@@ -1,0 +1,515 @@
+# I Ching — traducción del Estante Sagrado desde el inglés de Legge (1882), asistida por IA.
+ICHING 1:0 [䷀ Lo Creativo]
+ICHING 1:1 [Dictamen] Khien (representa) lo que es grande y originario, penetrante, ventajoso, correcto y firme.
+ICHING 1:2 [Línea 1] En el primer (o más bajo) NUEVE, indiviso, (vemos a su sujeto como) el dragón acostado y oculto (en lo profundo). No es tiempo de actuar.
+ICHING 1:3 [Línea 2] En el segundo NUEVE, indiviso, (vemos a su sujeto como) el dragón que aparece en el campo. Será ventajoso encontrarse con el gran hombre.
+ICHING 1:4 [Línea 3] En el tercer NUEVE, indiviso, (vemos a su sujeto como) el hombre superior activo y vigilante todo el día, y por la tarde aún cuidadoso y aprensivo. (La posición es) peligrosa, pero no habrá error.
+ICHING 1:5 [Línea 4] En el cuarto NUEVE, indiviso, (vemos a su sujeto como el dragón que mira) como si estuviera saltando hacia arriba, pero aún en lo profundo. No habrá error.
+ICHING 1:6 [Línea 5] En el quinto NUEVE, indiviso, (vemos a su sujeto como) el dragón en vuelo en el cielo. Será ventajoso encontrarse con el gran hombre.
+ICHING 1:7 [Línea 6] En el sexto (o más alto) NUEVE, indiviso, (vemos a su sujeto como) el dragón que excede los límites debidos. Habrá ocasión de arrepentimiento.
+ICHING 1:8 [Todas las líneas] (Las líneas de este hexagrama son todas fuertes e indivisas, como se ve por) el uso del número NUEVE. Si la multitud de dragones (que así) aparece se despojara de sus cabezas, habría buena fortuna.
+ICHING 2:0 [䷁ Lo Receptivo]
+ICHING 2:1 [Dictamen] Khwăn (representa) lo que es grande y originario, penetrante, ventajoso, correcto y con la firmeza de una yegua. Cuando el hombre superior (aquí aludido) tenga que hacer algún movimiento, si toma la iniciativa, se extraviará; si sigue, encontrará a su (debido) señor. La ventaja se verá en que obtenga amigos en el suroeste y pierda amigos en el noreste. Si descansa en la corrección y la firmeza, habrá buena fortuna.
+ICHING 2:2 [Línea 1] En el primer SEIS, dividido, (vemos a su sujeto) pisando escarcha. El hielo fuerte vendrá (con el tiempo).
+ICHING 2:3 [Línea 2] El segundo SEIS, dividido, (muestra el atributo de) ser recto, cuadrado y grande. (Su operación), sin esfuerzos repetidos, será en todo ventajosa.
+ICHING 2:4 [Línea 3] El tercer SEIS, dividido, (muestra a su sujeto) manteniendo su excelencia bajo contención, pero sosteniéndola con firmeza. Si tuviera ocasión de entrar al servicio del rey, aunque no reclamará el éxito (para sí mismo), llevará los asuntos a buen término.
+ICHING 2:5 [Línea 4] El cuarto SEIS, dividido, (muestra el símbolo de) un saco atado. No habrá motivo de culpa ni de alabanza.
+ICHING 2:6 [Línea 5] El quinto SEIS, dividido, (muestra) la prenda inferior amarilla. Habrá gran buena fortuna.
+ICHING 2:7 [Línea 6] El sexto SEIS, dividido (muestra) dragones que luchan en lo salvaje. Su sangre es morada y amarilla.
+ICHING 2:8 [Todas las líneas] (Las líneas de este hexagrama son todas débiles y divididas, como se ve por) el uso del número seis. Si aquellos (que así son representados) son perpetuamente correctos y firmes, surgirá ventaja.
+ICHING 3:0 [䷂ Dificultad al Comienzo]
+ICHING 3:1 [Dictamen] Kun (indica que en el caso que presupone) habrá gran progreso y éxito, y la ventaja vendrá de ser correcto y firme. (Pero) ningún movimiento de avance debe emprenderse (a la ligera). Habrá ventaja en nombrar príncipes feudales.
+ICHING 3:2 [Línea 1] El primer NUEVE, indiviso, muestra la dificultad (que su sujeto tiene) para avanzar. Será ventajoso para él mantenerse correcto y firme; ventajoso (también) ser hecho gobernante feudal.
+ICHING 3:3 [Línea 2] El segundo SEIS, dividido, muestra (a su sujeto) afligida y obligada a regresar; (incluso) los caballos de su carro (también) parecen retroceder. (Pero) no por un saqueador (es asaltada), sino por uno que la busca para que sea su esposa. La joven mantiene su firme corrección y rechaza una unión. Después de diez años se unirá y tendrá hijos.
+ICHING 3:4 [Línea 3] El tercer SEIS, dividido, muestra a uno que sigue al ciervo sin (la guía de) el guardabosques, y solo se encuentra en medio del bosque. El hombre superior, conocedor de los riesgos secretos, cree mejor abandonar la cacería. Si siguiera adelante, lo lamentaría.
+ICHING 3:5 [Línea 4] El cuarto SEIS, dividido, muestra (a su sujeto como una dama), los caballos de cuyo carro parecen retroceder. Ella busca, sin embargo, (la ayuda de) aquel que la busca para que sea su esposa. Avanzar será afortunado; todo saldrá ventajosamente.
+ICHING 3:6 [Línea 5] El quinto NUEVE, indiviso, muestra las dificultades en el camino de (su sujeto para) dispensar los ricos favores que podrían esperarse de él. Con firmeza y corrección habrá buena fortuna en las cosas pequeñas; (incluso) con ellas en las cosas grandes habrá mal.
+ICHING 3:7 [Línea 6] El SEIS más alto, dividido, muestra (a su sujeto) con los caballos de su carro obligados a retroceder, y llorando lágrimas de sangre en chorros.
+ICHING 4:0 [䷃ Necedad Juvenil]
+ICHING 4:1 [Dictamen] Măng (indica que en el caso que presupone) habrá progreso y éxito. Yo no (voy y) busco al joven e inexperto, sino que él viene y me busca. Cuando muestra (la sinceridad que marca) el primer recurso a la adivinación, lo instruyo. Si recurre por segunda y tercera vez, eso es molesto; y no instruyo a los molestos. Habrá ventaja en ser firme y correcto.
+ICHING 4:2 [Línea 1] El primer SEIS, dividido, (se refiere a) disipar la ignorancia. Será ventajoso usar el castigo (para ese fin), y quitar los grilletes (de la mente). Pero seguir por ese camino (del castigo) dará ocasión de pesar.
+ICHING 4:3 [Línea 2] El segundo NUEVE, indiviso, (muestra a su sujeto) ejerciendo tolerancia con los ignorantes, en lo cual habrá buena fortuna; y admitiendo (incluso la bondad de las mujeres, lo cual también será afortunado). (Puede describirse también como) un hijo capaz de (sostener la carga de) su familia.
+ICHING 4:4 [Línea 3] El tercer SEIS, dividido, (parece decir) que uno no debe casarse con una mujer cuyo emblema pudiera ser, porque, cuando ve a un hombre de riqueza, no apartará su persona de él, y de ningún modo vendrá ventaja de ella.
+ICHING 4:5 [Línea 4] El cuarto SEIS, dividido, (muestra a su sujeto como si estuviera) atado en cadenas de ignorancia. Habrá ocasión de pesar.
+ICHING 4:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto como un muchacho sencillo sin experiencia. Habrá buena fortuna.
+ICHING 4:7 [Línea 6] En el NUEVE más alto, indiviso, vemos a uno que golpea al (joven) ignorante. Pero ninguna ventaja vendrá de hacerle daño. La ventaja vendría de apartar de él el daño.
+ICHING 5:0 [䷄ La Espera (Nutrición)]
+ICHING 5:1 [Dictamen] Hsü da a entender que, con la sinceridad que en él se declara, habrá éxito brillante. Con firmeza habrá buena fortuna; y será ventajoso cruzar la gran corriente.
+ICHING 5:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto esperando en el límite distante. Será bueno para él mantener constantemente (el propósito así mostrado), en cuyo caso no habrá error.
+ICHING 5:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto esperando en la arena (del arroyo de la montaña). (Sufrirá) la pequeña (lesión de) que se hable (en su contra), pero al final habrá buena fortuna.
+ICHING 5:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto en el lodo (cerca del arroyo). Con ello invita la llegada del daño.
+ICHING 5:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto esperando en (el lugar de) sangre. Pero saldrá de la caverna.
+ICHING 5:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto esperando en medio de los preparativos de un banquete. Por su firmeza y corrección habrá buena fortuna.
+ICHING 5:7 [Línea 6] El SEIS más alto, dividido, muestra a su sujeto que ha entrado en la caverna. (Pero) hay tres huéspedes que vienen, sin ser apremiados, (en su ayuda). Si los recibe respetuosamente, habrá buena fortuna al final.
+ICHING 6:0 [䷅ El Conflicto]
+ICHING 6:1 [Dictamen] Sung da a entender cómo, aunque haya sinceridad en la contienda de uno, aún encontrará oposición y obstrucción; pero si guarda una cautela aprensiva, habrá buena fortuna, mientras que, si debe proseguir la contienda hasta el (amargo) final, habrá mal. Será ventajoso ver al gran hombre; no será ventajoso cruzar la gran corriente.
+ICHING 6:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto sin perpetuar el asunto sobre el cual (es la contienda). Sufrirá la pequeña (lesión) de que se hable en su contra, pero el final será afortunado.
+ICHING 6:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto incapaz de sostener la contienda. Si se retira y se mantiene oculto (donde) los habitantes de su ciudad son (solo) trescientas familias, no caerá en ningún error.
+ICHING 6:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto manteniéndose en el antiguo lugar asignado para su sustento, y firmemente correcto. Por peligrosa que sea la posición, habrá buena fortuna al final. Si acaso entrara en los asuntos del rey, no (reclamará el mérito de) la realización.
+ICHING 6:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto incapaz de sostener la contienda. Regresa a (el estudio de las) ordenanzas (del Cielo), cambia (su deseo de contender), y descansa en ser firme y correcto. Habrá buena fortuna.
+ICHING 6:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto contendiendo;—y con gran buena fortuna.
+ICHING 6:7 [Línea 6] El NUEVE más alto, indiviso, muestra cómo a su sujeto puede conferírsele el cinturón de cuero (por el soberano), y tres veces le será quitado en una mañana.
+ICHING 7:0 [䷆ El Ejército]
+ICHING 7:1 [Dictamen] Sze indica cómo, en el caso que supone, con firmeza y corrección, y (un líder de) edad y experiencia, habrá buena fortuna y ningún error.
+ICHING 7:2 [Línea 1] El primer SEIS, dividido, muestra a la hueste saliendo según las reglas (para tal movimiento). Si estas no son buenas, habrá mal.
+ICHING 7:3 [Línea 2] El segundo NUEVE, indiviso, muestra (al líder) en medio de la hueste. Habrá buena fortuna y ningún error. El rey le ha transmitido tres veces las órdenes (de su favor).
+ICHING 7:4 [Línea 3] El tercer SEIS, dividido, muestra cómo la hueste puede, posiblemente, tener muchos líderes ineficientes. Habrá mal.
+ICHING 7:5 [Línea 4] El cuarto SEIS, dividido, muestra a la hueste en retirada. No hay error.
+ICHING 7:6 [Línea 5] El quinto SEIS, dividido, muestra aves en los campos, que será ventajoso capturar (y destruir). En ese caso no habrá error. Si el hijo mayor lidera la hueste, y hombres más jóvenes (ocupan ociosamente los cargos que les fueron asignados), por firme y correcto que él sea, habrá mal.
+ICHING 7:7 [Línea 6] El SEIS más alto, dividido, muestra al gran gobernante entregando sus encargos, (nombrando a algunos) para ser gobernantes de estados, y a otros para asumir la jefatura de clanes; pero los hombres pequeños no deben ser empleados (en tales posiciones).
+ICHING 8:0 [䷇ Mantenerse Unidos [Unión]]
+ICHING 8:1 [Dictamen] Pî indica que (bajo las condiciones que supone) hay buena fortuna. Pero que (la parte principal aludida en él) se reexamine a sí mismo, (como si fuera) por adivinación, si su virtud es grande, incesante y firme. Si es así, no habrá error. Aquellos que no tienen descanso vendrán entonces a él; y con aquellos que (demasiado) tardan en venir será malo.
+ICHING 8:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto buscando por su sinceridad ganar el apego de su objeto. No habrá error. Que (el pecho) esté lleno de sinceridad como una vasija de barro lo está de su contenido, y al final traerá otras ventajas.
+ICHING 8:3 [Línea 2] En el segundo SEIS, dividido, vemos el movimiento hacia la unión y el apego procediendo desde el interior (de la mente). Con firme corrección habrá buena fortuna.
+ICHING 8:4 [Línea 3] En el tercer SEIS, dividido, vemos a su sujeto buscando unión con aquellos con quienes no debería asociarse.
+ICHING 8:5 [Línea 4] En el cuarto SEIS, dividido, vemos a su sujeto buscando unión con aquel que está más allá de sí mismo. Con firme corrección habrá buena fortuna.
+ICHING 8:6 [Línea 5] El quinto NUEVE, indiviso, ofrece el ejemplo más ilustre de buscar unión y apego. (Parecemos ver en él) al rey apremiando su persecución de la caza (solo) en tres direcciones, y permitiendo el escape de todos los animales frente a él, mientras la gente de sus pueblos no se advierte entre sí (para impedirlo). Habrá buena fortuna.
+ICHING 8:7 [Línea 6] En el SEIS superior, dividido, vemos a uno que busca la unión y la adhesión sin haber dado el primer paso (hacia tal fin). Habrá mal.
+ICHING 9:0 [䷈ La fuerza domesticadora de lo pequeño]
+ICHING 9:1 [Dictamen] Hsiâo Khû indica que (bajo sus condiciones) habrá progreso y éxito. (Vemos) nubes densas, pero ninguna lluvia que venga de nuestras fronteras en el oeste.
+ICHING 9:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto que regresa y sigue su propio curso. ¿En qué error habría de caer? Habrá buena fortuna.
+ICHING 9:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto que, por la atracción (de la línea anterior), regresa (al curso debido). Habrá buena fortuna.
+ICHING 9:4 [Línea 3] El tercer NUEVE, indiviso, sugiere la idea de un carruaje al que se le ha quitado la correa de abajo, o de un esposo y una esposa que se miran con los ojos apartados.
+ICHING 9:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto poseído de sinceridad. Así se evita el peligro del derramamiento de sangre y se disipa su (motivo de) aprensión. No habrá error.
+ICHING 9:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto poseído de sinceridad y atrayendo a otros a unirse con él. Rico en recursos, emplea a sus vecinos (en la misma causa consigo).
+ICHING 9:7 [Línea 6] El NUEVE superior, indiviso, muestra cómo ha caído la lluvia y (el avance) se ha detenido;—(así) debemos valorar la plena acumulación de la virtud (representada por el trigrama superior). Pero una esposa (que ejerce contención), por firme y correcta que sea, está en una posición de peligro, (y es como) la luna que se acerca a estar llena. Si el hombre superior prosigue sus medidas (en tales circunstancias), habrá mal.
+ICHING 10:0 [䷉ El pisar [Conducta]]
+ICHING 10:1 [Dictamen] (Lî sugiere la idea de) uno que pisa la cola de un tigre, el cual no lo muerde. Habrá progreso y éxito.
+ICHING 10:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto pisando su camino acostumbrado. Si avanza, no habrá error.
+ICHING 10:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto pisando el camino que es llano y fácil;—un hombre tranquilo y solitario, para quien, si es firme y correcto, habrá buena fortuna.
+ICHING 10:4 [Línea 3] El tercer SEIS, dividido, muestra a un hombre tuerto (que cree que) puede ver; a un hombre cojo (que cree que) puede caminar bien; a uno que pisa la cola de un tigre y es mordido. (Todo esto indica) mala fortuna. Tenemos a un (simple) valentón que hace el papel de un gran gobernante.
+ICHING 10:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto pisando la cola de un tigre. Se llena de cautela aprensiva, y al final habrá buena fortuna.
+ICHING 10:6 [Línea 5] El quinto NUEVE, indiviso, muestra el pisar resuelto de su sujeto. Aunque sea firme y correcto, habrá peligro.
+ICHING 10:7 [Línea 6] El sexto NUEVE, indiviso, nos dice que miremos (todo el curso) que se ha pisado y examinemos el presagio que eso da. Si es completo y sin falla, habrá gran buena fortuna.
+ICHING 11:0 [䷊ La paz]
+ICHING 11:1 [Dictamen] En Thâi (vemos) lo pequeño que se ha ido y lo grande que ha venido. (Indica que) habrá buena fortuna, con progreso y éxito.
+ICHING 11:2 [Línea 1] El primer NUEVE, indiviso, sugiere la idea de hierba arrancada que trae consigo otros tallos con cuyas raíces está conectada. El avance (por parte de su sujeto) será afortunado.
+ICHING 11:3 [Línea 2] El segundo NUEVE, indiviso, muestra a uno que puede soportar a los incultos, cruzará el Ho sin una barca, no olvida lo distante y no tiene amistades (egoístas). Así se muestra actuando conforme al curso del debido Medio.
+ICHING 11:4 [Línea 3] El tercer NUEVE, indiviso, muestra que, aunque no hay estado de paz que no esté expuesto a ser perturbado, ni partida (de hombres malos) tal que no regresen, sin embargo, cuando uno es firme y correcto, al darse cuenta de las aflicciones que pueden surgir, no cometerá error. No hay motivo de tristeza ante la certeza (de tales cambios recurrentes); y con este ánimo la felicidad (del presente) puede disfrutarse (por largo tiempo).
+ICHING 11:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto revoloteando (hacia abajo);—sin apoyarse en sus propios y ricos recursos, sino llamando a sus vecinos. (Todos vienen) no como quien ha recibido aviso, sino en la sinceridad (de sus corazones).
+ICHING 11:6 [Línea 5] El quinto SEIS, dividido, nos recuerda (la regla del rey) Tî-yî (sobre el) matrimonio de su hermana menor. Con tal curso hay felicidad y habrá gran buena fortuna.
+ICHING 11:7 [Línea 6] El sexto seis, dividido, nos muestra la muralla de la ciudad devuelta al foso. No es tiempo de usar el ejército. (El sujeto de la línea) puede, en efecto, anunciar sus órdenes a la gente de su propia ciudad; pero por correcto y firme que sea, tendrá motivo de pesar.
+ICHING 12:0 [䷋ El estancamiento [Paralización]]
+ICHING 12:1 [Dictamen] En Phî hay falta de buen entendimiento entre las (diferentes clases de) hombres, y su indicación es desfavorable al curso firme y correcto del hombre superior. Vemos en él lo grande que se ha ido y lo pequeño que ha venido.
+ICHING 12:2 [Línea 1] El primer SEIS, dividido, sugiere la idea de hierba arrancada que trae consigo otros tallos con cuyas raíces está conectada. Con firme corrección (por parte de su sujeto), habrá buena fortuna y progreso.
+ICHING 12:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto paciente y obediente. Para el hombre pequeño (que se comporte así) habrá buena fortuna. Si el gran hombre (se comporta) como lo requieren la aflicción y la obstrucción, tendrá éxito.
+ICHING 12:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto avergonzado del propósito guardado (en su pecho).
+ICHING 12:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto actuando conforme a la ordenación (del Cielo) y sin cometer error. Sus compañeros vendrán y compartirán su felicidad.
+ICHING 12:6 [Línea 5] En el quinto NUEVE, indiviso, vemos a aquel que pone fin a la aflicción y la obstrucción,—el gran hombre y afortunado. (Pero que diga): «¡Podemos perecer! ¡Podemos perecer!» (así el estado de las cosas se hará firme, como si estuviera) atado a un grupo de moreras frondosas.
+ICHING 12:7 [Línea 6] El sexto NUEVE, indiviso, muestra el derrocamiento (y la eliminación de) la condición de aflicción y obstrucción. Antes existía esa condición. En adelante habrá alegría.
+ICHING 13:0 [䷌ La unión de los hombres]
+ICHING 13:1 [Dictamen] Thung Zăn (o «Unión de los hombres») aparece aquí (tal como lo encontramos) en los (distritos remotos del) campo, indicando progreso y éxito. Será ventajoso cruzar la gran corriente. Será ventajoso mantener la firme corrección del hombre superior.
+ICHING 13:2 [Línea 1] El primer NUEVE, indiviso, (muestra al representante de) la unión de los hombres apenas saliendo por su puerta. No habrá error.
+ICHING 13:3 [Línea 2] El segundo SEIS, dividido, (muestra al representante de) la unión de los hombres en relación con sus parientes. Habrá motivo de pesar.
+ICHING 13:4 [Línea 3] El tercer NUEVE, indiviso, (muestra a su sujeto) con las armas ocultas en la hierba espesa y en lo alto de un montículo elevado. (Pero) durante tres años no hace ninguna demostración.
+ICHING 13:5 [Línea 4] El cuarto NUEVE, indiviso, (muestra a su sujeto) subido en la muralla de la ciudad; pero no procede a realizar el ataque (que contempla). Habrá buena fortuna.
+ICHING 13:6 [Línea 5] En el quinto NUEVE, indiviso, (el representante de) la unión de los hombres primero se lamenta y grita, y luego ríe. Su gran hueste vence, y él (y el sujeto de la segunda línea) se encuentran.
+ICHING 13:7 [Línea 6] El NUEVE superior, indiviso, (muestra al representante de) la unión de los hombres en los suburbios. No habrá motivo de arrepentimiento.
+ICHING 14:0 [䷍ La gran posesión]
+ICHING 14:1 [Dictamen] Tâ Yû indica que, (bajo las circunstancias que implica), habrá gran progreso y éxito.
+ICHING 14:2 [Línea 1] En el primer NUEVE, indiviso, no hay acercamiento a lo que es dañino, y no hay error. Que haya conciencia de la dificultad (y el peligro de la posición), y no habrá error (hasta el final).
+ICHING 14:3 [Línea 2] En el segundo NUEVE, indiviso, tenemos un gran carro con su carga. En cualquier dirección en que se avance, no habrá error.
+ICHING 14:4 [Línea 3] El tercer NUEVE, indiviso, nos muestra a un príncipe feudal que presenta sus ofrendas al Hijo del Cielo. Un hombre pequeño no estaría a la altura (de tal deber).
+ICHING 14:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto manteniendo sus grandes recursos bajo contención. No habrá error.
+ICHING 14:6 [Línea 5] El quinto SEIS, dividido, muestra la sinceridad de su sujeto correspondida por la de todos los demás (representados en el hexagrama). Que despliegue una majestad apropiada, y habrá buena fortuna.
+ICHING 14:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto con ayuda concedida a él desde el Cielo. Habrá buena fortuna, ventaja en todo respecto.
+ICHING 15:0 [䷎ La modestia]
+ICHING 15:1 [Dictamen] Khien indica progreso y éxito. El hombre superior, (siendo humilde como ello implica), tendrá un (buen) resultado (en sus empresas).
+ICHING 15:2 [Línea 1] El primer SEIS, dividido, nos muestra al hombre superior que añade humildad a la humildad. (Incluso) la gran corriente puede cruzarse con esto, y habrá buena fortuna.
+ICHING 15:3 [Línea 2] El segundo SEIS, dividido, nos muestra una humildad que se ha hecho reconocer. Con firme corrección habrá buena fortuna.
+ICHING 15:4 [Línea 3] El tercer NUEVE, indiviso, muestra al hombre superior de mérito (reconocido). Mantendrá su éxito hasta el final y tendrá buena fortuna.
+ICHING 15:5 [Línea 4] El cuarto SEIS, dividido, muestra a uno cuya acción sería ventajosa en todo sentido, avivando (aún más) su humildad.
+ICHING 15:6 [Línea 5] El quinto SEIS, dividido, muestra a uno que, sin ser rico, es capaz de emplear a sus vecinos. Puede usar con ventaja la fuerza de las armas. Todos sus movimientos serán ventajosos.
+ICHING 15:7 [Línea 6] El sexto SEIS, dividido, nos muestra una humildad que se ha hecho reconocer. Su sujeto pondrá con ventaja sus huestes en movimiento; pero (solo) castigará sus propias ciudades y su estado.
+ICHING 16:0 [䷏ El entusiasmo]
+ICHING 16:1 [Dictamen] Yü indica que, (en el estado que implica), pueden establecerse príncipes feudales y ponerse las huestes en movimiento, con ventaja.
+ICHING 16:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto proclamando su placer y satisfacción. Habrá mal.
+ICHING 16:3 [Línea 2] El segundo SEIS, dividido, muestra a uno que es firme como una roca. (Ve una cosa) sin esperar a que haya sucedido; con su firme corrección habrá buena fortuna.
+ICHING 16:4 [Línea 3] El tercer SEIS, dividido, muestra a uno que mira hacia arriba (en busca de favores), mientras se entrega al sentimiento de placer y satisfacción. ¡Si entendiera!—Si tarda en hacerlo, en verdad habrá motivo de arrepentimiento.
+ICHING 16:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a aquel de quien vienen la armonía y la satisfacción. Grande es el éxito que obtiene. Que no permita que las sospechas entren en su mente, y así los amigos se reunirán a su alrededor.
+ICHING 16:6 [Línea 5] El quinto SEIS, dividido, muestra a uno con una dolencia crónica, pero que sigue viviendo sin morir.
+ICHING 16:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto con la mente oscurecida, entregado al placer y la satisfacción (del tiempo); pero si cambia su curso incluso cuando (puede considerarse) completo, no habrá error.
+ICHING 17:0 [䷐ El Seguimiento]
+ICHING 17:1 [Dictamen] Sui indica que (bajo sus condiciones) habrá gran progreso y éxito. Pero será ventajoso ser firme y correcto. (Entonces) no habrá error.
+ICHING 17:2 [Línea 1] El primer NUEVE, indiviso, nos muestra a uno que cambia el objeto de su búsqueda; pero si es firme y correcto, habrá buena fortuna. Al ir más allá de (su propia) puerta para encontrar asociados, alcanzará mérito.
+ICHING 17:3 [Línea 2] El segundo SEIS, dividido, nos muestra a uno que se aferra al niño pequeño y suelta al hombre de edad y experiencia.
+ICHING 17:4 [Línea 3] El tercer SEIS, dividido, nos muestra a uno que se aferra al hombre de edad y experiencia y suelta al niño pequeño. Tal seguimiento obtendrá lo que busca; pero será ventajoso adherirse a lo que es firme y correcto.
+ICHING 17:5 [Línea 4] El cuarto NUEVE, indiviso, nos muestra a uno seguido y que obtiene (adherentes). Aunque sea firme y correcto, habrá mal. Si es sincero (sin embargo) en su curso y lo hace evidente, ¿en qué error caerá?
+ICHING 17:6 [Línea 5] El quinto NUEVE, indiviso, nos muestra (al gobernante) sincero en (fomentar todo) lo que es excelente. Habrá buena fortuna.
+ICHING 17:7 [Línea 6] El SEIS superior, dividido, nos muestra (esa sinceridad) firmemente sostenida y aferrada, sí, y atada con fuerza. (Vemos) al rey con ella presentando sus ofrendas en la montaña occidental.
+ICHING 18:0 [䷑ El Trabajo en lo Echado a Perder [La Decadencia]]
+ICHING 18:1 [Dictamen] Kû indica gran progreso y éxito (para quien trata debidamente la condición representada por él). Habrá ventaja en (esfuerzos como el de) cruzar la gran corriente. (Debe sopesar bien, sin embargo, los acontecimientos de) tres días antes del punto de inflexión, y los (que han de hacerse) tres días después de él.
+ICHING 18:2 [Línea 1] El primer SEIS, dividido, muestra (a un hijo) ocupándose de los problemas causados por su padre. Si es un hijo (capaz), el padre escapará de la culpa de haber errado. La posición es peligrosa, pero al final habrá buena fortuna.
+ICHING 18:3 [Línea 2] El segundo NUEVE, indiviso, muestra (a un hijo) ocupándose de los problemas causados por su madre. No debe (llevar) su firme corrección (al extremo).
+ICHING 18:4 [Línea 3] El tercer NUEVE, indiviso, muestra (a un hijo) ocupándose de los problemas causados por su padre. Puede haber alguna pequeña ocasión de arrepentimiento, pero no habrá ningún gran error.
+ICHING 18:5 [Línea 4] El cuarto SEIS, dividido, muestra (a un hijo) mirando con indulgencia los problemas causados por su padre. Si avanza, encontrará motivo para lamentarlo.
+ICHING 18:6 [Línea 5] El quinto SEIS, dividido, muestra (a un hijo) ocupándose de los problemas causados por su padre. Obtiene el elogio de usar (el instrumento adecuado para su trabajo).
+ICHING 18:7 [Línea 6] El sexto NUEVE, indiviso, nos muestra a uno que no sirve ni a rey ni a señor feudal, sino que con espíritu elevado prefiere (atender) sus propios asuntos.
+ICHING 19:0 [䷒ La Aproximación]
+ICHING 19:1 [Dictamen] Lin indica que bajo las condiciones supuestas en él habrá gran progreso y éxito, mientras que será ventajoso ser firmemente correcto. En el octavo mes habrá mal.
+ICHING 19:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto avanzando en compañía (con el sujeto de la segunda línea). Por su firme corrección habrá buena fortuna.
+ICHING 19:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto avanzando en compañía (con el sujeto de la primera línea). Habrá buena fortuna; avanzar será en todo sentido ventajoso.
+ICHING 19:4 [Línea 3] El tercer SEIS, dividido, muestra a uno muy complacido (en verdad) de avanzar, (pero cuya acción) no será ventajosa en modo alguno. Si se angustia por ello (sin embargo), no habrá error.
+ICHING 19:5 [Línea 4] El cuarto SEIS, dividido, muestra a uno que avanza del modo más elevado. No habrá error.
+ICHING 19:6 [Línea 5] El quinto SEIS, dividido, muestra el avance de la sabiduría, tal como conviene al gran gobernante. Habrá buena fortuna.
+ICHING 19:7 [Línea 6] El sexto SEIS, dividido, muestra el avance de la honestidad y la generosidad. Habrá buena fortuna, y no habrá error.
+ICHING 20:0 [䷓ La Contemplación [La Vista]]
+ICHING 20:1 [Dictamen] Kwân muestra (cómo quien él representa debe ser como) el adorador que se ha lavado las manos, pero (aún) no ha presentado sus ofrendas; con sinceridad y una apariencia de dignidad (que impone respeto reverente).
+ICHING 20:2 [Línea 1] El primer SEIS, dividido, muestra la mirada de un muchacho; no censurable en hombres de rango inferior, pero motivo de pesar en los hombres superiores.
+ICHING 20:3 [Línea 2] El segundo SEIS, dividido, muestra a uno espiando desde una puerta. Sería ventajoso si fuera (meramente) la firme corrección de una mujer.
+ICHING 20:4 [Línea 3] El tercer SEIS, dividido, muestra a uno mirando (el curso de) su propia vida, para avanzar o retroceder (en consecuencia).
+ICHING 20:5 [Línea 4] El cuarto SEIS, dividido, muestra a uno contemplando la gloria del reino. Le será ventajoso, siendo como es, (buscar) ser huésped del rey.
+ICHING 20:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto contemplando su propio (curso de) vida. Como hombre superior, (así) no caerá en error.
+ICHING 20:7 [Línea 6] El sexto NUEVE, indiviso, muestra a su sujeto contemplando su carácter para ver si en verdad es el de un hombre superior. No caerá en error.
+ICHING 21:0 [䷔ Morder Hasta Atravesar]
+ICHING 21:1 [Dictamen] Shih Ho indica progreso exitoso (en la condición de las cosas que supone). Será ventajoso usar restricciones legales.
+ICHING 21:2 [Línea 1] El primer NUEVE, indiviso, muestra a uno con los pies en el cepo y privado de los dedos de los pies. No habrá error.
+ICHING 21:3 [Línea 2] El segundo SEIS, dividido, muestra a uno mordiendo a través de la carne blanda, y (continuando hasta) arrancar la nariz de un mordisco. No habrá error.
+ICHING 21:4 [Línea 3] El tercer SEIS, dividido, muestra a uno royendo carne seca y encontrando lo que es desagradable. Habrá ocasión de algún pequeño pesar, pero ningún (gran) error.
+ICHING 21:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a uno royendo la carne seca sobre el hueso y obteniendo las prendas de dinero y flechas. Le será ventajoso darse cuenta de la dificultad de su tarea y ser firme, en cuyo caso habrá buena fortuna.
+ICHING 21:6 [Línea 5] El quinto SEIS, dividido, muestra a uno royendo carne seca y encontrando el oro amarillo. Que sea firme y correcto, dándose cuenta del peligro (de su posición). No habrá error.
+ICHING 21:7 [Línea 6] El sexto NUEVE, indiviso, muestra a uno llevando la canga y privado de las orejas. Habrá mal.
+ICHING 22:0 [䷕ La Gracia]
+ICHING 22:1 [Dictamen] Pî indica que debe haber curso libre (en lo que denota). Habrá poca ventaja (sin embargo) si se le permite avanzar (y tomar la delantera).
+ICHING 22:2 [Línea 1] El primer NUEVE, indiviso, muestra a uno adornando (el camino de) sus pies. Puede desechar un carruaje y caminar a pie.
+ICHING 22:3 [Línea 2] El segundo SEIS, dividido, muestra a uno adornando su barba.
+ICHING 22:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto con la apariencia de estar adornado y humedecido (con ricos favores). Pero que mantenga siempre su firme corrección, y habrá buena fortuna.
+ICHING 22:5 [Línea 4] El cuarto SEIS, dividido, muestra a uno que parece adornado, pero solo de blanco. Como si (montado en) un caballo blanco, y provisto de alas, (busca la unión con el sujeto de la primera línea), mientras (el tercero intermedio persigue), no como un ladrón, sino con intención de una alianza matrimonial.
+ICHING 22:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto adornado por (los ocupantes de) las alturas y los jardines. Lleva su rollo de seda, pequeño y ligero. Puede parecer tacaño; pero al final habrá buena fortuna.
+ICHING 22:7 [Línea 6] El sexto NUEVE, indiviso, muestra a uno con el blanco como su (único) adorno. No habrá error.
+ICHING 23:0 [䷖ La Desintegración]
+ICHING 23:1 [Dictamen] Po indica que (en el estado que simboliza) no será ventajoso hacer un movimiento en dirección alguna.
+ICHING 23:2 [Línea 1] El primer SEIS, dividido, muestra a uno derribando el lecho al dañar sus patas. (El daño avanzará hasta) la destrucción de (toda) firme corrección, y habrá mal.
+ICHING 23:3 [Línea 2] El segundo SEIS, dividido, muestra a uno derribando el lecho al dañar su armazón. (El daño avanzará hasta) la destrucción de (toda) firme corrección, y habrá mal.
+ICHING 23:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto entre los que derriban; pero no habrá error.
+ICHING 23:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto habiendo derribado el lecho, y (a punto de dañar) la piel (de quien yace en él). Habrá mal.
+ICHING 23:6 [Línea 5] El quinto SEIS, dividido, muestra (a su sujeto guiando a los demás como) una hilera de peces, y (obteniendo para ellos) el favor que recae sobre los moradores del palacio. Habrá ventaja en todo sentido.
+ICHING 23:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto (como) un gran fruto que no ha sido comido. El hombre superior encuentra (al pueblo de nuevo) como un carruaje que lo lleva. Los hombres pequeños (por su curso) derriban sus propias viviendas.
+ICHING 24:0 [䷗ El Retorno (El Punto de Inflexión)]
+ICHING 24:1 [Dictamen] Fû indica que habrá curso libre y progreso (en lo que denota). (Su sujeto) no encuentra a nadie que lo aflija en sus salidas y entradas; los amigos vienen a él, y no se comete error. Volverá y repetirá su curso (propio). En siete días viene su retorno. Habrá ventaja en cualquier dirección en que se haga el movimiento.
+ICHING 24:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto volviendo (de un error) no muy grande, que no avanzaría hasta nada que requiriera arrepentimiento. Habrá gran buena fortuna.
+ICHING 24:3 [Línea 2] El segundo SEIS, dividido, muestra el admirable retorno (de su sujeto). Habrá buena fortuna.
+ICHING 24:4 [Línea 3] El tercer SEIS, dividido, muestra a uno que ha hecho repetidos retornos. La posición es peligrosa, pero no habrá error.
+ICHING 24:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto moviéndose justo en el centro (entre los representados por las demás líneas divididas), y sin embargo volviendo solo (a su camino propio).
+ICHING 24:6 [Línea 5] El quinto SEIS, dividido, muestra el noble retorno de su sujeto. No habrá motivo de arrepentimiento.
+ICHING 24:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto totalmente extraviado en cuanto al retorno. Habrá mal. Habrá calamidades y errores. Si con sus puntos de vista pone en movimiento a las huestes, el final será una gran derrota, cuyas consecuencias se extenderán hasta el gobernante del estado. Ni en diez años podrá reparar el desastre.
+ICHING 25:0 [䷘ La Inocencia (Lo Inesperado)]
+ICHING 25:1 [Dictamen] Wû Wang indica gran progreso y éxito, y habrá ventaja en ser firme y correcto. Si (su sujeto y su acción) no son correctos, caerá en errores, y no le será ventajoso moverse en ninguna dirección.
+ICHING 25:2 [Línea 1] El primer NUEVE, sin dividir, muestra a su sujeto libre de toda falta de sinceridad. Su avance irá acompañado de buena fortuna.
+ICHING 25:3 [Línea 2] El segundo SEIS, dividido, muestra a uno que cosecha sin haber arado (para cosechar), y recoge el producto de sus campos del tercer año sin haberlos cultivado el primer año con ese fin. Para tal persona habrá ventaja en cualquier dirección en que se mueva.
+ICHING 25:4 [Línea 3] El tercer SEIS, dividido, muestra una calamidad que le sucede a uno que está libre de falta de sinceridad; como en el caso de un buey que ha sido amarrado. Un transeúnte lo encuentra (y se lo lleva), mientras la gente del vecindario sufre la calamidad (de ser acusada y detenida).
+ICHING 25:5 [Línea 4] El cuarto NUEVE, sin dividir, muestra (un caso) en el que, si su sujeto puede permanecer firme y correcto, no habrá error.
+ICHING 25:6 [Línea 5] El quinto NUEVE, sin dividir, muestra a uno que está libre de falta de sinceridad, y sin embargo ha caído enfermo. Que no use medicina, y tendrá ocasión de alegría (en su recuperación).
+ICHING 25:7 [Línea 6] El NUEVE superior, sin dividir, muestra a su sujeto libre de falta de sinceridad, pero seguro de caer en error si actúa. (Su acción) no será ventajosa en modo alguno.
+ICHING 26:0 [䷙ El Poder Domesticador de lo Grande]
+ICHING 26:1 [Dictamen] Bajo las condiciones de Tâ Khû será ventajoso ser firme y correcto. (Si su sujeto no busca) disfrutar de sus ingresos en su propia familia (sin entrar al servicio de la corte), habrá buena fortuna. Le será ventajoso cruzar el gran río.
+ICHING 26:2 [Línea 1] El primer NUEVE, sin dividir, muestra a su sujeto en una posición de peligro. Le será ventajoso detener su avance.
+ICHING 26:3 [Línea 2] El segundo NUEVE, sin dividir, muestra un carruaje al que se le ha quitado la correa de abajo.
+ICHING 26:4 [Línea 3] El tercer NUEVE, sin dividir, muestra a su sujeto apresurando su camino con buenos caballos. Le será ventajoso darse cuenta de la dificultad (de su curso), y ser firme y correcto, ejercitándose a diario en el manejo de su carro y en métodos de defensa; entonces habrá ventaja en cualquier dirección en que avance.
+ICHING 26:5 [Línea 4] El cuarto SEIS, dividido, muestra al toro joven, (y sin embargo) con la pieza de madera sobre sus cuernos. Habrá gran buena fortuna.
+ICHING 26:6 [Línea 5] El quinto SEIS, dividido, muestra los dientes de un cerdo castrado. Habrá buena fortuna.
+ICHING 26:7 [Línea 6] El sexto NUEVE, sin dividir, muestra a su sujeto (como) al mando del firmamento del cielo. Habrá progreso.
+ICHING 27:0 [䷚ Las Comisuras de la Boca (Proveer Alimento)]
+ICHING 27:1 [Dictamen] Î indica que con firme corrección habrá buena fortuna (en lo que denota). Debemos mirar qué buscamos alimentar, y mediante el ejercicio de nuestros pensamientos buscar el alimento adecuado.
+ICHING 27:2 [Línea 1] Al primer NUEVE, sin dividir, (parece dirigírsele así): «Dejas tu tortuga eficaz, y me miras hasta que se te cuelga la mandíbula inferior». Habrá desgracia.
+ICHING 27:3 [Línea 2] El segundo SEIS, dividido, muestra a uno que mira hacia abajo en busca de alimento, lo cual es contrario a lo debido; o que lo busca desde la altura (de arriba), avanzar hacia la cual llevará a la desgracia.
+ICHING 27:4 [Línea 3] El tercer SEIS, dividido, muestra a uno que actúa en contra del método de alimentar. Por firme que sea, habrá desgracia. Durante diez años que no emprenda ninguna acción, (pues) no será ventajoso en modo alguno.
+ICHING 27:5 [Línea 4] El cuarto SEIS, dividido, muestra a uno que mira hacia abajo en busca (del poder) de alimentar. Habrá buena fortuna. Mirando con la mirada baja e inquebrantable de un tigre, y con su deseo que lo impulsa a saltar tras saltar, no caerá en ningún error.
+ICHING 27:6 [Línea 5] El quinto SEIS, dividido, muestra a uno que actúa en contra de lo regular y debido; pero si se mantiene en la firmeza, habrá buena fortuna. No debe, (sin embargo, tratar de) cruzar el gran río.
+ICHING 27:7 [Línea 6] El sexto NUEVE, sin dividir, muestra a aquel de quien proviene el alimento. Su posición es peligrosa, pero habrá buena fortuna. Será ventajoso cruzar el gran río.
+ICHING 28:0 [䷛ La Preponderancia de lo Grande]
+ICHING 28:1 [Dictamen] Tâ Kwo nos sugiere una viga que es débil. Habrá ventaja en moverse (bajo sus condiciones) en cualquier dirección; habrá éxito.
+ICHING 28:2 [Línea 1] El primer SEIS, dividido, muestra a uno que coloca esteras de hierba blanca mâo debajo de las cosas puestas en el suelo. No habrá error.
+ICHING 28:3 [Línea 2] El segundo NUEVE, sin dividir, muestra un sauce marchito que produce brotes, o a un esposo viejo en posesión de su esposa joven. Habrá ventaja en todo sentido.
+ICHING 28:4 [Línea 3] El tercer NUEVE, sin dividir, muestra una viga que es débil. Habrá desgracia.
+ICHING 28:5 [Línea 4] El cuarto NUEVE, sin dividir, muestra una viga que se curva hacia arriba. Habrá buena fortuna. Si (el sujeto de ella) busca otra (ayuda que no sea la de la línea uno), habrá motivo de pesar.
+ICHING 28:6 [Línea 5] El quinto NUEVE, sin dividir, muestra un sauce marchito que produce flores, o a una esposa vieja en posesión de su esposo joven. No habrá ocasión ni de culpa ni de alabanza.
+ICHING 28:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto con extraordinaria (audacia) vadeando un arroyo, hasta que el agua le oculta la coronilla de la cabeza. Habrá desgracia, pero no motivo de culpa.
+ICHING 29:0 [䷜ Lo Abismal (Agua)]
+ICHING 29:1 [Dictamen] Khan, aquí repetido, muestra la posesión de sinceridad, mediante la cual la mente es penetrante. La acción (de acuerdo con esto) será de gran valor.
+ICHING 29:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto en el doble desfiladero, y (sin embargo) entrando en una caverna dentro de él. Habrá desgracia.
+ICHING 29:3 [Línea 2] El segundo NUEVE, sin dividir, muestra a su sujeto en todo el peligro del desfiladero. Obtendrá, sin embargo, un poco (de la liberación) que busca.
+ICHING 29:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto, ya sea que venga o vaya (descienda o ascienda), enfrentado a un desfiladero. Todo es peligro e inquietud para él. (Sus esfuerzos) lo llevarán a la caverna del hoyo. No debe haber acción (en tal caso).
+ICHING 29:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto (en un banquete), con (simplemente) una botella de licor, y una cesta secundaria de arroz, mientras (las copas y los cuencos) son (solo) de barro. Presenta sus lecciones importantes según lo admite la inteligencia (de su gobernante). Al final no habrá error.
+ICHING 29:6 [Línea 5] El quinto NUEVE, sin dividir, muestra el agua del desfiladero aún no llena, (de modo que pudiera fluir hacia afuera); pero pronto se pondrá orden. No habrá error.
+ICHING 29:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto atado con cuerdas de tres hebras o de dos hebras, y colocado en la espesura de espinos. Pero en tres años no aprende el curso que debe seguir. Habrá desgracia.
+ICHING 30:0 [䷝ Lo Adherente, Fuego]
+ICHING 30:1 [Dictamen] Lî indica que, (respecto a lo que denota), será ventajoso ser firme y correcto, y que así habrá curso libre y éxito. Que (su sujeto) alimente también (una docilidad como la de) la vaca, y habrá buena fortuna.
+ICHING 30:2 [Línea 1] El primer NUEVE, sin dividir, muestra a uno listo para moverse con pasos confusos. Pero al mismo tiempo pisa con reverencia, y no habrá equivocación.
+ICHING 30:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto en su lugar en amarillo. Habrá gran buena fortuna.
+ICHING 30:4 [Línea 3] El tercer NUEVE, sin dividir, muestra a su sujeto en una posición como la del sol que declina. En lugar de tocar su instrumento de barro, y cantar con él, profiere los gemidos de un anciano de ochenta años. Habrá desgracia.
+ICHING 30:5 [Línea 4] El cuarto NUEVE, sin dividir, muestra la manera de venir de su sujeto. ¡Cuán abrupta es, como con fuego, con muerte, para ser rechazado (por todos)!
+ICHING 30:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto como uno con lágrimas que fluyen en torrentes, y gimiendo de tristeza. Habrá buena fortuna.
+ICHING 30:7 [Línea 6] El NUEVE superior, sin dividir, muestra al rey empleando a su sujeto en sus expediciones punitivas. Logrando un (mérito) admirable, derrota (solo) a los jefes (de los rebeldes). Donde sus prisioneros no eran sus asociados, no castiga. No habrá error.
+ICHING 31:0 [䷞ La Influencia (Cortejo)]
+ICHING 31:1 [Dictamen] Hsien indica que, (al cumplirse las condiciones que implica), habrá curso libre y éxito. Su ventaja dependerá de ser firme y correcto, (como) al casarse con una joven. Habrá buena fortuna.
+ICHING 31:2 [Línea 1] El primer SEIS, dividido, muestra a uno que mueve los dedos gordos de los pies.
+ICHING 31:3 [Línea 2] El segundo SEIS, dividido, muestra a uno que mueve las pantorrillas de su pierna. Habrá desgracia. Si se mantiene (quieto en su lugar), habrá buena fortuna.
+ICHING 31:4 [Línea 3] El tercer NUEVE, sin dividir, muestra a uno que mueve sus muslos, y se aferra firmemente a aquellos a quienes sigue. Avanzar (de este modo) causará pesar.
+ICHING 31:5 [Línea 4] El cuarto NUEVE, sin dividir, muestra esa firme corrección que llevará a la buena fortuna, y evitará toda ocasión de arrepentimiento. Si su sujeto es inestable en sus movimientos, solo sus amigos seguirán su propósito.
+ICHING 31:6 [Línea 5] El quinto NUEVE, sin dividir, muestra a uno que mueve la carne a lo largo de la columna por encima del corazón. No habrá ocasión de arrepentimiento.
+ICHING 31:7 [Línea 6] El sexto SEIS, dividido, muestra a uno que mueve sus mandíbulas y su lengua.
+ICHING 32:0 [䷟ La Duración]
+ICHING 32:1 [Dictamen] Hăng indica progreso exitoso y ningún error (en lo que denota). Pero la ventaja vendrá de ser firme y correcto; y el movimiento en cualquier dirección será ventajoso.
+ICHING 32:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto profundamente (deseoso) de larga duración. Incluso con firme corrección habrá desgracia; no habrá ventaja en modo alguno.
+ICHING 32:3 [Línea 2] El segundo NUEVE, sin dividir, muestra que desaparece toda ocasión de arrepentimiento.
+ICHING 32:4 [Línea 3] El tercer NUEVE, sin dividir, muestra a uno que no mantiene continuamente su virtud. Hay quienes le imputarán esto como una vergüenza. Por firme que sea, habrá motivo de pesar.
+ICHING 32:5 [Línea 4] El cuarto NUEVE, sin dividir, muestra un campo donde no hay caza.
+ICHING 32:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto manteniendo continuamente la virtud que indica. En una esposa esto será afortunado; en un esposo, desgracia.
+ICHING 32:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto excitándose a sí mismo a una larga duración. Habrá desgracia.
+ICHING 33:0 [䷠ La Retirada]
+ICHING 33:1 [Dictamen] Thun indica progreso exitoso (en sus circunstancias). En pequeña medida (aún) será ventajoso ser firme y correcto.
+ICHING 33:2 [Línea 1] El primer SEIS, dividido, muestra una cola que se retira. La posición es peligrosa. No debe hacerse ningún movimiento en ninguna dirección.
+ICHING 33:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto aferrándose (a su propósito) con fuerza como por una (correa hecha de) piel de buey amarillo, que no puede romperse.
+ICHING 33:4 [Línea 3] El tercer NUEVE, indiviso, muestra a uno que se retira pero atado, —para su angustia y peligro. (Si tratara a quienes lo atan como en) el cuidado de un sirviente o una concubina, sería afortunado para él.
+ICHING 33:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto retirándose a pesar de sus gustos. En un hombre superior esto llevará a la buena fortuna; un hombre pequeño no puede alcanzar esto.
+ICHING 33:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto retirándose de manera admirable. Con firme corrección habrá buena fortuna.
+ICHING 33:7 [Línea 6] El sexto NUEVE, indiviso, muestra a su sujeto retirándose de manera noble. Será ventajoso en todo aspecto.
+ICHING 34:0 [䷡ El Poder de lo Grande]
+ICHING 34:1 [Dictamen] Tâ Kwang indica que (bajo las condiciones que simboliza) será ventajoso ser firme y correcto.
+ICHING 34:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto manifestando su fuerza en los dedos de los pies. Pero avanzar llevará al mal, —con toda certeza.
+ICHING 34:3 [Línea 2] El segundo NUEVE, indiviso, muestra que con firme corrección habrá buena fortuna.
+ICHING 34:4 [Línea 3] El tercer NUEVE, indiviso, muestra, en el caso de un hombre pequeño, a uno que usa toda su fuerza; y en el caso de un hombre superior, a uno cuya regla es no hacerlo. Aun con firme corrección la posición sería peligrosa. (El ejercicio de la fuerza en ella podría compararse con el caso de) un carnero que embiste contra una cerca y se le enredan los cuernos.
+ICHING 34:5 [Línea 4] El cuarto NUEVE, indiviso, muestra (un caso en el que) la firme corrección lleva a la buena fortuna, y desaparece el motivo de arrepentimiento. (Vemos) la cerca abierta sin que los cuernos se enreden. La fuerza es como la de los rayos de la rueda de un carro grande.
+ICHING 34:6 [Línea 5] El quinto SEIS, dividido, muestra a uno que pierde su carnero (su fuerza como la del carnero) en la facilidad de su posición. (Pero) no habrá motivo de arrepentimiento.
+ICHING 34:7 [Línea 6] El sexto SEIS, dividido, muestra (a uno que puede compararse con) el carnero que embiste contra la cerca, incapaz tanto de retroceder como de avanzar como desearía. No habrá ventaja en ningún aspecto; pero si se da cuenta de la dificultad (de su posición), habrá buena fortuna.
+ICHING 35:0 [䷢ El Progreso]
+ICHING 35:1 [Dictamen] En Žin vemos a un príncipe que asegura la tranquilidad (del pueblo) presentado por esa razón con numerosos caballos (por el rey), y recibido tres veces en un día en audiencias.
+ICHING 35:2 [Línea 1] El primer SEIS, dividido, muestra a uno que desea avanzar y (al mismo tiempo) es retenido. Que sea firme y correcto, y habrá buena fortuna. Si no se deposita confianza en él, que mantenga una mente amplia y generosa, y no habrá error.
+ICHING 35:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto con apariencia de avanzar y, sin embargo, de estar afligido. Si es firme y correcto, habrá buena fortuna. Recibirá esta gran bendición de su abuela.
+ICHING 35:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto con la confianza de todos (a su alrededor). Desaparecerá todo motivo de arrepentimiento.
+ICHING 35:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto con apariencia de avanzar, pero como una marmota. Por firme y correcto que sea, la posición es de peligro.
+ICHING 35:6 [Línea 5] El quinto SEIS, dividido, muestra cómo desaparece todo motivo de arrepentimiento (de su sujeto). (Pero) que no se preocupe por si fracasará o tendrá éxito. Avanzar será afortunado y ventajoso en todo sentido.
+ICHING 35:7 [Línea 6] El NUEVE superior, indiviso, muestra a uno que hace avanzar sus cuernos. Pero solo los usa para castigar a la (gente rebelde de su propia) ciudad. La posición es peligrosa, pero habrá buena fortuna. (Sin embargo), por firme y correcto que sea, habrá motivo de pesar.
+ICHING 36:0 [䷣ El Oscurecimiento de la Luz]
+ICHING 36:1 [Dictamen] Ming Î indica que (en las circunstancias que denota) será ventajoso darse cuenta de la dificultad (de la posición) y mantener la firme corrección.
+ICHING 36:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto, (en la condición indicada por) Ming Î, volando, pero con las alas caídas. Cuando el hombre superior (está considerando) su partida, puede estar tres días sin comer. Dondequiera que vaya, la gente de allí puede hablar (con burla de él).
+ICHING 36:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto, (en la condición indicada por) Ming Î, herido en el muslo izquierdo. Se salva por la fuerza de un caballo (veloz); y es afortunado.
+ICHING 36:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto, (en la condición indicada por) Ming Î, cazando en el sur y capturando al gran jefe (de la oscuridad). No debe apresurarse a hacer (todo) correcto (de una vez).
+ICHING 36:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto (recién) entrado en el lado izquierdo del vientre (de la tierra oscura). (Pero) es capaz de llevar a cabo la actitud apropiada (en la condición indicada por) Ming Î, saliendo por la puerta y el patio (del señor de la oscuridad).
+ICHING 36:6 [Línea 5] El quinto SEIS, dividido, muestra cómo el conde de Kî cumplió la condición indicada por Ming Î. Será ventajoso ser firme y correcto.
+ICHING 36:7 [Línea 6] El sexto SEIS, dividido, muestra el caso en que no hay luz, sino (solo) oscuridad. (Su sujeto) al principio había ascendido a (la cima de) el cielo; su futuro será entrar en la tierra.
+ICHING 37:0 [䷤ La Familia [El Clan]]
+ICHING 37:1 [Dictamen] Para (la realización de lo enseñado en) Kiâ Zăn, (o para la regulación de la familia), lo más ventajoso es que la esposa sea firme y correcta.
+ICHING 37:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto estableciendo normas restrictivas en su casa. Desaparecerá el motivo de arrepentimiento.
+ICHING 37:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto sin tomar nada sobre sí misma, sino atendiendo en su lugar central a la preparación de la comida. Por su firme corrección habrá buena fortuna.
+ICHING 37:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto (tratando) a los miembros de la casa con severidad estricta. Habrá motivo de arrepentimiento, habrá peligro, (pero) habrá (también) buena fortuna. Si la esposa y los hijos estuvieran con sonrisas burlonas y parloteando, al final habría motivo de pesar.
+ICHING 37:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto enriqueciendo a la familia. Habrá gran buena fortuna.
+ICHING 37:6 [Línea 5] El quinto NUEVE, indiviso, muestra la influencia del rey extendiéndose a su familia. No hay necesidad de ansiedad; habrá buena fortuna.
+ICHING 37:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto poseedor de sinceridad y revestido de majestad. Al final habrá buena fortuna.
+ICHING 38:0 [䷥ La Oposición]
+ICHING 38:1 [Dictamen] Khwei indica que, (a pesar de la condición de las cosas que denota), en asuntos pequeños habrá (aun así) buen éxito.
+ICHING 38:2 [Línea 1] El primer NUEVE, indiviso, muestra que (para su sujeto) desaparecerá el motivo de arrepentimiento. Ha perdido sus caballos, pero que no los busque; —volverán por sí mismos. Si se encuentra con hombres malos, no errará (al comunicarse con ellos).
+ICHING 38:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto encontrándose por casualidad con su señor en un pasaje apartado. No habrá error.
+ICHING 38:4 [Línea 3] En el tercer SEIS, dividido, vemos a uno cuyo carro es arrastrado hacia atrás, mientras los bueyes en él son empujados hacia atrás, y él mismo es sometido a que le afeiten la cabeza y le corten la nariz. No hay buen comienzo, pero habrá un buen final.
+ICHING 38:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto solitario en medio de la (prevaleciente) desunión. (Pero) se encuentra con el hombre bueno (representado por la primera línea), y mezclan sus deseos sinceros. La posición es de peligro, pero no habrá error.
+ICHING 38:6 [Línea 5] El quinto SEIS, dividido, muestra que (para su sujeto) desaparecerá el motivo de arrepentimiento. Con su pariente (y ministro se une estrecha y prontamente) como si mordiera un pedazo de piel. Cuando avance (con esta ayuda), ¿qué error puede haber?
+ICHING 38:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto solitario en medio de la (prevaleciente) desunión. (En el sujeto de la tercera línea, parece) ver un cerdo que lleva sobre el lomo una carga de lodo, (o imagina) que hay un carro lleno de fantasmas. Primero tensa su arco contra él y después lo destensa, (pues descubre) que no es un asaltante que venga a dañarlo, sino un pariente cercano. Al avanzar, encontrará (una agradable) lluvia, y habrá buena fortuna.
+ICHING 39:0 [䷦ La Obstrucción]
+ICHING 39:1 [Dictamen] En (el estado indicado por) Kien se encontrará ventaja en el suroeste, y lo contrario en el noreste. Será ventajoso (también) encontrarse con el gran hombre. (En estas circunstancias), con firmeza y corrección, habrá buena fortuna.
+ICHING 39:2 [Línea 1] Del primer SEIS, dividido, aprendemos que avanzar (por parte de su sujeto) llevará a (mayores) dificultades, mientras que permanecer quieto dará motivo de elogio.
+ICHING 39:3 [Línea 2] El segundo SEIS, dividido, muestra al ministro del rey luchando con dificultad tras dificultad, y no con miras a su propia ventaja.
+ICHING 39:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto avanzando, (pero solo) hacia (mayores) dificultades. Permanece quieto y regresa (con sus antiguos asociados).
+ICHING 39:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto avanzando, (pero solo) hacia (mayores) dificultades. Permanece quieto y se une (con el sujeto de la línea de arriba).
+ICHING 39:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto luchando con las mayores dificultades, mientras amigos vienen a ayudarlo.
+ICHING 39:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto avanzando, (solo para aumentar) las dificultades, mientras que permanecer quieto será (productivo de) gran (mérito). Habrá buena fortuna y será ventajoso encontrarse con el gran hombre.
+ICHING 40:0 [䷧ La Liberación]
+ICHING 40:1 [Dictamen] En (el estado indicado por) Kieh se encontrará ventaja en el suroeste. Si no se requieren (más) operaciones, habrá buena fortuna al regresar (a las condiciones anteriores). Si se requieren algunas operaciones, habrá buena fortuna al llevarlas a cabo temprano.
+ICHING 40:2 [Línea 1] El primer SEIS, dividido, muestra que su sujeto no cometerá error.
+ICHING 40:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto atrapando, en la caza, tres zorros y obteniendo las flechas amarillas (= doradas). Con firme corrección habrá buena fortuna.
+ICHING 40:4 [Línea 3] El tercer SEIS, dividido, muestra a un cargador con su carga, (aun así) viajando en un carro. (Solo) tentará a los ladrones a atacarlo. Por firme y correcto que (trate de) ser, habrá motivo de pesar.
+ICHING 40:5 [Línea 4] (Al sujeto de) el cuarto NUEVE, indiviso, (se le dice): 'Quita tus dedos de los pies. Los amigos vendrán (entonces), entre tú y ellos habrá confianza mutua'.
+ICHING 40:6 [Línea 5] El quinto SEIS, dividido, muestra (a su sujeto), el hombre superior (= el gobernante), cumpliendo su función de eliminar (todo lo que sea perjudicial para la idea del hexagrama), en cuyo caso habrá buena fortuna, y hasta los hombres pequeños mostrarán confianza en él.
+ICHING 40:7 [Línea 6] En el sexto SEIS, dividido, vemos a un príncipe feudal (con su arco) disparando a un halcón en lo alto de un muro alto, y acertándole. (El efecto de su acción) será ventajoso en todo sentido.
+ICHING 41:0 [䷨ La Disminución]
+ICHING 41:1 [Dictamen] En (lo denotado por) Sun, si hay sinceridad (en quien lo emplea), habrá gran buena fortuna: —libertad de error; firmeza y corrección que pueden mantenerse; y ventaja en cada movimiento que se haga. ¿En qué se empleará esta (sinceridad en el ejercicio de Sun)? (Incluso) en el sacrificio pueden presentarse dos canastas de grano, (aunque no haya nada más).
+ICHING 41:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto suspendiendo sus propios asuntos y apresurándose a irse (para ayudar al sujeto de la cuarta línea). No cometerá error, pero que considere hasta qué punto debe aportar de lo que es suyo (para el otro).
+ICHING 41:3 [Línea 2] El segundo NUEVE, indiviso, muestra que será ventajoso para su sujeto mantener una firme corrección, y que la acción de su parte será mala. Puede dar aumento (a su correlato) sin quitarse a sí mismo.
+ICHING 41:4 [Línea 3] El tercer SEIS, dividido, muestra cómo, de tres hombres que caminan juntos, el número disminuye en uno; y cómo uno, al caminar, encuentra a su amigo.
+ICHING 41:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto disminuyendo la dolencia bajo la cual trabaja, haciendo que (el sujeto de la primera línea) se apresure (a ayudarlo) y lo alegre. No habrá error.
+ICHING 41:6 [Línea 5] El quinto SEIS, dividido, muestra a personas añadiendo a (las reservas de) su sujeto diez pares de caparazones de tortuga, y no aceptando negativa alguna. Habrá gran buena fortuna.
+ICHING 41:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto dando aumento a otros sin quitarse a sí mismo. No habrá error. Con firme corrección habrá buena fortuna. Habrá ventaja en todo movimiento que se haga. Encontrará ministros más de los que se pueden contar por sus clanes.
+ICHING 42:0 [䷩ El Aumento]
+ICHING 42:1 [Dictamen] Yî indica que (en el estado que denota) habrá ventaja en todo movimiento que se emprenda, que será ventajoso (incluso) cruzar el gran río.
+ICHING 42:2 [Línea 1] El primer NUEVE, indiviso, muestra que será ventajoso para su sujeto, en su posición, hacer un gran movimiento. Si es grandemente afortunado, no se le imputará culpa.
+ICHING 42:3 [Línea 2] El segundo SEIS, dividido, muestra a personas añadiendo a las reservas de su sujeto diez pares de caparazones de tortuga cuyos oráculos no pueden ser contradichos. Que persevere en ser firme y correcto, y habrá buena fortuna. Que el rey, (con las virtudes así distinguidas), los emplee al presentar sus ofrendas a Dios, y habrá buena fortuna.
+ICHING 42:4 [Línea 3] El tercer SEIS, dividido, muestra el aumento dado a su sujeto por medio de lo que es malo, de modo que él (será conducido al bien) y estará sin culpa. Que sea sincero y siga el camino del Justo Medio, (así asegurará el reconocimiento del gobernante, como) un oficial que se anuncia a su príncipe por el símbolo de su rango.
+ICHING 42:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto siguiendo el curso debido. Su consejo a su príncipe es seguido. Se puede confiar en él con ventaja en un movimiento como el de trasladar la capital.
+ICHING 42:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto con corazón sincero buscando beneficiar (a todos los de abajo). No hay necesidad de preguntarlo; el resultado será gran buena fortuna. (Todos los de abajo) reconocerán con corazón sincero su bondad.
+ICHING 42:7 [Línea 6] En el sexto NUEVE, indiviso, vemos a uno a cuyo aumento nadie contribuirá, mientras muchos buscarán atacarlo. No observa ninguna regla regular en el orden de su corazón. Habrá mal.
+ICHING 43:0 [䷪ La Apertura (Resolución)]
+ICHING 43:1 [Dictamen] Kwâi requiere (en quien quiera cumplir su significado) la exhibición (de la culpa del delincuente) en la corte real, y un llamado sincero y ferviente (de simpatía y apoyo), con conciencia del peligro (que implica eliminar al criminal). Debe (también) hacer un anuncio en su propia ciudad, y mostrar que no será bueno recurrir de inmediato a las armas. (De esta manera) habrá ventaja en todo lo que emprenda.
+ICHING 43:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto en (el orgullo de) la fuerza avanzando con los dedos de los pies. Va hacia adelante, pero no tendrá éxito. Habrá motivo de culpa.
+ICHING 43:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto lleno de aprensión y apelando (por simpatía y ayuda). Tarde en la noche pueden (tomarse) medidas hostiles (contra él), pero no necesita estar ansioso por ellas.
+ICHING 43:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto (a punto de avanzar) con aspecto fuerte (y decidido). Habrá mal. (Pero) el hombre superior, empeñado en eliminar (al criminal), caminará solo y encontrará la lluvia, (hasta ser odiado por sus asociados propios) como si estuviera contaminado (por los otros). (Al final) no habrá culpa contra él.
+ICHING 43:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a uno a quien se le ha arrancado la piel de las nalgas, y que camina lenta y difícilmente. (Si pudiera actuar) como una oveja conducida (tras sus compañeras), la ocasión de arrepentimiento desaparecería. Pero aunque oiga estas palabras, no las creerá.
+ICHING 43:6 [Línea 5] El quinto NUEVE, indiviso, muestra (a los hombres pequeños como) un lecho de verdolaga, que debería ser arrancado de raíz con la mayor determinación. (Teniendo el sujeto de la línea tal determinación), su acción, en armonía con su posición central, no llevará a error ni culpa.
+ICHING 43:7 [Línea 6] El sexto SEIS, dividido, muestra a su sujeto sin ningún (ayudante) a quien llamar. Su fin será malo.
+ICHING 44:0 [䷫ Venir al Encuentro]
+ICHING 44:1 [Dictamen] Kâu muestra a una mujer que es atrevida y fuerte. No será bueno casarse con (tal) mujer.
+ICHING 44:2 [Línea 1] El primer SEIS, dividido, muestra cómo su sujeto debe ser mantenido (como un carruaje) atado y sujeto a un freno de metal, en cuyo caso, con firme corrección, habrá buena fortuna. (Pero) si se mueve en cualquier dirección, aparecerá el mal. Será (como) un cerdo flaco, que seguramente seguirá saltando de un lado a otro.
+ICHING 44:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto con una bolsa de pescado. No habrá error. Pero no será bueno dejar que (el sujeto de la primera línea) vaya hacia los invitados.
+ICHING 44:4 [Línea 3] El tercer NUEVE, indiviso, muestra a uno a quien se le ha arrancado la piel de las nalgas, de modo que camina con dificultad. La posición es peligrosa, pero no habrá gran error.
+ICHING 44:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto con su bolsa, pero sin pescado en ella. Esto dará lugar al mal.
+ICHING 44:6 [Línea 5] El quinto NUEVE, indiviso, (muestra a su sujeto como) un árbol de níspero extendiéndose sobre la calabaza (debajo de él). Si mantiene ocultas sus cualidades brillantes, (un buen desenlace) descenderá (como) del Cielo.
+ICHING 44:7 [Línea 6] El sexto NUEVE, indiviso, muestra a su sujeto recibiendo a otros con sus cuernos. Habrá ocasión de pesar, pero no habrá error.
+ICHING 45:0 [䷬ La Reunión [Concentración]]
+ICHING 45:1 [Dictamen] En (el estado denotado por) Žhui, el rey acudirá a su templo ancestral. Será ventajoso (también) encontrarse con el gran hombre; y entonces habrá progreso y éxito, aunque la ventaja debe venir por medio de la firme corrección. El uso de grandes víctimas conducirá a la buena fortuna; y en cualquier dirección en que se haga el movimiento, será ventajoso.
+ICHING 45:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto con un deseo sincero (de unión), pero incapaz de llevarlo a cabo, de modo que el desorden entra en la esfera de su unión. Si grita (pidiendo ayuda a su correlato propio), de pronto (sus lágrimas) darán lugar a sonrisas. No necesita preocuparse (por la dificultad temporal); al avanzar, no habrá error.
+ICHING 45:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto conducido hacia adelante (por su correlato). Habrá buena fortuna y libertad de error. Hay entera sinceridad, y en ese caso (incluso las pequeñas ofrendas del) sacrificio de primavera son aceptables.
+ICHING 45:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto esforzándose por la unión y pareciendo suspirar, pero sin encontrar ventaja en ninguna parte. Si avanza, no errará, aunque puede haber alguna pequeña causa de pesar.
+ICHING 45:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto en tal estado que, si es grandemente afortunado, no recibirá culpa.
+ICHING 45:6 [Línea 5] El quinto NUEVE, indiviso, muestra la unión (de todos) bajo su sujeto en el lugar de dignidad. No habrá error. Si algunos no tienen confianza en él, que cuide de que (su virtud) sea grande, duradera y firmemente correcta, y toda ocasión de arrepentimiento desaparecerá.
+ICHING 45:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto suspirando y llorando; pero no habrá error.
+ICHING 46:0 [䷭ El Empuje hacia Arriba]
+ICHING 46:1 [Dictamen] Shăng indica que (bajo sus condiciones) habrá gran progreso y éxito. Buscando por (las cualidades que implica) encontrarse con el gran hombre, su sujeto no necesita tener ansiedad. Avanzar hacia el sur será afortunado.
+ICHING 46:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto avanzando hacia arriba con la bienvenida (de los que están por encima de él). Habrá gran buena fortuna.
+ICHING 46:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto con esa sinceridad que hará aceptables incluso las (pequeñas) ofrendas del sacrificio de primavera. No habrá error.
+ICHING 46:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto ascendiendo hacia arriba (como a) una ciudad vacía.
+ICHING 46:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto empleado por el rey para presentar sus ofrendas en el monte Khî. Habrá buena fortuna; no habrá error.
+ICHING 46:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto firmemente correcto, y por lo tanto gozando de buena fortuna. Sube las escaleras (con toda la ceremonia debida).
+ICHING 46:7 [Línea 6] El sexto SEIS, dividido, muestra a su sujeto avanzando hacia arriba a ciegas. Se encontrará ventaja en un mantenimiento incesante de la firme corrección.
+ICHING 47:0 [䷮ La Opresión (Agotamiento)]
+ICHING 47:1 [Dictamen] En (la condición denotada por) Khwăn puede (todavía haber) progreso y éxito. Para el firme y correcto, el (realmente) gran hombre, habrá buena fortuna. No caerá en error. Si hace discursos, sus palabras no podrán hacerse buenas.
+ICHING 47:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto con las nalgas desnudas, oprimido bajo el tocón de un árbol. Entra en un valle oscuro, y por tres años no tiene perspectiva (de liberación).
+ICHING 47:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto oprimido en medio de su vino y sus manjares. Vienen a él pronto las cubiertas rojas para las rodillas (del gobernante). Será bueno para él (mantener su sinceridad como) en el sacrificio. Las operaciones activas (de su parte) llevarán al mal, pero estará libre de culpa.
+ICHING 47:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto oprimido ante una roca (ceñuda). Se aferra a las espinas. Entra en su palacio, y no ve a su esposa. Habrá mal.
+ICHING 47:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto procediendo muy lentamente (a ayudar al sujeto de la primera línea), que está oprimido por el carruaje adornado con metal frente a él. Habrá ocasión de pesar, pero el fin será bueno.
+ICHING 47:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto con la nariz y los pies cortados. Está oprimido por (sus ministros con sus) delantales escarlata. Sin embargo, es pausado en sus movimientos, y está satisfecho. Será bueno para él ser (tan sincero) como en el sacrificio (a los seres espirituales).
+ICHING 47:7 [Línea 6] El sexto SEIS, dividido, muestra a su sujeto oprimido, como si estuviera atado con enredaderas; o en una posición alta y peligrosa, y diciéndose (a sí mismo): «Si me muevo, me arrepentiré». Si se arrepiente de errores anteriores, habrá buena fortuna en su avance.
+ICHING 48:0 [䷯ El Pozo]
+ICHING 48:1 [Dictamen] (Mirando) Žing, (pensamos en) cómo (el sitio de) un pueblo puede cambiarse, mientras (la forma de) sus pozos no sufre cambio. (El agua de un pozo) nunca desaparece y nunca recibe (ningún gran) aumento, y los que vienen y los que van pueden sacar y gozar del beneficio. Si (la extracción) casi se ha logrado, pero, antes de que la cuerda haya llegado del todo al agua, el cubo se rompe, esto es malo.
+ICHING 48:2 [Línea 1] El primer SEIS, dividido, muestra un pozo tan lodoso que los hombres no beberán de él; o un pozo viejo al que ni las aves (ni otras criaturas) acuden.
+ICHING 48:3 [Línea 2] El segundo NUEVE, indiviso, muestra un pozo del que, por un agujero, el agua se escapa y fluye hacia los camarones (y tales criaturas pequeñas entre la hierba), o uno cuya agua se fuga de una canasta rota.
+ICHING 48:4 [Línea 3] El tercer NUEVE, indiviso, muestra un pozo, que ha sido limpiado, pero no se usa. Nuestros corazones se entristecen por esto, pues el agua podría sacarse y usarse. Si el rey fuera (solo) inteligente, tanto él como nosotros podríamos recibir el beneficio.
+ICHING 48:5 [Línea 4] El cuarto SEIS, dividido, muestra un pozo cuyo revestimiento está bien puesto. No habrá error.
+ICHING 48:6 [Línea 5] El quinto NUEVE, indiviso, muestra un pozo claro y límpido, (las aguas de) cuyo manantial frío son bebidas (libremente).
+ICHING 48:7 [Línea 6] El SEIS superior, dividido, muestra (el agua del) pozo llevada hasta arriba, a la que no se permite ser cubierta. Esto sugiere la idea de sinceridad. Habrá gran buena fortuna.
+ICHING 49:0 [䷰ La Revolución (Muda)]
+ICHING 49:1 [Dictamen] (Lo que sucede según lo indicado por) Ko solo se cree después de haberse realizado. Habrá gran progreso y éxito. La ventaja vendrá de ser firme y correcto. (En ese caso) la ocasión de arrepentimiento desaparecerá.
+ICHING 49:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto (como si estuviera) atado con la piel de un buey amarillo.
+ICHING 49:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto haciendo sus cambios después de que ha pasado algún tiempo. La acción emprendida será afortunada. No habrá error.
+ICHING 49:4 [Línea 3] El tercer NUEVE, indiviso, muestra que la acción que tome su sujeto será mala. Aunque sea firme y correcto, su posición es peligrosa. Si el cambio (que contempla) ha sido discutido plenamente tres veces, se le creerá.
+ICHING 49:5 [Línea 4] El cuarto NUEVE, indiviso, muestra que desaparece (de su sujeto) la ocasión de arrepentirse. Que se le crea; y aunque cambie las ordenanzas (existentes), habrá buena fortuna.
+ICHING 49:6 [Línea 5] El quinto NUEVE, indiviso, muestra al gran hombre (produciendo sus cambios) como el tigre (cuando) cambia (sus rayas). Antes de que adivine (y proceda a actuar), ya se ha depositado fe en él.
+ICHING 49:7 [Línea 6] El sexto SEIS, dividido, muestra al hombre superior produciendo sus cambios como el leopardo (cuando) cambia (sus manchas), mientras los hombres pequeños cambian sus rostros (y muestran su obediencia). Avanzar (ahora) llevaría al mal, pero habrá buena fortuna en mantenerse firme y correcto.
+ICHING 50:0 [䷱ El Caldero]
+ICHING 50:1 [Dictamen] Ting da el indicio de gran progreso y éxito.
+ICHING 50:2 [Línea 1] El primer SEIS, dividido, muestra el caldero volcado y sus pies hacia arriba. (Pero) habrá ventaja en que se deshaga de lo que había de malo en él. (O nos muestra) a la concubina (cuya posición mejora) por medio de su hijo. No habrá error.
+ICHING 50:3 [Línea 2] El segundo NUEVE, indiviso, muestra el caldero con las cosas (que se han de cocer) dentro. (Si su sujeto puede decir): «Mi enemigo me detesta, pero no puede acercarse a mí», habrá buena fortuna.
+ICHING 50:4 [Línea 3] El tercer NUEVE, indiviso, muestra el caldero con (los lugares de) sus asas cambiados. El progreso (de su sujeto) queda (así) detenido. La carne grasa del faisán (que está en el caldero) no será comida. Pero vendrá la lluvia (benéfica), y desaparecerán los motivos de arrepentimiento. Al final habrá buena fortuna.
+ICHING 50:5 [Línea 4] El cuarto NUEVE, indiviso, muestra el caldero con los pies rotos; y su contenido, destinado al uso del gobernante, volcado y derramado. Su sujeto se sonrojará de vergüenza. Habrá mal.
+ICHING 50:6 [Línea 5] El quinto SEIS, dividido, muestra el caldero con asas amarillas y anillos de metal en ellas. Habrá ventaja en ser firme y correcto.
+ICHING 50:7 [Línea 6] El sexto NUEVE, indiviso, muestra el caldero con anillos de jade. Habrá gran buena fortuna, y toda acción que se tome será ventajosa en todo sentido.
+ICHING 51:0 [䷲ Lo que Despierta (Conmoción, Trueno)]
+ICHING 51:1 [Dictamen] Kăn da el indicio de facilidad y desarrollo. Cuando llegue (el tiempo del) movimiento (que indica), (el sujeto del hexagrama) se hallará mirando con aprensión, y sin embargo sonriendo y hablando alegremente. Cuando el movimiento (como un estampido de trueno) aterre a todos en cien lî a la redonda, él será (como el adorador sincero) que no (se sobresalta hasta) soltar su cucharón y (su copa de) licores del sacrificio.
+ICHING 51:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto, cuando se acerca el movimiento, mirando alrededor con aprensión, y después sonriendo y hablando alegremente. Habrá buena fortuna.
+ICHING 51:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto, cuando se acerca el movimiento, en una posición de peligro. Juzga mejor soltar los artículos (que posee) y ascender a una altura muy elevada. No hay ocasión de que persiga (las cosas que ha soltado); en siete días las encontrará.
+ICHING 51:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto consternado en medio de los movimientos sobresaltantes que ocurren. Si esos movimientos lo excitan a la acción (correcta), no habrá error.
+ICHING 51:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto, en medio de los movimientos sobresaltantes, hundiéndose de espaldas (más hondo) en el lodo.
+ICHING 51:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto yendo y viniendo en medio de los movimientos sobresaltantes (del tiempo), y siempre en peligro; pero quizá no sufra pérdida, y encuentre asuntos (que pueda llevar a cabo).
+ICHING 51:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto, en medio de los movimientos sobresaltantes (del tiempo), en consternación sin aliento y mirando a su alrededor con aprensión temblorosa. Si actúa, habrá mal. Si, mientras los movimientos sobresaltantes no han alcanzado su propia persona ni su vecindad, (tomara precauciones), no habría error, aunque sus parientes pudieran (aun así) hablar contra él.
+ICHING 52:0 [䷳ Mantenerse Quieto, la Montaña]
+ICHING 52:1 [Dictamen] Cuando el reposo de uno es como el de la espalda, y pierde toda conciencia de sí mismo; cuando camina en su patio y no ve a ninguna (de las personas) en él, no habrá error.
+ICHING 52:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto manteniendo en reposo los dedos de sus pies. No habrá error; pero será ventajoso para él ser persistentemente firme y correcto.
+ICHING 52:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto manteniendo en reposo las pantorrillas de sus piernas. No puede ayudar (al sujeto de la línea de arriba) a quien sigue, y está insatisfecho en su mente.
+ICHING 52:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto manteniendo en reposo sus lomos, y separando las costillas (del cuerpo de abajo). La situación es peligrosa, y el corazón arde con excitación reprimida.
+ICHING 52:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto manteniendo en reposo su tronco. No habrá error.
+ICHING 52:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto manteniendo en reposo sus mandíbulas, de modo que sus palabras son (todas) ordenadas. La ocasión de arrepentirse desaparecerá.
+ICHING 52:7 [Línea 6] El sexto NUEVE, indiviso, muestra a su sujeto manteniendo devotamente su quietud. Habrá buena fortuna.
+ICHING 53:0 [䷴ El Desarrollo (Progreso Gradual)]
+ICHING 53:1 [Dictamen] Kien nos sugiere el matrimonio de una joven, y la buena fortuna (que lo acompaña). Habrá ventaja en ser firme y correcto.
+ICHING 53:2 [Línea 1] El primer SEIS, dividido, muestra a los gansos silvestres acercándose gradualmente a la orilla. Un joven oficial (en circunstancias semejantes) estará en una posición de peligro, y se hablará contra él; pero no habrá error.
+ICHING 53:3 [Línea 2] El segundo SEIS, dividido, muestra a los gansos acercándose gradualmente a las grandes rocas, donde comen y beben alegremente y a gusto. Habrá buena fortuna.
+ICHING 53:4 [Línea 3] El tercer NUEVE, indiviso, los muestra avanzados gradualmente hasta las llanuras secas. (Sugiere también la idea de) un esposo que va a una expedición de la que no regresa, y de una esposa que está embarazada, pero no alimentará a su hijo. Habrá mal. (El caso simbolizado) podría ser ventajoso para resistir a los saqueadores.
+ICHING 53:5 [Línea 4] El cuarto SEIS, dividido, muestra a los gansos avanzados gradualmente hasta los árboles. Pueden posarse en las ramas planas. No habrá error.
+ICHING 53:6 [Línea 5] El quinto NUEVE, indiviso, muestra a los gansos avanzados gradualmente hasta el montículo alto. (Sugiere la idea de) una esposa que durante tres años no queda embarazada; pero al final el resultado natural no puede impedirse. Habrá buena fortuna.
+ICHING 53:7 [Línea 6] El sexto NUEVE, indiviso, muestra a los gansos avanzados gradualmente hasta las grandes alturas (de más allá). Sus plumas pueden usarse como adornos. Habrá buena fortuna.
+ICHING 54:0 [䷵ La Doncella que se Casa]
+ICHING 54:1 [Dictamen] Kwei Mei indica que (bajo las condiciones que denota) la acción será mala, y de ningún modo ventajosa.
+ICHING 54:2 [Línea 1] El primer NUEVE, indiviso, muestra a la hermana menor casada en una posición auxiliar respecto a la verdadera esposa. (Sugiere la idea de) una persona coja de una pierna que aun así logra caminar con esfuerzo. Avanzar será afortunado.
+ICHING 54:3 [Línea 2] El segundo NUEVE, indiviso, la muestra ciega de un ojo, y sin embargo capaz de ver. Habrá ventaja en que mantenga la firme corrección de una viuda solitaria.
+ICHING 54:4 [Línea 3] El tercer SEIS, dividido, muestra a la hermana menor que iba a ser casada en una posición humilde. Regresa y acepta una posición auxiliar.
+ICHING 54:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a la hermana menor que ha de casarse prolongando el tiempo. Puede tardar en casarse, pero el tiempo llegará.
+ICHING 54:6 [Línea 5] El quinto SEIS, dividido, nos recuerda el matrimonio de la hermana menor de (el rey) Tî-yî, cuando las mangas de la princesa no igualaban a las de la hermana (aún) menor que la acompañaba en calidad inferior. (El caso sugiere el pensamiento de) la luna casi llena. Habrá buena fortuna.
+ICHING 54:7 [Línea 6] El sexto SEIS, dividido, muestra a la joven llevando la canasta, pero sin nada en ella, y al caballero sacrificando la oveja, pero sin que fluya sangre de ella. No habrá ventaja de ningún modo.
+ICHING 55:0 [䷶ La Abundancia]
+ICHING 55:1 [Dictamen] Făng indica progreso y desarrollo. Cuando un rey ha alcanzado el punto (que el nombre denota), no hay ocasión de estar ansioso (por temor a un cambio). Que sea como el sol al mediodía.
+ICHING 55:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto encontrándose con su compañero. Aunque ambos son del mismo carácter, no habrá error. Avanzar suscitará aprobación.
+ICHING 55:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto rodeado de pantallas tan grandes y gruesas que al mediodía puede ver desde ellas la constelación del Bushel. Si va (y trata de iluminar a su gobernante, así emblemado), hará que se le vea con sospecha y desagrado. Que atesore su sentimiento de sincera devoción para que así pueda mover (la mente de su gobernante), y habrá buena fortuna.
+ICHING 55:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto con una pantalla (adicional) de un estandarte grande y grueso, a través de la cual al mediodía puede ver la (pequeña) estrella Mei. (En la oscuridad) se rompe el brazo derecho; pero no habrá error.
+ICHING 55:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto en una tienda tan grande y gruesa que al mediodía puede ver desde ella la constelación del Bushel. Pero se encuentra con el sujeto de la (primera) línea, indiviso como él. Habrá buena fortuna.
+ICHING 55:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto trayendo a su alrededor a los hombres de brillante capacidad. Habrá ocasión de felicitaciones y elogios. Habrá buena fortuna.
+ICHING 55:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto con su casa hecha grande, pero sirviendo solo como pantalla para su hogar. Cuando mira su puerta, está tranquila, y no hay nadie cerca de ella. Durante tres años no se ve a nadie. Habrá mal.
+ICHING 56:0 [䷷ El Viajero]
+ICHING 56:1 [Dictamen] Lü indica que (en la condición que denota) puede haber algún pequeño logro y progreso. Si el extraño o viajero es firme y correcto como debe ser, habrá buena fortuna.
+ICHING 56:2 [Línea 1] El primer SEIS, dividido, muestra al extraño mezquino y mezquinamente ocupado. Es así como atrae sobre sí (más) calamidad.
+ICHING 56:3 [Línea 2] El segundo SEIS, dividido, muestra al extraño, ocupando su posada, llevando consigo sus medios de sustento, y provisto de sirvientes buenos y confiables.
+ICHING 56:4 [Línea 3] El tercer NUEVE, indiviso, muestra al extraño, quemando su posada, y habiendo perdido a sus sirvientes. Por firme y correcto que (trate de) ser, estará en peligro.
+ICHING 56:5 [Línea 4] El cuarto NUEVE, indiviso, muestra al viajero en un lugar de descanso, teniendo (también) los medios de sustento y el hacha, (pero aun diciendo): «No estoy a gusto en mi mente».
+ICHING 56:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto disparando a un faisán. Perderá su flecha, pero al final obtendrá elogios y un cargo (alto).
+ICHING 56:7 [Línea 6] El sexto NUEVE, indiviso, sugiere la idea de un pájaro quemando su nido. El extraño, (así representado), primero ríe y luego grita. Ha perdido su docilidad (como de buey) demasiado pronto y fácilmente. Habrá mal.
+ICHING 57:0 [䷸ Lo Suave (Lo Penetrante, el Viento)]
+ICHING 57:1 [Dictamen] Sun indica que (bajo las condiciones que denota) habrá algún pequeño logro y progreso. Habrá ventaja en avanzar en cualquier dirección. Será ventajoso (también) ver al gran hombre.
+ICHING 57:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto (ora) avanzando, (ora) retrocediendo. Sería ventajoso para él tener la firme corrección de un soldado valiente.
+ICHING 57:3 [Línea 2] El segundo NUEVE, indiviso, muestra al representante de Sun debajo de un diván, y empleando adivinos y exorcistas de un modo rayano en la confusión. Habrá buena fortuna y ningún error.
+ICHING 57:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto penetrando (solo) mediante esfuerzos violentos y repetidos. Habrá ocasión de pesar.
+ICHING 57:5 [Línea 4] El cuarto SEIS, dividido, muestra que toda ocasión de arrepentimiento (en su sujeto) ha pasado. Él toma la caza para su triple uso en su cacería.
+ICHING 57:6 [Línea 5] El quinto NUEVE, indiviso, muestra que con firme corrección habrá buena fortuna (para su sujeto). Toda ocasión de arrepentimiento desaparecerá, y todos sus movimientos serán ventajosos. Puede que no haya habido un (buen) principio, pero habrá un (buen) fin. Tres días antes de hacer cualquier cambio, (que dé aviso de ellos); y tres días después, (que los reconsidere). Habrá (así) buena fortuna.
+ICHING 57:7 [Línea 6] El sexto NUEVE, indiviso, muestra al representante de la penetración debajo de un diván, y habiendo perdido el hacha con la que ejecutaba sus decisiones. Por firme y correcto que (trate de) ser, habrá mal.
+ICHING 58:0 [䷹ Lo Gozoso, el Lago]
+ICHING 58:1 [Dictamen] Tui indica que (bajo sus condiciones) habrá progreso y logro. (Pero) será ventajoso ser firme y correcto.
+ICHING 58:2 [Línea 1] El primer NUEVE, indiviso, muestra el placer de la armonía (interior). Habrá buena fortuna.
+ICHING 58:3 [Línea 2] El segundo NUEVE, indiviso, muestra el placer que surge de la sinceridad (interior). Habrá buena fortuna. La ocasión de arrepentimiento desaparecerá.
+ICHING 58:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto atrayendo a su alrededor todo lo que puede dar placer. Habrá mal.
+ICHING 58:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto deliberando sobre en qué buscar su placer, y sin estar en reposo. Él bordea lo que sería perjudicial, pero habrá causa de alegría.
+ICHING 58:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto confiando en uno que lo perjudicaría. La situación es peligrosa.
+ICHING 58:7 [Línea 6] El SEIS superior, dividido, muestra el placer de su sujeto en guiar y atraer a otros.
+ICHING 59:0 [䷺ Dispersión [Disolución]]
+ICHING 59:1 [Dictamen] Hwân indica que (bajo sus condiciones) habrá progreso y éxito. El rey va a su templo ancestral; y será ventajoso cruzar la gran corriente. Será ventajoso ser firme y correcto.
+ICHING 59:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto ocupado en rescatar (del mal inminente) y teniendo (la ayuda de) un caballo fuerte. Habrá buena fortuna.
+ICHING 59:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto, en medio de la dispersión, apresurándose a su recurso (para su seguridad). Toda ocasión de arrepentimiento desaparecerá.
+ICHING 59:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto descartando toda consideración por su propia persona. No habrá ocasión de arrepentimiento.
+ICHING 59:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto dispersando a los (diferentes) partidos (en el estado); lo que lleva a gran buena fortuna. De la dispersión (él reúne de nuevo a hombres buenos que se destacan, una multitud) como un montículo, que es lo que los hombres comunes no habrían pensado.
+ICHING 59:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto en medio de la dispersión emitiendo sus grandes anuncios como la transpiración (fluye de su cuerpo). Él dispersa en el extranjero (también) las acumulaciones en los graneros reales. No habrá error.
+ICHING 59:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto disponiendo de (lo que pueden llamarse) sus heridas sangrientas, y yéndose y separándose de sus temores ansiosos. No habrá error.
+ICHING 60:0 [䷻ Limitación]
+ICHING 60:1 [Dictamen] Kieh indica que (bajo sus condiciones) habrá progreso y logro. (Pero) si las regulaciones (que prescribe) son severas y difíciles, no pueden ser permanentes.
+ICHING 60:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto sin salir del patio fuera de su puerta. No habrá error.
+ICHING 60:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto sin salir del patio dentro de su portón. Habrá mal.
+ICHING 60:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto sin apariencia de observar las regulaciones (adecuadas), en cuyo caso lo veremos lamentándose. Pero no habrá nadie a quien culpar (sino a sí mismo).
+ICHING 60:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto tranquila y naturalmente (atento a todas) las regulaciones. Habrá progreso y éxito.
+ICHING 60:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto promulgando sus regulaciones dulce y aceptablemente. Habrá buena fortuna. El progreso hacia adelante con ellas dará motivo de admiración.
+ICHING 60:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto promulgando regulaciones severas y difíciles. Aun con firmeza y corrección habrá mal. Pero aunque habrá causa de arrepentimiento, este (con el tiempo) desaparecerá.
+ICHING 61:0 [䷼ Verdad Interior]
+ICHING 61:1 [Dictamen] Kung Fû (mueve incluso a) cerdos y peces, y lleva a buena fortuna. Habrá ventaja en cruzar la gran corriente. Habrá ventaja en ser firme y correcto.
+ICHING 61:2 [Línea 1] El primer NUEVE, indiviso, muestra a su sujeto descansando (en sí mismo). Habrá buena fortuna. Si buscara a algún otro, no encontraría descanso.
+ICHING 61:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto (como) la grulla que grita en su retiro oculto, y sus crías respondiéndole. (Es como si se dijera): «Tengo una copa de buen licor», (y la respuesta fuera): «Participaré de ella contigo».
+ICHING 61:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto habiéndose encontrado con su compañero. Ahora toca su tambor, y ahora deja de hacerlo. Ahora llora, y ahora canta.
+ICHING 61:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto (como) la luna casi llena, y (como) un caballo (en un carruaje) cuyo compañero desaparece. No habrá error.
+ICHING 61:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto perfectamente sincero, y uniendo (a otros) a él en la unión más estrecha. No habrá error.
+ICHING 61:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto en un gallo (tratando de) subir al cielo. Aun con firme corrección habrá mal.
+ICHING 62:0 [䷽ Preponderancia de lo Pequeño]
+ICHING 62:1 [Dictamen] Hsiâo Kwo indica que (en las circunstancias que implica) habrá progreso y logro. Pero será ventajoso ser firme y correcto. (Lo que el nombre denota) puede hacerse en asuntos pequeños, pero no en asuntos grandes. (Es como) las notas que bajan de un pájaro en vuelo;—descender es mejor que ascender. Habrá (de este modo) gran buena fortuna.
+ICHING 62:2 [Línea 1] El primer SEIS, dividido, sugiere (la idea de) un pájaro volando, (y ascendiendo) hasta que el resultado es malo.
+ICHING 62:3 [Línea 2] El segundo SEIS, dividido, muestra a su sujeto pasando junto a su abuelo, y encontrándose con su abuela; sin intentar nada contra su gobernante, sino encontrándose con él como su ministro. No habrá error.
+ICHING 62:4 [Línea 3] El tercer NUEVE, indiviso, muestra a su sujeto sin tomar precauciones extraordinarias contra el peligro; y algunos en consecuencia encontrando oportunidad de asaltarlo y perjudicarlo. Habrá mal.
+ICHING 62:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto sin caer en error, sino cumpliendo (la exigencia de su situación), sin excederse (en su curso natural). Si avanza, habrá peligro, y debe ser cauteloso. No hay ocasión de estar usando la firmeza perpetuamente.
+ICHING 62:6 [Línea 5] El quinto SEIS, dividido, (sugiere la idea) de nubes densas, pero sin lluvia, viniendo de nuestras fronteras en el oeste. También (muestra) al príncipe disparando su flecha, y tomando al pájaro en una cueva.
+ICHING 62:7 [Línea 6] El sexto SEIS, dividido, muestra a su sujeto sin cumplir (la exigencia de su situación), y excediéndose (en su curso adecuado). (Sugiere la idea de) un pájaro volando muy alto. Habrá mal. El caso es lo que se llama uno de calamidad y perjuicio autoproducido.
+ICHING 63:0 [䷾ Después de la Consumación]
+ICHING 63:1 [Dictamen] Kî Žî indica progreso y éxito en asuntos pequeños. Habrá ventaja en ser firme y correcto. Ha habido buena fortuna al principio; puede haber desorden al final.
+ICHING 63:2 [Línea 1] El primer NUEVE, indiviso, (muestra a su sujeto como un conductor) que arrastra hacia atrás su rueda, (o como un zorro) que se ha mojado la cola. No habrá error.
+ICHING 63:3 [Línea 2] El segundo SEIS, dividido, (muestra a su sujeto como) una esposa que ha perdido su pantalla (del carruaje). No hay ocasión de ir en su busca. En siete días la encontrará.
+ICHING 63:4 [Línea 3] El tercer NUEVE, indiviso, (sugiere el caso de) Kâo Žung, que atacó la región de los Demonios, pero tardó tres años en someterla. Los hombres pequeños no deben ser empleados (en tales empresas).
+ICHING 63:5 [Línea 4] El cuarto SEIS, dividido, muestra a su sujeto con trapos provistos contra cualquier filtración (en su bote), y en guardia todo el día.
+ICHING 63:6 [Línea 5] El quinto NUEVE, indiviso, muestra a su sujeto (como) el vecino en el este que sacrifica un buey (para su sacrificio); pero esto no es igual al (pequeño) sacrificio de primavera del vecino en el oeste, cuya sinceridad recibe la bendición.
+ICHING 63:7 [Línea 6] El SEIS superior, dividido, muestra a su sujeto con (incluso) su cabeza sumergida. La posición es peligrosa.
+ICHING 64:0 [䷿ Antes de la Consumación]
+ICHING 64:1 [Dictamen] Wei Žî indica progreso y éxito (en las circunstancias que implica). (Vemos) un zorro joven que casi ha cruzado (la corriente), cuando su cola se sumerge. No habrá ventaja en ningún sentido.
+ICHING 64:2 [Línea 1] El primer SEIS, dividido, muestra a su sujeto (como un zorro) cuya cola se sumerge. Habrá ocasión de pesar.
+ICHING 64:3 [Línea 2] El segundo NUEVE, indiviso, muestra a su sujeto arrastrando hacia atrás su rueda (del carruaje). Con firmeza y corrección habrá buena fortuna.
+ICHING 64:4 [Línea 3] El tercer SEIS, dividido, muestra a su sujeto, con (el estado de cosas) aún no remediado, avanzando; lo que llevará al mal. Pero habrá ventaja en (tratar de) cruzar la gran corriente.
+ICHING 64:5 [Línea 4] El cuarto NUEVE, indiviso, muestra a su sujeto obteniendo buena fortuna por firme corrección, de modo que toda ocasión de arrepentimiento desaparece. Que se anime, como si estuviera invadiendo la región de los Demonios, donde durante tres años le vendrán recompensas (a él y a sus tropas) del gran reino.
+ICHING 64:6 [Línea 5] El quinto SEIS, dividido, muestra a su sujeto obteniendo buena fortuna por firme corrección, y sin tener ocasión de arrepentimiento. (Vemos en él) el brillo de un hombre superior, y la posesión de sinceridad. Habrá buena fortuna.
+ICHING 64:7 [Línea 6] El NUEVE superior, indiviso, muestra a su sujeto lleno de confianza y por lo tanto festejando (tranquilamente). No habrá error. (Si) atesora esta confianza, hasta que (sea como el zorro que) sumerge su cabeza, fallará en lo que es correcto.
