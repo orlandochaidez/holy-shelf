@@ -744,7 +744,7 @@ const ES = {
   "Complete sacred texts, free to read — neutral and unedited.":"Textos sagrados completos, gratis — neutral y sin editar.",
   "✦ Open a random passage":"✦ Abrir un pasaje al azar",
   "Search every shelf":"Buscar en todo el estante",
-  "Continue reading":"Seguir leyendo","Continue":"Continuar",
+  "Continue reading":"Seguir leyendo","Recently opened":"Abiertos recientemente","Continue":"Continuar",
   "Filter the shelf — title, tradition, topic…":"Filtrar el estante — título, tradición, tema…",
   "On the shelf now":"Ya en el estante","Next shelves":"Próximos estantes",
   "No books match —":"Ningún libro coincide —","reset filters":"restablecer filtros",
@@ -896,6 +896,9 @@ function renderHome(){
       <input id="shelf-filter" type="search" placeholder="${t("Filter the shelf — title, tradition, topic…")}" aria-label="Filter the shelf">
       <div class="filter-pills">${traditions.map((tr,i)=>`<button type="button" data-filter="${esc(tr)}" aria-pressed="${i===0}">${esc(tr === "All" ? t("All") : tradName(tr))}</button>`).join("")}</div>
     </div>
+    ${(()=>{const recent=store.get("holy-shelf-recent",[]).filter(r=>WORKS[r.workId]);
+      return recent.length ? `<div class="shelf-label">${t("Recently opened")}</div>
+    <div class="shelf featured">${recent.map(r=>{const w=WORKS[r.workId];return `<section class="book-card"><a class="cover" style="background:${COVER_COLORS[r.workId]||"#334155"}" href="${esc(r.hash)}" aria-label="Continue ${esc(w.title)}"><span class="glyph" aria-hidden="true">${w.glyph}</span><span class="cover-title">${esc(workTitle(r.workId, w))}</span><span class="cover-trad">${esc(tradName(w.tradition))}</span></a><h2>${esc(workTitle(r.workId, w))}</h2><div class="tradition">${esc(r.label.split("·").slice(1).join("·").trim())}</div></section>`;}).join("")}</div>` : "";})()}
     <div class="shelf-label">${t("Start here")}</div>
     <div class="shelf featured">${["bible","tanakh","quran","talmud","dss","hindu"].filter(id=>WORKS[id]).map(id=>{const w=WORKS[id];return `<section class="book-card" data-tradition="${esc(w.tradition)}" data-search="${esc((w.title+" "+w.tradition).toLowerCase())}"><a class="cover" style="background:${COVER_COLORS[id]||"#334155"}" href="${readHash(id, Object.keys(w.versions)[0], w.defaultBook, 1)}" aria-label="Read ${esc(w.title)}"><span class="glyph" aria-hidden="true">${w.glyph}</span><span class="cover-title">${esc(workTitle(id, w))}</span><span class="cover-trad">${esc(tradName(w.tradition))}</span></a><h2>${esc(workTitle(id, w))}</h2><div class="tradition">${esc(tradName(w.tradition))}</div></section>`;}).join("")}</div>
     <div class="shelf-label">${t("On the shelf now")}</div>
@@ -1045,6 +1048,9 @@ async function renderReader(workId, versionId, code, chapter, verse){
   readerState = {workId, versionId, code, chapter, compareId};
   const label = `${work.title} · ${version.short} · ${refLabel(workId, code, chapter)}`;
   store.set("holy-shelf-last", {hash:readHash(workId, versionId, code, chapter), label});
+  const recent = store.get("holy-shelf-recent", []).filter(r => r.workId !== workId);
+  recent.unshift({workId, hash:readHash(workId, versionId, code, chapter), label});
+  store.set("holy-shelf-recent", recent.slice(0, 6));
 
   const flat = [];
   for (const c of parsed.order){
