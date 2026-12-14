@@ -1,0 +1,179 @@
+# Catecismo Menor de Lutero — traducción del Estante Sagrado desde el inglés de Robert E. Smith, asistida por IA.
+# Capítulos = las 6 partes principales + 3 apéndices.
+CATECHISM 1:0 [I. Los Diez Mandamientos. La manera sencilla en que un padre debe presentarlos a su familia]
+CATECHISM 1:1 El primer mandamiento
+CATECHISM 1:2 No debes tener otros dioses. (Éxodo 20:3)
+CATECHISM 1:3 ¿Qué significa esto?
+CATECHISM 1:4 Debemos temer, amar y confiar en Dios más que en cualquier otra cosa.
+CATECHISM 1:5 El segundo mandamiento
+CATECHISM 1:6 No debes usar mal el nombre de tu Dios. (Éxodo 20:7)
+CATECHISM 1:7 ¿Qué significa esto?
+CATECHISM 1:8 Debemos temer y amar a Dios, para no usar Su nombre para maldecir, jurar, hacer hechizos, mentir o engañar, sino para invocarlo a Él, orarle, alabarlo y darle gracias en todo tiempo de aflicción.
+CATECHISM 1:9 El tercer mandamiento
+CATECHISM 1:10 Debes guardar santo el día de reposo. (Éxodo 20:8)
+CATECHISM 1:11 ¿Qué significa esto?
+CATECHISM 1:12 Debemos temer y amar a Dios, para no menospreciar la predicación ni la Palabra de Dios, sino tenerla por santa, escucharla de buena gana y aprenderla.
+CATECHISM 1:13 El cuarto mandamiento
+CATECHISM 1:14 Debes honrar a tu padre y a tu madre. [Para que te vaya bien y vivas mucho tiempo en la tierra]. (Éxodo 20:12)
+CATECHISM 1:15 ¿Qué significa esto?
+CATECHISM 1:16 Debemos temer y amar a Dios, para no menospreciar a nuestros padres ni a nuestros superiores, ni hacerlos enojar, sino honrarlos, servirlos, obedecerlos, amarlos y valorarlos.
+CATECHISM 1:17 El quinto mandamiento
+CATECHISM 1:18 No debes matar. (Éxodo 20:13)
+CATECHISM 1:19 ¿Qué significa esto?
+CATECHISM 1:20 Debemos temer y amar a Dios, para no dañar ni herir el cuerpo de nuestro prójimo, sino ayudarlo y cuidarlo cuando esté enfermo.
+CATECHISM 1:21 El sexto mandamiento
+CATECHISM 1:22 No debes cometer adulterio. (Éxodo 20:14)
+CATECHISM 1:23 ¿Qué significa esto?
+CATECHISM 1:24 Debemos temer y amar a Dios, para que nuestras palabras y acciones sean limpias y decentes, y para que cada uno ame y honre a su cónyuge.
+CATECHISM 1:25 El séptimo mandamiento
+CATECHISM 1:26 No debes robar. (Éxodo 20:15)
+CATECHISM 1:27 ¿Qué significa esto?
+CATECHISM 1:28 Debemos temer y amar a Dios, para no quitarle a nuestro prójimo su dinero ni sus bienes, ni obtenerlos con fraude o vendiéndole productos mal hechos, sino ayudarlo a mejorar y proteger sus bienes y su trabajo.
+CATECHISM 1:29 El octavo mandamiento
+CATECHISM 1:30 No debes decir mentiras sobre tu prójimo. (Éxodo 20:16)
+CATECHISM 1:31 ¿Qué significa esto?
+CATECHISM 1:32 Debemos temer y amar a Dios, para no engañar mintiendo, traicionando, calumniando ni arruinando la reputación de nuestro prójimo, sino defenderlo, hablar bien de él y ver el mejor lado de todo lo que hace.
+CATECHISM 1:33 El noveno mandamiento
+CATECHISM 1:34 No debes desear la casa de tu prójimo. (Éxodo 20:17)
+CATECHISM 1:35 ¿Qué significa esto?
+CATECHISM 1:36 Debemos temer y amar a Dios, para no tratar de quitarle a nuestro prójimo su herencia o su casa con engaños, ni tomarla fingiendo tener derecho a ella, etc., sino ayudarlo a conservarla y mejorarla.
+CATECHISM 1:37 El décimo mandamiento
+CATECHISM 1:38 No debes desear la esposa de tu prójimo, ni su criado, ni su criada, ni sus animales, ni nada de lo que le pertenece. (Éxodo 20:17)
+CATECHISM 1:39 ¿Qué significa esto?
+CATECHISM 1:40 Debemos temer y amar a Dios, para no soltar el ganado de nuestro prójimo, ni quitarle a sus empleados, ni seducir a su esposa, sino animarlos a quedarse y hacer lo que deben hacer.
+CATECHISM 1:41 La conclusión de los mandamientos
+CATECHISM 1:42 ¿Qué nos dice Dios sobre todos estos mandamientos?
+CATECHISM 1:43 Esto es lo que Él dice: «Yo soy el Señor, tu Dios. Soy un Dios celoso. Aflijo a los nietos y bisnietos de los que me odian con el pecado de sus antepasados. Pero hago íntegros a los que me aman por mil generaciones». (Éxodo 20:5)
+CATECHISM 1:44 ¿Qué quiere decir esto?
+CATECHISM 1:45 Dios amenaza con castigar a todos los que quebrantan estos mandamientos. Por eso debemos temer Su ira y no quebrantar tales mandamientos. Pero Él promete gracia y todo bien a los que guardan tales mandamientos. Por eso, nosotros también debemos amarlo, confiar en Él y hacer de buena gana lo que Sus mandamientos exigen.
+CATECHISM 2:0 [II. El Credo. La manera sencilla en que un padre debe presentarlo a su familia]
+CATECHISM 2:1 El primer artículo: sobre la creación
+CATECHISM 2:2 Creo en Dios Padre Todopoderoso, Creador del cielo y de la tierra.
+CATECHISM 2:3 ¿Qué significa esto?
+CATECHISM 2:4 Creo que Dios me creó a mí, junto con todas las criaturas. Me dio: mi cuerpo y mi alma, mis ojos, oídos y todas las demás partes de mi cuerpo, mi mente y todos mis sentidos. También los conserva. Me da ropa y calzado, comida y bebida, casa y tierra, esposa e hijos, campos, animales y todo lo que tengo. Cada día provee abundantemente todo lo que necesito para alimentar este cuerpo y esta vida. Me protege de todo peligro. Me guarda y me defiende de todo mal. Hace todo esto por Su bondad pura, paternal y divina, y por Su misericordia, no porque lo haya ganado o lo merezca. Por todo esto, debo darle gracias, alabarlo, servirlo y obedecerlo. ¡Sí, esto es verdad!
+CATECHISM 2:5 El segundo artículo: sobre la redención
+CATECHISM 2:6 Y en Jesucristo, Su único Hijo, nuestro Señor, que fue concebido por el Espíritu Santo, nació de la Virgen María, padeció bajo Poncio Pilato, fue crucificado, murió y fue sepultado, descendió al infierno, al tercer día resucitó de entre los muertos, subió al cielo y se sentó a la derecha de Dios Padre Todopoderoso. Desde allí vendrá a juzgar a los vivos y a los muertos.
+CATECHISM 2:7 ¿Qué significa esto?
+CATECHISM 2:8 Creo que Jesucristo es verdaderamente Dios, nacido del Padre en la eternidad, y también verdaderamente hombre, nacido de la Virgen María. ¡Él es mi Señor! Me redimió a mí, una persona perdida y condenada; me compró y me ganó de todos los pecados, de la muerte y de la autoridad del diablo. No le costó oro ni plata, sino Su sangre santa y preciosa, Su cuerpo inocente: ¡Su muerte! Por eso soy completamente Suyo, viviré bajo Él en Su reino y lo serviré con justicia, inocencia y bendición para siempre, así como Él resucitó de la muerte, vive y reina para siempre. Sí, esto es verdad.
+CATECHISM 2:9 El tercer artículo: sobre la santificación
+CATECHISM 2:10 Creo en el Espíritu Santo, la santa Iglesia cristiana, la comunión de los santos, el perdón de los pecados, la resurrección del cuerpo y la vida eterna. Amén.
+CATECHISM 2:11 ¿Qué significa esto?
+CATECHISM 2:12 Creo que no puedo venir a mi Señor Jesucristo por mi propia inteligencia ni poder. Pero el Espíritu Santo me llamó por el Evangelio, me iluminó con Sus dones, me santificó y me guardó en la fe verdadera, así como Él llama, reúne, ilumina y santifica a toda la Iglesia en la tierra y la guarda con Jesús en la única fe verdadera. En esta Iglesia, Él perdona generosamente cada día todo pecado cometido por mí y por cada creyente. En el último día, me resucitará a mí y a todos los muertos de la tumba. Me dará vida eterna a mí y a todos los que creen en Cristo. ¡Sí, esto es verdad!
+CATECHISM 3:0 [III. El Padre Nuestro. La manera sencilla en que un padre debe presentarlo a su familia]
+CATECHISM 3:1 Introducción
+CATECHISM 3:2 Padre Nuestro, que estás en el cielo. (Mateo 6:9)
+CATECHISM 3:3 ¿Qué significa esto?
+CATECHISM 3:4 En esta introducción, Dios nos invita a creer que Él es nuestro verdadero Padre y nosotros somos Sus verdaderos hijos, para que oremos con confianza y plena seguridad, de la misma manera en que los hijos amados se acercan a su padre amado con sus peticiones.
+CATECHISM 3:5 La primera petición
+CATECHISM 3:6 Que Tu nombre sea santo. (Mateo 6:9)
+CATECHISM 3:7 ¿Qué significa esto?
+CATECHISM 3:8 Por supuesto, el nombre de Dios es santo en sí mismo, pero con esta petición oramos para que también lo haga santo entre nosotros.
+CATECHISM 3:9 ¿Cómo sucede esto?
+CATECHISM 3:10 Sucede cuando la Palabra de Dios se enseña clara y puramente, y cuando vivimos vidas santas como hijos de Dios según ella. ¡Ayúdanos, Padre celestial, a hacer esto! Pero cualquiera que enseña y vive según algo distinto de la Palabra de Dios profana el nombre de Dios entre nosotros. ¡Protégenos de esto, Padre celestial!
+CATECHISM 3:11 La segunda petición
+CATECHISM 3:12 Venga Tu reino. (Mateo 6:10)
+CATECHISM 3:13 ¿Qué significa esto?
+CATECHISM 3:14 En verdad, el reino de Dios viene por sí mismo, sin nuestra oración. Pero en esta petición oramos para que venga también a nosotros.
+CATECHISM 3:15 ¿Cómo sucede esto?
+CATECHISM 3:16 Sucede cuando el Padre celestial nos da Su Espíritu Santo, para que por Su gracia creamos Su santa Palabra y vivamos vidas piadosas aquí en este tiempo y allá en la vida eterna.
+CATECHISM 3:17 La tercera petición
+CATECHISM 3:18 Que se cumpla Tu voluntad. Como en el cielo, así sea en la tierra. (Mateo 6:10)
+CATECHISM 3:19 ¿Qué significa esto?
+CATECHISM 3:20 En verdad, la voluntad buena y llena de gracia de Dios se cumple sin nuestra oración. Pero en esta petición oramos para que se cumpla también entre nosotros.
+CATECHISM 3:21 ¿Cómo sucede esto?
+CATECHISM 3:22 Sucede cuando Dios destruye y estorba toda voluntad mala y todo mal consejo que no quiere permitir que venga el reino de Dios, como la voluntad del diablo, la voluntad del mundo y la voluntad de nuestros deseos corporales. También sucede cuando Dios nos fortalece por la fe y por Su Palabra y nos guarda viviendo fielmente según ellas hasta el fin de nuestra vida. Esta es Su voluntad, buena y llena de gracia.
+CATECHISM 3:23 La cuarta petición
+CATECHISM 3:24 Danos hoy nuestro pan de cada día. (Mateo 6:11)
+CATECHISM 3:25 ¿Qué significa esto?
+CATECHISM 3:26 En verdad, Dios da el pan de cada día a las personas malas, aun sin nuestra oración. Pero en esta petición oramos para que Él nos ayude a darnos cuenta de esto y a recibir nuestro pan de cada día con gratitud.
+CATECHISM 3:27 ¿Qué significa «pan de cada día»?
+CATECHISM 3:28 Todo lo que alimenta nuestro cuerpo y suple sus necesidades, como: comida, bebida, ropa, calzado, casa, patio, campos, ganado, dinero, bienes, un cónyuge piadoso, hijos piadosos, empleados piadosos, gobernantes piadosos y fieles, buen gobierno, buen clima, paz, salud, disciplina, honor, buenos amigos, vecinos fieles y otras cosas como estas.
+CATECHISM 3:29 La quinta petición
+CATECHISM 3:30 Y perdona nuestra culpa, así como nosotros perdonamos a los que son culpables de pecar contra nosotros. (Mateo 6:12)
+CATECHISM 3:31 ¿Qué significa esto?
+CATECHISM 3:32 En esta petición oramos para que nuestro Padre celestial no preste atención a nuestros pecados ni rechace peticiones como estas a causa de nuestros pecados y porque no somos dignos ni merecemos las cosas que pedimos. Sin embargo, Él quiere dárnoslas todas por su gracia, porque muchas veces cada día pecamos y en verdad merecemos solo castigo. Porque Dios hace esto, por supuesto querremos perdonar de corazón y hacer el bien de buena voluntad a los que pecan contra nosotros.
+CATECHISM 3:33 La sexta petición
+CATECHISM 3:34 Y no nos metas en tentación. (Mateo 6:12)
+CATECHISM 3:35 ¿Qué significa esto?
+CATECHISM 3:36 Dios no tienta a nadie, por supuesto, pero en esta petición oramos para que Dios nos proteja y nos guarde, de modo que el diablo, el mundo y nuestros deseos corporales no nos engañen ni nos seduzcan a la herejía, la desesperación u otra vergüenza o vicio grave, y para que al final venzamos y salgamos victoriosos, aunque nos ataquen.
+CATECHISM 3:37 La séptima petición
+CATECHISM 3:38 Mas líbranos del Maligno. (Mateo 6:12)
+CATECHISM 3:39 ¿Qué significa esto?
+CATECHISM 3:40 En esta petición oramos, en resumen, para que nuestro Padre que está en los cielos nos guarde de toda clase de mal que amenaza el cuerpo, el alma, los bienes y el honor. Oramos para que, cuando por fin llegue nuestra última hora, nos conceda una muerte bendita y, en su gracia, nos lleve consigo desde este valle de lágrimas. Amén
+CATECHISM 3:41 ¿Qué significa esto?
+CATECHISM 3:42 Que debo estar seguro de que tales oraciones son aceptables al Padre que está en los cielos y serán concedidas, de que Él mismo nos ha mandado orar de esta manera y de que promete respondernos. Amén. Amén. Esto significa: Sí, sí, así sucederá.
+CATECHISM 4:0 [IV. El sacramento del santo bautismo. La manera sencilla en que un padre debe presentarlo a su familia]
+CATECHISM 4:1 ¿Qué es el bautismo?
+CATECHISM 4:2 El bautismo no es solo agua común, sino que es agua contenida en el mandamiento de Dios y unida a la Palabra de Dios.
+CATECHISM 4:3 ¿Dónde está esto en la Palabra de Dios?
+CATECHISM 4:4 Donde nuestro Señor Cristo habló en el último capítulo de Mateo (Mateo 28:19): «Vayan por todo el mundo, enseñando a todas las naciones paganas, y bautizándolas en el nombre del Padre, del Hijo y del Espíritu Santo».
+CATECHISM 4:5 ¿Qué da el bautismo? ¿De qué sirve?
+CATECHISM 4:6 Nos da el perdón de los pecados, nos redime de la muerte y del diablo, y da la salvación eterna a todos los que creen esto, tal como lo declaran las palabras y promesas de Dios.
+CATECHISM 4:7 ¿Cuáles son estas palabras y promesas de Dios?
+CATECHISM 4:8 Nuestro Señor Cristo dijo una de ellas en el último capítulo de Marcos (Marcos 16:16): «El que crea y sea bautizado será salvo; pero el que no crea será condenado».
+CATECHISM 4:9 ¿Cómo puede el agua hacer cosas tan grandes?
+CATECHISM 4:10 El agua no hace que estas cosas sucedan, por supuesto. Es la Palabra de Dios, que está con el agua y en el agua. Porque, sin la Palabra de Dios, el agua es agua común y no bautismo. Pero con la Palabra de Dios es un bautismo, un agua de vida llena de gracia, un baño de nuevo nacimiento en el Espíritu Santo, como dijo san Pablo a Tito en el tercer capítulo (Tito 3:5-8): «Por medio de este baño de regeneración y renovación del Espíritu Santo, que Él derramó sobre nosotros abundantemente por medio de Jesucristo, nuestro Salvador, para que nosotros, justificados por la misma gracia, seamos hechos herederos según la esperanza de la vida eterna. Esta es una palabra fiel».
+CATECHISM 4:11 ¿Cuál es el significado de tal bautismo con agua?
+CATECHISM 4:12 Significa que el viejo Adán en nosotros debe ser ahogado por el dolor y el arrepentimiento diarios, y morir con todos los pecados y los malos deseos, y que, a su vez, una persona nueva surja cada día y resucite de la muerte. Vivirá para siempre ante Dios en justicia y pureza.
+CATECHISM 4:13 ¿Dónde está escrito esto?
+CATECHISM 4:14 San Pablo dice a los Romanos en el capítulo seis (Romanos 6:4): «Somos sepultados con Cristo por medio del bautismo para muerte, para que, así como Cristo resucitó de entre los muertos por la gloria del Padre, así también nosotros andemos en una vida nueva».
+CATECHISM 5:0 [V. Cómo debes enseñar a confesar a los que no tienen instrucción]
+CATECHISM 5:1 ¿Qué es la confesión?
+CATECHISM 5:2 La confesión tiene dos partes: primero, una persona admite su pecado; segundo, una persona recibe la absolución o el perdón del confesor, como si viniera de Dios mismo, sin dudarlo, sino creyendo firmemente que sus pecados son perdonados por Dios en el cielo por medio de ella.
+CATECHISM 5:3 ¿Qué pecados deben confesar las personas?
+CATECHISM 5:4 Al hablar con Dios, debemos declararnos culpables de todos los pecados, incluso de los que no conocemos, tal como hacemos en el «Padre nuestro», pero al hablar con el confesor, solo los pecados que conocemos, que conocemos y sentimos en nuestro corazón.
+CATECHISM 5:5 ¿Cuáles son estos?
+CATECHISM 5:6 Considera aquí tu lugar en la vida según los Diez Mandamientos. ¿Eres padre? ¿Madre? ¿Hijo? ¿Hija? ¿Esposo? ¿Esposa? ¿Sirviente? ¿Eres desobediente, infiel o perezoso? ¿Has herido a alguien con tus palabras o acciones? ¿Has robado, descuidado tu deber, dejado las cosas sin atender o dañado a alguien?
+CATECHISM 5:7 Por favor, sugiéreme una manera sencilla de confesar.
+CATECHISM 5:8 Debes hablar a tu confesor de esta manera:
+CATECHISM 5:9 Honorable y querido señor: ¿Podría por favor escuchar mi confesión y pronunciar el perdón según la voluntad de Dios?
+CATECHISM 5:10 Él responderá: Sí. Por favor, continúa.
+CATECHISM 5:11 Entonces di: Confieso en presencia de Dios que soy un pobre pecador y culpable de toda clase de pecado. Te admito en especial que soy sirviente, criada, etc., pero temo que he servido a mi amo infielmente. De vez en cuando, no he hecho lo que se me dijo que hiciera. Los he enojado y he hecho que me maldigan. He descuidado mi deber y he permitido que se haga daño. Mis palabras y acciones han sido vergonzosas. He estado enojado con mis compañeros. Me he quejado de la esposa de mi amo y la he maldecido, etc. Lamento todo esto y pido gracia. Quiero hacerlo mejor.
+CATECHISM 5:12 Un amo o una señora de la casa debe hablar de esta manera: Te confieso en especial que no he guiado fielmente a mis hijos, sirvientes o esposa para gloria de Dios. He maldecido. He dado un mal ejemplo con mis palabras y acciones obscenas. He herido a mi prójimo y he dicho cosas malas de él. Le he cobrado demasiado, lo he engañado y le he vendido mercancías mal hechas.
+CATECHISM 5:13 Que confiese también cualquier otro pecado contra los mandamientos de Dios y su lugar en la vida, etc.
+CATECHISM 5:14 Si una persona no está cargada con pecados como estos o pecados mayores, no debe buscar otros pecados ni inventarlos, porque eso convertiría la confesión en una tortura. En cambio, debe mencionar uno o dos que conozca. Por ejemplo: en especial confieso que una vez maldije. Una vez usé lenguaje inapropiado. Una vez descuidé hacer esto o aquello, etc. Que eso sea suficiente.
+CATECHISM 5:15 Si no sabes de nada que hayas hecho mal (lo cual no parece posible), no digas nada en especial, sino recibe el perdón basándote en la confesión general que haces a Dios en presencia de tu confesor.
+CATECHISM 5:16 Después de esto, el confesor dirá: ¡Que Dios tenga misericordia de ti y fortalezca tu fe!
+CATECHISM 5:17 Entonces preguntará: ¿Crees también que el perdón que doy es el perdón de Dios?
+CATECHISM 5:18 Entonces responderás: Sí, querido señor.
+CATECHISM 5:19 Después de esto, él dirá: Que suceda contigo lo que crees. Y por mandato de mi Señor Jesús, perdono tus pecados en el nombre del Padre, del Hijo y del Espíritu Santo. Amén. ¡Ve en paz! El confesor sabrá cómo usar pasajes adicionales para consolar y animar la fe de los que se duelen, están turbados o cuya conciencia está muy cargada. Esto solo pretende ser una confesión general para los que no tienen instrucción.
+CATECHISM 6:0 [VI. El sacramento del altar. La manera sencilla en que un padre debe presentarlo a su familia]
+CATECHISM 6:1 ¿Qué es el sacramento del altar?
+CATECHISM 6:2 Es el verdadero cuerpo y sangre de nuestro Señor Jesucristo bajo el pan y el vino, para que nosotros, los cristianos, comamos y bebamos, establecido por Cristo mismo.
+CATECHISM 6:3 ¿Dónde está escrito eso?
+CATECHISM 6:4 Los santos apóstoles Mateo, Marcos y Lucas y san Pablo escriben esto: «Nuestro Señor Jesucristo, en la noche en que fue entregado, tomó pan, dio gracias, lo partió, lo dio a sus discípulos y dijo: ‹¡Tomen! ¡Coman! Este es mi cuerpo, que es dado por ustedes. ¡Hagan esto para recordarme!› De la misma manera tomó también la copa después de la cena, dio gracias, se la dio y dijo: ‹¡Tomen y beban de ella, todos ustedes! Esta copa es el Nuevo Testamento en mi sangre, que es derramada por ustedes para perdonar los pecados. Esto hagan, cada vez que la beban, para recordarme!›».
+CATECHISM 6:5 ¿De qué sirve este comer y beber?
+CATECHISM 6:6 Estas palabras nos lo dicen: «Dado por ustedes» y «Derramada por ustedes para perdonar los pecados». Es decir, que el perdón de los pecados, la vida y la salvación nos son dados por medio de estas palabras en el sacramento. Porque, donde los pecados son perdonados, allí también hay vida y salvación.
+CATECHISM 6:7 ¿Cómo puede el comer y beber corporal hacer cosas tan grandes?
+CATECHISM 6:8 Por supuesto, comer y beber no hacen estas cosas. Estas palabras, escritas aquí, las hacen: «dado por ustedes» y «derramada por ustedes para perdonar los pecados». Estas palabras, junto con el comer y beber corporal, son la parte importante del sacramento. Cualquiera que cree estas palabras tiene lo que dicen y lo que registran, es decir, el perdón de los pecados.
+CATECHISM 6:9 ¿Quién, entonces, recibe tal sacramento de una manera digna?
+CATECHISM 6:10 Por supuesto, el ayuno y otras preparaciones corporales son excelentes disciplinas para el cuerpo. Pero cualquiera que cree estas palabras, «Dado por ustedes» y «Derramada por ustedes para perdonar los pecados», es en verdad digno y está bien preparado. Pero quien duda o no cree estas palabras no es digno y no está preparado, porque las palabras «por ustedes» exigen un corazón que crea plenamente.
+CATECHISM 7:0 [Apéndice I. Cómo un padre debe enseñar a su familia a hacer las devociones de la mañana y de la noche.]
+CATECHISM 7:1 Devociones de la mañana
+CATECHISM 7:2 En cuanto te levantes de la cama por la mañana, debes bendecirte con la señal de la santa cruz y decir:
+CATECHISM 7:3 ¡Hágase la voluntad de Dios, el Padre, el Hijo y el Espíritu Santo! Amén. Luego, de rodillas o de pie, di el credo y ora el Padre nuestro. Si lo deseas, puedes orar también esta pequeña oración: Padre celestial mío, te doy gracias, por medio de Jesucristo, tu amado Hijo, porque me guardaste de todo mal y peligro anoche. Guárdame, te ruego, para que hoy también me guardes de todo mal y pecado, de modo que todo lo que hago y la manera en que vivo te agraden. Me pongo en tu cuidado, cuerpo y alma y todo lo que tengo. Que tus santos ángeles estén conmigo, para que el enemigo malvado no tenga poder sobre mí. Amén. Después de eso, ve con alegría a tu trabajo y quizá canta una canción inspirada en los Diez Mandamientos o en tus propios pensamientos.
+CATECHISM 7:4 Devociones de la noche
+CATECHISM 7:5 Cuando te acuestes por la noche, debes bendecirte con la señal de la santa cruz y decir: ¡Hágase la voluntad de Dios, el Padre, el Hijo y el Espíritu Santo! Amén. Luego, de rodillas o de pie, di el credo y ora el Padre nuestro. Si lo deseas, entonces puedes orar también esta pequeña oración: Padre celestial mío, te doy gracias, por medio de Jesucristo, tu amado Hijo, porque me has protegido por tu gracia. Perdona, te ruego, todos mis pecados y el mal que he hecho. Protégeme, por tu gracia, esta noche. Me pongo en tu cuidado, cuerpo y alma y todo lo que tengo. Que tus santos ángeles estén conmigo, para que el enemigo malvado no tenga poder sobre mí. Amén.
+CATECHISM 7:6 Después de esto, duérmete enseguida con alegría.
+CATECHISM 8:0 [Apéndice II. Cómo un padre debe enseñar a su familia a dar gracias y bendecir en las comidas:]
+CATECHISM 8:1 La bendición
+CATECHISM 8:2 Los niños y los sirvientes deben venir a la mesa con modestia y con las manos juntas y decir: Todos los ojos te miran, oh Señor, y tú das a todos alimento en el momento oportuno. Abres tus manos generosas y satisfaces el hambre de todos los seres vivientes con lo que desean. (Salmo 145:15-16) Nota: «Lo que desean» significa que todos los animales reciben tanto de comer que están felices y alegres. Porque la preocupación y la codicia interfieren con tales deseos. Después de esto, oren el Padre nuestro y la siguiente oración: Señor Dios, Padre celestial, bendícenos y bendice estos dones que recibimos de tu mano generosa, por medio de Jesucristo, nuestro Señor. Amén.
+CATECHISM 8:3 Dar gracias a Dios
+CATECHISM 8:4 Después de comer, también, deben juntar las manos con modestia y decir:
+CATECHISM 8:5 ¡Den gracias al Señor, porque Él es bondadoso y su bondad dura para siempre! Él da alimento a todas las criaturas. Da al ganado su alimento y alimenta a los cuervos jóvenes que claman a Él. La fuerza de un caballo no le da placer. Las piernas de un hombre no le dan alegría. Las personas que temen al Señor y que esperan en su bondad le agradan.
+CATECHISM 8:6 Después de esto, oren el Padre nuestro y la siguiente oración: Te damos gracias, Señor Dios, Padre, por medio de Jesucristo nuestro Señor, por todas tus bendiciones. ¡Tú vives y reinas para siempre! ¡Amén!
+CATECHISM 9:0 [Apéndice III. La tabla del hogar. Una serie de pasajes para usar en la enseñanza y exhortación a las personas en todos los órdenes santos y estados de vida acerca de sus deberes.]
+CATECHISM 9:1 Para obispos, pastores y predicadores: 1 Tim. 3:2-4 Tito 1:6
+CATECHISM 9:2 Lo que los oyentes deben a sus pastores: 1 Cor. 9:14 Gál. 6:6 1 Tim. 5:17-18 Heb. 13:17
+CATECHISM 9:3 Para las autoridades terrenales Rom. 13:1-4
+CATECHISM 9:4 Para los que están bajo autoridad Mt. 22:21 Rom. 13:5-7 1 Tim. 2:1-3 Tito 3:1 1 Pedro 2:13-14
+CATECHISM 9:5 Para los esposos 1 Pedro 3:7 Col. 3:19
+CATECHISM 9:6 Para las esposas Ef. 5:22 1 Pedro 3:5-6
+CATECHISM 9:7 Para los padres Ef. 6:4
+CATECHISM 9:8 Para los hijos Ef. 6:1-3
+CATECHISM 9:9 Para sirvientes, criadas, jornaleros y trabajadores Ef. 6:5-7 Col. 3:22
+CATECHISM 9:10 Para el hombre y la mujer de la casa Ef. 6:9 Col. 4:1
+CATECHISM 9:11 Para los jóvenes en general 1 Pedro 5:5-6
+CATECHISM 9:12 Para las viudas 1 Tim. 5:5-6
+CATECHISM 9:13 Para todos en general Rom. 13:8-10 1 Tim. 2:1-2
+CATECHISM 9:14 Si cada uno aprende su parte, toda la familia saldrá bien.

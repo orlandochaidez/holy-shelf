@@ -335,3 +335,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Hidden Words English repair + Spanish (2026-12-14)
 - English rebuilt from PG #16941 body text (Shoghi Effendi; BIC blanket non-commercial permission, notice attached): previous import had all 153 counsels truncated from the Contents listing. Now 71 (Arabic) + 82 (Persian) full counsels, 8,114 words.
 - Spanish: own translation from Shoghi Effendi English, AI-assisted, non-commercial. 153 verses.
+
+## Small Catechism Spanish (2026-12-14)
+- English rebuilt with real structure from PG #1670 (Smith, PD): 6 chief parts + 3 appendices, 177 rows; translator contact junk stripped. Spanish: own translation from Smith, AI-assisted.
