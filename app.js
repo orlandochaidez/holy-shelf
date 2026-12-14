@@ -609,6 +609,7 @@ const COMING = [
   {glyph:"☦",title:"Eastern Orthodoxy — the basics",tradition:"Eastern Orthodox",link:"#\/orthodox",color:"#713f12",blurb:"The ancient Eastern church — summary + links (its great prayer book, the Philokalia, is still in copyright in English)."},
   {glyph:"⛩",title:"Shinto — the basics",tradition:"Shinto",link:"#\/shinto",color:"#b91c1c",blurb:"Japan's way of the kami — summary + links (Kojiki and Nihongi already on the shelf)."},
   {glyph:"🪑",title:"Shakers — the basics",tradition:"Shaker",link:"#\/shaker",color:"#57534e",blurb:"Celibate, dancing, furniture-perfecting utopians — summary + links."},
+  {glyph:"☥",title:"Coptic Christianity — the basics",tradition:"Coptic Orthodox",link:"#\/coptic",color:"#713f12",blurb:"Egypt's ancient church, Mark to the desert fathers — summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1655,6 +1656,36 @@ function renderShaker(){
   window.scrollTo(0, 0);
 }
 
+function renderCoptic(){
+  document.title = "Coptic Christianity — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">☥ Coptic Orthodox · Summary + links</div>
+      <h1>Coptic Christianity — the basics</h1>
+      <p class="lede">Egypt's church, founded by tradition by <b>St. Mark</b> in
+      Alexandria around AD 42. "Copt" just means Egyptian. They split from the rest
+      of Christendom at the <b>Council of Chalcedon (451)</b> over how to describe
+      Christ's nature — a fight both sides now mostly admit was about words.</p>
+      <p class="lede"><b>What they learn:</b> the ancient faith, unchanged. The
+      <b>desert fathers</b> — Anthony the Great, Pachomius — invented Christian
+      monasticism in Egypt's deserts; every monk and nun since is copying them.
+      Liturgy in <b>Coptic</b>, the last stage of the ancient Egyptian language,
+      plus Arabic. Fasting about 210 days a year. The <b>Agpeya</b> book of hours
+      structures daily prayer. Pope Tawadros II leads from Alexandria — a pope
+      older than Rome's claim.</p>
+      <p class="lede">About 10-15 million, mostly in Egypt, where they've survived
+      1,400 years as a minority with periodic persecution, martyrs included — the
+      2015 ISIS beheading of 21 Coptic workers in Libya made them known worldwide.
+      The <b>Nag Hammadi</b> texts on this shelf were buried by Coptic monks.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Coptic_Orthodox_Church" target="_blank" rel="noopener">Wikipedia: Coptic Orthodox Church</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Desert_Fathers" target="_blank" rel="noopener">Wikipedia: Desert Fathers</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1674,6 +1705,8 @@ function route(){
     renderShinto();
   } else if (parts[0] === "shaker"){
     renderShaker();
+  } else if (parts[0] === "coptic"){
+    renderCoptic();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
