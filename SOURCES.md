@@ -298,3 +298,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 47 (2026-12-13)
 - Bundahishn (West, SBE V), public domain, OCR via Internet Archive.
+
+## Shelf 48 (2026-12-13)
+- Swedenborg, Heaven and Hell, public domain, OCR via Internet Archive.
