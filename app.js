@@ -281,7 +281,7 @@ const WORKS = {
       source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/hermetic-kybalion-spanish.txt"],source:"El Kybalión, trad. Climent Terrer (1929). Dominio público en EE. UU."}}}},
   christianscience:{title:"Science and Health",tradition:"Christian Science",glyph:"🕊",
     blurb:"Mary Baker Eddy's key to the Scriptures — the founding text of Christian Science, complete with glossary.",
-    meta:"17 chapters · English",defaultBook:"SCIENCEHEALTH",
+    meta:"18 chapters · English",defaultBook:"SCIENCEHEALTH",
     versions:{eddy:{label:"English — Mary Baker Eddy",short:"Eddy",lang:"English",
       files:["data/christian-science-science-and-health.txt"],
       source:"Science and Health with Key to the Scriptures, by Mary Baker Eddy, Project Gutenberg eBook #3458, public domain in the USA."}}},
