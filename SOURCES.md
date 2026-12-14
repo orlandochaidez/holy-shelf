@@ -328,3 +328,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Science and Health English repair (2026-12-14)
 - Stripped 6,417 embedded marginal page:line numbers and rejoined 2,691 hyphenated line-break splits in PG #3458 text; verified Fruitage tail complete against PG (18:321 is final paragraph). Meta corrected to 18 chapters.
+
+## Science and Health Spanish (2026-12-14)
+- Own translation from Eddy PG #3458 English (repaired text), AI-assisted. 18 chapters, 4,078 rows, 4 data files.
