@@ -602,6 +602,7 @@ const COMING = [
   {glyph:"💧",title:"Baptists — the basics",tradition:"Baptist",link:"#\/baptist",color:"#1e40af",blurb:"Believer's baptism and soul liberty — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"☦",title:"Eastern Orthodoxy — the basics",tradition:"Eastern Orthodox",link:"#\/orthodox",color:"#713f12",blurb:"The ancient Eastern church — summary + links (its great prayer book, the Philokalia, is still in copyright in English)."},
   {glyph:"⛩",title:"Shinto — the basics",tradition:"Shinto",link:"#\/shinto",color:"#b91c1c",blurb:"Japan's way of the kami — summary + links (Kojiki and Nihongi already on the shelf)."},
+  {glyph:"🪑",title:"Shakers — the basics",tradition:"Shaker",link:"#\/shaker",color:"#57534e",blurb:"Celibate, dancing, furniture-perfecting utopians — summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1590,6 +1591,36 @@ function renderShinto(){
   window.scrollTo(0, 0);
 }
 
+function renderShaker(){
+  document.title = "Shakers — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🪑 Shaker · Summary + links</div>
+      <h1>Shakers — the basics</h1>
+      <p class="lede">Officially the <b>United Society of Believers in Christ's
+      Second Appearing</b>, founded by <b>Mother Ann Lee</b>, a Manchester factory
+      worker who came to America in 1774. "Shakers" because worship meant shaking,
+      dancing, singing, and speaking in tongues — ecstasy as a group exercise.</p>
+      <p class="lede"><b>What they learn:</b> God is both Father and Mother; Christ
+      returned in Mother Ann. <b>Celibacy</b> for everyone, communal property,
+      confession of sins, pacifism, and radical equality — women led alongside men
+      from day one. Their motto: "Hands to work, hearts to God." The furniture,
+      architecture, and seed packets were so perfect that "Shaker style" still
+      sells today; the song "Simple Gifts" is theirs.</p>
+      <p class="lede">Celibacy plus no converts meant decline: from ~6,000 members
+      in the 1840s to a handful today at Sabbathday Lake, Maine. They adopted
+      orphans and took in anyone willing to live the life. No Shaker holy book
+      beyond the Bible — their Millennial Laws governed daily life down to how to
+      hang a chair.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Shakers" target="_blank" rel="noopener">Wikipedia: Shakers</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Ann_Lee" target="_blank" rel="noopener">Wikipedia: Ann Lee</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1607,6 +1638,8 @@ function route(){
     renderOrthodox();
   } else if (parts[0] === "shinto"){
     renderShinto();
+  } else if (parts[0] === "shaker"){
+    renderShaker();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
