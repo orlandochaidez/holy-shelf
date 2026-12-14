@@ -611,6 +611,7 @@ const COMING = [
   {glyph:"🪑",title:"Shakers — the basics",tradition:"Shaker",link:"#\/shaker",color:"#57534e",blurb:"Celibate, dancing, furniture-perfecting utopians — summary + links."},
   {glyph:"☥",title:"Coptic Christianity — the basics",tradition:"Coptic Orthodox",link:"#\/coptic",color:"#713f12",blurb:"Egypt's ancient church, Mark to the desert fathers — summary + links."},
   {glyph:"🕯",title:"Quakers — the basics",tradition:"Quaker",link:"#\/quaker",color:"#44403c",blurb:"Inner Light, silent worship, plain speech — summary + links (Fox's Journal already on the shelf)."},
+  {glyph:"⛰",title:"Samaritans — the basics",tradition:"Samaritan",link:"#\/samaritan",color:"#365314",blurb:"The other Israelites — 800 people, one mountain, one Torah. Summary + links."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1716,6 +1717,36 @@ function renderQuaker(){
   window.scrollTo(0, 0);
 }
 
+function renderSamaritan(){
+  document.title = "Samaritans — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">⛰ Samaritan · Summary + links</div>
+      <h1>Samaritans — the basics</h1>
+      <p class="lede">Yes, the Good Samaritan people are still here — about
+      <b>800 of them</b>, split between Mount Gerizim near Nablus and Holon,
+      Israel. They claim descent from the northern Israelite tribes who never
+      left when Assyria conquered the north in 722 BC. Jews historically said
+      they were foreign settlers; genetics says both stories hold some truth.</p>
+      <p class="lede"><b>What they learn:</b> only the <b>Torah</b> — their own
+      Samaritan Pentateuch, in their own ancient Hebrew script — and nothing
+      after it: no Prophets, no Talmud. The holy place isn't Jerusalem, it's
+      <b>Mount Gerizim</b>, where they still slaughter the Passover lamb every
+      year exactly as Exodus commands, white robes, roasted whole, eaten in
+      haste. Their tenth commandment (in their counting) orders the Gerizim altar.</p>
+      <p class="lede">Once maybe a million strong, they were nearly wiped out by
+      Byzantine and later persecutions — down to 146 people in 1919. The
+      comeback to 800 is one of the great survival stories. Their high priest
+      still leads from Gerizim.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Samaritans" target="_blank" rel="noopener">Wikipedia: Samaritans</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Samaritan_Pentateuch" target="_blank" rel="noopener">Wikipedia: Samaritan Pentateuch</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1739,6 +1770,8 @@ function route(){
     renderCoptic();
   } else if (parts[0] === "quaker"){
     renderQuaker();
+  } else if (parts[0] === "samaritan"){
+    renderSamaritan();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
