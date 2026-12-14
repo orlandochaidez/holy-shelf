@@ -563,6 +563,7 @@ const COMING = [
   {glyph:"🔥",title:"Pentecostalism — the basics",tradition:"Pentecostal",link:"#\/pentecostal",color:"#b91c1c",blurb:"No single holy book beyond the Bible, so a plain summary + links."},
   {glyph:"🕊",title:"Mennonites — the basics",tradition:"Mennonite",link:"#\/mennonite",color:"#44403c",blurb:"Anabaptist pacifists — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"💧",title:"Baptists — the basics",tradition:"Baptist",link:"#\/baptist",color:"#1e40af",blurb:"Believer's baptism and soul liberty — no holy book beyond the Bible, so a plain summary + links."},
+  {glyph:"☦",title:"Eastern Orthodoxy — the basics",tradition:"Eastern Orthodox",link:"#\/orthodox",color:"#713f12",blurb:"The ancient Eastern church — summary + links (its great prayer book, the Philokalia, is still in copyright in English)."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1483,6 +1484,38 @@ function renderBaptist(){
   window.scrollTo(0, 0);
 }
 
+function renderOrthodox(){
+  document.title = "Eastern Orthodoxy — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">☦ Eastern Orthodox · Summary + links</div>
+      <h1>Eastern Orthodoxy — the basics</h1>
+      <p class="lede">The church of the Greek-speaking East, split from Rome in the
+      <b>Great Schism of 1054</b> — over the pope's authority and one Latin word,
+      <i>filioque</i>, added to the Creed. About 220 million people, mostly in
+      Greece, Russia, Ukraine, the Balkans, and the Middle East. They call
+      themselves simply <b>the Church</b>, unchanged since the apostles.</p>
+      <p class="lede"><b>What they learn:</b> salvation is <b>theosis</b> — becoming
+      by grace what God is by nature. Worship is the <b>Divine Liturgy</b> of St.
+      John Chrysostom (4th century), sung start to finish, incense, icons
+      everywhere — icons aren't decoration, they're "windows into heaven."
+      Priests can marry. The spiritual path is <b>hesychasm</b>: stillness and the
+      <b>Jesus Prayer</b> — "Lord Jesus Christ, Son of God, have mercy on me" —
+      repeated until it prays itself in the heart.</p>
+      <p class="lede">Their great prayer anthology is the <b>Philokalia</b>
+      (compiled 1782 from centuries of desert fathers), and its story-form is
+      <b>The Way of a Pilgrim</b>, a Russian wanderer learning unceasing prayer.
+      The standard English Philokalia is still in copyright, so this card links
+      out instead of shelving it.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Eastern_Orthodox_Church" target="_blank" rel="noopener">Wikipedia: Eastern Orthodox Church</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Philokalia" target="_blank" rel="noopener">Wikipedia: Philokalia</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1496,6 +1529,8 @@ function route(){
     renderMennonite();
   } else if (parts[0] === "baptist"){
     renderBaptist();
+  } else if (parts[0] === "orthodox"){
+    renderOrthodox();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
