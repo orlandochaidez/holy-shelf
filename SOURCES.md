@@ -307,3 +307,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 50 (2026-12-14)
 - Spiritual Exercises of St. Ignatius, public domain, OCR via IA.
+
+## Constitutions (2026-12-14)
+- Own translation from Spanish autograph (1556) via IA obrascompletasde00igna OCR. 827 paras; batch 1 [1]-[150] shelved EN+ES.
