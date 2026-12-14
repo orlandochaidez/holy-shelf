@@ -192,7 +192,7 @@ const WORKS = {
   bahai:{
     title:"Bahá'í Shelf", tradition:"Bahá'í Faith", glyph:"✶",
     blurb:"Bahá'u'lláh's book of laws, the Kitáb-i-Aqdas, and The Hidden Words — 153 short counsels from the Arabic and Persian.",
-    meta:"Kitáb-i-Aqdas · Hidden Words · English",
+    meta:"Kitáb-i-Aqdas · Hidden Words · English + Español",
     defaultBook:"AQDAS",
     versions:{
       aqdas:{label:"Kitáb-i-Aqdas",short:"Aqdas",lang:"English",
@@ -200,7 +200,8 @@ const WORKS = {
         source:"The Kitáb-i-Aqdas, authorized English translation. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16523."},
       hidden:{label:"The Hidden Words",short:"Hidden Words",lang:"English",
         files:["data/bahai-hidden-words.txt"],
-        source:"The Hidden Words of Bahá'u'lláh, translated by Shoghi Effendi. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16941. Chapter 1 from the Arabic, chapter 2 from the Persian."}
+        source:"The Hidden Words of Bahá'u'lláh, translated by Shoghi Effendi. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16941. Chapter 1 from the Arabic, chapter 2 from the Persian."},
+      hiddenSpanish:{label:"Las Palabras Ocultas — Español (nuestro)",short:"Palabras ES",lang:"Spanish",files:["data/bahai-hidden-words-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Shoghi Effendi, asistida por IA. Sin fines comerciales."}
     }
   },
   sikh:{

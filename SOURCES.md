@@ -331,3 +331,7 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Science and Health Spanish (2026-12-14)
 - Own translation from Eddy PG #3458 English (repaired text), AI-assisted. 18 chapters, 4,078 rows, 4 data files.
+
+## Hidden Words English repair + Spanish (2026-12-14)
+- English rebuilt from PG #16941 body text (Shoghi Effendi; BIC blanket non-commercial permission, notice attached): previous import had all 153 counsels truncated from the Contents listing. Now 71 (Arabic) + 82 (Persian) full counsels, 8,114 words.
+- Spanish: own translation from Shoghi Effendi English, AI-assisted, non-commercial. 153 verses.
