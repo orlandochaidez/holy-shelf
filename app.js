@@ -610,6 +610,7 @@ const COMING = [
   {glyph:"⛩",title:"Shinto — the basics",tradition:"Shinto",link:"#\/shinto",color:"#b91c1c",blurb:"Japan's way of the kami — summary + links (Kojiki and Nihongi already on the shelf)."},
   {glyph:"🪑",title:"Shakers — the basics",tradition:"Shaker",link:"#\/shaker",color:"#57534e",blurb:"Celibate, dancing, furniture-perfecting utopians — summary + links."},
   {glyph:"☥",title:"Coptic Christianity — the basics",tradition:"Coptic Orthodox",link:"#\/coptic",color:"#713f12",blurb:"Egypt's ancient church, Mark to the desert fathers — summary + links."},
+  {glyph:"🕯",title:"Quakers — the basics",tradition:"Quaker",link:"#\/quaker",color:"#44403c",blurb:"Inner Light, silent worship, plain speech — summary + links (Fox's Journal already on the shelf)."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1686,6 +1687,35 @@ function renderCoptic(){
   window.scrollTo(0, 0);
 }
 
+function renderQuaker(){
+  document.title = "Quakers — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">🕯 Quaker · Summary + links</div>
+      <h1>Quakers — the basics</h1>
+      <p class="lede">The <b>Religious Society of Friends</b>, founded by
+      <b>George Fox</b> in 1650s England. "Quaker" started as an insult — Fox told
+      a judge to tremble at the word of God, and the judge mocked him as a quaker.
+      They kept it.</p>
+      <p class="lede"><b>What they learn:</b> the <b>Inner Light</b> — "that of God
+      in everyone." No priests, no sacraments, no creed. Worship is <b>silent
+      waiting</b> until someone is moved to speak. Testimonies: peace, equality,
+      simplicity, integrity, community. They refused oaths and hat-honoring,
+      called everyone "thee" and "thou" (plain speech — no flattery titles),
+      and got jailed and beaten for it.</p>
+      <p class="lede">William Penn founded Pennsylvania as a Quaker holy
+      experiment. Quakers led abolition, prison reform, and women's suffrage;
+      two Nobel Peace Prizes. About 400,000 today. <b>George Fox's Journal</b>
+      is already on this shelf, both volumes.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Quakers" target="_blank" rel="noopener">Wikipedia: Quakers</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Inner_light" target="_blank" rel="noopener">Wikipedia: Inner Light</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1707,6 +1737,8 @@ function route(){
     renderShaker();
   } else if (parts[0] === "coptic"){
     renderCoptic();
+  } else if (parts[0] === "quaker"){
+    renderQuaker();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
