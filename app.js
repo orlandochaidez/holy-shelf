@@ -564,6 +564,7 @@ const COMING = [
   {glyph:"🕊",title:"Mennonites — the basics",tradition:"Mennonite",link:"#\/mennonite",color:"#44403c",blurb:"Anabaptist pacifists — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"💧",title:"Baptists — the basics",tradition:"Baptist",link:"#\/baptist",color:"#1e40af",blurb:"Believer's baptism and soul liberty — no holy book beyond the Bible, so a plain summary + links."},
   {glyph:"☦",title:"Eastern Orthodoxy — the basics",tradition:"Eastern Orthodox",link:"#\/orthodox",color:"#713f12",blurb:"The ancient Eastern church — summary + links (its great prayer book, the Philokalia, is still in copyright in English)."},
+  {glyph:"⛩",title:"Shinto — the basics",tradition:"Shinto",link:"#\/shinto",color:"#b91c1c",blurb:"Japan's way of the kami — summary + links (Kojiki and Nihongi already on the shelf)."},
   {glyph:"🏜",title:"More scrolls",tradition:"Ancient",blurb:"MMT, 11Q Psalms, Genesis Apocryphon."}
 ];
 
@@ -1516,6 +1517,36 @@ function renderOrthodox(){
   window.scrollTo(0, 0);
 }
 
+function renderShinto(){
+  document.title = "Shinto — the basics · The Holy Shelf";
+  app.innerHTML = `
+    <div class="hero">
+      <div class="kicker">⛩ Shinto · Summary + links</div>
+      <h1>Shinto — the basics</h1>
+      <p class="lede">Japan's native way, older than Buddhism's arrival in the 6th
+      century. No founder, no holy book in the Western sense, no commandments.
+      The world is full of <b>kami</b> — spirits in mountains, rivers, trees,
+      ancestors, even remarkable people. The sun goddess <b>Amaterasu</b> is
+      ancestress of the imperial family.</p>
+      <p class="lede"><b>What they learn:</b> purity over sin. <b>Tsumi</b> is
+      pollution or misfortune, washed away by <b>harae</b> purification — water,
+      salt, ritual. You visit a <b>jinja</b> (shrine), bow twice, clap twice, bow
+      once, leave an offering. Festivals (<b>matsuri</b>) carry the kami through
+      the streets. Most Japanese practice Shinto for beginnings (births, weddings,
+      New Year) and Buddhism for endings (funerals) without seeing a contradiction.</p>
+      <p class="lede">The two great chronicles are already on this shelf:
+      <b>Kojiki</b> (712, the myths) and <b>Nihongi</b> (720, myths into history).
+      The ritual prayers, the <b>norito</b>, survive in the Engi-shiki (927); the
+      standard English translation is still in copyright, so this card links out.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://en.wikipedia.org/wiki/Shinto" target="_blank" rel="noopener">Wikipedia: Shinto</a>
+        <a class="btn ghost" href="https://en.wikipedia.org/wiki/Kami" target="_blank" rel="noopener">Wikipedia: Kami</a>
+      </div>
+      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 function route(){
   const raw = location.hash.replace(/^#/, "") || "/";
   const [path, query] = raw.split("?");
@@ -1531,6 +1562,8 @@ function route(){
     renderBaptist();
   } else if (parts[0] === "orthodox"){
     renderOrthodox();
+  } else if (parts[0] === "shinto"){
+    renderShinto();
   } else if (parts[0] === "nag-hammadi"){
     renderNagHammadi();
   } else if (parts[0] === "jw"){
