@@ -345,3 +345,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Gilgamesh Spanish (2026-12-14)
 - English cleanup: removed 276 translator footnote/textual-note rows wrongly shelved as verses (real text = Pennsylvania 19 rows + Yale 25 rows; notes began at old 2:26, not 2:143). Inline [n] footnote refs stripped.
 - Own Spanish translation from Jastrow & Clay (PG #11000, PD), AI-assisted. 44 rows.
+
+## Kojiki selections Spanish (2026-12-14)
+- Own translation from Chamberlain 1882 selections (Parts I-IV), AI-assisted. 96 rows. English IA HTML tail removed, OCR typos fixed.
