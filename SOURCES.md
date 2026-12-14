@@ -292,3 +292,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 45 (2026-12-13)
 - Paine, Age of Reason, public domain (PG #3743).
+
+## Shelf 46 (2026-12-13)
+- Hermetica (Mead vols 1-2), public domain, OCR via Internet Archive.
