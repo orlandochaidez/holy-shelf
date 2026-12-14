@@ -130,6 +130,7 @@ const WORKS = {
     versions:{
       tao:{label:"Tao Te Ching — Legge",short:"Tao Te Ching",files:["data/taoist-tao-te-ching-legge.txt"],lang:"English · 1891",
         source:"Tao Te Ching (The Tao Teh King), translated by James Legge (Sacred Books of the East vol. XXXIX, 1891). Public domain in the USA, via Project Gutenberg eBook #216."},
+      spanish:{label:"Tao Te Ching — Español",short:"Tao ES",files:["data/taoist-spanish.txt"],lang:"Spanish · 1916",source:"Tao Te Ching, trad. Edmundo Montagne (1916). Dominio público en EE. UU."},
       chuang:{label:"Chuang Tzu — Giles",short:"Chuang Tzu",files:["data/taoist-chuang-tzu-giles.txt"],lang:"English · 1889",
         source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Translator arguments and footnote markers omitted; paragraphs are numbered as verses."}
     }
@@ -275,7 +276,7 @@ const WORKS = {
     meta:"15 chapters · English",defaultBook:"KYBALION",
     versions:{kybalion:{label:"English — Three Initiates (1908)",short:"Kybalion",lang:"English",
       files:["data/hermetic-kybalion.txt"],
-      source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA."}}},
+      source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/hermetic-kybalion-spanish.txt"],source:"El Kybalión, trad. Climent Terrer (1929). Dominio público en EE. UU."}}}},
   christianscience:{title:"Science and Health",tradition:"Christian Science",glyph:"🕊",
     blurb:"Mary Baker Eddy's key to the Scriptures — the founding text of Christian Science, complete with glossary.",
     meta:"17 chapters · English",defaultBook:"SCIENCEHEALTH",
