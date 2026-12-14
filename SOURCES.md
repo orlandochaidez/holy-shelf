@@ -319,3 +319,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Diamond Sutra Spanish (2026-12-14)
 - Own translation from Gemmell 1912 English (PG #64623, PD), AI-assisted. 32 chapters, 95 verses.
+
+## Lotus Sutra English cleanup (2026-12-14)
+- Kern 1884 (SBE XXI, PD) clean text replacing OCR import that contained IA webpage junk, intro, and ads. Real 27 chapters, 1,603 paragraph-verses, ~95k words.

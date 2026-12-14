@@ -407,7 +407,7 @@ const WORKS = {
     meta:"27 chapters · English",defaultBook:"LOTUS",
     versions:{kern:{label:"English — H. Kern (1884)",short:"Kern",lang:"English",
       files:["data/buddhist-lotus-sutra-kern.txt"],
-      source:"The Saddharma-Pundarika, translated by H. Kern (1884), Sacred Books of the East XXI, public domain. OCR via Internet Archive."}}},
+      source:"The Saddharma-Pundarika, translated by H. Kern (1884), Sacred Books of the East XXI, public domain. Clean text, 27 chapters; paragraphs numbered as verses."}}},
   suttanipata:{title:"Sutta Nipata",tradition:"Buddhism",glyph:"☸",
     blurb:"Some of the oldest Buddhist poetry there is — the rhinoceros horn, the Metta Sutta's loving-kindness, seventy-two discourses.",
     meta:"72 suttas · English",defaultBook:"SUTTANIPATA",
