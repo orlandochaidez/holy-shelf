@@ -304,3 +304,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Shelf 49 (2026-12-13)
 - Baltimore Catechism explained (Kinkead), public domain, OCR via IA.
+
+## Shelf 50 (2026-12-14)
+- Spiritual Exercises of St. Ignatius, public domain, OCR via IA.
