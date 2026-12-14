@@ -928,9 +928,8 @@ function zipStore(files){ // files: [{name, data:Uint8Array}] stored, no compres
   const end = new Uint8Array([0x50,0x4B,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(cdSize),...u32(offset),0,0]);
   return new Blob([...chunks,...central,end],{type:"application/epub+zip"});
 }
-async function downloadEpub(workId, versionId, onlyCode){
+async function buildEpub(workId, versionId, onlyCode){
   const work=WORKS[workId], version=work.versions[versionId];
-  toast(t("Building your book…"));
   const parsed = version.bookFiles
     ? await loadVersion(workId, versionId, onlyCode)
     : await loadVersion(workId, versionId);
@@ -965,16 +964,41 @@ async function downloadEpub(workId, versionId, onlyCode){
   const blob=zipStore(files);
   const filename=title.replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-")+".epub";
   const file=new File([blob],filename,{type:"application/epub+zip"});
-  if (navigator.canShare && navigator.canShare({files:[file]})){
-    try{ await navigator.share({files:[file],title}); return; }
-    catch(e){ if (e && e.name==="AbortError") return; }
+  return {blob, file, filename, title};
+}
+let epubCache = {};
+async function prepareEpub(workId, versionId, onlyCode){
+  const key = workId+"|"+versionId+"|"+(onlyCode||"");
+  if (!epubCache[key]) epubCache[key] = buildEpub(workId, versionId, onlyCode);
+  return epubCache[key];
+}
+async function downloadEpub(workId, versionId, onlyCode){
+  const key = workId+"|"+versionId+"|"+(onlyCode||"");
+  const cached = epubCache[key];
+  if (cached && cached.ready){
+    // Share synchronously inside the tap — iOS requires the user gesture.
+    const {blob, file, filename, title} = cached.ready;
+    if (navigator.canShare && navigator.canShare({files:[file]})){
+      try{ await navigator.share({files:[file],title}); return; }
+      catch(e){ if (e && e.name==="AbortError") return; }
+    }
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href), 30000);
+    toast("Book ready — save it to Apple Books");
+    return;
   }
-  const a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);
-  a.download=filename;
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 30000);
-  toast("Book ready — save it to Apple Books");
+  toast(t("Building your book…"));
+  try{
+    const built = await prepareEpub(workId, versionId, onlyCode);
+    epubCache[key] = {ready: built};
+    toast("Book ready — tap Share / Books again");
+  }catch(e){
+    delete epubCache[key];
+    toast("Couldn't build the book — try again");
+  }
 }
 
 /* ---------- reader ---------- */
@@ -1081,6 +1105,9 @@ async function renderReader(workId, versionId, code, chapter, verse){
   $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
   $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
   $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, code));
+  prepareEpub(workId, versionId, code).then(built => {
+    epubCache[workId+"|"+versionId+"|"+(code||"")] = {ready: built};
+  }).catch(()=>{});
   $("#ctl-mode").addEventListener("click", async e => {
     const next = store.get("holy-shelf-mode","scroll")==="flip" ? "scroll" : "flip";
     store.set("holy-shelf-mode", next);
