@@ -199,6 +199,7 @@ const WORKS = {
       aqdas:{label:"Kitáb-i-Aqdas",short:"Aqdas",lang:"English",
         files:["data/bahai-kitab-i-aqdas.txt"],
         source:"The Kitáb-i-Aqdas, authorized English translation. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16523."},
+      aqdasSpanish:{label:"Kitáb-i-Aqdas — Español (nuestro)",short:"Aqdas ES",lang:"Spanish",files:["data/bahai-kitab-i-aqdas-spanish.txt"],source:"Traducción del Estante Sagrado desde la traducción autorizada al inglés, asistida por IA. Sin fines comerciales."},
       hidden:{label:"The Hidden Words",short:"Hidden Words",lang:"English",
         files:["data/bahai-hidden-words.txt"],
         source:"The Hidden Words of Bahá'u'lláh, translated by Shoghi Effendi. Copyright © Bahá'í International Community; reproduced under its blanket non-commercial permission with this notice attached, text unmodified. Via Project Gutenberg #16941. Chapter 1 from the Arabic, chapter 2 from the Persian."},

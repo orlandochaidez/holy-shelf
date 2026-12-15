@@ -351,3 +351,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Holy Piby Spanish (2026-12-14)
 - Own translation from Rogers 1924 English (PG #61962, PD), AI-assisted. 417 rows. English tail cleaned same day (dashed rule + transcriber notes removed).
+
+## Kitab-i-Aqdas Spanish (2026-12-14)
+- Own translation from authorized English (PG #16523), AI-assisted, non-commercial. 190 paragraphs. One garbled phrase in English para. 88 repaired ("hath appeared").
