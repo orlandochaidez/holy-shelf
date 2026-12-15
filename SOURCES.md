@@ -378,3 +378,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Popol Vuh (Spence) rebuild (2026-12-14)
 - Previous file was intro-essay stub only. Rebuilt full PG #56550: 16 chapters (preface, intro, retelling Books I-IV, commentary), 104 rows. Rows renumbered.
+
+## Milinda rebuild (2026-12-14)
+- Removed 2 IA HTML dumps, indexes, catalogues, ads, 1,060 footnote rows. 25 real divisions, 2,264 rows, split in 2 files. Rows renumbered.
