@@ -360,3 +360,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Analects Spanish (2026-12-14)
 - Own translation from Legge English (PG #3330, PD), AI-assisted. 20 books, 486 rows, ~29,000 words. Legge name spellings kept.
+
+## Kebra Nagast English cleanup (2026-12-14)
+- Dropped one pure OCR-garbage row (KEBRA 117:11) from Budge 1922 text; no renumbering.
