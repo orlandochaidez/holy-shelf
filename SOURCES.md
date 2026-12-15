@@ -384,3 +384,9 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Westminster rebuild (2026-12-14)
 - Previous 1732 OCR unreadable (long-s). Rebuilt: Confession 33 ch/172 sections (Wikisource 1646 MS), Larger Catechism 196 Q (CCEL), Shorter 107 Q (CCEL). 510 rows. Rows renumbered.
+
+## IA-HTML strip batch 1 (2026-12-14)
+- Jataka: removed 2 IA HTML blocks, both indexes, colophon/library slip, bookseller stamp (604 rows). 4,802 rows, ~297k words.
+- Buddhist Suttas: removed IA HTML block, index, Clarendon catalogue ads (785 rows); addenda kept. 1,870 rows, ~97k words.
+- Mahayana Texts: removed 2 IA HTML blocks, 5 indexes (incl. 3 mid-file), SBE catalogue ads (890 rows); addenda kept. 2,405 rows, ~107k words.
+- Entities decoded (letter&amp; = ā OCR repair, standalone &amp; = &); rows renumbered 40/chapter. No Spanish editions affected.
