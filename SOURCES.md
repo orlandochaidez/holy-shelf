@@ -354,3 +354,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Kitab-i-Aqdas Spanish (2026-12-14)
 - Own translation from authorized English (PG #16523), AI-assisted, non-commercial. 190 paragraphs. One garbled phrase in English para. 88 repaired ("hath appeared").
+
+## Analects English cleanup (2026-12-14)
+- Stripped Project Gutenberg license appended to ANALECTS 20:2 (~2,900 words); real ending restored. 486 rows, ~30,100 words.
