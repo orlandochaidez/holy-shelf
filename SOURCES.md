@@ -375,3 +375,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Jain Sutras rebuild (2026-12-14)
 - Previous import contained ~34% Satapatha-Brahmana (wrong book) + ads/index. Rebuilt from proofed SBE XXII/XLV transcription (sacred-texts mirror), verified vs IA djvu of correct volumes. 94 chapters, 4,462 rows, split in 2 files. Rows renumbered.
+
+## Popol Vuh (Spence) rebuild (2026-12-14)
+- Previous file was intro-essay stub only. Rebuilt full PG #56550: 16 chapters (preface, intro, retelling Books I-IV, commentary), 104 rows. Rows renumbered.
