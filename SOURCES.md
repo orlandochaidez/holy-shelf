@@ -405,3 +405,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 ## Mahabharata nav-header strip batch 1 (2026-12-14)
 - Parvas 1-6: removed sacred-texts page-header rows, translator footnote rows, print rows; stripped [paragraph continues] markers (text kept); rows renumbered within sections. Parva1 2,716->2,157; parva2 815->636; parva3 2,969->2,122; parva4 693->475; parva5 1,693->1,234; parva6 1,769->932.
 - Section I missing from scan set in Books 5, 6, 12, 13, 14 (each starts at Section II); noted in app.js source line, not yet sourced. No Spanish Mahabharata edition exists.
+
+## Mahabharata nav-header strip batches 2-3 (2026-12-14)
+- Parvas 7-17 cleaned same method (parva18 already clean, untouched). Parva7 2,192->1,380; parva8 660->658; parva9 484->480; parva10 201->198; parva11 130->129; parva12 6,204->3,109 (1,201 headers + 1,889 footnotes); parva13 3,075->1,834; parva14 1,069->630; parva15 368->223; parva16 57->56; parva17 49->48. Bracketed [Section]/chapter-title rows kept as structure. All 18 parvas done.

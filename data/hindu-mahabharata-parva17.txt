@@ -48,4 +48,3 @@ PARVA17 8:0 [The Mahabharata, Book 17: Mahaprasthanika Parva: Section 3]
 PARVA17 8:1 Siddhas who have attained to the region of the gods.'
 PARVA17 8:2 "Gifted with great intelligence, Yudhishthira answered the chief of the deities once more, saying, 'O conqueror of Daityas, I venture not to dwell anywhere separated from them. I desire to go there, where my brothers have gone. I wish to go there where that foremost of women, Draupadi, of ample proportions and darkish complexion and endued with great intelligence and righteous of conduct, has gone.'"
 PARVA17 8:3 The end of Mahaprasthanika-parva
-PARVA17 8:4 The Mahabharata, Book 18: Svargarohanika Parva: Title Page
