@@ -357,3 +357,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Analects English cleanup (2026-12-14)
 - Stripped Project Gutenberg license appended to ANALECTS 20:2 (~2,900 words); real ending restored. 486 rows, ~30,100 words.
+
+## Analects Spanish (2026-12-14)
+- Own translation from Legge English (PG #3330, PD), AI-assisted. 20 books, 486 rows, ~29,000 words. Legge name spellings kept.

@@ -224,12 +224,15 @@ const WORKS = {
   confucian:{
     title:"The Analects", tradition:"Confucianism", glyph:"🏮",
     blurb:"The sayings of Confucius and his disciples, compiled over centuries — how to learn, lead, and be a person of complete virtue.",
-    meta:"20 books · English",
+    meta:"20 books · English + Español",
     defaultBook:"ANALECTS",
     versions:{
       legge:{label:"English — Legge",short:"Legge",lang:"English",
         files:["data/confucian-analects-legge.txt"],
-        source:"The Analects of Confucius, translated by James Legge (Chinese Classics vol. 1), Project Gutenberg eBook #3330, public domain in the USA. Chapter = book, verse = chapter."}
+        source:"The Analects of Confucius, translated by James Legge (Chinese Classics vol. 1), Project Gutenberg eBook #3330, public domain in the USA. Chapter = book, verse = chapter."},
+      spanish:{label:"Analectas — Español (nuestro)",short:"Analectas ES",lang:"Spanish",
+        files:["data/confucian-analects-spanish.txt"],
+        source:"Traducción del Estante Sagrado desde el inglés de Legge, asistida por IA."}
     }
   },
   enoch:{
