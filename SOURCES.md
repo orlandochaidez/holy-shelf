@@ -411,3 +411,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Vendidad English cleanup (2026-12-15)
 - Darmesteter Vendidad cleaned before Spanish translation: embedded footnote numbers stripped (~965), 9 collapsed mega-rows (max 5,187 words; Fargards 2, 3, 7 nearly single rows) split at printed verse numbers, bibliography + IA HTML/script tail cut from final row. 454 rows/~44.8k words -> 867 rows/~42.9k words, max row 231 words, all 22 Fargards present. Rows renumbered sequentially within each Fargard.
+
+## Vendidad Spanish (2026-12-15)
+- Our Spanish translation from cleaned Darmesteter English: 867 rows, ~41k words, 22 Fargards, file data/zoroastrian-vendidad-spanish.txt. Conventions: Zaratustra, Mitra; Ahura Mazda/Angra Mainyu/Daevas/Druj kept; « » quotes.
