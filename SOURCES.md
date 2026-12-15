@@ -401,3 +401,7 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 - Samaveda: removed IA HTML block, deity-list fragment, index, errata (336 rows). 2,873 rows, ~68k words.
 - Yajurveda: removed IA HTML block, index/glossary, errata (694 rows). 3,911 rows, ~112k words.
 - Entities decoded; rows renumbered. No Spanish editions affected. IA-HTML family (10 files) complete.
+
+## Mahabharata nav-header strip batch 1 (2026-12-14)
+- Parvas 1-6: removed sacred-texts page-header rows, translator footnote rows, print rows; stripped [paragraph continues] markers (text kept); rows renumbered within sections. Parva1 2,716->2,157; parva2 815->636; parva3 2,969->2,122; parva4 693->475; parva5 1,693->1,234; parva6 1,769->932.
+- Section I missing from scan set in Books 5, 6, 12, 13, 14 (each starts at Section II); noted in app.js source line, not yet sourced. No Spanish Mahabharata edition exists.
