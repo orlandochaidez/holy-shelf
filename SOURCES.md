@@ -414,3 +414,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Vendidad Spanish (2026-12-15)
 - Our Spanish translation from cleaned Darmesteter English: 867 rows, ~41k words, 22 Fargards, file data/zoroastrian-vendidad-spanish.txt. Conventions: Zaratustra, Mitra; Ahura Mazda/Angra Mainyu/Daevas/Druj kept; « » quotes.
+
+## Pilgrim's Progress English cleanup (2026-12-15)
+- Bunyan Part 1 verified complete (author's apology through conclusion poem, Celestial City gate). Stripped 3 Project Gutenberg header/note rows and 364 {n} section markers. 835 rows/~58k words -> 832 rows/~56k words, renumbered 25 per chapter (34 chapters).
