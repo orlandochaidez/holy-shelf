@@ -363,3 +363,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Kebra Nagast English cleanup (2026-12-14)
 - Dropped one pure OCR-garbage row (KEBRA 117:11) from Budge 1922 text; no renumbering.
+
+## Kebra Nagast Spanish (2026-12-14)
+- Own translation from Budge 1922 English (PD), AI-assisted. 117 chapters, 914 rows, split at ch. 71.

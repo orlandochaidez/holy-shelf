@@ -107,6 +107,7 @@ const WORKS = {
     versions:{
       kebra:{label:"Kebra Nagast — Budge",short:"Kebra Nagast",files:["data/rasta-kebra-nagast.txt"],lang:"English · 1922",
         source:"Kebra Nagast (The Glory of Kings), translated from the Ethiopic by E. A. Wallis Budge (1922). Public domain in the USA. Text from Internet Archive OCR of the 1922 edition; spacing and hyphenation cleaned, wording unedited. Paragraphs are numbered as verses and each chapter heading is verse 1."},
+      kebraSpanish:{label:"Kebra Nagast — Español (nuestro)",short:"Kebra ES",lang:"Spanish",files:["data/rasta-kebra-nagast-spanish-1.txt","data/rasta-kebra-nagast-spanish-2.txt"],source:"Traducción del Estante Sagrado desde el inglés de Budge (1922), asistida por IA."},
       piby:{label:"Holy Piby — Rogers",short:"Holy Piby",files:["data/rasta-holy-piby.txt"],lang:"English · 1924",
         source:"The Holy Piby by Robert Athlyi Rogers (Newark, January 1924). Public domain in the USA, via Project Gutenberg eBook #61962. Original spelling and verse numbering preserved, including the source's two chapters numbered 14 (shown here in sequence)."},
       pibySpanish:{label:"Holy Piby — Español (nuestro)",short:"Piby ES",lang:"Spanish",files:["data/rasta-holy-piby-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Rogers (1924), asistida por IA."}
