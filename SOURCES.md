@@ -372,3 +372,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Steps to Christ rebuild + Spanish (2026-12-14)
 - English was mojibake OCR; rebuilt from CCEL clean text (1892, public domain), 13 chapters, 305 rows. Spanish: own translation, AI-assisted.
+
+## Jain Sutras rebuild (2026-12-14)
+- Previous import contained ~34% Satapatha-Brahmana (wrong book) + ads/index. Rebuilt from proofed SBE XXII/XLV transcription (sacred-texts mirror), verified vs IA djvu of correct volumes. 94 chapters, 4,462 rows, split in 2 files. Rows renumbered.
