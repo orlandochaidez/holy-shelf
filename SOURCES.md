@@ -366,3 +366,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Kebra Nagast Spanish (2026-12-14)
 - Own translation from Budge 1922 English (PD), AI-assisted. 117 chapters, 914 rows, split at ch. 71.
+
+## 1 Enoch Spanish (2026-12-14)
+- Own translation from R. H. Charles 1917 English (PG #77935, PD), AI-assisted. 108 chapters, 563 rows.

@@ -239,12 +239,13 @@ const WORKS = {
   enoch:{
     title:"Book of Enoch", tradition:"Ancient", glyph:"👁",
     blurb:"1 Enoch — the Watchers, the journeys through heaven, and the judgment to come. Quoted in Jude, kept whole only in Ethiopia, older than the New Testament.",
-    meta:"108 chapters · English",
+    meta:"108 chapters · English + Español",
     defaultBook:"ENOCH",
     versions:{
       charles:{label:"English — Charles (1917)",short:"Charles",lang:"English",
         files:["data/ancient-1-enoch-charles.txt"],
-        source:"The Book of Enoch (1 Enoch), translated by R. H. Charles (1917), Project Gutenberg eBook #77935, public domain in the USA."}
+        source:"The Book of Enoch (1 Enoch), translated by R. H. Charles (1917), Project Gutenberg eBook #77935, public domain in the USA."},
+      spanish:{label:"1 Enoc — Español (nuestro)",short:"Enoc ES",lang:"Spanish",files:["data/ancient-1-enoch-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de R. H. Charles (1917), asistida por IA."}
     }
   },
   norse:{
