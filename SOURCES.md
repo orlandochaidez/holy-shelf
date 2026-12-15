@@ -390,3 +390,8 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 - Buddhist Suttas: removed IA HTML block, index, Clarendon catalogue ads (785 rows); addenda kept. 1,870 rows, ~97k words.
 - Mahayana Texts: removed 2 IA HTML blocks, 5 indexes (incl. 3 mid-file), SBE catalogue ads (890 rows); addenda kept. 2,405 rows, ~107k words.
 - Entities decoded (letter&amp; = ā OCR repair, standalone &amp; = &); rows renumbered 40/chapter. No Spanish editions affected.
+
+## IA-HTML strip batch 2 (2026-12-14)
+- Buddhist Legends: removed IA HTML + Google Books boilerplate (3 vols), index, Warren memorial/catalogue/ads/library lists, and a duplicated copy of vv.33-166 mislabeled as vol.3 (file1 -541 rows, file2 -2,836 rows). Now 3,782 rows total, ~296k words, Dhammapada vv.33-423. Stories for vv.1-32 confirmed missing from the set; meta/source now say so.
+- Yasna: removed IA HTML + Google boilerplate, index, library recall slip (325 rows); corrigenda kept. 2,437 rows, ~136k words.
+- Entities decoded; rows renumbered. No Spanish editions affected.
