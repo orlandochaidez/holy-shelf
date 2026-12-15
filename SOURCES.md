@@ -369,3 +369,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## 1 Enoch Spanish (2026-12-14)
 - Own translation from R. H. Charles 1917 English (PG #77935, PD), AI-assisted. 108 chapters, 563 rows.
+
+## Steps to Christ rebuild + Spanish (2026-12-14)
+- English was mojibake OCR; rebuilt from CCEL clean text (1892, public domain), 13 chapters, 305 rows. Spanish: own translation, AI-assisted.
