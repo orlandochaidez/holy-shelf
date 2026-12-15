@@ -395,3 +395,9 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 - Buddhist Legends: removed IA HTML + Google Books boilerplate (3 vols), index, Warren memorial/catalogue/ads/library lists, and a duplicated copy of vv.33-166 mislabeled as vol.3 (file1 -541 rows, file2 -2,836 rows). Now 3,782 rows total, ~296k words, Dhammapada vv.33-423. Stories for vv.1-32 confirmed missing from the set; meta/source now say so.
 - Yasna: removed IA HTML + Google boilerplate, index, library recall slip (325 rows); corrigenda kept. 2,437 rows, ~136k words.
 - Entities decoded; rows renumbered. No Spanish editions affected.
+
+## IA-HTML strip batch 3 (2026-12-14)
+- Atharvaveda: removed IA HTML blocks (vol.2 block split across the two files), indexes/auxiliary matter, publisher ads (file1 -282 rows, file2 -464 rows). Now 12,242 rows total, ~617k words, Books I-XX continuous.
+- Samaveda: removed IA HTML block, deity-list fragment, index, errata (336 rows). 2,873 rows, ~68k words.
+- Yajurveda: removed IA HTML block, index/glossary, errata (694 rows). 3,911 rows, ~112k words.
+- Entities decoded; rows renumbered. No Spanish editions affected. IA-HTML family (10 files) complete.
