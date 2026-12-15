@@ -408,3 +408,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Mahabharata nav-header strip batches 2-3 (2026-12-14)
 - Parvas 7-17 cleaned same method (parva18 already clean, untouched). Parva7 2,192->1,380; parva8 660->658; parva9 484->480; parva10 201->198; parva11 130->129; parva12 6,204->3,109 (1,201 headers + 1,889 footnotes); parva13 3,075->1,834; parva14 1,069->630; parva15 368->223; parva16 57->56; parva17 49->48. Bracketed [Section]/chapter-title rows kept as structure. All 18 parvas done.
+
+## Vendidad English cleanup (2026-12-15)
+- Darmesteter Vendidad cleaned before Spanish translation: embedded footnote numbers stripped (~965), 9 collapsed mega-rows (max 5,187 words; Fargards 2, 3, 7 nearly single rows) split at printed verse numbers, bibliography + IA HTML/script tail cut from final row. 454 rows/~44.8k words -> 867 rows/~42.9k words, max row 231 words, all 22 Fargards present. Rows renumbered sequentially within each Fargard.
