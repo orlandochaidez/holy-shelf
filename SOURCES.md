@@ -348,3 +348,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Kojiki selections Spanish (2026-12-14)
 - Own translation from Chamberlain 1882 selections (Parts I-IV), AI-assisted. 96 rows. English IA HTML tail removed, OCR typos fixed.
+
+## Holy Piby Spanish (2026-12-14)
+- Own translation from Rogers 1924 English (PG #61962, PD), AI-assisted. 417 rows. English tail cleaned same day (dashed rule + transcriber notes removed).

@@ -102,13 +102,14 @@ const WORKS = {
   rasta:{
     title:"Rastafari Shelf", tradition:"Rastafari", glyph:"✡",
     blurb:"The Kebra Nagast — Ethiopia's Glory of Kings, Solomon, the Queen of Sheba, and the Ark's journey to Aksum — and the Holy Piby, the Black Man's Bible that helped spark the movement.",
-    meta:"2 texts · 117 Kebra Nagast chapters · Holy Piby complete",
+    meta:"2 texts · 117 Kebra Nagast chapters · Holy Piby complete · Español",
     defaultBook:"KEBRA",
     versions:{
       kebra:{label:"Kebra Nagast — Budge",short:"Kebra Nagast",files:["data/rasta-kebra-nagast.txt"],lang:"English · 1922",
         source:"Kebra Nagast (The Glory of Kings), translated from the Ethiopic by E. A. Wallis Budge (1922). Public domain in the USA. Text from Internet Archive OCR of the 1922 edition; spacing and hyphenation cleaned, wording unedited. Paragraphs are numbered as verses and each chapter heading is verse 1."},
       piby:{label:"Holy Piby — Rogers",short:"Holy Piby",files:["data/rasta-holy-piby.txt"],lang:"English · 1924",
-        source:"The Holy Piby by Robert Athlyi Rogers (Newark, January 1924). Public domain in the USA, via Project Gutenberg eBook #61962. Original spelling and verse numbering preserved, including the source's two chapters numbered 14 (shown here in sequence)."}
+        source:"The Holy Piby by Robert Athlyi Rogers (Newark, January 1924). Public domain in the USA, via Project Gutenberg eBook #61962. Original spelling and verse numbering preserved, including the source's two chapters numbered 14 (shown here in sequence)."},
+      pibySpanish:{label:"Holy Piby — Español (nuestro)",short:"Piby ES",lang:"Spanish",files:["data/rasta-holy-piby-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Rogers (1924), asistida por IA."}
     }
   },
   hindu:{
