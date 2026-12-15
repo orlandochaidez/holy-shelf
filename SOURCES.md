@@ -417,3 +417,6 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Pilgrim's Progress English cleanup (2026-12-15)
 - Bunyan Part 1 verified complete (author's apology through conclusion poem, Celestial City gate). Stripped 3 Project Gutenberg header/note rows and 364 {n} section markers. 835 rows/~58k words -> 832 rows/~56k words, renumbered 25 per chapter (34 chapters).
+
+## Pilgrim's Progress Spanish (2026-12-15)
+- Our Spanish translation from cleaned Bunyan English (Part 1 complete): 832 rows, ~52.9k words, file data/baptist-pilgrims-progress-spanish.txt. Allegorical names translated via shared glossary (Cristiano, Evangelista, Fiel, Esperanzado, Apolión, Ciudad Celestial, Pantano del Desaliento, Feria de la Vanidad); « » quotes; scripture refs and speaker tags preserved.
