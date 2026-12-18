@@ -556,7 +556,7 @@ const WORKS = {
     meta:"Legge · English",defaultBook:"FOURBOOKS",
     versions:{english:{label:"English (Legge)",short:"Legge",lang:"English",
       files:["data/confucian-four-books-1.txt","data/confucian-four-books-2.txt"],
-      source:"The Four Books, trans. James Legge, public domain. OCR via Internet Archive."}}},
+      source:"The Four Books, trans. James Legge (1861-1895), public domain. Primary text only; Legge's commentary omitted. Analects portion duplicates the separately shelved Analects (PG #3330). Ch. 1-20 Analects, 21 Great Learning, 22 Doctrine of the Mean, 23-36 Mencius."}}},
   odes:{title:"Book of Odes",tradition:"Confucian",glyph:"詩",
     blurb:"305 ancient Chinese songs — love, war, harvest, and kings — collected by Confucius' tradition as the oldest poetry in China.",
     meta:"Legge · English",defaultBook:"ODES",
