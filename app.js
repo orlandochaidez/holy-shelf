@@ -305,7 +305,7 @@ const WORKS = {
     meta:"15 chapters · English",defaultBook:"KYBALION",
     versions:{kybalion:{label:"English — Three Initiates (1908)",short:"Kybalion",lang:"English",
       files:["data/hermetic-kybalion.txt"],
-      source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/hermetic-kybalion-spanish.txt"],source:"El Kybalión, trad. Climent Terrer (1929). Dominio público en EE. UU."}}}},
+      source:"The Kybalion (1908), Project Gutenberg eBook #14209, public domain in the USA."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/hermetic-kybalion-spanish.txt"],source:"El Kybalión, trad. Climent Terrer (1929). Dominio público en EE. UU."}}},
   christianscience:{title:"Science and Health",tradition:"Christian Science",glyph:"🕊",
     blurb:"Mary Baker Eddy's key to the Scriptures — the founding text of Christian Science, complete with glossary.",
     meta:"18 chapters · English + Español",defaultBook:"SCIENCEHEALTH",
@@ -324,7 +324,7 @@ const WORKS = {
     meta:"Vol. 2 EN · Cosmogénesis ES",defaultBook:"SECRETDOCTRINE",
     versions:{blavatsky:{label:"English — Blavatsky (1888)",short:"Blavatsky",lang:"English",
       files:["data/theosophy-secret-doctrine-vol1-1.txt","data/theosophy-secret-doctrine-vol1-2.txt"],
-      source:"The Secret Doctrine vol. 2 (Anthropogenesis), by H. P. Blavatsky (1888), Project Gutenberg text, public domain in the USA. (Was mislabeled vol. 1 Cosmogenesis; Cosmogenesis is not shelved in English. Endnotes stripped 2026-12-17.)",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/theosophy-secret-doctrine-spanish-1.txt","data/theosophy-secret-doctrine-spanish-2.txt"],source:"La Doctrina Secreta, Madrid 1895 — Cosmogénesis (vol. I inglés). Dominio público."}}}},
+      source:"The Secret Doctrine vol. 2 (Anthropogenesis), by H. P. Blavatsky (1888), Project Gutenberg text, public domain in the USA. (Was mislabeled vol. 1 Cosmogenesis; Cosmogenesis is not shelved in English. Endnotes stripped 2026-12-17.)"},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/theosophy-secret-doctrine-spanish-1.txt","data/theosophy-secret-doctrine-spanish-2.txt"],source:"La Doctrina Secreta, Madrid 1895 — Cosmogénesis (vol. I inglés). Dominio público."}}},
   stoic:{title:"Meditations",tradition:"Stoicism",glyph:"🏛",
     blurb:"Marcus Aurelius writing to himself on duty, mortality, and living according to nature — an emperor's private notebook.",
     meta:"12 books · English",defaultBook:"MEDITATIONS",
@@ -348,7 +348,7 @@ const WORKS = {
     meta:"English retelling",defaultBook:"POPOL",
     versions:{spence:{label:"English — Lewis Spence (1908)",short:"Spence",lang:"English",
       files:["data/maya-popol-vuh-spence.txt"],
-      source:"The Popol Vuh: mythic and heroic sagas of the Kiches, retold by Lewis Spence (1908), Project Gutenberg #56550, public domain in the USA. A retelling/study, not a literal translation.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/maya-popol-vuh-spanish.txt"],source:"Popol Vuh, trad. Ximénez (ca. 1701). Dominio público."}}}},
+      source:"The Popol Vuh: mythic and heroic sagas of the Kiches, retold by Lewis Spence (1908), Project Gutenberg #56550, public domain in the USA. A retelling/study, not a literal translation."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/maya-popol-vuh-spanish.txt"],source:"Popol Vuh, trad. Ximénez (ca. 1701). Dominio público."}}},
   shinto:{title:"Kojiki",tradition:"Shinto",glyph:"⛩",
     blurb:"Japan's oldest chronicles — the Kojiki (Izanagi, Izanami, Amaterasu) and the full Nihongi.",
     meta:"Kojiki + Nihongi · English + Español",defaultBook:"KOJIKI",
@@ -515,7 +515,7 @@ const WORKS = {
     meta:"73 books · English",defaultBook:"GEN",
     versions:{challoner:{label:"English — Challoner revision",short:"Douay-Rheims",lang:"English",
       files:["data/catholic-douay-rheims-1.txt","data/catholic-douay-rheims-2.txt","data/catholic-douay-rheims-3.txt"],
-      source:"Douay-Rheims Bible, Challoner revision, public domain. Project Gutenberg #8300.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/catholic-spanish-1.txt","data/catholic-spanish-2.txt"],source:"Biblia Torres Amat (1823-25). Dominio público."}}}},
+      source:"Douay-Rheims Bible, Challoner revision, public domain. Project Gutenberg #8300."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/catholic-spanish-1.txt","data/catholic-spanish-2.txt"],source:"Biblia Torres Amat (1823-25). Dominio público."}}},
   orthodox:{title:"Paradise of the Holy Fathers",tradition:"Orthodox",glyph:"☦",
     blurb:"The Desert Fathers — Anthony, Pachomius, and the monks of Egypt, in Budge's classic translation.",
     meta:"1907 · English",defaultBook:"PARA1",
@@ -542,25 +542,25 @@ const WORKS = {
     meta:"1646 · English",defaultBook:"WEST",
     versions:{english:{label:"English — Confession + Catechisms",short:"Westminster",lang:"English",
       files:["data/presbyterian-westminster.txt"],
-      source:"Westminster Confession of Faith (1646 manuscript text via Wikisource) with Larger and Shorter Catechisms (via CCEL), public domain. Proof-text lists omitted. Rebuilt Dec 14, 2026 (previous 1732 OCR was unreadable).",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/westminster-spanish.txt"],source:"Doctrinas y reglamentos presbiterianos (1880). Dominio público."}}}},
+      source:"Westminster Confession of Faith (1646 manuscript text via Wikisource) with Larger and Shorter Catechisms (via CCEL), public domain. Proof-text lists omitted. Rebuilt Dec 14, 2026 (previous 1732 OCR was unreadable)."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/westminster-spanish.txt"],source:"Doctrinas y reglamentos presbiterianos (1880). Dominio público."}}},
   anglican:{title:"Book of Common Prayer",tradition:"Anglican",glyph:"⛪",
     blurb:"Cranmer's prayer book — the liturgy that shaped English itself, 'ashes to ashes, dust to dust.'",
     meta:"1662 · English",defaultBook:"BCP",
     versions:{english:{label:"English (1662)",short:"1662",lang:"English",
       files:["data/anglican-book-common-prayer-1.txt","data/anglican-book-common-prayer-2.txt"],
-      source:"The Book of Common Prayer (1662) with the Scottish Liturgy, public domain. Project Gutenberg #29622.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/common-prayer-spanish.txt"],source:"Libro de Oración Común, trad. 1864. Sin salterio. Dominio público."}}}},
+      source:"The Book of Common Prayer (1662) with the Scottish Liturgy, public domain. Project Gutenberg #29622."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/common-prayer-spanish.txt"],source:"Libro de Oración Común, trad. 1864. Sin salterio. Dominio público."}}},
   methodist:{title:"Wesley's Standard Sermons",tradition:"Methodist",glyph:"🔥",
     blurb:"John Wesley's 44 standard sermons plus nine more — the doctrinal heart of Methodism, preached in fields to thousands.",
     meta:"53 sermons · English",defaultBook:"WESLEY",
     versions:{english:{label:"English (1746-1771)",short:"Sermons",lang:"English",
       files:["data/methodist-wesley-sermons-1.txt","data/methodist-wesley-sermons-2.txt"],
-      source:"Sermons on Several Occasions, First Series (53 sermons: the 44 standard + 9 additional), 1872 edition text via CCEL, public domain. Chapter = sermon. Editor footnotes omitted.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/wesley-spanish.txt"],source:"Sermones de Wesley 1-52, trad. Rodríguez (1891). Dominio público."}}}},
+      source:"Sermons on Several Occasions, First Series (53 sermons: the 44 standard + 9 additional), 1872 edition text via CCEL, public domain. Chapter = sermon. Editor footnotes omitted."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/wesley-spanish.txt"],source:"Sermones de Wesley 1-52, trad. Rodríguez (1891). Dominio público."}}},
   epicurean:{title:"On the Nature of Things",tradition:"Epicurean",glyph:"🌿",
     blurb:"Lucretius' poem of atoms and the void — don't fear death, don't fear the gods, enjoy simple pleasures with friends.",
     meta:"c. 55 BC · English",defaultBook:"LUCRETIUS",
     versions:{english:{label:"English (Leonard)",short:"Leonard",lang:"English",
       files:["data/epicurean-lucretius-1.txt","data/epicurean-lucretius-2.txt"],
-      source:"Lucretius, On the Nature of Things, trans. William Ellery Leonard (1916), public domain. Project Gutenberg #785.",spanish:{label:"Español — Marchena",short:"ES",lang:"Spanish",files:["data/epicurean-spanish.txt"],source:"Lucrecio, De la naturaleza de las cosas, trad. José Marchena (1791). Dominio público."}}}},
+      source:"Lucretius, On the Nature of Things, trans. William Ellery Leonard (1916), public domain. Project Gutenberg #785."},spanish:{label:"Español — Marchena",short:"ES",lang:"Spanish",files:["data/epicurean-spanish.txt"],source:"Lucrecio, De la naturaleza de las cosas, trad. José Marchena (1791). Dominio público."}}},
   stoic:{title:"The Stoics",tradition:"Stoic",glyph:"🏛",
     blurb:"Epictetus the slave and Seneca the senator — control what you can, accept what you can't, fear nothing.",
     meta:"1st c. AD · English",defaultBook:"EPICTETUS",
@@ -592,7 +592,7 @@ const WORKS = {
     meta:"1835 · English",defaultBook:"DC",
     versions:{english:{label:"English (1908 ed.)",short:"1908",lang:"English",
       files:["data/mormon-doctrine-covenants-1.txt","data/mormon-doctrine-covenants-2.txt"],
-      source:"The Doctrine and Covenants (1908 edition), public domain. OCR via Internet Archive.",spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/doctrine-covenants-spanish.txt"],source:"Extractos (México, 1887) — selecciones. Dominio público."}}}},
+      source:"The Doctrine and Covenants (1908 edition), public domain. OCR via Internet Archive."},spanish:{label:"Español",short:"ES",lang:"Spanish",files:["data/doctrine-covenants-spanish.txt"],source:"Extractos (México, 1887) — selecciones. Dominio público."}}},
   deist:{title:"The Age of Reason",tradition:"Deist",glyph:"💡",
     blurb:"Thomas Paine's bombshell — 'my own mind is my own church.' The book that made America argue about religion.",
     meta:"1794 · English",defaultBook:"PAINE",
@@ -844,7 +844,25 @@ const ES = {
   "Version":"Versión","Compare":"Comparar","No compare":"Sin comparar",
   "Book":"Libro","Chapter":"Capítulo","Daf (page)":"Daf (página)",
   "Bookmark removed":"Marcador eliminado","Bookmarked":"Guardado",
-  "Building your book…":"Creando tu libro…"
+  "Building your book…":"Creando tu libro…",
+  "Exact words":"Palabras exactas","By meaning":"Por significado","Search":"Buscar",
+  "English + Spanish":"Inglés + español","match":"coincidencia",
+  "Loading the meaning index…":"Cargando el índice de significados…",
+  "Loading the language model…":"Cargando el modelo de lenguaje…",
+  "first time only":"solo la primera vez",
+  "Searching by meaning…":"Buscando por significado…",
+  "Meaning search could not load.":"No se pudo cargar la búsqueda por significado.",
+  "Try keyword search instead":"Prueba la búsqueda por palabras",
+  "No close passages found. Try describing the idea in other words.":
+  "No se encontraron pasajes cercanos. Describe la idea con otras palabras.",
+  "passages closest in meaning to":"pasajes más cercanos en significado a",
+  "Describe an idea to find passages about it.":"Describe una idea para encontrar pasajes sobre ella.",
+  "Tap Search to load the model and run this question.":
+  "Toca Buscar para cargar el modelo y correr esta pregunta.",
+  "Try: forgiving someone who hurt you · grief and loss · the beginning of the world":
+  "Prueba: perdonar a quien te hirió · duelo y pérdida · el principio del mundo",
+  "Search by idea, not exact words — describe a theme and get the closest passages across the shelf, in English and Spanish. It runs in your browser; your question is not sent anywhere. First search downloads a small language model (~23 MB) plus the passage index (~13 MB), then both are cached. The model is English-trained, so English questions work best; Spanish texts are included. Talmud is not included, same as keyword search-all.":
+  "Busca por idea, no por palabras exactas: describe un tema y recibe los pasajes más cercanos de todo el estante, en inglés y español. Corre en tu navegador; tu pregunta no se envía a ningún lado. La primera búsqueda descarga un modelo de lenguaje pequeño (~23 MB) más el índice de pasajes (~13 MB), y luego quedan guardados. El modelo fue entrenado en inglés, así que las preguntas en inglés funcionan mejor; los textos en español están incluidos. El Talmud no está incluido, igual que en la búsqueda por palabras."
 };
 const ES_WORKS = {
   bible:["La Biblia","Antiguo y Nuevo Testamento, completo — ahora también en español con la Reina-Valera 1909."],
@@ -1335,6 +1353,7 @@ function normalize(s){
 }
 function renderSearch(params){
   document.title = "Search · The Holy Shelf";
+  if (params.get("mode") === "meaning") return renderMeaningSearch(params);
   const q = params.get("q") || "";
   const scope = params.get("scope") || "all";
   const scopeOptions = [`<option value="all"${scope==="all"?" selected":""}>Every shelf, every version</option>`];
@@ -1343,6 +1362,10 @@ function renderSearch(params){
       scopeOptions.push(`<option value="${workId}/${versionId}"${scope===workId+"/"+versionId?" selected":""}>${esc(work.title)} — ${esc(v.short)}</option>`);
   app.innerHTML = `
     <h1 class="page-title">${t("Search the shelf")}</h1>
+    <div class="search-modes">
+      <a class="btn" href="#/search${q ? "?q=" + encodeURIComponent(q) : ""}">${t("Exact words")}</a>
+      <a class="btn ghost" href="#/search?mode=meaning${q ? "&q=" + encodeURIComponent(q) : ""}">${t("By meaning")}</a>
+    </div>
     <p class="page-sub">Full-text search across the Bible, Torah &amp; Tanakh, and Qur'an.
     Searching every version downloads each text once, then it is instant.</p>
     <form class="search-form" id="search-form">
@@ -1401,6 +1424,178 @@ async function runSearch(q, scope){
       <span class="ref">${esc(WORKS[r.workId].title)} · ${esc(WORKS[r.workId].versions[r.versionId].short)} · ${esc(refLabel(r.workId, r.code, r.chapter, r.verse.v))}</span><br>
       ${esc(r.verse.text).replace(pattern, "<mark>$1</mark>")}</a>`).join("");
 }
+
+
+/* ---------- meaning search (semantic, in-browser) ---------- */
+/* Small embedding model (all-MiniLM-L6-v2, quantized) runs in the visitor's
+   browser via Transformers.js; passage index is a static file set.
+   Nothing is downloaded until the visitor opens Meaning mode and searches.
+   Index covers one version per work per language (English + Spanish);
+   Talmud/Yerushalmi are excluded, same as keyword search-all. */
+const MEANING_MODEL_MB = 23;      // quantized model download, cached by browser
+const MEANING_INDEX_MB = 13;      // passage index download, cached by browser
+let meaningState = null;          // {extractor, meta, vec, dim, pcaMean, pcaComp}
+let meaningLoading = null;
+
+async function fetchB64GzBytes(files){
+  // Index payloads ship as base64 fragments (push size limits): join the
+  // fragments first, then decode + gunzip once.
+  const texts = await Promise.all([].concat(files).map(async f => {
+    const res = await fetch(f);
+    if (!res.ok) throw new Error("Could not load " + f + " (" + res.status + ")");
+    return res.text();
+  }));
+  const bin = atob(texts.join("").replace(/\s+/g, ""));
+  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+  const ds = new DecompressionStream("gzip");
+  const writer = ds.writable.getWriter();
+  writer.write(bytes); writer.close();
+  const reader = ds.readable.getReader();
+  const parts = []; let total = 0;
+  for (;;){
+    const {done, value} = await reader.read();
+    if (done) break;
+    parts.push(value); total += value.length;
+  }
+  const out = new Uint8Array(total); let off = 0;
+  for (const p of parts){ out.set(p, off); off += p.length; }
+  return out;
+}
+
+async function loadMeaning(status){
+  if (meaningState) return meaningState;
+  if (meaningLoading) return meaningLoading;
+  meaningLoading = (async () => {
+    status(t("Loading the meaning index…"));
+    const manifest = await (await fetch("data/meaning/manifest.json")).json();
+    const [metaBytes, pcaBytes, vecBytes] = await Promise.all([
+      fetchB64GzBytes(manifest.meta),
+      fetchB64GzBytes(manifest.pca),
+      fetchB64GzBytes(manifest.parts)
+    ]);
+    const meta = JSON.parse(new TextDecoder().decode(metaBytes));
+    const pca = new Float32Array(pcaBytes.buffer, pcaBytes.byteOffset, pcaBytes.byteLength / 4);
+    const vec = new Int8Array(vecBytes.buffer, vecBytes.byteOffset, vecBytes.byteLength);
+    status(t("Loading the language model…") + " (~" + MEANING_MODEL_MB + " MB, " + t("first time only") + ")");
+    const {pipeline} = await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/+esm");
+    const extractor = await pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", {
+      dtype: "q8",
+      progress_callback: p => {
+        if (p && p.status === "progress" && p.total)
+          status(t("Loading the language model…") + " " + Math.round(100 * p.loaded / p.total) + "%");
+      }
+    });
+    meaningState = {extractor, meta, vec, dim: manifest.dim, count: manifest.count,
+                    meanEN: pca.subarray(0, 384), meanES: pca.subarray(384, 768),
+                    pcaComp: pca.subarray(768)};
+    return meaningState;
+  })();
+  try{ return await meaningLoading; }
+  catch(e){ meaningLoading = null; throw e; }
+}
+
+async function runMeaningSearch(q, mlang){
+  const box = $("#search-results");
+  const status = msg => { if (box) box.innerHTML = `<div class="loading">${esc(msg)}</div>`; };
+  let st;
+  try{ st = await loadMeaning(status); }
+  catch(e){
+    if (box) box.innerHTML = `<div class="empty">${esc(t("Meaning search could not load."))}<br>${esc(e.message || e)}<br>
+      <a href="#/search?q=${encodeURIComponent(q)}">${esc(t("Try keyword search instead"))}</a></div>`;
+    return;
+  }
+  status(t("Searching by meaning…"));
+  const out = await st.extractor(q, {pooling: "mean", normalize: true});
+  const qv = out.data;                       // 384-d unit vector
+  // Per-language centering (see index builder): pick the mean matching the
+  // question's language; guess from common words when searching both.
+  const qLang = mlang !== "all" ? mlang
+    : (/[áéíóúñ¿¡]/i.test(q) || /\b(el|la|los|las|de|que|y|en|una?|del|por|con|para|como|dios)\b/i.test(q) ? "ES" : "EN");
+  const mean = qLang === "ES" ? st.meanES : st.meanEN;
+  const centered = new Float32Array(384); let cn = 0;
+  for (let i = 0; i < 384; i++){ centered[i] = qv[i] - mean[i]; cn += centered[i] * centered[i]; }
+  cn = Math.sqrt(cn) || 1;
+  const dim = st.dim, proj = new Float32Array(dim);
+  for (let d = 0; d < dim; d++){
+    let s = 0; const base = d * 384;
+    for (let i = 0; i < 384; i++) s += (centered[i] / cn) * st.pcaComp[base + i];
+    proj[d] = s;
+  }
+  let norm = 0; for (const x of proj) norm += x * x;
+  norm = Math.sqrt(norm) || 1;
+  for (let d = 0; d < dim; d++) proj[d] /= norm;
+  const {meta, vec, count} = st;
+  const scores = new Float32Array(count);
+  for (let i = 0; i < count; i++){
+    if (mlang !== "all" && meta.versions[meta.v[i]][2] !== mlang){ scores[i] = -2; continue; }
+    let s = 0; const base = i * dim;
+    for (let d = 0; d < dim; d++) s += proj[d] * vec[base + d];
+    scores[i] = s / 127;
+  }
+  const order = [...scores.keys()].sort((a, b) => scores[b] - scores[a]);
+  const perVersion = {}, results = [];
+  for (const i of order){
+    if (scores[i] <= 0.05 || results.length >= 40) break;
+    const vi = meta.v[i];
+    perVersion[vi] = (perVersion[vi] || 0) + 1;
+    if (perVersion[vi] > 4) continue;        // no single text floods the list
+    results.push(i);
+  }
+  if (!box) return;
+  if (!results.length){
+    box.innerHTML = `<div class="empty">${esc(t("No close passages found. Try describing the idea in other words."))}</div>`;
+    return;
+  }
+  box.innerHTML = `<p class="page-sub">${results.length} ${esc(t("passages closest in meaning to"))} “${esc(q)}”</p>` +
+    results.map(i => {
+      const [workId, versionId] = meta.versions[meta.v[i]];
+      const code = meta.books[meta.b[i]], chapter = meta.c[i], verse = meta.verse[i];
+      const work = WORKS[workId];
+      const short = work && work.versions[versionId] ? work.versions[versionId].short : versionId;
+      const title = work ? work.title : workId;
+      return `<a class="result" href="${readHash(workId, versionId, code, chapter, verse)}">
+        <span class="ref">${esc(title)} · ${esc(short)} · ${esc(refLabel(workId, code, chapter, verse))} · ${esc(t("match"))} ${scores[i].toFixed(2)}</span><br>
+        ${esc(meta.s[i])}…</a>`;
+    }).join("");
+}
+
+function renderMeaningSearch(params){
+  const q = params.get("q") || "";
+  const mlang = params.get("mlang") || "all";
+  app.innerHTML = `
+    <h1 class="page-title">${t("Search the shelf")}</h1>
+    <div class="search-modes">
+      <a class="btn ghost" href="#/search${q ? "?q=" + encodeURIComponent(q) : ""}">${t("Exact words")}</a>
+      <a class="btn" href="#/search?mode=meaning${q ? "&q=" + encodeURIComponent(q) : ""}">${t("By meaning")}</a>
+    </div>
+    <p class="page-sub">${t("Search by idea, not exact words — describe a theme and get the closest passages across the shelf, in English and Spanish. It runs in your browser; your question is not sent anywhere. First search downloads a small language model (~23 MB) plus the passage index (~13 MB), then both are cached. The model is English-trained, so English questions work best; Spanish texts are included. Talmud is not included, same as keyword search-all.")}</p>
+    <form class="search-form" id="search-form">
+      <input type="search" id="search-q" placeholder="${t("Try: forgiving someone who hurt you · grief and loss · the beginning of the world")}" value="${esc(q)}" autocomplete="off">
+      <select id="search-mlang" aria-label="Language">
+        <option value="all"${mlang === "all" ? " selected" : ""}>${t("English + Spanish")}</option>
+        <option value="EN"${mlang === "EN" ? " selected" : ""}>English</option>
+        <option value="ES"${mlang === "ES" ? " selected" : ""}>Español</option>
+      </select>
+      <button class="btn" type="submit">${t("Search")}</button>
+    </form>
+    <div id="search-results">${q
+      ? (meaningState ? '<div class="loading">' + t("Searching by meaning…") + "</div>"
+                      : '<div class="empty">' + t("Tap Search to load the model and run this question.") + "</div>")
+      : '<div class="empty">' + t("Describe an idea to find passages about it.") + "</div>"}</div>`;
+  $("#search-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const query = $("#search-q").value.trim();
+    const ml = $("#search-mlang").value;
+    if (!query) return;
+    const target = `#/search?mode=meaning&q=${encodeURIComponent(query)}&mlang=${encodeURIComponent(ml)}`;
+    if (location.hash === target) runMeaningSearch(query, ml);
+    else { location.hash = target; if (meaningState) runMeaningSearch(query, ml); else pendingMeaning = [query, ml]; }
+  });
+  $("#search-q").focus();
+  if (q && meaningState) runMeaningSearch(q, mlang);
+  else if (q && pendingMeaning && pendingMeaning[0] === q){ const p = pendingMeaning; pendingMeaning = null; runMeaningSearch(p[0], p[1]); }
+}
+let pendingMeaning = null;
 
 /* ---------- bookmarks page ---------- */
 function renderBookmarks(){
