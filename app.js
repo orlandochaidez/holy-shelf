@@ -116,13 +116,14 @@ const WORKS = {
   hindu:{
     title:"Hindu Shelf", tradition:"Hinduism", glyph:"🕉",
     blurb:"The Bhagavad Gita — Krishna's counsel to Arjuna on the battlefield — and three of the great Upanishads: Isa, Katha, and Kena.",
-    meta:"Gita 18 chapters · 3 Upanishads",
+    meta:"Gita 18 chapters · 3 Upanishads · English + Español",
     defaultBook:"GITA",
     versions:{
       gita:{label:"Bhagavad Gita — Arnold",short:"Bhagavad Gita",files:["data/hindu-bhagavad-gita-arnold.txt"],lang:"English verse · 1885",
         source:"Bhagavad Gita (The Song Celestial), verse translation by Sir Edwin Arnold (1885). Public domain in the USA, via Project Gutenberg eBook #2388. Stanzas are numbered as verses."},
       upanishads:{label:"Upanishads — Paramananda",short:"Upanishads",files:["data/hindu-upanishads-paramananda.txt"],lang:"English · 1919",
         source:"Isa, Katha, and Kena Upanishads, translated by Swami Paramananda (1919). Public domain in the USA, via Project Gutenberg eBook #3283. Translation verses only; the translator's commentary and introductions are omitted."},
+      upanishadsSpanish:{label:"Upanishads — Español (nuestro)",short:"Upanishads ES",lang:"Spanish",files:["data/hindu-upanishads-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Paramananda, asistida por IA."},
       spanish:{label:"Bhagavad Gita — Español",short:"Gita ES",files:["data/hindu-spanish.txt"],lang:"Spanish · 1910",source:"Bhagavad Gita, trad. José Roviralta Borrell (1910). Dominio público."}
     }
   },
