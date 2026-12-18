@@ -166,15 +166,19 @@ const WORKS = {
     }
   },
   siddur:{
-    title:"Siddur — Shabbat Morning", tradition:"Judaism", glyph:"🕯",
-    blurb:"The Shabbat morning service complete — preparatory prayers, Pesukei Dezimrah, Shema and its blessings, the Amidah, Torah reading, and Musaf — in Hebrew and English. V1 of the siddur; weekday and festival services to come.",
-    meta:"Shabbat morning · 6 sections · Hebrew + English",
-    defaultBook:"SHABBAT",
+    title:"Siddur", tradition:"Judaism", glyph:"🕯",
+    blurb:"The daily and Shabbat prayer book, Nusach Sefard — Kabbalat Shabbat and Shabbat Maariv, Shabbat morning complete, Shabbat Mincha, weekday Shacharit/Mincha/Maariv, and blessings including Birkat Hamazon — in Hebrew and English. Festival services still to come.",
+    meta:"Weekday + Shabbat + blessings · Hebrew + English",
+    defaultBook:"SHABBAT_EVE",
     versions:{
-      english:{label:"English — Metsudah (Davis)",short:"English",files:["data/siddur-shabbat-english.txt"],lang:"English",
-        source:"Shabbat morning service, Nusach Sefard. English: The Metsudah Siddur, translation by Avrohom Davis (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Linear segments merged into sentence rows; commentary and footnotes stripped, short stage directions kept in brackets. Chapters are service sections."},
-      hebrew:{label:"Hebrew — Metsudah",short:"Hebrew",files:["data/siddur-shabbat-hebrew.txt"],lang:"Hebrew",rtl:true,
-        source:"Shabbat morning service, Nusach Sefard. Hebrew: The Metsudah Siddur (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Linear segments merged into sentence rows aligned with the English; stage directions in brackets. Chapters are service sections."}
+      english:{label:"English — Metsudah (Davis)",short:"English",lang:"English",
+        bookOrder:["SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","WEEKDAY","BLESSINGS"],
+        files:["data/siddur-shabbat-eve-english.txt","data/siddur-shabbat-english.txt","data/siddur-shabbat-mincha-english.txt","data/siddur-weekday-english.txt","data/siddur-blessings-english.txt"],
+        source:"Nusach Sefard throughout. English: The Metsudah Siddur, translation by Avrohom Davis (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows; commentary and footnotes stripped, short stage directions kept in brackets. Books are service groups, chapters are service sections. Festival services not yet shelved."},
+      hebrew:{label:"Hebrew — Metsudah",short:"Hebrew",lang:"Hebrew",rtl:true,
+        bookOrder:["SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","WEEKDAY","BLESSINGS"],
+        files:["data/siddur-shabbat-eve-hebrew.txt","data/siddur-shabbat-hebrew.txt","data/siddur-shabbat-mincha-hebrew.txt","data/siddur-weekday-hebrew.txt","data/siddur-blessings-hebrew.txt"],
+        source:"Nusach Sefard throughout. Hebrew: The Metsudah Siddur (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows aligned with the English; stage directions in brackets. Books are service groups, chapters are service sections. Festival services not yet shelved."}
     }
   },
   yerushalmi:{
@@ -742,6 +746,9 @@ function bookName(workId, code){
     const s = SURAH_NAMES[n - 1];
     return s ? `${n}. ${s[0]}` : code;
   }
+  if (workId === "siddur")
+    return {SHABBAT_EVE:"Kabbalat Shabbat & Maariv", SHABBAT:"Shabbat Morning",
+      SHABBAT_MINCHA:"Shabbat Mincha", WEEKDAY:"Weekday", BLESSINGS:"Blessings"}[code] || code;
   if (workId === "talmud" || workId === "yerushalmi")
     return (workId === "yerushalmi" ? "Yerushalmi " : "Talmud ") + code.toLowerCase().replace(/_/g, " ")
       .replace(/\b\w/g, c => c.toUpperCase());

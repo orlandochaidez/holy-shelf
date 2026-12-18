@@ -1,0 +1,777 @@
+# Siddur — SHABBAT_EVE (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
+# commentary/footnotes stripped, short stage directions kept in brackets.
+# Chapters: 1 Candle Lighting, 2 Song of Songs, 3 Kabbalat Shabbat, 4 Shabbat Maariv, 5 Shabbat at Home, 6 Songs for Shabbat Eve.
+SHABBAT_EVE 1:1 [Candle Lighting]
+SHABBAT_EVE 1:2 [Candle Lighting for Shabbos]
+SHABBAT_EVE 1:3 [It is customary for the husband to prepare the candles and wicks before Shabbos.]
+SHABBAT_EVE 1:4 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to kindle the Shabbos light.
+SHABBAT_EVE 2:1 [Song of Songs]
+SHABBAT_EVE 2:2 The song of songs which is Shlomo's.
+SHABBAT_EVE 2:3 Let him kiss me with the kisses of his mouth, for your love is dearer than wine.
+SHABBAT_EVE 2:4 Like the fragrance of good oils, your name is like flowing oil; therefore young maidens love you.
+SHABBAT_EVE 2:5 Draw me, we will run after you; the king has brought me into his chambers, we will be glad and rejoice in you, we recall your love more than wine, they love you sincerely.
+SHABBAT_EVE 2:6 I am black, but comely, daughters of Jerusalem; like the tents of Kedar, like the curtains of Shlomo.
+SHABBAT_EVE 2:7 Do not look upon me [with contempt] that I am so black, for the sun has tanned me; my mother's sons were incensed against me, they made me keeper of the vineyards, [but] my own vineyard I did not watch.
+SHABBAT_EVE 2:8 Tell me, you whom my soul loves, where do you graze your flock where do you rest your flock at noon; for why should I flit about around the flocks of your companions?
+SHABBAT_EVE 2:9 If you do not know [you who are the] fairest of women; go forth in the footsteps of the sheep and pasture your kids near the dwellings of the shepherds.
+SHABBAT_EVE 2:10 To steeds in the chariots of Pharaoh I have likened you, my beloved.
+SHABBAT_EVE 2:11 Your cheeks are comely with rows of gems your neck with [pearl] necklaces.
+SHABBAT_EVE 2:12 Circlets of gold we will make for you with spangles of silver.
+SHABBAT_EVE 2:13 While the king was at his table, my spikenard gave out its fragrance.
+SHABBAT_EVE 2:14 A bundle of myrrh is my beloved to me, between my breasts he shall lie.
+SHABBAT_EVE 2:15 A cluster of henna is my beloved to me in the vineyards of En-gedi.
+SHABBAT_EVE 2:16 Behold you are beautiful, my beloved, behold you are beautiful; your eyes are like doves.
+SHABBAT_EVE 2:17 You are handsome, my beloved, most handsome; indeed our bed is fresh.
+SHABBAT_EVE 2:18 The beams of our houses are cedars, our panels are cypresses.
+SHABBAT_EVE 2:19 I am a rose of Sharon a rose of the valleys.
+SHABBAT_EVE 2:20 As a rose among the thorns, so is my beloved among the daughters.
+SHABBAT_EVE 2:21 As an apple tree among the trees of the forest, so is my beloved among the sons; in its shade I delighted and sat, and its fruit was sweet to my palate.
+SHABBAT_EVE 2:22 He brought me to the banqueting-house, and his banner is raised over me in love.
+SHABBAT_EVE 2:23 Sustain me with dainty cakes refresh my bed with [the scent of] apples; for I am lovesick.
+SHABBAT_EVE 2:24 His left hand was under my head and his right would embrace me.
+SHABBAT_EVE 2:25 I bind you under oath, daughters of Jerusalem by the gazelles and the does of the field; that you do not cause hatred nor disturb this love while it still pleases.
+SHABBAT_EVE 2:26 The voice of my beloved! Behold he comes; leaping over the mountains, skipping over the hills.
+SHABBAT_EVE 2:27 My beloved resembles a gazelle or a young hart; behold, he stands behind our wall, observing through the windows peering through the lattices.
+SHABBAT_EVE 2:28 My beloved spoke and said to me, “Rise up, my beloved, my fair one, and go forth.
+SHABBAT_EVE 2:29 For behold, the winter is past, the rain is over, and gone.
+SHABBAT_EVE 2:30 The blossoms have appeared on the land, the time of singing has come; and the voice of the turtledove is heard in our land.
+SHABBAT_EVE 2:31 The fig tree has produced its green figs, and the grapevines tender grapes give out their fragrance; arise my beloved, my fair one, and go forth.
+SHABBAT_EVE 2:32 My dove, in the clefts of the rock, in the concealment of the cliff, show me your countenance, let me hear your voice; for your voice is sweet and your countenance is comely.
+SHABBAT_EVE 2:33 Seize for us the foxes, little foxes that destroy vineyards [for] our vineyards are with tender grapes.”
+SHABBAT_EVE 2:34 My beloved is mine, and I am his, who pastures among the roses.
+SHABBAT_EVE 2:35 Until the sun spreads and the shadows flee; you turned away, my beloved, and became like a gazelle or a young hart on distant mountains.
+SHABBAT_EVE 2:36 On my bed at night, I sought him whom my soul loves; I sought him but did not find him.
+SHABBAT_EVE 2:37 I will rise now and roam through the city, in the market places and in the streets, I will seek him whom my soul loves; I sought him but did not find him.
+SHABBAT_EVE 2:38 The watchmen found me those who circle about the city; him whom my soul loves, have you seen him?
+SHABBAT_EVE 2:39 Scarcely had I departed from them, when I found him whom my soul loves; I grasped him and would not let him go until I brought him to my mother's house and to the chamber of her who conceived me.
+SHABBAT_EVE 2:40 I bind you under oath, daughters of Jerusalem by the gazelles and the does of the field; that you do not cause hatred nor disturb this love while it still pleases.
+SHABBAT_EVE 2:41 Who is this ascending from the desert, with palm-like pillars of smoke; in a cloud of myrrh and frankincense, of all the powders of the perfume seller?
+SHABBAT_EVE 2:42 Behold the bed of Shlomo, sixty mighty men are around it; of the mighty men of Israel.
+SHABBAT_EVE 2:43 All of them holding swords, skilled in battle; each with his sword at his side for fear of the nights.
+SHABBAT_EVE 2:44 A canopy has King Shlomo made of the wood of Lebanon.
+SHABBAT_EVE 2:45 Its pillars he made of silver, its covering of gold, its curtain of purple wool; its interior bedecked with love from the daughters of Jerusalem.
+SHABBAT_EVE 2:46 Go forth and gaze, daughters of Zion, upon King Shlomo; upon the crown with which his mother adorned him on the day of his wedding, and on the day his heart rejoiced.
+SHABBAT_EVE 2:47 Behold you are beautiful, my beloved, behold you are beautiful, your eyes are like doves from within your kerchief; your hair is like a flock of goats descending from Mount Gilead.
+SHABBAT_EVE 2:48 Your teeth are like a counted flock which have come up from the washing; all of which are perfect and none are blemished among them.
+SHABBAT_EVE 2:49 Like a scarlet thread are your lips, and your speech is comely; like a slice of pomegranate are your cheeks from within your kerchief.
+SHABBAT_EVE 2:50 Your neck is like the Tower of David, built as a model of beauty; a thousand shields are hung upon it, all the quivers of the mighty.
+SHABBAT_EVE 2:51 Your bosom is like two fawns, twins of a gazelle who pasture among the roses.
+SHABBAT_EVE 2:52 Until the sun spreads and the shadows flee; I will go to Mount Moriah and to the hill of frankincense.
+SHABBAT_EVE 2:53 You are completely beautiful, my beloved, and are without blemish.
+SHABBAT_EVE 2:54 With me [will you come] from Lebanon O bride, with me from Lebanon will you come; you will look from the peak of Amana, from the peaks of Senir of Hermon, from the lions' dens, from the mountains of leopards.
+SHABBAT_EVE 2:55 You captured my heart, my sister, O bride; you captured my heart with but one of your eyes, with one necklace of your necklaces.
+SHABBAT_EVE 2:56 How beautiful is your love my sister, O bride; how superior is your love to wine, and the fragrance of your oils to all perfumes.
+SHABBAT_EVE 2:57 Your lips drip flowing honey, O bride; honey and milk are under your tongue, and the fragrance of your garments is like the fragrance of Lebanon.
+SHABBAT_EVE 2:58 A locked garden is my sister, O bride; a locked up spring, a sealed fountain.
+SHABBAT_EVE 2:59 Your arid fields are a pomegranate orchard with luscious fruits; henna with spikenard.
+SHABBAT_EVE 2:60 Spikenard and saffron, calamus and cinnamon, with all the trees of frankincense; myrrh and aloes with all the major spices.
+SHABBAT_EVE 2:61 You are a garden spring, a well of living waters; and flowing streams from Lebanon.
+SHABBAT_EVE 2:62 Awake, wind from the north and come, wind from the south, blow upon my garden so that its fragrance may flow; let my beloved come to his garden, and eat its luscious fruit.
+SHABBAT_EVE 2:63 I have come to my garden, my sister, O bride, I have gathered my myrrh with my spice, I have eaten my sugar cane with my honey, I have drunk my wine with my milk; eat [my] friends, drink and become intoxicated, [my] beloved ones.
+SHABBAT_EVE 2:64 I slept but my heart was awake; a sound! my beloved knocks, open for me, my sister, my love, my dove, my perfection, for my head is drenched [as though] with dew, my sidelocks drip with the rains of night.
+SHABBAT_EVE 2:65 I have removed my robe, how can I put it on? I have washed my feet, how can I soil them?
+SHABBAT_EVE 2:66 My beloved sent forth his hand from the portal, and my innards longed for him.
+SHABBAT_EVE 2:67 I arose to open for my beloved; and my hands dripped myrrh, and my fingers flowed with myrrh from the handles of the lock.
+SHABBAT_EVE 2:68 I opened for my beloved, but my beloved had vanished and gone; my soul departed as he spoke, I sought him but could not find him, I called him but he would not answer.
+SHABBAT_EVE 2:69 The watchmen found me, those who go about the city, they struck me, they wounded me; they stripped my ornament from me, [even] the guards of the wall.
+SHABBAT_EVE 2:70 I bind you under oath, daughters of Jerusalem; when you find my beloved, what will you tell him? that I am lovesick [for him.]
+SHABBAT_EVE 2:71 With what does your beloved excel another beloved, most beautiful among women? With what does your beloved excel another beloved, that you bind us under oath?
+SHABBAT_EVE 2:72 My beloved is pure white and ruddy, surrounded by myriads.
+SHABBAT_EVE 2:73 His head is [like] finest gold, his locks hang, they are raven-black.
+SHABBAT_EVE 2:74 His eyes are like doves upon brooks of water; bathed in milk, well set in their fullness.
+SHABBAT_EVE 2:75 His cheeks are like a bed of spice, like towers of perfumes; his lips are like roses, dripping [with] flowing myrrh.
+SHABBAT_EVE 2:76 His hands are like rolls of gold studded with precious gems; his innards sparkle like ivory, overlaid with sapphires.
+SHABBAT_EVE 2:77 His legs are like pillars of marble set in sockets of fine gold; his appearance is like Lebanon chosen like the cedars.
+SHABBAT_EVE 2:78 [The words of] his palate are sweet, and he is all delight; this is my beloved, and this is my friend, O daughters of Jerusalem.
+SHABBAT_EVE 2:79 Where has your beloved gone O fairest among women? Where has your beloved turned that we may seek him with you?
+SHABBAT_EVE 2:80 My beloved has gone down to his garden, to the beds of spices; to graze in the gardens and to gather roses.
+SHABBAT_EVE 2:81 I am my beloved's and my beloved is mine, who grazes among the roses.
+SHABBAT_EVE 2:82 You are beautiful, my beloved, as Tirzah, comely as Jerusalem, awesome as the hosts [of angels].
+SHABBAT_EVE 2:83 Turn your eyes away from me, for they made me haughty; your hair is like a flock of goats descending from Mount Gilead.
+SHABBAT_EVE 2:84 Your teeth are like a counted flock which have come up from the washing; all of which are perfect and none are blemished among them.
+SHABBAT_EVE 2:85 Like a slice of pomegranate are your cheeks from within your kerchief.
+SHABBAT_EVE 2:86 There are sixty queens and eighty concubines, and young maidens without number.
+SHABBAT_EVE 2:87 But she is unique, my dove, my perfect one, she is unique to her mother, she is pure to her who begot her; daughters saw her and acclaimed her, queens and concubines, and they praised her.
+SHABBAT_EVE 2:88 Who is this that gazes down like the [breaking] dawn, beautiful as the moon, bright as the sun, awesome as the hosts [of angels]?
+SHABBAT_EVE 2:89 I went down to the garden of nuts, to see the moist plants of the valley; to see whether the vine had blossomed, if the pomegranates had sprouted.
+SHABBAT_EVE 2:90 I did not know, my soul set me like chariots of a noble people.
+SHABBAT_EVE 2:91 Turn back, turn back [you] perfect one, turn back, turn back, that we may observe you; what can you see [offer] the perfect one that equals the encirclement of the camps?
+SHABBAT_EVE 2:92 How fair were your feet in sandals, O daughter of nobles; the roundness of your flanks, are like jewels, the work of a craftsman.
+SHABBAT_EVE 2:93 Your navel is like a round bowl, which lacks not for mixed wines; your stomach is like a heap of wheat, hedged about with roses.
+SHABBAT_EVE 2:94 Your two breasts are like two fawns, twins of a gazelle.
+SHABBAT_EVE 2:95 Your neck is like an ivory tower; your eyes are like pools in Heshbon, at the gate of the populated city, your face is like a tower of Lebanon looking out as far as Damascus.
+SHABBAT_EVE 2:96 That which is upon your head is like Mount Carmel, and the braid of your head is like [royal] purple wool; your King is bound in its tresses.
+SHABBAT_EVE 2:97 How beautiful and pleasant are you; a love with delights.
+SHABBAT_EVE 2:98 Such is your stature, likened to a [stately] palm tree; and your bosom is like clusters.
+SHABBAT_EVE 2:99 I said, I will ascend the palm tree, I will grasp its branches; and now, let your bosom remain like clusters of the vine, and the fragrance of your face like apples.
+SHABBAT_EVE 2:100 And let your speech be like good wine; it flows for my beloved in sincerity, causing the lips of sleepers to murmur.
+SHABBAT_EVE 2:101 I am my beloved's and he longs for me.
+SHABBAT_EVE 2:102 Come, my beloved, let us go out to the field, let us lodge in the villages.
+SHABBAT_EVE 2:103 Let us rise early for the vineyards, let us see if the vine has blossomed, if the tender grapes have appeared, if the pomegranates are in bloom; there I will give my love to you.
+SHABBAT_EVE 2:104 The baskets emit fragrance, and at our door are all luscious fruits, both new and old; my beloved, I have kept them for you.
+SHABBAT_EVE 2:105 If only you were a brother to me, who had nursed at my mother's bosom; when I would find you outside I would kiss you, and no one would scorn me.
+SHABBAT_EVE 2:106 I would lead you, I would bring you to my mother's house that you should teach me; I would give you spiced wine to drink, of the nectar of my pomegranate.
+SHABBAT_EVE 2:107 His left hand is under my head and his right hand embraces me.
+SHABBAT_EVE 2:108 I bind you under oath daughters of Jerusalem why should you cause hatred or disturb [this] love while it still pleases?
+SHABBAT_EVE 2:109 Who is she that rises from the desert, clinging to her beloved? beneath the apple tree I aroused you, there your mother had birth pains there she who bore you suffered.
+SHABBAT_EVE 2:110 Set me as a seal upon your heart as a seal upon your arm, for love is as strong as death, jealousy is as harsh as the grave; its flashes are flashes of fire from the flame of God.
+SHABBAT_EVE 2:111 Many waters cannot quench the love, and rivers cannot drown it; if a man would give all the wealth of his house for love they would surely scorn him.
+SHABBAT_EVE 2:112 We have a little sister but she has no bosom; what shall we do for our sister on the day she is spoken for?
+SHABBAT_EVE 2:113 If she be a wall we will build upon her a fortress of silver, if she be a door, we will enclose her with panels of cedar.
+SHABBAT_EVE 2:114 I am a wall and my bosom is like towers; therefore I am in his eyes as one who found peace.
+SHABBAT_EVE 2:115 Shlomo had a vineyard in Baal Hamon, he gave over the vineyard to caretakers; each of them brought for its fruit a thousand pieces of silver.
+SHABBAT_EVE 2:116 My vineyard is before me; the thousand are yours, Shlomo, and two hundred are for those who guard its fruit.
+SHABBAT_EVE 2:117 You who sit in the gardens, companions listen to your voice, let me hear [your voice].
+SHABBAT_EVE 2:118 Flee my beloved and be like a gazelle or a young hart upon the mountains of spices.
+SHABBAT_EVE 2:119 [Short Version]
+SHABBAT_EVE 2:120 [When time does not permit the recitition of the entire Shir Hashirim, this abridged version may be said:]
+SHABBAT_EVE 3:1 [Kabbalat Shabbat]
+SHABBAT_EVE 3:2 [Psalm 95]
+SHABBAT_EVE 3:3 Come, let us sing to Adonoy;
+SHABBAT_EVE 3:4 let us sound the shofar to the Rock of our deliverance.
+SHABBAT_EVE 3:5 Let us greet His Presence with thanksgiving, with hymns let us raise our voices unto Him.
+SHABBAT_EVE 3:6 For a great Almighty is Adonoy and a great King over all gods.
+SHABBAT_EVE 3:7 For in His hands are the depths of the earth, and the heights of the mountains are His;
+SHABBAT_EVE 3:8 For the sea is His, and He made it, and the dry land, His hands formed.
+SHABBAT_EVE 3:9 Come, let us prostrate ourselves and bow;
+SHABBAT_EVE 3:10 let us kneel before Adonoy, our Maker.
+SHABBAT_EVE 3:11 For He is our God and we are the people of His pasture, and the flock of His hand, [even] today if you will heed His voice.
+SHABBAT_EVE 3:12 Do not harden your heart as at Merivah, as on the day of Massah in the desert.
+SHABBAT_EVE 3:13 When your fathers tested Me, they tried Me, though they had seen My work.
+SHABBAT_EVE 3:14 Forty years I quarreled with that generation;
+SHABBAT_EVE 3:15 and I said, “They are a people of erring hearts, and they did not know my ways.”
+SHABBAT_EVE 3:16 Therefore I swore in My anger, “They shall not enter My resting place.”
+SHABBAT_EVE 3:17 [Psalm 96]
+SHABBAT_EVE 3:18 Sing to Adonoy a new song Sing to Adonoy all the [inhabitants of] earth.
+SHABBAT_EVE 3:19 Sing to Adonoy, bless His Name, proclaim His deliverance from day to day.
+SHABBAT_EVE 3:20 Recount His glory among the nations, His wonders among all the peoples.
+SHABBAT_EVE 3:21 For Adonoy is great and most extolled;
+SHABBAT_EVE 3:22 He is awesome above all gods.
+SHABBAT_EVE 3:23 For all the gods of the nations are idols, whereas Adonoy made the heavens.
+SHABBAT_EVE 3:24 Beauty and splendor are before Him, strength and glory are in His Sanctuary.
+SHABBAT_EVE 3:25 Ascribe to Adonoy—families of peoples— —ascribe to Adonoy honor and might!
+SHABBAT_EVE 3:26 Ascribe to Adonoy the honor due His Name, bring an offering and come to His courtyards.
+SHABBAT_EVE 3:27 Prostrate yourselves before Adonoy in the splendor of holiness;
+SHABBAT_EVE 3:28 tremble before Him all (peoples of) the earth!
+SHABBAT_EVE 3:29 Declare among the nations, “Adonoy reigns!”
+SHABBAT_EVE 3:30 for He established the world so that it cannot be moved, He will judge the peoples with uprightness.
+SHABBAT_EVE 3:31 The heavens will rejoice, the earth will exult, the sea and its fullness will roar.
+SHABBAT_EVE 3:32 The field and all that is in it will jubilate, then all the trees of the forest will sing for joy.
+SHABBAT_EVE 3:33 Before Adonoy when He comes— when He comes to judge the earth;
+SHABBAT_EVE 3:34 He will judge mankind with justice, and peoples with His truth.
+SHABBAT_EVE 3:35 [Psalm 97]
+SHABBAT_EVE 3:36 When Adonoy is [universally accepted as] King the earth will exult;
+SHABBAT_EVE 3:37 the multitudes of islands will rejoice.
+SHABBAT_EVE 3:38 Clouds and dense darkness surround Him;
+SHABBAT_EVE 3:39 righteousness and justice are the foundations of His throne.
+SHABBAT_EVE 3:40 Fire will go before Him to surround and burn His antagonists.
+SHABBAT_EVE 3:41 His lightning illuminates the inhabited world, the earth sees and trembles.
+SHABBAT_EVE 3:42 The mountains melt like wax before Adonoy, before the Master of all the earth.
+SHABBAT_EVE 3:43 The heavens will declare His righteousness and all the peoples will behold His glory.
+SHABBAT_EVE 3:44 Humiliated will be all who serve graven images, who are proud of idols;
+SHABBAT_EVE 3:45 before Him all gods will bow.
+SHABBAT_EVE 3:46 Zion will hear and rejoice, and the daughters [cities] of Judah will exult because of Your judgments, Adonoy.
+SHABBAT_EVE 3:47 For You, Adonoy, are most high over all the earth;
+SHABBAT_EVE 3:48 You are greatly exalted above all gods.
+SHABBAT_EVE 3:49 Lovers of Adonoy, hate evil!
+SHABBAT_EVE 3:50 He preserves the souls of His pious ones;
+SHABBAT_EVE 3:51 from the hand of the wicked, He saves them.
+SHABBAT_EVE 3:52 Light is sown for the righteous, and for the upright in heart—joy.
+SHABBAT_EVE 3:53 Rejoice, righteous ones, in Adonoy, and give thanks to His holy Name.
+SHABBAT_EVE 3:54 [Psalm 98]
+SHABBAT_EVE 3:55 A Psalm.
+SHABBAT_EVE 3:56 Sing to Adonoy, a new song for He has performed wonders;
+SHABBAT_EVE 3:57 His right hand effected deliverance for Him [as did] His holy arm.
+SHABBAT_EVE 3:58 Adonoy has made known His deliverance, before the eyes of the nations He has revealed His justice.
+SHABBAT_EVE 3:59 He remembered His kindliness and faithfulness to the House of Israel;
+SHABBAT_EVE 3:60 all the ends of the earth have seen the deliverance of our God.
+SHABBAT_EVE 3:61 Raise your voice unto Adonoy all [inhabitants of] the earth!
+SHABBAT_EVE 3:62 burst forth into exultation, sing, and play music!
+SHABBAT_EVE 3:63 Play to Adonoy with a harp, with harp and the sound of music.
+SHABBAT_EVE 3:64 With trumpets and the sound of the shofar raise your voices before the King, Adonoy.
+SHABBAT_EVE 3:65 The sea and its fullness, will roar with joy!
+SHABBAT_EVE 3:66 [also] the world and those who dwell therein.
+SHABBAT_EVE 3:67 Rivers will clap hands, together, mountains will sing.
+SHABBAT_EVE 3:68 Before Adonoy when He comes to judge the earth;
+SHABBAT_EVE 3:69 He will judge mankind with righteousness and peoples with uprightness.
+SHABBAT_EVE 3:70 [Psalm 99]
+SHABBAT_EVE 3:71 When Adonoy is [universally accepted as] King, peoples will tremble;
+SHABBAT_EVE 3:72 [Before Him Who is] enthroned on Cherubim, the earth will quake.
+SHABBAT_EVE 3:73 Adonoy, is great in Zion, and is high above all the peoples.
+SHABBAT_EVE 3:74 They will pay homage to Your Name, [saying], great and awesome, It is holy.
+SHABBAT_EVE 3:75 The might of the King is [evidenced in] His love of justice, You have established uprightness, justice and charity amid Jacob You have instituted.
+SHABBAT_EVE 3:76 Exalt Adonoy, our God, and prostrate yourselves at His footstool, holy is He.
+SHABBAT_EVE 3:77 Moses and Aaron among His priests, and Samuel among those who invoke His Name, called to Adonoy, and He answered them.
+SHABBAT_EVE 3:78 In a pillar of cloud He spoke to them ;
+SHABBAT_EVE 3:79 they preserved His testimonies and the statute which He gave them.
+SHABBAT_EVE 3:80 Adonoy, our God, You answered them;
+SHABBAT_EVE 3:81 You were a forgiving God to them, [yet] You took vengeance for their misdeeds.
+SHABBAT_EVE 3:82 Exalt Adonoy, our God, and prostrate yourselves at His holy mountain;
+SHABBAT_EVE 3:83 for Adonoy, our God, is holy.
+SHABBAT_EVE 3:84 [It is customary to stand during the recitation of the following psalm.]
+SHABBAT_EVE 3:85 [בּוֹאוּ וְנֵצֵא לִקְרַאת כַּלָּה, לִקְרַאת שַׁבָּת מַלְכְּתָא, דַחֲקַל תַּפּוּחִין קַדִּישִׁין]
+SHABBAT_EVE 3:86 [Psalm 29]
+SHABBAT_EVE 3:87 A Psalm of David.
+SHABBAT_EVE 3:88 Ascribe to Adonoy— you sons of the mighty — ascribe to Adonoy glory and might.
+SHABBAT_EVE 3:89 Ascribe to Adonoy the glory due His Name, prostrate yourselves before Adonoy in the splendor of holiness.
+SHABBAT_EVE 3:90 Adonoy's voice is upon the waters.
+SHABBAT_EVE 3:91 Almighty of glory thunders, Adonoy is upon [the] many waters.
+SHABBAT_EVE 3:92 The voice of Adonoy is in power, the voice of Adonoy is in beauty.
+SHABBAT_EVE 3:93 The voice of Adonoy breaks cedars, Adonoy shatters the cedars of Lebanon.
+SHABBAT_EVE 3:94 He makes them leap like a calf, Lebanon and Sirion like unicorns.
+SHABBAT_EVE 3:95 The voice of Adonoy hews out flames of fire.
+SHABBAT_EVE 3:96 The voice of Adonoy makes the desert tremble, Adonoy makes tremble the desert of Kadesh.
+SHABBAT_EVE 3:97 The voice of Adonoy causes hinds to calve, and strips the forests bare;
+SHABBAT_EVE 3:98 and in His Sanctuary all proclaim [His] glory.
+SHABBAT_EVE 3:99 Adonoy sat enthroned (even) at the flood Adonoy is enthroned as King forever.
+SHABBAT_EVE 3:100 Adonoy will give strength to His people;
+SHABBAT_EVE 3:101 Adonoy will bless His people with peace.
+SHABBAT_EVE 3:102 Please, by the force of Your great right hand, release the bound one.
+SHABBAT_EVE 3:103 Accept the prayer of Your people;
+SHABBAT_EVE 3:104 strengthen us, purify us, Awesome One!
+SHABBAT_EVE 3:105 Please! Mighty One, those who seek Your Unity, preserve them like the pupil [of Your eye].
+SHABBAT_EVE 3:106 Bless them, purify them;
+SHABBAT_EVE 3:107 the compassion of Your benevolent righteousness [may You] always bestow upon them.
+SHABBAT_EVE 3:108 Mighty, Holy One, in Your abundant goodness, lead Your community.
+SHABBAT_EVE 3:109 Unique One, Exalted, turn to Your people who are mindful of Your holiness.
+SHABBAT_EVE 3:110 Accept our prayer and hear our cry, [You] Who knows hidden thoughts.
+SHABBAT_EVE 3:111 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT_EVE 3:112 [Lecha Dodi]
+SHABBAT_EVE 3:113 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:114 [Refrain:]
+SHABBAT_EVE 3:115 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:116 “Preserve” and “Remember” in a single utterance the One Almighty caused us to hear;
+SHABBAT_EVE 3:117 Adonoy is One, and His Name is One;
+SHABBAT_EVE 3:118 for fame, for glory, and for praise.
+SHABBAT_EVE 3:119 [Refrain:]
+SHABBAT_EVE 3:120 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:121 To greet the Sabbath, come let us go for it is the source of blessing;
+SHABBAT_EVE 3:122 from the very beginning, of old, it was appointed;
+SHABBAT_EVE 3:123 last in creation, first in [God's] thought.
+SHABBAT_EVE 3:124 [Refrain:]
+SHABBAT_EVE 3:125 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:126 [On Yom Tov and Chol Hamoed skip to יָמִין וּשְׂמֹאל]
+SHABBAT_EVE 3:127 Sanctuary of the King, royal city, arise, come forth from the upheaval;
+SHABBAT_EVE 3:128 too long have you dwelt in the valley of weeping;
+SHABBAT_EVE 3:129 He will show you abundant pity.
+SHABBAT_EVE 3:130 [Refrain:]
+SHABBAT_EVE 3:131 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:132 Shake the dust off yourself, arise, dress up in your garments of glory, my people;
+SHABBAT_EVE 3:133 through the son of Yishai the Bethlehemite, draw near to my soul and redeem it.
+SHABBAT_EVE 3:134 [Refrain:]
+SHABBAT_EVE 3:135 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:136 Wake up! wake up!
+SHABBAT_EVE 3:137 for your light has come, arise and shine.
+SHABBAT_EVE 3:138 Awaken! awaken! utter a song, The glory of Adonoy is revealed upon you.
+SHABBAT_EVE 3:139 [Refrain:]
+SHABBAT_EVE 3:140 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:141 Feel not ashamed or humiliated why are you bowed down, why do you moan?
+SHABBAT_EVE 3:142 In you will take refuge the poor of my people;
+SHABBAT_EVE 3:143 and the city will be rebuilt on its ancient site.
+SHABBAT_EVE 3:144 [Refrain:]
+SHABBAT_EVE 3:145 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:146 They will be ravaged, those who ravaged you, and they will be cast far off, all who devour you.
+SHABBAT_EVE 3:147 Your God will rejoice over you as a bridegroom rejoices over his bride.
+SHABBAT_EVE 3:148 [Refrain:]
+SHABBAT_EVE 3:149 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:150 Right and left you will spread out.
+SHABBAT_EVE 3:151 and Adonoy, you will praise;
+SHABBAT_EVE 3:152 through the man descended from Peretz we will rejoice and exult.
+SHABBAT_EVE 3:153 [Refrain:]
+SHABBAT_EVE 3:154 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:155 Come in peace, crown of her husband, come with song, (rejoicing) and good cheer;
+SHABBAT_EVE 3:156 amidst the faithful of the treasured people.
+SHABBAT_EVE 3:157 Come Bride, come Bride, come Bride, Shabbos Queen!
+SHABBAT_EVE 3:158 [Refrain:]
+SHABBAT_EVE 3:159 Come my Beloved Friend to greet the bride, let us welcome the Sabbath.
+SHABBAT_EVE 3:160 [Psalm 92]
+SHABBAT_EVE 3:161 A Psalm, a song for the Shabbos day.
+SHABBAT_EVE 3:162 It is good to thank Adonoy, and sing praise to Your Name, Most High.
+SHABBAT_EVE 3:163 To relate Your kindliness in the morning, and Your faithfulness in the nights.
+SHABBAT_EVE 3:164 Upon a ten-stringed instrument and lute, in meditation upon the harp.
+SHABBAT_EVE 3:165 For You have given me joy, Adonoy, with Your deeds, at the work of Your hands I sing joyously.
+SHABBAT_EVE 3:166 How great are Your works, Adonoy;
+SHABBAT_EVE 3:167 how infinitely profound are Your thoughts.
+SHABBAT_EVE 3:168 An empty-headed man cannot know, nor does a fool understand this:
+SHABBAT_EVE 3:169 When the wicked bloom like grass, and all the evildoers blossom— it is so that they may be destroyed forever.
+SHABBAT_EVE 3:170 But You will remain on high forever Adonoy.
+SHABBAT_EVE 3:171 For behold, Your enemies, Adonoy;
+SHABBAT_EVE 3:172 For behold, Your enemies shall perish;
+SHABBAT_EVE 3:173 dispersed shall be all evildoers.
+SHABBAT_EVE 3:174 You uplifted my horn like that of a unicorn;
+SHABBAT_EVE 3:175 I am saturated with fresh oil.
+SHABBAT_EVE 3:176 My eye has seen [the defeat of] those who spy on me;
+SHABBAT_EVE 3:177 of the wicked who rise against me, my ears have heard [that they are doomed].
+SHABBAT_EVE 3:178 The righteous will blossom like a date palm, like a cedar in Lebanon, he will grow tall.
+SHABBAT_EVE 3:179 Planted in the House of Adonoy, in the courtyards of our God they will blossom.
+SHABBAT_EVE 3:180 They will still be fruitful in old age;
+SHABBAT_EVE 3:181 they will be full of sap and freshness.
+SHABBAT_EVE 3:182 To declare that Adonoy is upright;
+SHABBAT_EVE 3:183 He is my Stronghold;
+SHABBAT_EVE 3:184 in Whom there is no injustice.
+SHABBAT_EVE 3:185 [Psalm 93]
+SHABBAT_EVE 3:186 Adonoy had begun His reign He has clothed Himself with majesty;
+SHABBAT_EVE 3:187 Adonoy has clothed Himself, He has girded Himself with strength.
+SHABBAT_EVE 3:188 He has firmly established the world so that it cannot be moved.
+SHABBAT_EVE 3:189 Your throne stands firm from of old, You are from eternity.
+SHABBAT_EVE 3:190 The rivers have raised—Adonoy— the rivers have raised their voice, the rivers raise their raging waves.
+SHABBAT_EVE 3:191 More than the sound of many waters, mightier than the breakers of the sea Mighty on high, are You, Adonoy.
+SHABBAT_EVE 3:192 Your testimonies are extremely faithful, holiness is becoming to Your House, Adonoy—for the length of days.
+SHABBAT_EVE 3:193 [Mourner's Kaddish]
+SHABBAT_EVE 3:194 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_EVE 3:195 May His great Name be blessed forever and for all eternity.
+SHABBAT_EVE 3:196 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_EVE 3:197 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_EVE 3:198 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT_EVE 3:199 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amein.
+SHABBAT_EVE 3:200 [On Shabbos, before Borechu, the following selection from the Zohar is said.]
+SHABBAT_EVE 3:201 [Hebrew only in source]
+SHABBAT_EVE 3:202 [When one is praying without a minyan, continue with the following:]
+SHABBAT_EVE 3:203 [Hebrew only in source]
+SHABBAT_EVE 4:1 [Shabbat Maariv]
+SHABBAT_EVE 4:2 [Borechu]
+SHABBAT_EVE 4:3 [The Shema is preceded by two blessings and followed by two other blessings.]
+SHABBAT_EVE 4:4 [The Chazzan says:]
+SHABBAT_EVE 4:5 [Bless Adonoy Who is blessed.]
+SHABBAT_EVE 4:6 [The congregation responds and the Chazzan repeats:]
+SHABBAT_EVE 4:7 [Blessed is Adonoy, Who is blessed]
+SHABBAT_EVE 4:8 [forever and ever.]
+SHABBAT_EVE 4:9 Blessed are You, Adonoy, our God, King of the Universe, With His word He brings on evenings, with wisdom He opens the gates (of heaven);
+SHABBAT_EVE 4:10 and with understanding changes the times and alternates the seasons, and arranges the stars in their watches, in the sky, according to His will.
+SHABBAT_EVE 4:11 He creates day and night, He rolls the light away from before darkness, and darkness from before light;
+SHABBAT_EVE 4:12 He causes day to pass and brings night, and separates between day and night;
+SHABBAT_EVE 4:13 Adonoy of Hosts is His Name.
+SHABBAT_EVE 4:14 The Almighty, [Who is] living and enduring will always reign over us forever and ever.
+SHABBAT_EVE 4:15 Blessed are You, Adonoy, Who brings on evening.
+SHABBAT_EVE 4:16 [With] An everlasting love You loved the House of Israel, Your people.
+SHABBAT_EVE 4:17 Torah and commandments, statutes and laws, You taught us.
+SHABBAT_EVE 4:18 Therefore, Adonoy, our God, when we lie down and when we rise, we will discuss Your statutes, and rejoice in the words of the teachings of Your Torah and in Your commandments forever.
+SHABBAT_EVE 4:19 For they are our life and they lengthen our days, and on them we will meditate day and night.
+SHABBAT_EVE 4:20 [May] Your love never be removed from us Blessed are You, Adonoy, Who loves His people Israel.
+SHABBAT_EVE 4:21 [The following three words should be said when praying without a minyan:]
+SHABBAT_EVE 4:22 (Almighty, faithful King)
+SHABBAT_EVE 4:23 [Hear, Israel:]
+SHABBAT_EVE 4:24 Adonoy is our God, Adonoy is One.
+SHABBAT_EVE 4:25 [The following three lines are to be said silently:]
+SHABBAT_EVE 4:26 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT_EVE 4:27 And you shall love Adonoy your God with all your heart and with all your soul and with all your possessions.
+SHABBAT_EVE 4:28 And these words which I command you today, shall be upon your heart.
+SHABBAT_EVE 4:29 And you shall teach them sharply to your children.
+SHABBAT_EVE 4:30 And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+SHABBAT_EVE 4:31 And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes.
+SHABBAT_EVE 4:32 And you shall write them upon the doorposts of your house and upon your gateways.
+SHABBAT_EVE 4:33 And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts and with your entire souls—
+SHABBAT_EVE 4:34 that I will give rain for your land in its proper time, the early (autumn) rain and the late (spring) rain;
+SHABBAT_EVE 4:35 and you will harvest your grain and your wine and your oil.
+SHABBAT_EVE 4:36 And I will put grass in your fields for your cattle, and you will eat and be satisfied.
+SHABBAT_EVE 4:37 Beware lest your hearts be swayed and you turn astray, and you worship alien gods and bow to them.
+SHABBAT_EVE 4:38 And Adonoy's fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce;
+SHABBAT_EVE 4:39 and you will perish swiftly from the good land which Adonoy gives you.
+SHABBAT_EVE 4:40 Place these words of Mine upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for totafos between your eyes.
+SHABBAT_EVE 4:41 And you shall teach them to your sons, to speak them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+SHABBAT_EVE 4:42 And you shall write them upon the doorposts of your house and upon your gateways.
+SHABBAT_EVE 4:43 In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.
+SHABBAT_EVE 4:44 And Adonoy spoke to Moses saying:
+SHABBAT_EVE 4:45 Speak to the children of Israel, and tell them to make for themselves fringes on the corners of their garments throughout their generations;
+SHABBAT_EVE 4:46 and they will place with the fringes of each corner a thread of blue.
+SHABBAT_EVE 4:47 And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy, and you will perform them;
+SHABBAT_EVE 4:48 and you will not turn aside after your hearts and after your eyes which cause you to go astray.
+SHABBAT_EVE 4:49 In order that you will remember and perform all My commandments;
+SHABBAT_EVE 4:50 and you will be holy unto your God.
+SHABBAT_EVE 4:51 I am Adonoy, your God, Who brought you out of the land of Egypt to be your God:
+SHABBAT_EVE 4:52 I am Adonoy, your God—
+SHABBAT_EVE 4:53 —is true—
+SHABBAT_EVE 4:54 [The chazan repeats:]
+SHABBAT_EVE 4:55 Adonoy, your God, is true.
+SHABBAT_EVE 4:56 —and faithful is all this, and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people.
+SHABBAT_EVE 4:57 [He] Who liberated us from the hand of kings, [is] our King, Who redeemed us from the grasp of all the tyrants.
+SHABBAT_EVE 4:58 [He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul.
+SHABBAT_EVE 4:59 He does great things beyond comprehension, miracles and wonders without number.
+SHABBAT_EVE 4:60 He sustains our soul in life and does not allow our feet to slip.
+SHABBAT_EVE 4:61 He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us.
+SHABBAT_EVE 4:62 He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites.
+SHABBAT_EVE 4:63 He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting freedom.
+SHABBAT_EVE 4:64 He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths.
+SHABBAT_EVE 4:65 And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted;
+SHABBAT_EVE 4:66 Moses and the children of Israel sang unto You with great joy, and they all said:
+SHABBAT_EVE 4:67 “Who is like You among the mighty, Adonoy!
+SHABBAT_EVE 4:68 Who is like You?
+SHABBAT_EVE 4:69 [You are] adorned in holiness, awesome in praise, performing wonders”
+SHABBAT_EVE 4:70 Your children beheld Your sovereignty when You divided the sea before Moses.
+SHABBAT_EVE 4:71 “This is my God,” they exclaimed, and declared,
+SHABBAT_EVE 4:72 “Adonoy will reign forever and ever.”
+SHABBAT_EVE 4:73 And it is said, “For Adonoy has liberated Jacob and redeemed him from a hand, mightier than his.”
+SHABBAT_EVE 4:74 Blessed are You, Adonoy Who has redeemed Israel.
+SHABBAT_EVE 4:75 [This is the second of the benedictions that follow the Sh'ma.]
+SHABBAT_EVE 4:76 Adonoy our God; make us lie down in peace, our King, raise us again to good life, and peace Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;
+SHABBAT_EVE 4:77 and deliver us speedily for Your Name's sake.
+SHABBAT_EVE 4:78 Shield us, and remove from us enemies, pestilence, sword, famine and sorrow.
+SHABBAT_EVE 4:79 Remove the adversary from before us and from behind us, and shelter us in the shadow of Your wings.
+SHABBAT_EVE 4:80 For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King.
+SHABBAT_EVE 4:81 Guard our going out and our coming in for life and peace for now forever.
+SHABBAT_EVE 4:82 And spread over us the shelter of mercy, life and peace.
+SHABBAT_EVE 4:83 Blessed are You, Adonoy, Who spreads the shelter of peace over us and over all His people, Israel and over Jerusalem.
+SHABBAT_EVE 4:84 [On Shabbos say:]
+SHABBAT_EVE 4:85 And the Children of Israel shall preserve the Sabbath, to maintain the Sabbath for their generations as an everlasting covenant.
+SHABBAT_EVE 4:86 Between Me and between the Children of Israel it is a sign for eternity, that [in] six days, Adonoy made the heavens and the earth, and on the seventh [day] He abstained from work and rested.
+SHABBAT_EVE 4:87 [On Pesach, Shavuos and Sukkos, say:]
+SHABBAT_EVE 4:88 And Moses recounted the appointed seasons of Adonoy to the Children of Israel.
+SHABBAT_EVE 4:89 [The Chazzan recites the following half-Kaddish]
+SHABBAT_EVE 4:90 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+SHABBAT_EVE 4:91 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_EVE 4:92 May His great Name be blessed forever and for all eternity.
+SHABBAT_EVE 4:93 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_EVE 4:94 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_EVE 4:95 [Amidah for Shabbos Eve]
+SHABBAT_EVE 4:96 My Master, open my lips, and my mouth will declare Your praise.
+SHABBAT_EVE 4:97 [THE VIRTUE OF OUR FOREFATHERS]
+SHABBAT_EVE 4:98 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+SHABBAT_EVE 4:99 [(During the Ten Days of Penitence add:]
+SHABBAT_EVE 4:100 Remember us for life King, Who desires life;
+SHABBAT_EVE 4:101 and inscribe us in the Book of Life, for Your sake, Living God.)
+SHABBAT_EVE 4:102 King, Helper, and Deliverer and Shield.
+SHABBAT_EVE 4:103 Blessed are You, Adonoy, Shield of Abraham.
+SHABBAT_EVE 4:104 [DIVINE MIGHT]
+SHABBAT_EVE 4:105 You are mighty forever, my Master;
+SHABBAT_EVE 4:106 You are the Resurrector of the dead the Powerful One to deliver us.
+SHABBAT_EVE 4:107 [From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres you should say:]
+SHABBAT_EVE 4:108 [He causes the dew to descend.]
+SHABBAT_EVE 4:109 [From the Musaf of Shemini Atzeres until the Musaf of the first day of Pesach you should say:]
+SHABBAT_EVE 4:110 [Causer of the wind to blow]
+SHABBAT_EVE 4:111 [and of the rain to fall.]
+SHABBAT_EVE 4:112 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+SHABBAT_EVE 4:113 Who is like You, Master of mighty deeds, and who can be compared to You?
+SHABBAT_EVE 4:114 King Who causes death and restores life, and causes deliverance to sprout forth.
+SHABBAT_EVE 4:115 [(During the Ten Days of Penitence add:]
+SHABBAT_EVE 4:116 Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
+SHABBAT_EVE 4:117 And You are faithful to restore the dead to life.
+SHABBAT_EVE 4:118 Blessed are You, Adonoy, Resurrector of the dead.
+SHABBAT_EVE 4:119 [DIVINE SANCTIFICATION]
+SHABBAT_EVE 4:120 You are holy and Your Name is holy and holy beings praise You every day, forever.
+SHABBAT_EVE 4:121 For a great and Almighty King— great and holy—are You.
+SHABBAT_EVE 4:122 [During the Ten Days of Penitence, continue at the asterisk (*).]
+SHABBAT_EVE 4:123 Blessed are You, Adonoy, the Almighty, the Holy One.
+SHABBAT_EVE 4:124 [*During the Ten Days of Penitence:]
+SHABBAT_EVE 4:125 Blessed are You, Adonoy, the King, the Holy One.
+SHABBAT_EVE 4:126 You have sanctified the seventh day to Your Name, [it was] the purpose of making heaven and earth;
+SHABBAT_EVE 4:127 and You blessed it above all days and You sanctified it above all seasons.
+SHABBAT_EVE 4:128 And so it is written in Your Torah:
+SHABBAT_EVE 4:129 And the heavens and the earth were completed and [so were] all their hosts.
+SHABBAT_EVE 4:130 And God completed by the seventh day His work which He had done, and He abstained on the seventh day, from all His work which He had done.
+SHABBAT_EVE 4:131 And God blessed the seventh day and sanctified it for on it He abstained from all His work which God had created to do.
+SHABBAT_EVE 4:132 They will rejoice in Your Kingship those who preserve the Shabbos and call it a delight The people who sanctify the seventh [day] will all be satisfied and delighted from Your goodness.
+SHABBAT_EVE 4:133 And in the seventh [day], You took pleasure and made it holy.
+SHABBAT_EVE 4:134 “Most desirable of days,” You called it, in commemoration of the work of the [world's] beginning.
+SHABBAT_EVE 4:135 Our God, and God of our fathers, be pleased with our rest, sanctify us with Your commandments and give us our share in Your Torah;
+SHABBAT_EVE 4:136 satisfy us from Your goodness and gladden us with Your deliverance, and purify our hearts to serve You in truth.
+SHABBAT_EVE 4:137 And give us as our inheritance, Adonoy our God, in love and in pleasure Your holy Shabbos;
+SHABBAT_EVE 4:138 and may all Israel rest thereon— the sanctifiers of Your Name.
+SHABBAT_EVE 4:139 Blessed are You Adonoy, Sanctifier of Shabbos.
+SHABBAT_EVE 4:140 [PRAYER FOR RETURN OF DIVINE SERVICE]
+SHABBAT_EVE 4:141 Be pleased, Adonoy, our God, with Your people Israel and pay heed to their prayer;
+SHABBAT_EVE 4:142 and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+SHABBAT_EVE 4:143 and accept their prayer, lovingly and willingly.
+SHABBAT_EVE 4:144 And may You always find pleasure with the service of Your people, Israel.
+SHABBAT_EVE 4:145 [On a regular Shabbos continue, “And may our eyes,” on p. 000.]
+SHABBAT_EVE 4:146 [On Rosh Chodesh and on Chol HaMoed, the following prayer is added:]
+SHABBAT_EVE 4:147 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+SHABBAT_EVE 4:148 the remembrance of our fathers;
+SHABBAT_EVE 4:149 the remembrance of the Mashiach the son of David, Your servant;
+SHABBAT_EVE 4:150 the remembrance of Jerusalem, city of Your Sanctuary;
+SHABBAT_EVE 4:151 and the remembrance of Your entire people, the House of Israel, before You for survival, for well-being, for favor, kindliness, compassion, for good life and peace on this day of:
+SHABBAT_EVE 4:152 Rosh Chodesh the Festival of Matzos the Festival of Sukkos Remember us Adonoy, our God, on this day for well-being;
+SHABBAT_EVE 4:153 be mindful of us on this day for blessing, and deliver us for good life.
+SHABBAT_EVE 4:154 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+SHABBAT_EVE 4:155 for to You our eyes are directed because You are the Almighty Who is King, Gracious, and Merciful.
+SHABBAT_EVE 4:156 And may our eyes behold Your merciful return to Zion.
+SHABBAT_EVE 4:157 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+SHABBAT_EVE 4:158 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+SHABBAT_EVE 4:159 [THANKSGIVING]
+SHABBAT_EVE 4:160 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+SHABBAT_EVE 4:161 Our Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+SHABBAT_EVE 4:162 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand, and for our souls which are entrusted to (You, and for Your miracles of every day with us, and for Your wonders and benefactions at all times— evening, morning and noon.
+SHABBAT_EVE 4:163 (You are) The Beneficent One— for Your compassion is never withheld;
+SHABBAT_EVE 4:164 And (You are) the Merciful One— for Your kindliness never ceases;
+SHABBAT_EVE 4:165 for we have always placed our hope in You.
+SHABBAT_EVE 4:166 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, for the wonders for the consolations and for the wars that You performed for our fathers in those days at this season.
+SHABBAT_EVE 4:167 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons, when the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy, stood by them in their time of distress, You defended their cause,
+SHABBAT_EVE 4:168 You judged their grievances, You avenged them.
+SHABBAT_EVE 4:169 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+SHABBAT_EVE 4:170 And You made Yourself a great and sanctified name in Your world.
+SHABBAT_EVE 4:171 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+SHABBAT_EVE 4:172 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+SHABBAT_EVE 4:173 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+SHABBAT_EVE 4:174 [During the Ten Days of Penitence, add:]
+SHABBAT_EVE 4:175 Inscribe for a good life all the children of Your covenant.
+SHABBAT_EVE 4:176 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+SHABBAT_EVE 4:177 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+SHABBAT_EVE 4:178 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+SHABBAT_EVE 4:179 [PRAYER FOR PEACE]
+SHABBAT_EVE 4:180 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+SHABBAT_EVE 4:181 Bless us, our Father, all of us as one with the light of Your countenance.
+SHABBAT_EVE 4:182 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+SHABBAT_EVE 4:183 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+SHABBAT_EVE 4:184 [During the Ten Days of Penitence continue here:]
+SHABBAT_EVE 4:185 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+SHABBAT_EVE 4:186 we and all Your people, the House of Israel for a good life and peace.
+SHABBAT_EVE 4:187 [If you forget to say this you need not go back and repeat it.]
+SHABBAT_EVE 4:188 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+SHABBAT_EVE 4:189 Abundant peace upon Israel, Your people, bestow forever, for You King are the Master of all peace.
+SHABBAT_EVE 4:190 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace.
+SHABBAT_EVE 4:191 [During the Ten Days of Penitence continue here:]
+SHABBAT_EVE 4:192 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+SHABBAT_EVE 4:193 we and all Your people, the House of Israel for a good life and peace.
+SHABBAT_EVE 4:194 [If you forget to say this you need not go back and repeat it.]
+SHABBAT_EVE 4:195 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+SHABBAT_EVE 4:196 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT_EVE 4:197 My God, guard my tongue from evil and my lips from speaking deceitfully.
+SHABBAT_EVE 4:198 To those who curse me, may my soul be unresponsive;
+SHABBAT_EVE 4:199 and let my soul be like dust to all.
+SHABBAT_EVE 4:200 Open my heart to Your Torah and let my soul pursue Your commandments.
+SHABBAT_EVE 4:201 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+SHABBAT_EVE 4:202 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+SHABBAT_EVE 4:203 and save me from the evil inclination, and help me be humble and any modest.
+SHABBAT_EVE 4:204 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+SHABBAT_EVE 4:205 Gather our exiles, redeem Your people, rejoice Your congregation).
+SHABBAT_EVE 4:206 Act for the sake of Your Name.
+SHABBAT_EVE 4:207 Act for the sake of Your right hand.
+SHABBAT_EVE 4:208 Act for the sake of Your Torah.
+SHABBAT_EVE 4:209 Act for the sake of Your holiness.
+SHABBAT_EVE 4:210 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+SHABBAT_EVE 4:211 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+SHABBAT_EVE 4:212 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+SHABBAT_EVE 4:213 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+SHABBAT_EVE 4:214 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+SHABBAT_EVE 4:215 And there we will serve You reverently as in the days of old, and in earlier years.
+SHABBAT_EVE 4:216 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+SHABBAT_EVE 4:217 [Vayechulu]
+SHABBAT_EVE 4:218 And the heavens and the earth were completed and [so were] all their hosts.
+SHABBAT_EVE 4:219 And God completed by the seventh day His work which He had done, and He abstained on the seventh day, from all His work which He had done.
+SHABBAT_EVE 4:220 And God blessed the seventh day and sanctified it for on it He abstained from all His work which God had created to do.
+SHABBAT_EVE 4:221 Blessed are You, Adonoy, our God and God of our fathers, God of Abraham, God of Isaac, and God of Jacob;
+SHABBAT_EVE 4:222 the Almighty, the Great, the Powerful, the Awesome, the most high Almighty, Possessor of heaven and earth.
+SHABBAT_EVE 4:223 [The congregation may recite the following paragraph, which should then be repeated aloud and in its entirety by the Chazzan.]
+SHABBAT_EVE 4:224 [Magein Avos]
+SHABBAT_EVE 4:225 Shield of [our] fathers with His word, Resurrector of the dead with His utterance;
+SHABBAT_EVE 4:226 *the Almighty, the Holy One
+SHABBAT_EVE 4:227 [(*Between Rosh Hashanah and Yom Kippur, substitute:)]
+SHABBAT_EVE 4:228 the King, the Holy One) Who has no peer.
+SHABBAT_EVE 4:229 He gives rest to His people on the day of His holy Shabbos for with them He was pleased to grant them rest.
+SHABBAT_EVE 4:230 Before Him we will serve with fear and trepidation, and give thanks to His Name every day continuously, from the essence of the blessings.
+SHABBAT_EVE 4:231 Almighty of thanksgiving, Master of peace, Sanctifier of the Shabbos, Who blesses the seventh day and grants rest in sanctity to a people sated with delight— in commemoration of the work of creation.
+SHABBAT_EVE 4:232 Our God, and God of our fathers, be pleased with our rest, sanctify us with Your commandments and give us our share in Your Torah;
+SHABBAT_EVE 4:233 satisfy us from Your goodness and gladden us with Your deliverance, and purify our hearts to serve You in truth.
+SHABBAT_EVE 4:234 And give us as our inheritance, Adonoy our God, in love and in pleasure Your holy Shabbos;
+SHABBAT_EVE 4:235 and may Israel rest thereon— the sanctifiers of Your Name.
+SHABBAT_EVE 4:236 Blessed are You Adonoy, Sanctifier of Shabbos.
+SHABBAT_EVE 4:237 [The Chazzan recites the following Kaddish:]
+SHABBAT_EVE 4:238 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_EVE 4:239 May His great Name be blessed forever and for all eternity.
+SHABBAT_EVE 4:240 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_EVE 4:241 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_EVE 4:242 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+SHABBAT_EVE 4:243 And say, Amein.
+SHABBAT_EVE 4:244 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT_EVE 4:245 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen.
+SHABBAT_EVE 4:246 A Psalm of David, Adonoy is my shepherd, I shall lack nothing.
+SHABBAT_EVE 4:247 In lush pastures He makes me lie, besides tranquil waters, He leads me.
+SHABBAT_EVE 4:248 My soul, He restores, He directs me in paths of righteousness for the sake of His Name.
+SHABBAT_EVE 4:249 Though I walk in the valley of the shadow of death, I will fear no evil for You are with me, Your rod and Your staff, they comfort me.
+SHABBAT_EVE 4:250 You prepare a table for me in the full presence of my enemies, You annointed my head with oil;
+SHABBAT_EVE 4:251 my cup overflows.
+SHABBAT_EVE 4:252 [May] only good and kindness pursue me all the days of my life, and I shall dwell in the House of Adonoy for long days.
+SHABBAT_EVE 4:253 [The Chazzan recites the following half-Kaddish]
+SHABBAT_EVE 4:254 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+SHABBAT_EVE 4:255 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_EVE 4:256 May His great Name be blessed forever and for all eternity.
+SHABBAT_EVE 4:257 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_EVE 4:258 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_EVE 4:259 [The Chazzan says:]
+SHABBAT_EVE 4:260 [Bless Adonoy Who is blessed.]
+SHABBAT_EVE 4:261 [The congregation responds and the Chazzan repeats:]
+SHABBAT_EVE 4:262 [Blessed is Adonoy, Who is blessed]
+SHABBAT_EVE 4:263 [forever and ever.]
+SHABBAT_EVE 4:264 [Aleinu]
+SHABBAT_EVE 4:265 It is our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning:
+SHABBAT_EVE 4:266 that He has not made us like the nations of the lands, and has not positioned us like the families of the earth;
+SHABBAT_EVE 4:267 that He has not assigned our portion like theirs, nor our lot like that of all their multitudes.
+SHABBAT_EVE 4:268 For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver.
+SHABBAT_EVE 4:269 But we bow, prostrate ourselves, and offer thanks before the Supreme King of Kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights.
+SHABBAT_EVE 4:270 He is our God, there is nothing else.
+SHABBAT_EVE 4:271 Our King is true, all else is insignificant, as it is written in His Torah:
+SHABBAT_EVE 4:272 “And You shall know this day and take into Your heart that Adonoy is God in the heavens above and upon the earth below;
+SHABBAT_EVE 4:273 there is nothing else.”
+SHABBAT_EVE 4:274 We therefore put our hope in You, Adonoy our God, to soon behold the glory of Your might in banishing idolatry from the earth, and the false gods will be utterly exterminated to perfect the world as the kingdom of Shadai.
+SHABBAT_EVE 4:275 And all mankind will invoke Your Name, to turn back to You, all the wicked of the earth.
+SHABBAT_EVE 4:276 They will realize and know, all the inhabitants of the world, that to You, every knee must bend, every tongue must swear [allegiance to You].
+SHABBAT_EVE 4:277 Before You, Adonoy, our God, they will bow and prostrate themselves, and to the glory of Your Name give honor.
+SHABBAT_EVE 4:278 And they will all accept [upon themselves] the yoke of Your kingdom, and You will reign over them, soon, forever and ever.
+SHABBAT_EVE 4:279 For the kingdom is Yours, and to all eternity You will reign in glory, as it is written in Your Torah:
+SHABBAT_EVE 4:280 “Adonoy will reign forever and ever.”
+SHABBAT_EVE 4:281 And it is said:
+SHABBAT_EVE 4:282 “And Adonoy will be King over the whole earth;
+SHABBAT_EVE 4:283 on that day Adonoy will be One and His Name One.”
+SHABBAT_EVE 4:284 Do not fear sudden terror nor the destruction of the wicked when it comes.
+SHABBAT_EVE 4:285 Take counsel together and it will be foiled speak the word and it will not stand for God is with us.
+SHABBAT_EVE 4:286 To your old age I am [with you], to your older years I will sustain you,
+SHABBAT_EVE 4:287 I have made you, and I will carry you, I will sustain you and save you.
+SHABBAT_EVE 4:288 [Mourner's Kaddish]
+SHABBAT_EVE 4:289 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_EVE 4:290 May His great Name be blessed forever and for all eternity.
+SHABBAT_EVE 4:291 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_EVE 4:292 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_EVE 4:293 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT_EVE 4:294 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amein.
+SHABBAT_EVE 5:1 [Shabbat at Home]
+SHABBAT_EVE 5:2 [Blessing the Children]
+SHABBAT_EVE 5:3 [It has become a widely accepted custom for parents to bless their children on the eve of Shabbos.]
+SHABBAT_EVE 5:4 [For a boy:]
+SHABBAT_EVE 5:5 May God make you like Ephraim and Menashe.
+SHABBAT_EVE 5:6 May Adonoy bless you and guard you.
+SHABBAT_EVE 5:7 May Adonoy shine His countenance upon you and be gracious unto you.
+SHABBAT_EVE 5:8 May Adonoy turn His countenance toward you and grant you peace.
+SHABBAT_EVE 5:9 [For a girl:]
+SHABBAT_EVE 5:10 May God make you like Sorah, Rivkah, Rochel and Leah.
+SHABBAT_EVE 5:11 May Adonoy bless you and guard you.
+SHABBAT_EVE 5:12 May Adonoy shine His countenance upon you and be gracious unto you.
+SHABBAT_EVE 5:13 May Adonoy turn His countenance toward you and grant you peace.
+SHABBAT_EVE 5:14 [Sholom Aleichem]
+SHABBAT_EVE 5:15 Peace upon you, angels of God's service, angels of the Most High, from the King of kings-of-kings, the Holy One, blessed is He.
+SHABBAT_EVE 5:16 Come in peace, angels of peace, angels of the Most High, from the King of kings-of-kings the Holy One, blessed is He.
+SHABBAT_EVE 5:17 Bless me with peace, angels of peace, angels of the Most High from the King of kings-of-kings the Holy One, blessed is He.
+SHABBAT_EVE 5:18 Go in peace, angels of peace, angels of the Most High from the King of kings-of-kings the Holy One, blessed is He.
+SHABBAT_EVE 5:19 For His angels He will command in your behalf, to guard you in all your ways.
+SHABBAT_EVE 5:20 Adonoy will guard your going and coming from now, forever.
+SHABBAT_EVE 5:21 [Hebrew only in source]
+SHABBAT_EVE 5:22 [Eishes Chayil]
+SHABBAT_EVE 5:23 Whoever finds a valorous wife— far greater than that of pearls is her value.
+SHABBAT_EVE 5:24 The heart of her husband trusts in her, and he lacks no gain.
+SHABBAT_EVE 5:25 She repays him good and not evil all the days of her life.
+SHABBAT_EVE 5:26 She seeks wool and linen, and works them willingly with her hands.
+SHABBAT_EVE 5:27 She is like the merchant ships;
+SHABBAT_EVE 5:28 from afar, she brings her food.
+SHABBAT_EVE 5:29 She rises while it is still night and gives food to her household, and tasks to her maids.
+SHABBAT_EVE 5:30 She considers a field and buys it;
+SHABBAT_EVE 5:31 from the fruit of her hand, she plants a vineyard.
+SHABBAT_EVE 5:32 She girds herself with might and strengthens her arms.
+SHABBAT_EVE 5:33 She senses that her business is good, [so] her lamp is not extinguished at night.
+SHABBAT_EVE 5:34 She puts her hand to the spindle, and her palms support the distaff.
+SHABBAT_EVE 5:35 Her palm she spreads out to the poor and her hands she extends to the needy.
+SHABBAT_EVE 5:36 She has no fear for her household because of snow, for her entire household is clothed with scarlet [wool].
+SHABBAT_EVE 5:37 Bedspreads, she makes herself fine linen and purple [wool] are her clothing.
+SHABBAT_EVE 5:38 Well-known at the gates is her husband as he sits among the elders of the land.
+SHABBAT_EVE 5:39 Garments she makes and sells them, and belts, she provides for the merchants.
+SHABBAT_EVE 5:40 Strength and splendor are her clothing, and smilingly [she awaits her] last day.
+SHABBAT_EVE 5:41 Her mouth she opens with wisdom, and the teaching of kindness is on her tongue.
+SHABBAT_EVE 5:42 She anticipates the ways of her household, and the bread of idleness, she does not eat.
+SHABBAT_EVE 5:43 Her children rise16 and make her fortunate;
+SHABBAT_EVE 5:44 her husband—and he praises her:
+SHABBAT_EVE 5:45 Many daughters have attained valor but you surpassed them all.
+SHABBAT_EVE 5:46 Favor is deceptive and beauty is vain;
+SHABBAT_EVE 5:47 a God-fearing woman— —she should be praised.
+SHABBAT_EVE 5:48 Give her the fruit of her hand, and let her deeds praise her in the gates.
+SHABBAT_EVE 5:49 [Hebrew only in source]
+SHABBAT_EVE 5:50 [Kiddush for Shabbos Eve]
+SHABBAT_EVE 5:51 [It is forbidden to eat on Friday night without first reciting Kiddush, to be followed immediately by the meal.]
+SHABBAT_EVE 5:52 [Recite quietly:]
+SHABBAT_EVE 5:53 And evening came, then morning came:
+SHABBAT_EVE 5:54 [Recite aloud:]
+SHABBAT_EVE 5:55 the sixth day.
+SHABBAT_EVE 5:56 And the heavens and the earth were completed and [so were] all their hosts.
+SHABBAT_EVE 5:57 And God completed, by the seventh day, His work which He had done;
+SHABBAT_EVE 5:58 and He abstained on the seventh day from all His work which He had done.
+SHABBAT_EVE 5:59 And God blessed the seventh day and sanctified it, for on it He abstained from all His work which God had created to do.
+SHABBAT_EVE 5:60 [(When reciting Kiddush on wine)]
+SHABBAT_EVE 5:61 Attention! our masters and our teachers
+SHABBAT_EVE 5:62 Blessed are You, Adonoy our God, King of the Universe, Creator of the fruit of the vine.
+SHABBAT_EVE 5:63 [(When reciting Kiddush on challa)]
+SHABBAT_EVE 5:64 With your permission!
+SHABBAT_EVE 5:65 our masters and our teachers
+SHABBAT_EVE 5:66 Blessed are You, Adonoy, our God, King of the Universe, Who takes bread out from the earth.
+SHABBAT_EVE 5:67 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and was pleased with us.
+SHABBAT_EVE 5:68 And His holy Sabbath, with love and pleasure, He gave us for a heritage, a commemoration of the work of creation.
+SHABBAT_EVE 5:69 (For this day is) the first of the days of holy convocations commemorating the exodus from Egypt.
+SHABBAT_EVE 5:70 (For us have You chosen and us have You sanctified from among all the peoples.) And Your holy Sabbath with love and pleasure You gave us for a heritage.
+SHABBAT_EVE 5:71 Blessed are You, Adonoy, Sanctifier of the Sabbath.
+SHABBAT_EVE 6:1 [Songs for Shabbat Eve]
+SHABBAT_EVE 6:2 [Kol Mekadesh]
+SHABBAT_EVE 6:3 Whoever sanctifies the seventh day as befits it, Whoever preserves the Sabbath properly so as not to desecrate it— his reward is very great, commensurate with his actions;
+SHABBAT_EVE 6:4 each man in his camp, each man with his banner.
+SHABBAT_EVE 6:5 Lovers of Adonoy, who yearn for the building of the Temple— on the Sabbath day be happy and rejoice, as if receiving the gift of God's inheritance.
+SHABBAT_EVE 6:6 Also raise your hands in holiness and say to the Almighty:
+SHABBAT_EVE 6:7 “Blessed is Adonoy Who granted rest to His people Israel.”
+SHABBAT_EVE 6:8 Seekers of Adonoy, seed of Avrohom, His beloved, who delay departing from the Sabbath and rush to welcome it;
+SHABBAT_EVE 6:9 who rejoice in preserving it and to place its eiruv “This is the day Adonoy has made let us exult and rejoice in it.”
+SHABBAT_EVE 6:10 Remember the Torah of Moses, which states the Sabbath commandment engraved for the seventh day like a bride adorned amid her friends.
+SHABBAT_EVE 6:11 Pure ones inherit it and sanctify it with the words, “All that He had made” — “And God completed by the seventh day, His work that He had done.”
+SHABBAT_EVE 6:12 It is a holy day, from arrival till departure;
+SHABBAT_EVE 6:13 all the seed of Jacob honor it according to the King's word and decree— to rest on it and to rejoice with the pleasure of food and drink— “The entire congregation of Israel will do it.”
+SHABBAT_EVE 6:14 Extend Your kindness to those who know You, Almighty, jealous and vengeful.
+SHABBAT_EVE 6:15 Those who keep the seventh day, “Recall” and “Preserve,” to fulfill, grant them joy with rebuilt Jerusalem;
+SHABBAT_EVE 6:16 and with the light of Your countenance, make them radiant.
+SHABBAT_EVE 6:17 “Let them be sated from the abundance of Your House, and from the stream of Your delights give them drink.”
+SHABBAT_EVE 6:18 Help those who abstain on the seventh day— from plowing and harvesting, [may You help them] always.
+SHABBAT_EVE 6:19 Those who walk on it with short strides and feast on it [eating three meals] in order to bless [You] three times— may their righteousness shine like the light of the seven days.
+SHABBAT_EVE 6:20 “Adonoy, God of Israel, [grant] perfect love Adonoy, God of Israel [grant] eternal deliverance.”
+SHABBAT_EVE 6:21 [Menucha Vesimcha]
+SHABBAT_EVE 6:22 Rest and joy, a light for the Jews.
+SHABBAT_EVE 6:23 It is a day of rest, a day of delights;
+SHABBAT_EVE 6:24 its preservers and its recallers— they bear witness that in six [days], all was created:
+SHABBAT_EVE 6:25 and it still exists.
+SHABBAT_EVE 6:26 Heavens above the skies, earth, and seas, all the hosts of heaven high and exalted;
+SHABBAT_EVE 6:27 sea monsters, and man, and mighty beasts— for with the letters yud and hey Adonoy, created worlds.
+SHABBAT_EVE 6:28 He is the One Who told His treasured people— Be careful to sanctify it from arrival till departure— the holy Sabbath, day of His delight, for on it the Almighty abstained from all His work.
+SHABBAT_EVE 6:29 Through the command of the Sabbath the Almighty will strengthen you.
+SHABBAT_EVE 6:30 Arise, call out to Him— He will hasten to strengthen you— [Recite] “Soul of all living,”
+SHABBAT_EVE 6:31 and also “We proclaim Your might.”
+SHABBAT_EVE 6:32 Eat with joy, for He has already accepted you favorably.
+SHABBAT_EVE 6:33 With double loaves and a great Kiddush, with abundant delicacies and generous spirit, they will merit much good— those who delight in it— with the coming of the Redeemer in the life in the World-to-Come.
+SHABBAT_EVE 6:34 [Hebrew only in source]
+SHABBAT_EVE 6:35 [Mah Yedidut]
+SHABBAT_EVE 6:36 [Yah Ribbon]
+SHABBAT_EVE 6:37 God, Master of all worlds, You are the King—the King of kings.
+SHABBAT_EVE 6:38 The work of Your might and Your wondrous deeds, it is fitting to declare before You.
+SHABBAT_EVE 6:39 [refrain.]
+SHABBAT_EVE 6:40 God, Master of all worlds You are the King—the King of kings.
+SHABBAT_EVE 6:41 Praises I will present morning and night to You, holy God Who created all life— holy angels and humans, beasts of the field and birds of the sky.
+SHABBAT_EVE 6:42 [refrain.]
+SHABBAT_EVE 6:43 God, Master of all worlds You are the King—the King of kings.
+SHABBAT_EVE 6:44 Great are Your works and mighty— You humble the haughty and straighten the bent;
+SHABBAT_EVE 6:45 were man to live a thousand years, he could not recount Your might.
+SHABBAT_EVE 6:46 [refrain.]
+SHABBAT_EVE 6:47 God, Master of all worlds You are the King—the King of kings.
+SHABBAT_EVE 6:48 Almighty, to Whom belongs honor and greatness, redeem Your sheep from the mouths of lions, And bring Your people out of exile, Your people, whom You chose from all peoples.
+SHABBAT_EVE 6:49 [refrain.]
+SHABBAT_EVE 6:50 God, Master of all worlds You are the King—the King of kings.
+SHABBAT_EVE 6:51 To Your Holy Temple return and to the Holy of Holies, the place where they will rejoice— spirits and souls;
+SHABBAT_EVE 6:52 and they will sing to You songs and praises in Jerusalem, city of beauty.
+SHABBAT_EVE 6:53 [refrain.]
+SHABBAT_EVE 6:54 God, Master of all worlds You are the King—the King of kings.
+SHABBAT_EVE 6:55 [Tzur Mishelo]
+SHABBAT_EVE 6:56 The Rock—from His [store] we have eaten— Bless Him my faithful ones.
+SHABBAT_EVE 6:57 We have satisfied ourselves and we have left over [some food], according to the word of Adonoy.
+SHABBAT_EVE 6:58 He nourishes His world, our Shepherd our Father.
+SHABBAT_EVE 6:59 We have eaten His bread and His wine we drank.
+SHABBAT_EVE 6:60 Therefore, we give thanks to His Name, and praise Him with our mouths— saying and chanting:
+SHABBAT_EVE 6:61 There is nothing so holy as Adonoy.
+SHABBAT_EVE 6:62 [Refrain:]
+SHABBAT_EVE 6:63 The Rock—from His [store] we have eaten— Bless [Him] my faithful ones.
+SHABBAT_EVE 6:64 We have satisfied ourselves and we have left over [some food] according to the word of Adonoy.
+SHABBAT_EVE 6:65 With song and sound of thanksgiving we will bless our God, for the land so desirably good that He parceled out as a heritage to our fathers.
+SHABBAT_EVE 6:66 [With] food and sustenance He satisfied our souls;
+SHABBAT_EVE 6:67 His kindliness overwhelmed us and Adonoy is truth.
+SHABBAT_EVE 6:68 [Refrain:]
+SHABBAT_EVE 6:69 The Rock—from His [store] we have eaten— Bless [Him] my faithful ones.
+SHABBAT_EVE 6:70 We have satisfied ourselves and we have left over [some food] according to the word of Adonoy.
+SHABBAT_EVE 6:71 Be compassionate with Your kindliness upon Your people; our Rock, upon Zion, the dwelling-place of Your Glory, the Abode, home of our splendors.
+SHABBAT_EVE 6:72 May the son of David, Your servant, come and redeem us the breath of our life— the anointed of Adonoy.
+SHABBAT_EVE 6:73 [Refrain:]
+SHABBAT_EVE 6:74 The Rock—from His [store] we have eaten— Bless [Him] my faithful ones.
+SHABBAT_EVE 6:75 We have satisfied ourselves and we have left over [some food] according to the word of Adonoy.
+SHABBAT_EVE 6:76 May the Temple be rebuilt, the city of Zion filled, and there we will sing a new song, and with joyous singing we will come up.
+SHABBAT_EVE 6:77 The Merciful One, the Sanctified One, blessed and exalted, over a full cup of wine, the bounty of Adonoy.
+SHABBAT_EVE 6:78 [Refrain:]
+SHABBAT_EVE 6:79 The Rock—from His [store] we have eaten— Bless [Him] my faithful ones.
+SHABBAT_EVE 6:80 We have satisfied ourselves and we have left over [some food] according to the word of Adonoy.
+SHABBAT_EVE 6:81 [Birkas Hamazon will be found on p. 000.]

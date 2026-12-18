@@ -1,0 +1,701 @@
+# Siddur — SHABBAT_MINCHA (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
+# commentary/footnotes stripped, short stage directions kept in brackets.
+# Chapters: 1 Korbanot, 2 Ashrei and Torah Reading, 3 Amidah and Closing Prayers, 4 Seasonal Psalms and Pirkei Avot.
+SHABBAT_MINCHA 1:1 [Korbanot]
+SHABBAT_MINCHA 1:2 [Korbanos (Sacrificial Offerings)]
+SHABBAT_MINCHA 1:3 [Exodus 30:17-21]
+SHABBAT_MINCHA 1:4 And Adonoy spoke to Moses to say:
+SHABBAT_MINCHA 1:5 Make a copper laver and a copper base, for washing;
+SHABBAT_MINCHA 1:6 and place it between the Tent of Meeting and the Altar, and put water in it.
+SHABBAT_MINCHA 1:7 Aaron and his sons will wash from it, their hands and their feet.
+SHABBAT_MINCHA 1:8 Upon entering the Tent of Meeting they will wash with water that they not die, or whenever they approach the Altar to serve, to burn a fire-offering to Adonoy.
+SHABBAT_MINCHA 1:9 They will wash their hands and feet that they not die;
+SHABBAT_MINCHA 1:10 and this is for them a perpetual statute for him [Aaron], and his descendants for all their generations.
+SHABBAT_MINCHA 1:11 [Korban Tamid (Daily Offering)]
+SHABBAT_MINCHA 1:12 [Some do not say the following prayer on Sabbath and Yom Tov.]
+SHABBAT_MINCHA 1:13 May it be Your will, Adonoy, our God and God of our fathers, to have compassion on us, to forgive us all our sins [done unknowingly],, to atone all our iniquities, [done knowingly], to pardon all our [malicious] transgressions, and may You build the Holy Temple quickly, in our days, that we may offer, before You, the daily burnt-offering to atone for us,
+SHABBAT_MINCHA 1:14 as You wrote for us in Your Torah by the hand of Moses, Your servant, from the mouth of Your Reverence, as it is said:
+SHABBAT_MINCHA 1:15 [Numbers 28:1-8]
+SHABBAT_MINCHA 1:16 And Adonoy spoke to Moses to say:
+SHABBAT_MINCHA 1:17 Command the Children of Israel, and say to them:
+SHABBAT_MINCHA 1:18 My offering, My food, to be consumed by My fires, a pleasing odor to Me, You shall be diligent to bring unto Me, at its fixed time.
+SHABBAT_MINCHA 1:19 And you will say to them:
+SHABBAT_MINCHA 1:20 “This is the fire-offering that you will bring unto Adonoy:
+SHABBAT_MINCHA 1:21 [male] lambs, in their first year, without blemish, two [of them] each day, as a constant burnt-offering.
+SHABBAT_MINCHA 1:22 Offer one lamb in the morning, and the second lamb, offer in the afternoon.
+SHABBAT_MINCHA 1:23 And a tenth of an ephah of fine flour as a meal-offering, mixed with oil of crushed [olives] measuring one-fourth of a hin.
+SHABBAT_MINCHA 1:24 [This is] a constant burnt-offering as offered at Mount Sinai for a pleasing odor, a fire-offering to Adonoy.
+SHABBAT_MINCHA 1:25 And its libation will be a fourth of a hin for the one lamb;
+SHABBAT_MINCHA 1:26 in the Holy [Sanctuary] you will pour out a drink-offering of strong wine to Adonoy.
+SHABBAT_MINCHA 1:27 And the second lamb you will offer in the afternoon;
+SHABBAT_MINCHA 1:28 as the meal-offering of the morning [together] with its libation, you shall offer a fire-offering of pleasing odor to Adonoy.
+SHABBAT_MINCHA 1:29 [Leviticus 1:11]
+SHABBAT_MINCHA 1:30 And he will slaughter it on the north side of the Altar, before Adonoy;
+SHABBAT_MINCHA 1:31 and Aaron's sons, the Kohanim, will sprinkle its blood all around the Altar.
+SHABBAT_MINCHA 1:32 [Some do not say the following prayer on Sabbath and Yom Tov.]
+SHABBAT_MINCHA 1:33 May it be Your will, Adonoy, our God and God of our fathers, that this recitation be important, acceptable and desirable before You, as if we sacrificed the daily burnt-offering at its proper time, in its proper place and according to its laws.
+SHABBAT_MINCHA 1:34 [Ketores (Incense Offering)]
+SHABBAT_MINCHA 1:35 You are Adonoy, our God, before Whom our fathers burned the incense of spices when the Holy Temple was standing, as You commanded them by the hand of Moses Your prophet, as it is written in Your Torah:
+SHABBAT_MINCHA 1:36 [Exodus 30:34-36]
+SHABBAT_MINCHA 1:37 And Adonoy said to Moses, “Take for yourself spices— stacte, onycha, and galbanum— spices, and pure frankincense, [they] shall be in equal weights.
+SHABBAT_MINCHA 1:38 You will make it into incense, a compound mixed by a compounder, salted, undefiled, and holy.
+SHABBAT_MINCHA 1:39 You will pulverize some of it very fine, and place it before the [Ark of] Testimony in the Tent of Meeting, where I will meet with you;
+SHABBAT_MINCHA 1:40 it will be to you holy of holies.”
+SHABBAT_MINCHA 1:41 It is also written:
+SHABBAT_MINCHA 1:42 [Exodus 30:7-8]
+SHABBAT_MINCHA 1:43 And Aaron shall burn upon it [the Altar] incense of spices every morning;
+SHABBAT_MINCHA 1:44 when he cleans the lamps he will burn it.
+SHABBAT_MINCHA 1:45 And when Aaron lights the lamps in the afternoon, he will burn it;
+SHABBAT_MINCHA 1:46 a constant incense-offering before Adonoy throughout your generations.
+SHABBAT_MINCHA 1:47 [Maseches Kreisos 6a; Jerusalem Talmud, Maseches Yoma 4:5]
+SHABBAT_MINCHA 1:48 The Rabbis taught:
+SHABBAT_MINCHA 1:49 How was the incense compounded?
+SHABBAT_MINCHA 1:50 Three hundred and sixty-eight manim were comprised therein, three hundred and sixty-five corresponding to the number of days in the solar year, one maneh for each day— half in the morning and half in the afternoon.
+SHABBAT_MINCHA 1:51 From the three remaining manim the Kohein Gadol brought two handfuls [into the Holy of Holies] on Yom Kippur;
+SHABBAT_MINCHA 1:52 [for which purpose] they were put back into the mortar on the eve of Yom Kippur, and ground [again] very thoroughly, in order to make them very fine.
+SHABBAT_MINCHA 1:53 Eleven kinds of spices were used for it.
+SHABBAT_MINCHA 1:54 They were:
+SHABBAT_MINCHA 1:55 1) balm, 2) onycha, 3) galbanum, 4) frankincense— by weight, seventy maneh of each;
+SHABBAT_MINCHA 1:56 5) myrrh, 6) cassia, 7) spikenard and 8) saffron— in weight sixteen maneh of each;
+SHABBAT_MINCHA 1:57 9) twelve maneh of costus, 10) three of aromatic bark, and 11) nine of cinnamon.
+SHABBAT_MINCHA 1:58 [Also used in the incense compound were:] Nine kabin of Carshina lye, Cyprus wine [measuring] three s'in and three kabin— if he had no Cyprus wine, he could use strong white wine— a fourth of a kab of Sodom salt, and a minute quantity of maaleh ashan.
+SHABBAT_MINCHA 1:59 Rabbi Nosson of Babylonia says, “Jordan amber was added of a minute quantity, and if one added honey, it (the incense) became unfit;
+SHABBAT_MINCHA 1:60 and if one omitted any of its spices he was liable to the death penalty.”
+SHABBAT_MINCHA 1:61 Rabbi Shimon ben Gamliel says:
+SHABBAT_MINCHA 1:62 “The balm is nothing but sap which drips from the balsam tree.
+SHABBAT_MINCHA 1:63 the lye of Carshina was used for rubbing the onycha in order to refine its appearance.
+SHABBAT_MINCHA 1:64 The Cyprus wine was used to soak the onycha to give it a pungent odor.
+SHABBAT_MINCHA 1:65 Though the water of Raglayim was well suited for that purpose, they did not bring the water of Raglayim into the Temple because it would be disrespectful.
+SHABBAT_MINCHA 1:66 It was taught in a Boraysa:
+SHABBAT_MINCHA 1:67 Rabbi Nosson says, “While [the Kohein] ground [the incense] he would say, ‘Hodeik heiteiv, heiteiv hodeik,' because the sound is good for the spices.
+SHABBAT_MINCHA 1:68 If half the quantity of incense was prepared it was acceptable, but if only a third or a fourth [of it was prepared] we have not heard [whether it was acceptable.”]
+SHABBAT_MINCHA 1:69 Rabbi Yehuda said, “This is the general rule:
+SHABBAT_MINCHA 1:70 If [it was prepared with all its ingredients] in the correct proportion, it is acceptable even if only half was prepared;
+SHABBAT_MINCHA 1:71 but if he left out any of its spices, he was liable for the death penalty.
+SHABBAT_MINCHA 1:72 It was taught in a Boraysa:
+SHABBAT_MINCHA 1:73 Bar Kappara says, “Once in sixty or seventy years the accumulated surplus was sufficient to provide half [the yearly quantity of incense.”]
+SHABBAT_MINCHA 1:74 Bar Kappara also taught, “If he would have put into it a minute quantity of honey, no one could have withstood [resisted]the scent.
+SHABBAT_MINCHA 1:75 Why was no honey mixed with it?
+SHABBAT_MINCHA 1:76 Because the Torah says, (Leviticus 2:11) For any leaven or honey, do not burn from them, [as] a fire-offering to Adonoy.”
+SHABBAT_MINCHA 1:77 [Recite each of these verses three times:]
+SHABBAT_MINCHA 1:78 Adonoy of Hosts is with us, a stronghold for us is the God of Jacob, Selah!
+SHABBAT_MINCHA 1:79 Adonoy of Hosts, fortunate is the man who trusts in You.
+SHABBAT_MINCHA 1:80 Adonoy, deliver [us]!
+SHABBAT_MINCHA 1:81 The King will answer us on the day we call.
+SHABBAT_MINCHA 1:82 You are my shelter;
+SHABBAT_MINCHA 1:83 from distress You preserve me;
+SHABBAT_MINCHA 1:84 with glad song of rescue, You envelop me, Selah!
+SHABBAT_MINCHA 1:85 Let Adonoy be pleased with the offerings of Judah and Jerusalem, as in the days of old and in earlier years.
+SHABBAT_MINCHA 1:86 [The following is the prayer of Rabbi Nechunya ben Hakanah:]
+SHABBAT_MINCHA 1:87 Please, by the force of Your great right hand, release the bound one.
+SHABBAT_MINCHA 1:88 Accept the prayer of Your people;
+SHABBAT_MINCHA 1:89 strengthen us, purify us, Awesome One!
+SHABBAT_MINCHA 1:90 Please! Mighty One, those who seek Your Unity, preserve them like the pupil [of Your eye].
+SHABBAT_MINCHA 1:91 Bless them, purify them;
+SHABBAT_MINCHA 1:92 the compassion of Your benevolent righteousness [may You] always bestow upon them.
+SHABBAT_MINCHA 1:93 Mighty, Holy One, in Your abundant goodness, lead Your community.
+SHABBAT_MINCHA 1:94 Unique One, Exalted, turn to Your people who are mindful of Your holiness.
+SHABBAT_MINCHA 1:95 Accept our prayer and hear our cry, [You] Who knows hidden thoughts.
+SHABBAT_MINCHA 1:96 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT_MINCHA 2:1 [Ashrei and Torah Reading]
+SHABBAT_MINCHA 2:2 [Ashrei]
+SHABBAT_MINCHA 2:3 Fortunate are those who dwell in Your house;
+SHABBAT_MINCHA 2:4 may they continue to praise You, selah.
+SHABBAT_MINCHA 2:5 Fortunate is the people whose lot is thus;
+SHABBAT_MINCHA 2:6 fortunate is the people for whom Adonoy is their God.
+SHABBAT_MINCHA 2:7 A praise by David!
+SHABBAT_MINCHA 2:8 I will exalt You, my God, the King, and bless Your Name forever and ever.
+SHABBAT_MINCHA 2:9 Every day I will bless You and extol Your Name forever and ever.
+SHABBAT_MINCHA 2:10 Adonoy is great and highly extolled, and His greatness is unfathomable.
+SHABBAT_MINCHA 2:11 One generation to another will praise Your works and Your mighty acts they will declare.
+SHABBAT_MINCHA 2:12 The splendor of Your glorious majesty, and the words of Your wonders I will speak.
+SHABBAT_MINCHA 2:13 Of Your awesome might, they will speak and Your greatness I will recount.
+SHABBAT_MINCHA 2:14 Mention of Your bountifulness they will express, and in Your righteousness joyfully exult.
+SHABBAT_MINCHA 2:15 Adonoy is gracious and compassionate, slow to anger and great in kindliness.
+SHABBAT_MINCHA 2:16 Adonoy is good to all, His mercy encompasses all His works.
+SHABBAT_MINCHA 2:17 All Your works will thank You, Adonoy, and Your pious ones will bless You.
+SHABBAT_MINCHA 2:18 Of the honor of Your kingship, they will speak and Your might they will declare.
+SHABBAT_MINCHA 2:19 To reveal to men His mighty acts, and the glorious splendor of His kingship.
+SHABBAT_MINCHA 2:20 Your kingship is the kingship for all times, and Your dominion is in every generation.
+SHABBAT_MINCHA 2:21 Adonoy supports all the fallen, and straightens all the bent.
+SHABBAT_MINCHA 2:22 The eyes of all look expectantly to You, and You give them their food at its proper time.
+SHABBAT_MINCHA 2:23 You open Your hand and satisfy the desire of every living being.
+SHABBAT_MINCHA 2:24 Adonoy is just in all His ways and benevolent in all His deeds.
+SHABBAT_MINCHA 2:25 Adonoy is near to all who call upon Him, to all who call upon Him in truth.
+SHABBAT_MINCHA 2:26 The will of those who fear Him He fulfills;
+SHABBAT_MINCHA 2:27 He hears their cry and delivers them.
+SHABBAT_MINCHA 2:28 Adonoy watches over all those who love Him, and will destroy all the wicked.
+SHABBAT_MINCHA 2:29 Praise of Adonoy, my mouth will declare, and all flesh will bless His holy Name forever and ever.
+SHABBAT_MINCHA 2:30 And we will bless God from now on forever.
+SHABBAT_MINCHA 2:31 Praise God.
+SHABBAT_MINCHA 2:32 [Uvah L'tzion]
+SHABBAT_MINCHA 2:33 The Redeemer shall come to Zion and to those of Jacob who repent from sin, says Adonoy.
+SHABBAT_MINCHA 2:34 As for Me, this is My covenant with them, said Adonoy:
+SHABBAT_MINCHA 2:35 My spirit which is upon you, and My words which I have put in your mouth shall not depart from your mouth, nor from the mouth of your children, nor from the mouth of your children's children, said Adonoy— from now to eternity.
+SHABBAT_MINCHA 2:36 And You, Holy One, are enthroned upon the praises of Israel.
+SHABBAT_MINCHA 2:37 And [the angels] call one to another and say:
+SHABBAT_MINCHA 2:38 “Holy, holy, holy is Adonoy of Hosts:
+SHABBAT_MINCHA 2:39 the fullness of all the earth is His glory.”
+SHABBAT_MINCHA 2:40 And they receive [sanction] one from another, and say, “Holy in the highest heights of heaven, the abode of His Divine Presence;
+SHABBAT_MINCHA 2:41 holy upon earth, the work of His mighty power;
+SHABBAT_MINCHA 2:42 holy forever and to all eternity— is Adonoy of Hosts;
+SHABBAT_MINCHA 2:43 the whole earth is filled with the radiance of His glory.”
+SHABBAT_MINCHA 2:44 And a wind lifted me;
+SHABBAT_MINCHA 2:45 and I heard behind me the sound of a great rushing;
+SHABBAT_MINCHA 2:46 “Blessed is the glory of Adonoy from His place.”4
+SHABBAT_MINCHA 2:47 “And a wind lifted me and I heard behind me a sound of a great rushing of those who uttered praises and said, “Blessed is the glory of Adonoy from the place, the abode of His Divine Presence.”
+SHABBAT_MINCHA 2:48 Adonoy will reign forever and ever.
+SHABBAT_MINCHA 2:49 Adonoy, His kingdom is established forever and to all eternity.
+SHABBAT_MINCHA 2:50 Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.7
+SHABBAT_MINCHA 2:51 And He, the merciful One, atons iniquity and does ot destroy;
+SHABBAT_MINCHA 2:52 He frequently withdraws His anger and does not arouse all His rage.
+SHABBAT_MINCHA 2:53 For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.
+SHABBAT_MINCHA 2:54 Your righteousness is everlasting and Your Torah is truth.
+SHABBAT_MINCHA 2:55 You will grant truth to Jacob kindliness to Abraham, as You have sworn to our fathers from the days of old.
+SHABBAT_MINCHA 2:56 Blessed is my Master day by day;
+SHABBAT_MINCHA 2:57 He loads us, [with blessings] the Almighty Who is our deliverance, forever.
+SHABBAT_MINCHA 2:58 Adonoy of Hosts is with us a stronghold for us is the God of Jacob, selah.
+SHABBAT_MINCHA 2:59 Adonoy of Hosts, fortunate is the man who trusts in You.
+SHABBAT_MINCHA 2:60 Adonoy, deliver [us]; the King will answer us on the day we call.
+SHABBAT_MINCHA 2:61 Blessed is He, our God, Who created us for His glory, and set us apart from those who go astray;
+SHABBAT_MINCHA 2:62 and gave us the Torah of truth, and eternal life He implanted within us.
+SHABBAT_MINCHA 2:63 May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.
+SHABBAT_MINCHA 2:64 May it be Your will, Adonoy, our God, and God of our fathers, that we keep Your statutes in this world, and [thus] be privileged to live and behold, and to inherit the goodness and blessing of the Messianic days and in the life of the World to Come.
+SHABBAT_MINCHA 2:65 In order that my soul sing to You and not be stilled;
+SHABBAT_MINCHA 2:66 Adonoy, my God, forever will I thank You.
+SHABBAT_MINCHA 2:67 Blessed is the man who trusts in Adonoy, so that Adonoy is his security.
+SHABBAT_MINCHA 2:68 Trust in Adonoy until the end of days, for in God, Adonoy, is the strength of the worlds.
+SHABBAT_MINCHA 2:69 Those who know your Name will trust in You, for You have never forsaken those who seek You, Adonoy.
+SHABBAT_MINCHA 2:70 Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it.
+SHABBAT_MINCHA 2:71 [The Chazzan recites the Half-Kaddish:]
+SHABBAT_MINCHA 2:72 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_MINCHA 2:73 May His great Name be blessed forever and for all eternity.
+SHABBAT_MINCHA 2:74 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_MINCHA 2:75 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_MINCHA 2:76 [Reading of the Torah]
+SHABBAT_MINCHA 2:77 But as for me, may my prayer to You, Adonoy, be at a favorable time;
+SHABBAT_MINCHA 2:78 God, in the abundance of Your kindness, answer me, with the truth of Your deliverance.
+SHABBAT_MINCHA 2:79 [When the Holy Ark is opened, the following is said:]
+SHABBAT_MINCHA 2:80 Whenever the Ark traveled, Moses would say: “Rise, Adonoy and let Your enemies be scattered, and those who hate You flee before You.”
+SHABBAT_MINCHA 2:81 For from Zion will go forth the Torah, and the word of Adonoy from Jerusalem.
+SHABBAT_MINCHA 2:82 Blessed is He Who gave the Torah to His people Israel in His holiness.
+SHABBAT_MINCHA 2:83 [Berich Shemei]
+SHABBAT_MINCHA 2:84 Blessed is the Name of the Master of the Universe.
+SHABBAT_MINCHA 2:85 Blessed is Your crown and Your place.
+SHABBAT_MINCHA 2:86 May Your good will [be] with Your people Israel forever.
+SHABBAT_MINCHA 2:87 The redemption of Your right hand show Your people in Your Holy Temple.
+SHABBAT_MINCHA 2:88 Bestow on us Your excellent light, and accept our prayer with compassion.
+SHABBAT_MINCHA 2:89 May it be Your will to prolong our lives in well-being.
+SHABBAT_MINCHA 2:90 Let me be counted among the righteous, so that You will have compassion on me and protect me and all that is mine, and all that belongs to Your people, Israel.
+SHABBAT_MINCHA 2:91 You are He Who nourishes all and maintains all;
+SHABBAT_MINCHA 2:92 You are He Who rules over all;
+SHABBAT_MINCHA 2:93 You are He Who rules over kings, and the kingdom is Yours.
+SHABBAT_MINCHA 2:94 I am a servant of the Holy One, blessed is He, I bow before Him and before the honor of His Torah at all times.
+SHABBAT_MINCHA 2:95 Not in man do I put my trust, nor do I rely on any angel;
+SHABBAT_MINCHA 2:96 but only in the God of heaven Who is the true God, Whose Torah is truth, Whose prophets are true, and Who performs many deeds of goodness and truth.
+SHABBAT_MINCHA 2:97 In Him I put my trust and to His holy, honored Name I utter praises.
+SHABBAT_MINCHA 2:98 May it be Your will to open my heart to Torah, and to fulfill the desires of my heart and of the heart of Your people Israel for goodness, for life, and for peace.
+SHABBAT_MINCHA 2:99 [The Chazzan says:]
+SHABBAT_MINCHA 2:100 Declare the greatness of Adonoy, with me.
+SHABBAT_MINCHA 2:101 and let us exalt His Name together.
+SHABBAT_MINCHA 2:102 [The Congregation responds:]
+SHABBAT_MINCHA 2:103 Yours, Adonoy, is the greatness, the might, the glory, the victory, and the beauty, for everything in heaven and on earth [is Yours]; Yours, Adonoy, is the kingdom, and You are uplifted over all rulers.
+SHABBAT_MINCHA 2:104 Exalt Adonoy, our God and prostrate yourselves at His footstool, Holy is He.
+SHABBAT_MINCHA 2:105 Exalt Adonoy, Our God and prostrate yourselves at His holy mountain for Adonoy, our God, is holy.
+SHABBAT_MINCHA 2:106 May the Father of mercy have compassion on the people borne by Him, and may He remember the covenant with the patriarchs;
+SHABBAT_MINCHA 2:107 may He rescue our souls from evil times;
+SHABBAT_MINCHA 2:108 and may He rebuke the Evil Impulse from those who have been carried by Him;
+SHABBAT_MINCHA 2:109 and may He graciously grant us eternal survival;
+SHABBAT_MINCHA 2:110 and fulfill our requests in beneficent measure, [for] deliverance and compassion.
+SHABBAT_MINCHA 2:111 [When the Torah is unrolled, the Reader says:]
+SHABBAT_MINCHA 2:112 May His sovereignty be revealed and visible to us, soon;
+SHABBAT_MINCHA 2:113 and may He be gracious to our remnant and the remnant of His people, the House of Israel;
+SHABBAT_MINCHA 2:114 [granting them] favor, kindness, compassion and goodwill.
+SHABBAT_MINCHA 2:115 And let us say Amein.
+SHABBAT_MINCHA 2:116 Let all ascribe greatness to our God, and give honor to the Torah.
+SHABBAT_MINCHA 2:117 Let the Kohein come forward.
+SHABBAT_MINCHA 2:118 Arise, son of , the Kohein, Blessed is He Who gave the Torah to His people, Israel, in His holiness.
+SHABBAT_MINCHA 2:119 [The Congregation responds:]
+SHABBAT_MINCHA 2:120 And you who cling to Adonoy, Your God, are all alive today.
+SHABBAT_MINCHA 2:121 [The Kohein walks up to the Torah and says:]
+SHABBAT_MINCHA 2:122 Blessed Adonoy, Who is blessed
+SHABBAT_MINCHA 2:123 [The Congregation responds and the Kohein repeats:]
+SHABBAT_MINCHA 2:124 Blessed is Adonoy, Who is blessed, forever and ever.
+SHABBAT_MINCHA 2:125 [The Kohein says:]
+SHABBAT_MINCHA 2:126 Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah.
+SHABBAT_MINCHA 2:127 Blessed are You, Adonoy, Giver of the Torah.
+SHABBAT_MINCHA 2:128 [After the Torah is read, the Kohein says:]
+SHABBAT_MINCHA 2:129 Blessed are You, Adonoy our God, King of the Universe Who gave us the Torah of truth, and implanted eternal life within us.
+SHABBAT_MINCHA 2:130 Blessed are You, Adonoy, Giver of the Torah.
+SHABBAT_MINCHA 2:131 [*(The above blessings are recited by every person called to the Torah.)]
+SHABBAT_MINCHA 2:132 This is the Torah which Moses placed before the children of Israel.
+SHABBAT_MINCHA 2:133 It is a tree of life to those who grasp to it, and those who support it are fortunate.
+SHABBAT_MINCHA 2:134 Its ways are ways of pleasantness, and all its paths are peace.
+SHABBAT_MINCHA 2:135 Long life is at its right, at its left, riches and honor.
+SHABBAT_MINCHA 2:136 Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it.
+SHABBAT_MINCHA 2:137 [Some recite the following two Psalms:]
+SHABBAT_MINCHA 2:138 [Psalm 111]
+SHABBAT_MINCHA 2:139 Praise God.
+SHABBAT_MINCHA 2:140 I will thank Adonoy with all my heart, in the council of the upright and in the congregation.
+SHABBAT_MINCHA 2:141 Great are the works of Adonoy;
+SHABBAT_MINCHA 2:142 available to all who desire them.
+SHABBAT_MINCHA 2:143 Beauty and splendor is His work, and His righteousness endures forever.
+SHABBAT_MINCHA 2:144 He made a memorial for His wonders, gracious and merciful is Adonoy.
+SHABBAT_MINCHA 2:145 He gave food to those who fear Him;
+SHABBAT_MINCHA 2:146 He is ever mindful of His covenant.
+SHABBAT_MINCHA 2:147 The power of His works He has declared to His people, to give them the inheritance of the nations.
+SHABBAT_MINCHA 2:148 The works of His hands are truth and justice, faithful are all His precepts.
+SHABBAT_MINCHA 2:149 They are established forever, for eternity;
+SHABBAT_MINCHA 2:150 they are achieved in truth and uprightness.
+SHABBAT_MINCHA 2:151 Redemption He sent to His people, He commanded His covenant for eternity;
+SHABBAT_MINCHA 2:152 holy and awe-inspiring is His Name.
+SHABBAT_MINCHA 2:153 The beginning of wisdom is the fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever.
+SHABBAT_MINCHA 2:154 [Psalm 112]
+SHABBAT_MINCHA 2:155 [This Psalm lauds the man who truly fears God and whose utmost desire is to fulfill His commandments.]
+SHABBAT_MINCHA 2:156 Praise God.
+SHABBAT_MINCHA 2:157 Fortunate is the man who fears Adonoy;
+SHABBAT_MINCHA 2:158 His commandments, he greatly desires.
+SHABBAT_MINCHA 2:159 Mighty upon the earth will be his seed, a generation of the upright who will be blessed.
+SHABBAT_MINCHA 2:160 Wealth and riches are in his house, and his righteousness endures forever.
+SHABBAT_MINCHA 2:161 He causes to shine in the darkness a light for the upright [for He is] gracious, compassionate and righteous.
+SHABBAT_MINCHA 2:162 Good is the man who is gracious and lends, who conducts his affairs with justice.
+SHABBAT_MINCHA 2:163 For he will never be moved, as an everlasting remembrance will the righteous remain.
+SHABBAT_MINCHA 2:164 He will not fear evil tidings, steadfast is his heart, trusting in Adonoy;
+SHABBAT_MINCHA 2:165 His heart is steadfast, he will not fear, even before he sees his adversaries' [downfall]
+SHABBAT_MINCHA 2:166 [Widely distributed charity] he dispersed to the needy;
+SHABBAT_MINCHA 2:167 his righteousness endures forever, his horn will be exalted with honor.
+SHABBAT_MINCHA 2:168 The wicked will see it and be angered, he will gnash his teeth and melt away;
+SHABBAT_MINCHA 2:169 the desire of the wicked will perish.
+SHABBAT_MINCHA 2:170 [The Chazzan takes the Torah and says:]
+SHABBAT_MINCHA 2:171 They will praise the Name of Adonoy for His Name alone is exalted.
+SHABBAT_MINCHA 2:172 [The congregation then says:]
+SHABBAT_MINCHA 2:173 His majesty is over the earth and the skies.
+SHABBAT_MINCHA 2:174 He will raise the might of His people, [which is] praise for all His pious ones, for the children of Israel, the people near to Him.
+SHABBAT_MINCHA 2:175 Praise God.
+SHABBAT_MINCHA 2:176 A psalm of David:
+SHABBAT_MINCHA 2:177 the earth is Adonoy's and the fullness thereof, the inhabited world and those who dwell in it.
+SHABBAT_MINCHA 2:178 For He founded it upon the seas, and established it upon rivers.
+SHABBAT_MINCHA 2:179 Who may ascend the mountain of Adonoy, and who may stand in the place of His holiness?
+SHABBAT_MINCHA 2:180 The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.
+SHABBAT_MINCHA 2:181 He will bear Adonoy's blessing and righteousness from the God of his deliverance.
+SHABBAT_MINCHA 2:182 This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob, selah.
+SHABBAT_MINCHA 2:183 Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter.
+SHABBAT_MINCHA 2:184 Who is this King of Glory?
+SHABBAT_MINCHA 2:185 Adonoy, strong and mighty;
+SHABBAT_MINCHA 2:186 Adonoy, the Mighty One in battle.
+SHABBAT_MINCHA 2:187 Lift up your heads, gates, and lift up, entranceways to eternity, so that the King of Glory may enter.
+SHABBAT_MINCHA 2:188 Who is He, this King of Glory?
+SHABBAT_MINCHA 2:189 Adonoy of hosts, He is the King of Glory, selah.
+SHABBAT_MINCHA 2:190 [As the Torah is returned to the Ark the following is said:]
+SHABBAT_MINCHA 2:191 And when it rested, he would say:
+SHABBAT_MINCHA 2:192 Return, Adonoy, to the myriads and thousands of Israel.
+SHABBAT_MINCHA 2:193 Arise, Adonoy unto Your resting place, You and the Ark of Your strength.
+SHABBAT_MINCHA 2:194 Let Your priests clothe themselves in righteousness, and let Your devoted ones sing in joy.
+SHABBAT_MINCHA 2:195 For the sake of David, Your servant, do not reject Your anointed.
+SHABBAT_MINCHA 2:196 For I have given you good instruction, do not forsake My Torah.
+SHABBAT_MINCHA 2:197 It is a tree of life to those who grasp it, and those who support it are fortunate.
+SHABBAT_MINCHA 2:198 Its ways are ways of pleasantness and all its paths are peace.
+SHABBAT_MINCHA 2:199 Cause us to return to you, Adonoy, and we shall return;
+SHABBAT_MINCHA 2:200 renew our days as of old.
+SHABBAT_MINCHA 2:201 [The Chazzan recites the Half-Kaddish:]
+SHABBAT_MINCHA 2:202 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_MINCHA 2:203 May His great Name be blessed forever and for all eternity.
+SHABBAT_MINCHA 2:204 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_MINCHA 2:205 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_MINCHA 3:1 [Amidah and Closing Prayers]
+SHABBAT_MINCHA 3:2 [Amidah]
+SHABBAT_MINCHA 3:3 When I proclaim Adonoy's Name attribute greatness to our God.
+SHABBAT_MINCHA 3:4 My Master, open my lips, and my mouth will declare Your praise.
+SHABBAT_MINCHA 3:5 [THE VIRTUE OF OUR FOREFATHERS]
+SHABBAT_MINCHA 3:6 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+SHABBAT_MINCHA 3:7 [(During the Ten Days of Penitence add:]
+SHABBAT_MINCHA 3:8 Remember us for life King, Who desires life;
+SHABBAT_MINCHA 3:9 and inscribe us in the Book of Life, for Your sake, Living God.)
+SHABBAT_MINCHA 3:10 King, Helper, and Deliverer and Shield.
+SHABBAT_MINCHA 3:11 Blessed are You, Adonoy, Shield of Abraham.
+SHABBAT_MINCHA 3:12 [DIVINE MIGHT]
+SHABBAT_MINCHA 3:13 You are mighty forever, my Master;
+SHABBAT_MINCHA 3:14 You are the Resurrector of the dead the Powerful One to deliver us.
+SHABBAT_MINCHA 3:15 [From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres you should say:]
+SHABBAT_MINCHA 3:16 [He causes the dew to descend.]
+SHABBAT_MINCHA 3:17 [From the Musaf of Shemini Atzeres until the Musaf of the first day of Pesach you should say:]
+SHABBAT_MINCHA 3:18 [Causer of the wind to blow]
+SHABBAT_MINCHA 3:19 [and of the rain to fall.]
+SHABBAT_MINCHA 3:20 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+SHABBAT_MINCHA 3:21 Who is like You, Master of mighty deeds, and who can be compared to You?
+SHABBAT_MINCHA 3:22 King Who causes death and restores life, and causes deliverance to sprout forth.
+SHABBAT_MINCHA 3:23 [(During the Ten Days of Penitence add:]
+SHABBAT_MINCHA 3:24 Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
+SHABBAT_MINCHA 3:25 And You are faithful to restore the dead to life.
+SHABBAT_MINCHA 3:26 Blessed are You, Adonoy, Resurrector of the dead.
+SHABBAT_MINCHA 3:27 [(When the Chazzan repeats the Shemoneh Esrei, the Kedushah is said here)]
+SHABBAT_MINCHA 3:28 [Kedushah]
+SHABBAT_MINCHA 3:29 [The Congregation says and the Chazzan repeats:]
+SHABBAT_MINCHA 3:30 We will hallow and revere You as [with] the sweet words of the company of the holy Seraphim who thrice repeat “holy” unto You, as is written by the hand of Your prophet, “And they called one to another, and said:
+SHABBAT_MINCHA 3:31 [Congregation says and Chazzan repeats:]
+SHABBAT_MINCHA 3:32 [‘Holy, holy, holy,]
+SHABBAT_MINCHA 3:33 [is Adonoy of Hosts,]
+SHABBAT_MINCHA 3:34 the fullness of all the earth is His glory.'”
+SHABBAT_MINCHA 3:35 [The Chazzan says:]
+SHABBAT_MINCHA 3:36 Facing them, they offer praise and say:
+SHABBAT_MINCHA 3:37 [Congregation says and Chazzan repeats:]
+SHABBAT_MINCHA 3:38 “Blessed is the glory of Adonoy
+SHABBAT_MINCHA 3:39 [from its place”]
+SHABBAT_MINCHA 3:40 [The Chazzan says:]
+SHABBAT_MINCHA 3:41 And in Your Holy Words it is written:
+SHABBAT_MINCHA 3:42 [Congregation says and Chazzan repeats:]
+SHABBAT_MINCHA 3:43 “Adonoy will reign forever;
+SHABBAT_MINCHA 3:44 [Your God, Zion, throughout all generations!]
+SHABBAT_MINCHA 3:45 [Praise God.”]
+SHABBAT_MINCHA 3:46 [DIVINE SANCTIFICATION]
+SHABBAT_MINCHA 3:47 You are holy and Your Name is holy and holy beings praise You every day, forever.
+SHABBAT_MINCHA 3:48 For a great and Almighty King— great and holy—are You.
+SHABBAT_MINCHA 3:49 [During the Ten Days of Penitence, continue at the asterisk (*) below]
+SHABBAT_MINCHA 3:50 Blessed are You, Adonoy, the Almighty, the Holy One.
+SHABBAT_MINCHA 3:51 [*During the Ten Days of Penitence:]
+SHABBAT_MINCHA 3:52 Blessed are You, Adonoy, the King, the Holy One.
+SHABBAT_MINCHA 3:53 You are One and Your Name is One, and who is like Your people Israel a unique nation on earth.
+SHABBAT_MINCHA 3:54 The glory of greatness, and the crown of deliverance— a day of rest and holiness— have You given Your people.
+SHABBAT_MINCHA 3:55 Abraham exults, Isaac sings joyously, Jacob and his sons rest thereon— a rest of love and free will, a rest of truth and faith(fulness), a rest of peace and tranquility, and of serenity and security, —a perfect rest with which you are pleased.
+SHABBAT_MINCHA 3:56 Your children will realize and know that from You does their rest come, and through their rest, they sanctify Your Name.
+SHABBAT_MINCHA 3:57 Our God, and God of our fathers, be pleased with our rest, sanctify us with Your commandments and give us our share in Your Torah;
+SHABBAT_MINCHA 3:58 satisfy us from Your goodness and gladden our souls with Your deliverance, and purify our hearts to serve You in truth.
+SHABBAT_MINCHA 3:59 And give us as our inheritance, Adonoy our God, in love and in pleasure Your holy Sabbath;
+SHABBAT_MINCHA 3:60 and may Israel rest thereon— the sanctifiers of Your Name.
+SHABBAT_MINCHA 3:61 Blessed are You, Adonoy, Sanctifier of the Sabbath.
+SHABBAT_MINCHA 3:62 [PRAYER FOR RETURN OF DIVINE SERVICE]
+SHABBAT_MINCHA 3:63 Be pleased, Adonoy, our God, with Your people Israel and their prayer, and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+SHABBAT_MINCHA 3:64 and accept their prayer, lovingly and willingly.
+SHABBAT_MINCHA 3:65 And may You always find pleasure with the service of Your people, Israel.
+SHABBAT_MINCHA 3:66 [On a regular Shabbos, continue, “And may our eyes,” on p. 000]
+SHABBAT_MINCHA 3:67 [(On Rosh Chodesh and on Chol HaMoed, the following prayer is added:]
+SHABBAT_MINCHA 3:68 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+SHABBAT_MINCHA 3:69 the remembrance of our fathers;
+SHABBAT_MINCHA 3:70 the remembrance of the Messiah the son of David, Your servant;
+SHABBAT_MINCHA 3:71 the remembrance of Jerusalem, city of Your Sanctuary;
+SHABBAT_MINCHA 3:72 and the remembrance of Your entire people, the House of Israel, before You, for survival, for well-being, for favor, kindliness, compassion, for good life and peace on this day of:
+SHABBAT_MINCHA 3:73 Rosh Chodesh the Festival of Matzos the Festival of Sukkos Remember us Adonoy, our God on this day for well-being;
+SHABBAT_MINCHA 3:74 be mindful of us on this day for blessing, and deliver us for good life.
+SHABBAT_MINCHA 3:75 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+SHABBAT_MINCHA 3:76 for to You our eyes are directed because You are the Almighty Who is King, Gracious, and Merciful.
+SHABBAT_MINCHA 3:77 And may our eyes behold Your merciful return to Zion.
+SHABBAT_MINCHA 3:78 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+SHABBAT_MINCHA 3:79 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+SHABBAT_MINCHA 3:80 [THANKSGIVING]
+SHABBAT_MINCHA 3:81 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+SHABBAT_MINCHA 3:82 our Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+SHABBAT_MINCHA 3:83 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand.
+SHABBAT_MINCHA 3:84 And for our souls which are entrusted to You, and for Your miracles of every day with us and for Your wonders and benefactions at all times— evening, morning and noon.
+SHABBAT_MINCHA 3:85 (You are) The Beneficent One— for Your compassion is never withheld;
+SHABBAT_MINCHA 3:86 And (You are) the Merciful One— for Your kindliness never ceases;
+SHABBAT_MINCHA 3:87 we have always placed our hope in You.
+SHABBAT_MINCHA 3:88 We are thankful to You, that You Adonoy are our God and God of our fathers, God of all flesh, Our Creator, Creator of the Beginning.
+SHABBAT_MINCHA 3:89 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+SHABBAT_MINCHA 3:90 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes and to do Your will, and to serve You wholeheartedly for we are thankful to You.
+SHABBAT_MINCHA 3:91 Blessed is the Almighty to Whom all thanks are due.
+SHABBAT_MINCHA 3:92 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, for the wonders for the consolations and for the wars that You performed for our fathers in those days at this season.
+SHABBAT_MINCHA 3:93 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons, when the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy, stood by them in their time of distress, You defended their cause,
+SHABBAT_MINCHA 3:94 You judged their grievances, You avenged them.
+SHABBAT_MINCHA 3:95 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+SHABBAT_MINCHA 3:96 And You made Yourself a great and sanctified name in Your world.
+SHABBAT_MINCHA 3:97 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+SHABBAT_MINCHA 3:98 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+SHABBAT_MINCHA 3:99 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+SHABBAT_MINCHA 3:100 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT_MINCHA 3:101 Inscribe for a good life all the children of Your covenant.)
+SHABBAT_MINCHA 3:102 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+SHABBAT_MINCHA 3:103 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+SHABBAT_MINCHA 3:104 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+SHABBAT_MINCHA 3:105 [PRAYER FOR PEACE]
+SHABBAT_MINCHA 3:106 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+SHABBAT_MINCHA 3:107 Bless us, our Father, all of us as one with the light of Your countenance.
+SHABBAT_MINCHA 3:108 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+SHABBAT_MINCHA 3:109 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+SHABBAT_MINCHA 3:110 [During the Ten Days of Penitence continue here:]
+SHABBAT_MINCHA 3:111 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+SHABBAT_MINCHA 3:112 we and all Your people, the House of Israel for a good life and peace.
+SHABBAT_MINCHA 3:113 [If you forget to say this you need not go back and repeat it.]
+SHABBAT_MINCHA 3:114 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+SHABBAT_MINCHA 3:115 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT_MINCHA 3:116 My God, guard my tongue from evil and my lips from speaking deceitfully.
+SHABBAT_MINCHA 3:117 To those who curse me, may my soul be unresponsive;
+SHABBAT_MINCHA 3:118 and let my soul be like dust to all.
+SHABBAT_MINCHA 3:119 Open my heart to Your Torah and let my soul pursue Your commandments.
+SHABBAT_MINCHA 3:120 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+SHABBAT_MINCHA 3:121 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+SHABBAT_MINCHA 3:122 and save me from the evil inclination, and help me be humble and any modest.
+SHABBAT_MINCHA 3:123 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+SHABBAT_MINCHA 3:124 Gather our exiles, redeem Your people, rejoice Your congregation).
+SHABBAT_MINCHA 3:125 Act for the sake of Your Name.
+SHABBAT_MINCHA 3:126 Act for the sake of Your right hand.
+SHABBAT_MINCHA 3:127 Act for the sake of Your Torah.
+SHABBAT_MINCHA 3:128 Act for the sake of Your holiness.
+SHABBAT_MINCHA 3:129 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+SHABBAT_MINCHA 3:130 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+SHABBAT_MINCHA 3:131 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+SHABBAT_MINCHA 3:132 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+SHABBAT_MINCHA 3:133 [The following paragraph is omitted on occasions when the Tachanun prayer would be omitted on weekdays:]
+SHABBAT_MINCHA 3:134 Your righteousness is like the mighty mountains, Your judgments like the great deep;
+SHABBAT_MINCHA 3:135 man and beast, You deliver, Adonoy.
+SHABBAT_MINCHA 3:136 And Your righteousness, God, reaches the high heavens, for You do great things;
+SHABBAT_MINCHA 3:137 God, who is like You?
+SHABBAT_MINCHA 3:138 Your righteousness is everlasting and Your Torah is truth.
+SHABBAT_MINCHA 3:139 [The Chazzan recites the following Kaddish:]
+SHABBAT_MINCHA 3:140 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_MINCHA 3:141 May His great Name be blessed forever and for all eternity.
+SHABBAT_MINCHA 3:142 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_MINCHA 3:143 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_MINCHA 3:144 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+SHABBAT_MINCHA 3:145 And say, Amein.
+SHABBAT_MINCHA 3:146 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT_MINCHA 3:147 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+SHABBAT_MINCHA 3:148 [Aleinu]
+SHABBAT_MINCHA 3:149 It is our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning:
+SHABBAT_MINCHA 3:150 that He has not made us like the nations of the lands, and has not positioned us like the families of the earth;
+SHABBAT_MINCHA 3:151 that He has not assigned our portion like theirs, nor our lot like that of all their multitudes.
+SHABBAT_MINCHA 3:152 For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver.
+SHABBAT_MINCHA 3:153 But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the Seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights.
+SHABBAT_MINCHA 3:154 He is our God, there is nothing else.
+SHABBAT_MINCHA 3:155 Our King is true, all else is insignificant, as it is written in His Torah:
+SHABBAT_MINCHA 3:156 “And you shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below;
+SHABBAT_MINCHA 3:157 there is nothing else.”
+SHABBAT_MINCHA 3:158 We therefore put our hope in You, Adonoy our God, to soon behold the glory of Your might in banishing idolatry from the earth and the false gods will be utterly exterminated to perfect the world as the kingdom of Shadai.
+SHABBAT_MINCHA 3:159 And all mankind will invoke Your Name, to turn back to You, all the wicked of the earth.
+SHABBAT_MINCHA 3:160 They will realize and know, all the inhabitants of the world, that to You, every knee must bend, every tongue must swear [allegiance to You].
+SHABBAT_MINCHA 3:161 Before You, Adonoy, our God, they will bow and prostrate themselves, and to the glory of Your Name give honor.
+SHABBAT_MINCHA 3:162 And they will all accept [upon themselves] the yoke of Your kingdom, and You will reign over them, soon, forever and ever.
+SHABBAT_MINCHA 3:163 For the kingdom is Yours, and to all eternity You will reign in glory, as it is written in Your Torah:
+SHABBAT_MINCHA 3:164 “Adonoy will reign forever and ever.”
+SHABBAT_MINCHA 3:165 And it is said:
+SHABBAT_MINCHA 3:166 “And Adonoy will be King over the whole earth;
+SHABBAT_MINCHA 3:167 on that day Adonoy will be One and His Name One.”
+SHABBAT_MINCHA 3:168 Do not fear sudden terror nor the destruction of the wicked when it comes.
+SHABBAT_MINCHA 3:169 Take counsel together and it will be foiled speak the word and it will not stand for God is with us.
+SHABBAT_MINCHA 3:170 To your old age I am [with you], to your older years I will sustain you,
+SHABBAT_MINCHA 3:171 I have made you, and I will carry you, I will sustain you and save you.
+SHABBAT_MINCHA 3:172 [Mourner's Kaddish]
+SHABBAT_MINCHA 3:173 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT_MINCHA 3:174 May His great Name be blessed forever and for all eternity.
+SHABBAT_MINCHA 3:175 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT_MINCHA 3:176 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT_MINCHA 3:177 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT_MINCHA 3:178 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+SHABBAT_MINCHA 4:1 [Seasonal Psalms and Pirkei Avot]
+SHABBAT_MINCHA 4:2 [Psalms recited between Sukkos and Pesach]
+SHABBAT_MINCHA 4:3 [The following Psalms are recited from the Shabbos after Sukkos to the Shabbos before Pesach]
+SHABBAT_MINCHA 4:4 [Psalm 104]
+SHABBAT_MINCHA 4:5 My soul bless Adonoy;
+SHABBAT_MINCHA 4:6 Adonoy, my God, You are greatly exalted;
+SHABBAT_MINCHA 4:7 with beauty and splendor are You clothed.
+SHABBAT_MINCHA 4:8 Enwrapped in light, garment-like, He spreads out the heavens like a curtain.
+SHABBAT_MINCHA 4:9 He Who covers with water, His upper chambers;
+SHABBAT_MINCHA 4:10 He Who makes clouds His chariot, He Who walks upon wings of wind.
+SHABBAT_MINCHA 4:11 He Who makes winds His messengers, flaming fires His servants.
+SHABBAT_MINCHA 4:12 He Who established the earth upon its foundations, [so] that it shall never be moved.
+SHABBAT_MINCHA 4:13 The deep He covered as with a garment;
+SHABBAT_MINCHA 4:14 waters remain on mountains.
+SHABBAT_MINCHA 4:15 At Your shout they retreated, at Your thunderous voice they hastened away.
+SHABBAT_MINCHA 4:16 They go up mountains, down into valleys, to the specific place You founded for them.
+SHABBAT_MINCHA 4:17 You set a boundary [which] they may not cross, lest they return to cover the earth.
+SHABBAT_MINCHA 4:18 He Who sends springs into streams to flow between the mountains;
+SHABBAT_MINCHA 4:19 to water all the beasts of the fields;
+SHABBAT_MINCHA 4:20 the wild ones quench their thirst.
+SHABBAT_MINCHA 4:21 Over them dwell the birds of the sky, from among the branches, they give voice.
+SHABBAT_MINCHA 4:22 [You] Who waters the mountains from His upper chambers, from the fruit of Your works the earth is sated.
+SHABBAT_MINCHA 4:23 [You] Who causes grass to sprout for cattle, and vegetation for the labor of man, to bring forth bread from the earth;
+SHABBAT_MINCHA 4:24 and wine to cheer the heart of man, to make [his] face shine from oil, and bread to sustain the heart of man.
+SHABBAT_MINCHA 4:25 Adonoy's trees are sated, the cedars of Lebanon that He planted;
+SHABBAT_MINCHA 4:26 where birds make their nests, the stork—the firs are her home.
+SHABBAT_MINCHA 4:27 The high mountains [are] for the wild goats, the rocks a refuge for the rabbits.
+SHABBAT_MINCHA 4:28 He made the moon to fix seasons the sun knows its place to set.
+SHABBAT_MINCHA 4:29 You make darkness and night comes in which they move about all the beasts of the forest.
+SHABBAT_MINCHA 4:30 The young lions roar for prey, and seek their food from the Almighty.
+SHABBAT_MINCHA 4:31 [When] the sun rises, they gather and come into their dens to lie.
+SHABBAT_MINCHA 4:32 Man goes out to his work, to his labor until evening.
+SHABBAT_MINCHA 4:33 How many are Your works, Adonoy!
+SHABBAT_MINCHA 4:34 You made them all with wisdom;
+SHABBAT_MINCHA 4:35 the earth is full of Your possessions!
+SHABBAT_MINCHA 4:36 This sea, great and wide— therein are innumerable creeping things, animals small and great.
+SHABBAT_MINCHA 4:37 There ships travel; this Leviathan You formed to frolic with.
+SHABBAT_MINCHA 4:38 They all look to You expectantly, to provide their food in its time.
+SHABBAT_MINCHA 4:39 [When] You give it to them, they gather it in;
+SHABBAT_MINCHA 4:40 [when] You open Your hand they are sated with goodness.
+SHABBAT_MINCHA 4:41 When You hide Your face, they are panic-stricken;
+SHABBAT_MINCHA 4:42 when You gather in their breath, they perish, and to their dust they return.
+SHABBAT_MINCHA 4:43 When You send Your spirit, they will be created [anew];
+SHABBAT_MINCHA 4:44 and You will renew the face of the earth.
+SHABBAT_MINCHA 4:45 The glory of Adonoy will endure forever, Adonoy will rejoice in His works—
+SHABBAT_MINCHA 4:46 He Who gazes upon the earth and it trembles;
+SHABBAT_MINCHA 4:47 He Who touches the mountains and they erupt.
+SHABBAT_MINCHA 4:48 I will sing to Adonoy with my life;
+SHABBAT_MINCHA 4:49 I will offer hymns to my God as long as I am alive.
+SHABBAT_MINCHA 4:50 May my words be pleasant to Him;
+SHABBAT_MINCHA 4:51 I will rejoice in Adonoy.
+SHABBAT_MINCHA 4:52 Sin will be excised from the earth, and the wicked will be no more;
+SHABBAT_MINCHA 4:53 My soul bless Adonoy, Praise God.
+SHABBAT_MINCHA 4:54 [Psalm 120]
+SHABBAT_MINCHA 4:55 A Song of Ascents.
+SHABBAT_MINCHA 4:56 In my great distress I called to Adonoy and He answered me.
+SHABBAT_MINCHA 4:57 Adonoy, deliver my soul from lying lips, from a deceitful tongue.
+SHABBAT_MINCHA 4:58 What will He give you and what more will He add to a deceitful tongue?
+SHABBAT_MINCHA 4:59 Sharp arrows of a warrior with burning coals of a broom.
+SHABBAT_MINCHA 4:60 Woe is me that I dwell in Meschech, that I reside among Kedar's tents.
+SHABBAT_MINCHA 4:61 Too long has my soul dwelt with those who hate peace.
+SHABBAT_MINCHA 4:62 I am for peace;
+SHABBAT_MINCHA 4:63 but when I speak they are for war.
+SHABBAT_MINCHA 4:64 [Psalm 121]
+SHABBAT_MINCHA 4:65 [Without complete trust in God's deliverance, spiritual ascent is virtually im- possible. Thus David proclaims Israel's total faith in God.]
+SHABBAT_MINCHA 4:66 A Song of Ascents.
+SHABBAT_MINCHA 4:67 I will lift my eyes to the mountains:
+SHABBAT_MINCHA 4:68 from where will my help come?
+SHABBAT_MINCHA 4:69 My help comes from Adonoy, Maker of heaven and earth.
+SHABBAT_MINCHA 4:70 He will not let your foot slip, He will not slumber—your Guardian.
+SHABBAT_MINCHA 4:71 Behold, He does not slumber nor does He sleep—the Guardian of Israel!
+SHABBAT_MINCHA 4:72 Adonoy is your Guardian, Adonoy is your shelter at your right hand.
+SHABBAT_MINCHA 4:73 By day the sun will not smite you, nor the moon at night.
+SHABBAT_MINCHA 4:74 Adonoy will guard you from all evil;
+SHABBAT_MINCHA 4:75 He will preserve your soul.
+SHABBAT_MINCHA 4:76 Adonoy will guard your going and coming, from now and forever.
+SHABBAT_MINCHA 4:77 [Psalm 122]
+SHABBAT_MINCHA 4:78 A Song of Ascents of David.
+SHABBAT_MINCHA 4:79 I rejoiced when they said to me, “To the House of Adonoy let us go.”
+SHABBAT_MINCHA 4:80 Our feet stood within your gates, Jerusalem.
+SHABBAT_MINCHA 4:81 Jerusalem which is built as a city that fosters togetherness.
+SHABBAT_MINCHA 4:82 There the tribes went up, the tribes of God, as a testimony of Israel;
+SHABBAT_MINCHA 4:83 to give thanks to the Name of Adonoy.
+SHABBAT_MINCHA 4:84 For there, were set thrones for judgment, thrones of the House of David.
+SHABBAT_MINCHA 4:85 Inquire after the peace of Jerusalem;
+SHABBAT_MINCHA 4:86 may those who love you enjoy serenity.
+SHABBAT_MINCHA 4:87 Peace be within your walls, serenity within your palaces.
+SHABBAT_MINCHA 4:88 For the sake of my brethren and companions, I will say, “Peace be with you.”
+SHABBAT_MINCHA 4:89 For the sake of the House of Adonoy our God, I will seek your good.
+SHABBAT_MINCHA 4:90 [Psalm 123]
+SHABBAT_MINCHA 4:91 A Song of Ascents.
+SHABBAT_MINCHA 4:92 To You I will lift my eyes, [to You] Who dwells in heaven.
+SHABBAT_MINCHA 4:93 Behold, as the eyes of servants [look] toward the hand of their master, as the eyes of a maiden [look] toward the hand of her mistress;
+SHABBAT_MINCHA 4:94 so our eyes [look] toward Adonoy our God until he is gracious to us.
+SHABBAT_MINCHA 4:95 Be gracious to us, Adonoy, be gracious to us for we are fully satiated with humiliation.
+SHABBAT_MINCHA 4:96 Our soul is fully satiated with the scorning of those who are at ease, with the humiliation of the arrogant oppressors.
+SHABBAT_MINCHA 4:97 [Psalm 124]
+SHABBAT_MINCHA 4:98 A Song of Ascents of David.
+SHABBAT_MINCHA 4:99 “Had it not been for Adonoy Who was for us,”
+SHABBAT_MINCHA 4:100 let Israel now say.
+SHABBAT_MINCHA 4:101 “Had it not been for Adonoy Who was for us, when men rose up against us.
+SHABBAT_MINCHA 4:102 They would have then swallowed us alive, when their wrath blazed against us.
+SHABBAT_MINCHA 4:103 The waters would have then swept us away, affliction would have passed over our soul.
+SHABBAT_MINCHA 4:104 Then over our soul would have gone the impetuous waters.
+SHABBAT_MINCHA 4:105 Blessed is Adonoy, Who did not give us as prey to their teeth.
+SHABBAT_MINCHA 4:106 Our soul escaped as a bird out of the fowler's snare;
+SHABBAT_MINCHA 4:107 the snare is broken and we escaped.
+SHABBAT_MINCHA 4:108 Our help is in the Name of Adonoy, Maker of heaven and earth.”
+SHABBAT_MINCHA 4:109 [Psalm 125]
+SHABBAT_MINCHA 4:110 A Song of Ascents.
+SHABBAT_MINCHA 4:111 Those who trust in Adonoy are as Mount Zion which cannot be moved, but abides forever.
+SHABBAT_MINCHA 4:112 Jerusalem is surrounded by mountains, and Adonoy is around His people, from now forever.
+SHABBAT_MINCHA 4:113 For it will not rest [for long] the reign of wickedness upon the lot of the righteous;
+SHABBAT_MINCHA 4:114 in order that the righteous will not put forth their hands unto iniquity.
+SHABBAT_MINCHA 4:115 Do good, Adonoy, to those who are good, and to those who are upright in their hearts.
+SHABBAT_MINCHA 4:116 And as for those who turn aside to their crooked ways, Adonoy will lead them away together with the workers of iniquity;
+SHABBAT_MINCHA 4:117 peace be upon Israel.
+SHABBAT_MINCHA 4:118 [Psalm 126]
+SHABBAT_MINCHA 4:119 A Song of Ascents.
+SHABBAT_MINCHA 4:120 When Adonoy brings about the return to Zion we will have been like dreamers.
+SHABBAT_MINCHA 4:121 Then will our mouths be filled with laughter, and our tongue with joyous song.
+SHABBAT_MINCHA 4:122 Then they will say among the nations:
+SHABBAT_MINCHA 4:123 ‘Adonoy has done great things for them.'
+SHABBAT_MINCHA 4:124 Adonoy had done great things for us;
+SHABBAT_MINCHA 4:125 we will [then] rejoice.
+SHABBAT_MINCHA 4:126 Adonoy! bring back our exiles like springs in the desert.
+SHABBAT_MINCHA 4:127 Those who sow in tears will reap with joyous song.
+SHABBAT_MINCHA 4:128 [Though] he walks along weeping, carrying the bag of seed, he will return with joyous song carrying his sheaves.
+SHABBAT_MINCHA 4:129 [Psalm 127]
+SHABBAT_MINCHA 4:130 A Song of Ascents of Solomon.
+SHABBAT_MINCHA 4:131 If Adonoy will not build a house, then in vain have its builders toiled upon it;
+SHABBAT_MINCHA 4:132 if Adonoy will not preserve the city, in vain does the watchman keep vigil.
+SHABBAT_MINCHA 4:133 It is in vain for you that you rise early, sit up late, who eat the bread of toil;
+SHABBAT_MINCHA 4:134 but He will surely give [sustenance] to His loved ones to those who banish sleep from themselves.
+SHABBAT_MINCHA 4:135 Behold, a heritage of Adonoy, are children a reward [from Him] is the fruit of the womb.
+SHABBAT_MINCHA 4:136 As arrows in the hand of a mighty man, so are the children of one's youth.
+SHABBAT_MINCHA 4:137 Fortunate is the man who has filled his quiver with them;
+SHABBAT_MINCHA 4:138 they will not be ashamed when they speak with their enemies in the gate.
+SHABBAT_MINCHA 4:139 [Psalm 128]
+SHABBAT_MINCHA 4:140 [Fortunate is the home permeated with fear of God, and crowned with prosperity and contentment.]
+SHABBAT_MINCHA 4:141 A Song of Ascents.
+SHABBAT_MINCHA 4:142 Fortunate is everyone who fears Adonoy, who walks in His ways.
+SHABBAT_MINCHA 4:143 The toil of your hands, when you eat thereof— fortunate are you, good will be yours.
+SHABBAT_MINCHA 4:144 Your wife is a fruitful vine in the innermost parts of your home, your children are like olive plants around your table.
+SHABBAT_MINCHA 4:145 Behold, so is blessed the man who fears Adonoy.
+SHABBAT_MINCHA 4:146 May Adonoy bless you out of Zion, and may you look upon the good of Jerusalem all the days of your life.
+SHABBAT_MINCHA 4:147 May you see [the] children of your children, peace upon Israel.
+SHABBAT_MINCHA 4:148 [Psalm 129]
+SHABBAT_MINCHA 4:149 A Song of Ascents.
+SHABBAT_MINCHA 4:150 “Much have they afflicted me from my youth,”
+SHABBAT_MINCHA 4:151 let Israel now say.
+SHABBAT_MINCHA 4:152 “Much have they afflicted me from my youth;
+SHABBAT_MINCHA 4:153 but also they have not prevailed against me.
+SHABBAT_MINCHA 4:154 The plowers plowed on my back;
+SHABBAT_MINCHA 4:155 they made long their furrows.
+SHABBAT_MINCHA 4:156 Adonoy is righteous, He has cut the cords of the wicked.
+SHABBAT_MINCHA 4:157 Let them be ashamed and turned backward, all haters of Zion.
+SHABBAT_MINCHA 4:158 Let them be as grass upon the roofs, before it springs up it withers.
+SHABBAT_MINCHA 4:159 With which the reaper does not fill his hand, nor the sheath binder his bosom.”
+SHABBAT_MINCHA 4:160 And the passers by did not say:
+SHABBAT_MINCHA 4:161 “The blessing of Adonoy be upon you;
+SHABBAT_MINCHA 4:162 “we bless you in the Name of Adonoy.”
+SHABBAT_MINCHA 4:163 [Psalm 130]
+SHABBAT_MINCHA 4:164 A Song of Ascents.
+SHABBAT_MINCHA 4:165 Out of the depths I have called to You, Adonoy.
+SHABBAT_MINCHA 4:166 My Master, hear my voice;
+SHABBAT_MINCHA 4:167 let Your ears be attentive to the voice of my supplications.
+SHABBAT_MINCHA 4:168 If You God should take account of iniquities, my Master, who could survive?
+SHABBAT_MINCHA 4:169 For with You is forgiveness, in order that You be feared.
+SHABBAT_MINCHA 4:170 I hope for Adonoy, my soul hopes;
+SHABBAT_MINCHA 4:171 and for His word, I wait
+SHABBAT_MINCHA 4:172 My soul [waits] for my Master more than the watchman [waits] for the morning, [more than] the watchman [waits] for the morning.
+SHABBAT_MINCHA 4:173 Wait, Israel, upon Adonoy for with Adonoy there is loving-kindness and with Him there is much redemption.
+SHABBAT_MINCHA 4:174 And He will redeem Israel from all its iniquities.
+SHABBAT_MINCHA 4:175 [Psalm 131]
+SHABBAT_MINCHA 4:176 [This Psalm summarizes all the greatness of David's soul in three short verses.]
+SHABBAT_MINCHA 4:177 A Song of Ascents of David.
+SHABBAT_MINCHA 4:178 Adonoy, my heart was not haughty nor my eyes lofty;
+SHABBAT_MINCHA 4:179 and I did not concern myself with things too great and too wonderful for me.
+SHABBAT_MINCHA 4:180 Have I not calmed and quieted my soul, like a child that is weaned from his mother, like a weaned child my soul is with me.
+SHABBAT_MINCHA 4:181 Wait Israel upon Adonoy, from now and forever.
+SHABBAT_MINCHA 4:182 [Psalm 132]
+SHABBAT_MINCHA 4:183 A Song of Ascents.
+SHABBAT_MINCHA 4:184 Remember, Adonoy, unto David all his afflictions.
+SHABBAT_MINCHA 4:185 How he swore to Adonoy and vowed to the Mighty One of Jacob.
+SHABBAT_MINCHA 4:186 Surely I will not enter into the tent of my house;
+SHABBAT_MINCHA 4:187 nor will I go up into the bed that is spread for me.
+SHABBAT_MINCHA 4:188 Surely I will not give sleep to my eyes, nor slumber to my eyelids.
+SHABBAT_MINCHA 4:189 Until I find a place for Adonoy, dwelling places for the Mighty One of Jacob.
+SHABBAT_MINCHA 4:190 Behold, we heard of it as being in Ephrath;
+SHABBAT_MINCHA 4:191 we found it in the fields of the forest.
+SHABBAT_MINCHA 4:192 Let us come to His Tabernacles, let us prostrate ourselves at His footstool.
+SHABBAT_MINCHA 4:193 Arise Adonoy to Your resting place, You and the Ark of Your strength.
+SHABBAT_MINCHA 4:194 Let Your priests clothe themselves in righteousness, and let Your devoted ones sing in joy.
+SHABBAT_MINCHA 4:195 For the sake of David Your servant, do not reject Your annointed.
+SHABBAT_MINCHA 4:196 Adonoy swore to David, a truth from which He will not turn back, “Of the fruit of your womb I will set upon your throne.
+SHABBAT_MINCHA 4:197 If your children will preserve My covenant and My testimony that I will teach them;
+SHABBAT_MINCHA 4:198 then their children too will forever sit on your throne.”
+SHABBAT_MINCHA 4:199 For Adonoy has chosen Zion;
+SHABBAT_MINCHA 4:200 He desired it for His Dwelling Place.
+SHABBAT_MINCHA 4:201 “This is My resting place forever, here I will dwell for I have desired it.
+SHABBAT_MINCHA 4:202 Her provision I will abundantly bless;
+SHABBAT_MINCHA 4:203 her needy I will satiate with bread.
+SHABBAT_MINCHA 4:204 And her priests I will clothe with deliverance and her devoted ones will sing for joy.
+SHABBAT_MINCHA 4:205 There will I cause to spring up the horn of David [there] have I ordered a lamp for my annointed.
+SHABBAT_MINCHA 4:206 His enemies I will clothe with shame, but upon him his crown will shine.”
+SHABBAT_MINCHA 4:207 [Psalm 133]
+SHABBAT_MINCHA 4:208 A Song of Ascents of David.
+SHABBAT_MINCHA 4:209 Behold, how good and how pleasant it is when brethren also dwell together in unity.
+SHABBAT_MINCHA 4:210 Like the precious oil upon the head coming down upon the beard, the beard of Aaron that comes down upon the edge of his garments.
+SHABBAT_MINCHA 4:211 Like the dew of Hermon that comes down upon the mountains of Zion;
+SHABBAT_MINCHA 4:212 for there Adonoy commanded the blessing, life for evermore.
+SHABBAT_MINCHA 4:213 [Psalm 134]
+SHABBAT_MINCHA 4:214 A Song of Ascents.
+SHABBAT_MINCHA 4:215 Behold, bless Adonoy all [you] servants of Adonoy, who stand in the House of Adonoy in the night.
+SHABBAT_MINCHA 4:216 Lift your hands to the Sanctuary and bless Adonoy.
+SHABBAT_MINCHA 4:217 Adonoy will bless you out of Zion, [He Who is] Maker of heaven and earth.
+SHABBAT_MINCHA 4:218 [Pirkei Avos]
