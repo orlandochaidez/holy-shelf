@@ -1,0 +1,2162 @@
+# Siddur — Shabbat morning (v1). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), Nusach Sefard, via Sefaria (sefaria.org), CC BY.
+# Linear segments merged into sentence rows; commentary/footnotes stripped,
+# short stage directions kept in brackets.
+# Chapters: 1 Preparatory Prayers, 2 Pesukei Dezimrah, 3 Shema and Its Blessings,
+# 4 Amidah (Shacharit), 5 Torah Reading, 6 Musaf and Closing Prayers.
+SHABBAT 1:1 [Preparatory Prayers]
+SHABBAT 1:2 [Upon Arising in the Morning]
+SHABBAT 1:3 [Upon waking in the morning, even before washing your hands, say:]
+SHABBAT 1:4 I give thanks to You living and everlasting King for You have restored my soul with mercy.
+SHABBAT 1:5 Great is Your faithfulness.
+SHABBAT 1:6 [After washing your hands, say:]
+SHABBAT 1:7 The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever.
+SHABBAT 1:8 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT 1:9 [Before putting on your tallis katan say:]
+SHABBAT 1:10 Blessed are You, Adonoy our God, King of the Universe Who sanctified us with His commandments and commanded us concerning the mitzva of tzitzis (fringes).
+SHABBAT 1:11 May it be Your will Adonoy, my God, and God of my fathers, to consider [my fulfillment of] the mitzva of tzitzis before You as though I had fulfilled it in every detail, accurately and with full intent, and the 613 commandments that depend on it.
+SHABBAT 1:12 Amein, Selah.
+SHABBAT 1:13 [Putting On the Tallis]
+SHABBAT 1:14 [While examining the fringes of the tallis say:]
+SHABBAT 1:15 My soul, bless Adonoy, Adonoy, my God, You are greatly exalted.
+SHABBAT 1:16 With beauty and splendor are You clothed
+SHABBAT 1:17 enwrapped in light, garment-like;
+SHABBAT 1:18 You spread out the heavens like a curtain.
+SHABBAT 1:19 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with(His commandments and commanded us to enwrap ourselves with tzitzis.
+SHABBAT 1:20 [Cover your head with the tallis and say:]
+SHABBAT 1:21 How precious is Your kindness, God;
+SHABBAT 1:22 the children of men take refuge in the shadow of Your wings.
+SHABBAT 1:23 They will be filled from the abundance of Your House, and from the stream of Your delights You will give them to drink.
+SHABBAT 1:24 For with You is the source of life, in Your light shall we see light.
+SHABBAT 1:25 Extend Your kindness to those who know You, and Your righteousness to the upright in heart.
+SHABBAT 1:26 [Ma Tovu]
+SHABBAT 1:27 [Before beginning the Morning Prayers you should say the following:]
+SHABBAT 1:28 I hereby accept upon myself the positive commandment to love my fellow Jew.
+SHABBAT 1:29 How good are your tents, Jacob:
+SHABBAT 1:30 your dwelling places, Israel.
+SHABBAT 1:31 As for me, through Your abundant kindness I will enter Your House;
+SHABBAT 1:32 I will prostrate myself toward Your Holy Sanctuary in awe of You.
+SHABBAT 1:33 Adonoy, I love the Dwelling, Your House, and the place where Your glory resides.
+SHABBAT 1:34 I will prostrate myself, and bow, I will kneel before Adonoy, my Maker.
+SHABBAT 1:35 May my prayer to You Adonoy be at a favorable time;
+SHABBAT 1:36 God, in the abundance of Your kindness answer me with the truth of Your deliverance.
+SHABBAT 1:37 [Adon Olam]
+SHABBAT 1:38 Master of the Universe Who reigned before any creature was created.
+SHABBAT 1:39 At the time when all was made by His will, then was His Name proclaimed King.
+SHABBAT 1:40 And after all things shall cease to be the Awesome One will reign alone.
+SHABBAT 1:41 He was, He is, and He shall be in glory.
+SHABBAT 1:42 He is One, and there is no second to compare to Him, to associate [with Him].
+SHABBAT 1:43 Without beginning, without end, power and dominion are His.
+SHABBAT 1:44 He is my God and my ever-living Redeemer, the Rock of my destiny in times of distress.
+SHABBAT 1:45 He is my flag and my refuge;
+SHABBAT 1:46 He is the portion of my cup on the day I call.
+SHABBAT 1:47 Into His hand I entrust my spirit [both] when I sleep and when I awaken.
+SHABBAT 1:48 And with my spirit my body [too], Adonoy is with me, I shall not fear.
+SHABBAT 1:49 [Yigdal]
+SHABBAT 1:50 [1) The existence of God]
+SHABBAT 1:51 Exalted is the living God, and praised He exists, and His existence transcends time.
+SHABBAT 1:52 [2) God is One]
+SHABBAT 1:53 He is One, and there is no unity like His, He is invisible, His unity is infinitive.
+SHABBAT 1:54 [3) God is uncorporeal]
+SHABBAT 1:55 He is unlike the corporeal or even the non-corporeal, His holiness is beyond comparison.
+SHABBAT 1:56 [4) God is Eternal]
+SHABBAT 1:57 He preceded every being that was created, He was First, and there was no genesis to His beginning.
+SHABBAT 1:58 [5) God alone must be worshipped]
+SHABBAT 1:59 He is Master of the Universe to every creature, (all) proclaim His greatness and His majesty.
+SHABBAT 1:60 [6) Truth of Divine Prophecy]
+SHABBAT 1:61 The fullness of His prophecy, He bestowed on those He treasured, and in whom He gloried.
+SHABBAT 1:62 7) Moses was the greatest of all prophets There never arose in Israel another like Moses, a prophet who beheld God's image.
+SHABBAT 1:63 [8) Divine revelation of the Torah]
+SHABBAT 1:64 The Torah of truth the Almighty gave to His people through His prophet, the trusted one of His house.
+SHABBAT 1:65 [9) The Torah is immutable]
+SHABBAT 1:66 The Almighty will not exchange nor alter His Law.
+SHABBAT 1:67 Never will He offer any alternative.
+SHABBAT 1:68 10) God knows the acts and thoughts of man He scrutinizes and knows our secrets.
+SHABBAT 1:69 He beholds the end of a thing at its beginning.
+SHABBAT 1:70 [11) Divine reward and punishment]
+SHABBAT 1:71 He rewards man with kindness according to his deeds.
+SHABBAT 1:72 He sends evil to the wicked according to his wickedness.
+SHABBAT 1:73 12) Belief in the coming of the Messiah He will send our Messiah at the end of days, to redeem all who await His final deliverance.
+SHABBAT 1:74 [13) Divine resurrection of the dead]
+SHABBAT 1:75 The Almighty will revive the dead because of His abundant kindness:
+SHABBAT 1:76 Blessed forever is His praised Name.
+SHABBAT 1:77 [Blessings Upon Arising]
+SHABBAT 1:78 Blessed13 are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands.
+SHABBAT 1:79 Blessed are You, Adonoy our God, King of the Universe, Who formed man with wisdom and created within him openings and hollows.
+SHABBAT 1:80 It is obvious and known in the presence of Your glorious throne that if one of them were ruptured, or if one of them were blocked, it would be impossible to exist and stand in Your Presence even for a short while.
+SHABBAT 1:81 Blessed are You, Adonoy, Who heals all flesh and performs wonders.
+SHABBAT 1:82 My God!
+SHABBAT 1:83 the soul which You bestowed in me is pure;
+SHABBAT 1:84 You created it, You formed it, You breathed it into me and You preserve it within me.
+SHABBAT 1:85 You will eventually take it from me, and restore it in me in the time to come.
+SHABBAT 1:86 So long as the soul is within me I give thanks to You, Adonoy my God, and God of my fathers, Lord of all creatures, Master of all souls.
+SHABBAT 1:87 Blessed are You, Adonoy, Who restores souls to dead bodies.
+SHABBAT 1:88 [Blessings of the Torah]
+SHABBAT 1:89 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to be engrossed in the words of Torah.
+SHABBAT 1:90 Adonoy our God, please make pleasant the words of Your Torah in our mouths and in the mouths of Your people Israel.
+SHABBAT 1:91 And may we and our descendants and the descendants of Your people the House of Israel, all be perceivers of Your Name and students of Your Torah for its own sake.
+SHABBAT 1:92 Blessed are You, Adonoy Who teaches Torah to His people, Israel.
+SHABBAT 1:93 Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah.
+SHABBAT 1:94 Blessed are You, Adonoy, Giver of the Torah!
+SHABBAT 1:95 And Adonoy spoke to Moses, saying, Speak to Aaron and to his sons, saying, thus shall you bless the Children of Israel, say to them:
+SHABBAT 1:96 May Adonoy bless you and guard you.
+SHABBAT 1:97 May Adonoy shine His countenance upon you and be gracious unto you.
+SHABBAT 1:98 May Adonoy turn His countenance toward you and grant you peace.
+SHABBAT 1:99 And they shall set My Name upon the Children of Israel, and I shall bless them.
+SHABBAT 1:100 These are precepts for which no fixed measure is prescribed:
+SHABBAT 1:101 [leaving] the corner [of a field unharvested], [the offering of] the first fruits, the appearance-offering, [performing] deeds of kindness, and the study of Torah.
+SHABBAT 1:102 These are precepts, the fruits of which man enjoys in this world, [while] the principal [reward] is preserved for him in the World-to-Come.
+SHABBAT 1:103 They are:
+SHABBAT 1:104 honoring father and mother, [performing] deeds of kindness, early attendance in the House of Study morning and evening, providing hospitality to guests, visiting the sick, participating in making a wedding, accompanying the dead [to the grave], concentrating on the meaning of prayers, making peace between fellow men and between husband and wife— and the study of Torah is equal to them all.
+SHABBAT 1:105 [Morning Blessings]
+SHABBAT 1:106 Blessed are You, Adonoy our God, King of the Universe, Who gives the rooster understanding to distinguish between day and night.
+SHABBAT 1:107 Blessed are You, Adonoy our God, King of the Universe, Who did not make me a gentile.
+SHABBAT 1:108 Blessed are You, Adonoy our God, King of the Universe, Who did not make me a slave.
+SHABBAT 1:109 Blessed are You, Adonoy our God, King of the Universe, Who did not make me a woman.
+SHABBAT 1:110 [A woman says:]
+SHABBAT 1:111 Blessed are You, Adonoy our God, King of the Universe, Who made me according to His will.
+SHABBAT 1:112 Blessed are You, Adonoy our God, King of the Universe, Who gives sight to the blind.
+SHABBAT 1:113 Blessed are You, Adonoy our God, King of the Universe, Who clothes the naked.
+SHABBAT 1:114 Blessed are You, Adonoy our God, King of the Universe, Who releases the imprisoned.
+SHABBAT 1:115 Blessed are You, Adonoy our God, King of the Universe, Who straightens the bent.
+SHABBAT 1:116 Blessed are You, Adonoy our God, King of the Universe, Who spreads the earth above the waters.
+SHABBAT 1:117 Blessed are You, Adonoy our God, King of the Universe, Who prepares the steps of man.
+SHABBAT 1:118 [According to some, on Tishah B'Av and on Yom Kippur this berachah is omitted.]
+SHABBAT 1:119 Blessed are You, Adonoy our God, King of the Universe, Who provided me with all my needs.
+SHABBAT 1:120 Blessed are You, Adonoy our God, King of the Universe, Who girds Israel with might.
+SHABBAT 1:121 Blessed are You, Adonoy our God, King of the Universe, Who crowns Israel with glory.
+SHABBAT 1:122 Blessed are You, Adonoy our God, King of the Universe, Who gives strength to the weary.
+SHABBAT 1:123 Blessed are You, Adonoy our God, King of the Universe, Who removes sleep from my eyes and slumber from my eyelids.
+SHABBAT 1:124 And may it be Your will Adonoy, our God And God of our fathers, to make us study Torah regularly, and hold fast to Your commandments.
+SHABBAT 1:125 Do not bring us into the grasp of sin, nor into the grasp of transgression or iniquity.
+SHABBAT 1:126 Do not cause us to be tested, or brought to disgrace.
+SHABBAT 1:127 Let us not be ruled over by the Evil Inclination.
+SHABBAT 1:128 Keep us far from an evil person, and from an evil companion.
+SHABBAT 1:129 Make us hold fast to the Good Inclination, and to good deeds, and compel our Evil Inclination to be subservient to You.
+SHABBAT 1:130 Grant us this day and every day favor,34 kindness,35 and compassion in Your eyes and in the eyes of all who see us, and bestow bountiful kindness upon us,
+SHABBAT 1:131 Blessed are You, Adonoy, Who bestows bountiful kindness upon His people Israel.
+SHABBAT 1:132 May it be Your will, Adonoy, my God and God of my fathers, to save me today and every day from arrogant men and from arrogance;
+SHABBAT 1:133 from an evil man, from the evil inclination, from an evil companion, from an evil neighbor;
+SHABBAT 1:134 from an evil mishap from an evil eye, from a malicious tongue, from slander, from false testimony, from hatred from scandal, from unnatural death, from harsh disease, and from misfortune, and from the destructive Satan;
+SHABBAT 1:135 from a difficult judgment and a difficult opponent, whether he is a fellow Jew or not a fellow Jew and from the retribution of Gehinnom.
+SHABBAT 1:136 [Akeidah (The Binding of Isaac)]
+SHABBAT 1:137 [Some omit the following paaragraphs on Shabbos and Yom Tov.]
+SHABBAT 1:138 Our God and God of our fathers, remember us favorably before You and be mindful of us for deliverance and compassion from the eternal high heavens.
+SHABBAT 1:139 Remember in our behalf, Adonoy, our God:
+SHABBAT 1:140 the love of our ancestors, Abraham, Isaac, and Israel, Your servants;
+SHABBAT 1:141 the covenant, the kindness, and the oath which You swore to our father Abraham on Mount Moriah, and the binding of Isaac, his son on the altar, as it is written in Your Torah.
+SHABBAT 1:142 After these events, God tested Abraham and said to him, “Abraham!”
+SHABBAT 1:143 and he [Abraham] said, “Here I am.”
+SHABBAT 1:144 He said, “Please, take your son, your only one, whom you love—Isaac— and go to the land of Moriah, and bring him up as a burnt-offering on one of the mountains which I will designate to you.
+SHABBAT 1:145 Abraham awoke early in the morning, saddled his donkey, and took his two attendants with him, and also his son Isaac.
+SHABBAT 1:146 He split the wood of the burnt-offering, and rose up, and went to the place that God had designated to him.
+SHABBAT 1:147 On the third day, Abraham lifted his eyes and saw the place from afar.
+SHABBAT 1:148 Abraham said to his attendants, “You stay here with the donkey, and I and the boy will go to that place.
+SHABBAT 1:149 We will prostrate ourselves [in worship] and return to you.”
+SHABBAT 1:150 And Abraham took the wood of the burnt-offering and placed it on his son Isaac.
+SHABBAT 1:151 In his hand he took the fire and the knife, and they both went together.
+SHABBAT 1:152 Isaac spoke to Abraham his father and said, “Father,”
+SHABBAT 1:153 and he said, “Here I am my son.”
+SHABBAT 1:154 He said, “Here are the fire and the wood, but where is the lamb for the burnt-offering?”
+SHABBAT 1:155 Abraham said, “God Himself will show the lamb for a burnt offering, my son.”
+SHABBAT 1:156 And the two of them went together.
+SHABBAT 1:157 They came to the place that God had designated to him, and Abraham built the altar there, and arranged the wood, and bound his son Isaac, and placed him on the altar, on top of the wood.
+SHABBAT 1:158 Abraham reached out his hand and took the knife to slaughter his son.
+SHABBAT 1:159 An angel of Adonoy called to him from heaven and said, “Abraham! Abraham!”
+SHABBAT 1:160 and he said, “Here I am.”
+SHABBAT 1:161 He [God] said, “Do not harm the boy, nor do anything to him;
+SHABBAT 1:162 for now I know that you are one who fears God and have not withheld your son, your only one, from Me.”
+SHABBAT 1:163 Abraham raised his eyes and beheld a ram after it had been caught in the thicket by its horns;
+SHABBAT 1:164 and Abraham went and took the ram, and brought it up as a burnt-offering instead of his son.
+SHABBAT 1:165 Abraham called the name of that place, “Adonoy will see”;
+SHABBAT 1:166 as it is said [to] this day “On Adonoy's mountain, He will be seen.”
+SHABBAT 1:167 An angel of Adonoy called to Abraham a second time from heaven, and said, “‘I have sworn by Myself,' declares Adonoy, ‘that because you performed this deed, and did not withhold your only son,
+SHABBAT 1:168 I will greatly bless you and make your descendants as numerous as the stars of the sky and like the sand on the seashore, and your descendants will inherit the gate of their enemies.
+SHABBAT 1:169 Through your children, will be blessed all the nations of the world, because you heeded My voice.'”
+SHABBAT 1:170 Abraham returned to his attendants, and they rose and went together to Beer Sheva, and Abraham dwelt in Beer Sheva.
+SHABBAT 1:171 [Morning Supplications]
+SHABBAT 1:172 A person should always be in fear of God, privately as well as openly, [he should] admit the truth, and speak truth in his heart, and rise early and proclaim:
+SHABBAT 1:173 Lord of all the worlds and Master of masters!
+SHABBAT 1:174 Not on account of our righteousness do we offer our supplications before You, but on account of Your abundant mercy.
+SHABBAT 1:175 What are we? What is our life?
+SHABBAT 1:176 What are our acts of kindness?
+SHABBAT 1:177 What is our righteousness?
+SHABBAT 1:178 What is our deliverance?
+SHABBAT 1:179 What is our strength? What is our might?
+SHABBAT 1:180 What can we say before You, Adonoy, our God and God of our fathers?
+SHABBAT 1:181 Are not all the mighty men as nothing before You?
+SHABBAT 1:182 Famous men as though they had never been?
+SHABBAT 1:183 The wise as if they were without knowledge?
+SHABBAT 1:184 And men of understanding, as if they were devoid of intelligence?
+SHABBAT 1:185 For most of their actions are a waste, and the days of their life are trivial in Your presence.
+SHABBAT 1:186 The superiority of man over the beast is nil, for all is futile, except the pure soul which is destined to give an accounting before the Throne of Your Glory.
+SHABBAT 1:187 All the nations are as nothing before you, as it is written:
+SHABBAT 1:188 The nations are as a drop of a bucket— no more than dust upon the scales are they considered!
+SHABBAT 1:189 Behold, the isles are like the flying dust.
+SHABBAT 1:190 However, we are Your people, children of Your covenant, children of Abraham, Your beloved, to whom You swore on Mount Moriah;
+SHABBAT 1:191 the seed of Isaac, his only son, who was bound on top of the altar;
+SHABBAT 1:192 the community of Jacob, Your firstborn, [whom]—because of Your love for him and Your joyous delight in him— You named him Yisrael and Yeshurun.
+SHABBAT 1:193 Therefore, we are obligated to thank You, to praise You, and to glorify You;
+SHABBAT 1:194 to bless, to sanctify, and to offer praise and thanks to Your Name.
+SHABBAT 1:195 We are fortunate! How good is our portion!
+SHABBAT 1:196 How pleasant is our destiny!
+SHABBAT 1:197 How beautiful is our heritage!
+SHABBAT 1:198 We are fortunate we who rise early and stay late in synagogues and houses of study, and unify Your Name each day—always and lovingly say twice:
+SHABBAT 1:199 “Hear Israel, Adonoy is our God,
+SHABBAT 1:200 [Adonoy is One.”]
+SHABBAT 1:201 [The following three lines are to be said silently]
+SHABBAT 1:202 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT 1:203 And you shall love Adonoy your God with all your heart and with all your soul and with all your possessions.
+SHABBAT 1:204 And these words which I command you today, shall be upon your heart.
+SHABBAT 1:205 And you shall teach them sharply to your children.
+SHABBAT 1:206 And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+SHABBAT 1:207 And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes.
+SHABBAT 1:208 And you shall write them upon the doorposts of your house and upon your gateways.
+SHABBAT 1:209 You existed before the world was created.
+SHABBAT 1:210 You exist [in the same way] now that the world has been created.
+SHABBAT 1:211 You exist in this world, and You will exist in the World-to-Come.
+SHABBAT 1:212 Sanctify Your Name upon those who hallow Your Name, and sanctify Your Name in Your world.
+SHABBAT 1:213 And through Your deliverance You will be exalted and You will uplift our power, and deliver us speedily for the sake of Your Name.
+SHABBAT 1:214 Blessed is He who sanctifies His Name among the multitudes.
+SHABBAT 1:215 You are Adonoy, our God, in heaven and on earth, and in the highest heavens.
+SHABBAT 1:216 In truth, You are First, and You are Last.
+SHABBAT 1:217 And besides You there is no God.
+SHABBAT 1:218 Gather the scattered who hope in You from the four corners of the earth.
+SHABBAT 1:219 Let all mankind recognize and know that You alone are the God over all the kingdoms of the earth.
+SHABBAT 1:220 You made the heavens, the earth, the sea, and all that is in them.
+SHABBAT 1:221 Who is there among all Your handiwork, among the heavenly or earthly creatures, that can say to You, “What are You doing and what are You making?”
+SHABBAT 1:222 Our father in Heaven, living and eternal [One] deal graciously and kindly with us for the sake of your great name [which is] mighty and awesome which is called upon us and fulfill for us, Adonoy, our God the promise you made to us through Zephaniah, your prophet as it is said:
+SHABBAT 1:223 “‘At that time, I will bring you in and at that time, I will gather you:
+SHABBAT 1:224 for I will make you renowned and praised among all the peoples of the earth, when I bring back your captivity before your eyes,' said Adonoy.”
+SHABBAT 1:225 [Korbanos (Sacrificial Offerings)]
+SHABBAT 1:226 [Exodus 30:17-21]
+SHABBAT 1:227 And Adonoy spoke to Moses to say:
+SHABBAT 1:228 Make a copper laver and a copper base, for washing;
+SHABBAT 1:229 and place it between the Tent of Meeting and the Altar, and put water in it.
+SHABBAT 1:230 Aaron and his sons will wash from it, their hands and their feet.
+SHABBAT 1:231 Upon entering the Tent of Meeting they will wash with water that they not die, or whenever they approach the Altar to serve, to burn a fire-offering to Adonoy.
+SHABBAT 1:232 They will wash their hands and feet that they not die;
+SHABBAT 1:233 and this is for them a perpetual statute for him [Aaron], and his descendants for all their generations.
+SHABBAT 1:234 [Leviticus 6:1]
+SHABBAT 1:235 And Adonoy spoke to Moses to say:
+SHABBAT 1:236 Command Aaron and his sons to say, this is the law of the burnt-offering.
+SHABBAT 1:237 This is the burnt-offering [which must remain] on its pyre, upon the Altar all night, until morning, and the fire of the Altar will be kept burning on it.
+SHABBAT 1:238 The Kohein will don his linen garment, and linen breeches upon his flesh, and he will remove the ashes when the fire consumes the burnt-offering on the Altar;
+SHABBAT 1:239 and he will place them beside the Altar.
+SHABBAT 1:240 He will remove his garments and don other garments, and carry the ashes outside the camp to an undefiled place.
+SHABBAT 1:241 The fire upon the altar will be kept burning, it may not be extinguished.
+SHABBAT 1:242 And the Kohein will burn wood on it every morning, and arrange on it the burnt-offering, and burn on it the fats of the peace-offerings.
+SHABBAT 1:243 A constant fire will be kept burning on the Altar, it may not be extinguished.
+SHABBAT 1:244 [Korban Tamid (Daily Offering)]
+SHABBAT 1:245 [Some do not say the following prayer on Sabbath and Yom Tov.]
+SHABBAT 1:246 May it be Your will, Adonoy, our God and God of our fathers, to have compassion on us, to forgive us all our sins, [done unknowingly], to atone all our iniquities, [done knowingly], to pardon all our [malicious] transgressions, and may You build the Holy Temple quickly, in our days, that we may offer, before You, the daily burnt-offering to atone for us,
+SHABBAT 1:247 as You wrote for us in Your Torah by the hand of Moses, Your servant, from the mouth of Your Reverence, as it is said:
+SHABBAT 1:248 [Numbers 28:1-8]
+SHABBAT 1:249 And Adonoy spoke to Moses to say:
+SHABBAT 1:250 Command the Children of Israel, and say to them:
+SHABBAT 1:251 My offering, My food, to be consumed by My fires, a pleasing odor to Me, You shall be diligent to bring unto Me, at its fixed time.
+SHABBAT 1:252 And you will say to them:
+SHABBAT 1:253 “This is the fire-offering that you will bring unto Adonoy:
+SHABBAT 1:254 [male] lambs, in their first year, without blemish, two [of them] each day, as a constant burnt-offering.
+SHABBAT 1:255 Offer one lamb in the morning, and the second lamb, offer in the afternoon.
+SHABBAT 1:256 And a tenth of an ephah of fine flour as a meal-offering, mixed with oil of crushed [olives] measuring one-fourth of a hin.
+SHABBAT 1:257 [This is] a constant burnt-offering as offered at Mount Sinai for a pleasing odor, a fire-offering to Adonoy.
+SHABBAT 1:258 And its libation will be a fourth of a hin for the one lamb;
+SHABBAT 1:259 in the Holy [Sanctuary] you will pour out a drink-offering of strong wine to Adonoy.
+SHABBAT 1:260 And the second lamb you will offer in the afternoon;
+SHABBAT 1:261 as the meal-offering of the morning [together] with its libation, you shall offer a fire-offering of pleasing odor to Adonoy.
+SHABBAT 1:262 [Leviticus 1:11]
+SHABBAT 1:263 And he will slaughter it on the north side of the Altar, before Adonoy;
+SHABBAT 1:264 and Aaron's sons, the Kohanim, will sprinkle its blood all around the Altar.
+SHABBAT 1:265 [Some do not say the following prayer on Sabbath and Yom Tov.]
+SHABBAT 1:266 May it be Your will, Adonoy, our God and God of our fathers, that this recitation be important, acceptable and desirable before You, as if we sacrificed the daily burnt-offering at its proper time, in its proper place and according to its laws.
+SHABBAT 1:267 [Ketores (Incense Offering)]
+SHABBAT 1:268 You are Adonoy, our God, before Whom our fathers burned the incense of spices when the Holy Temple was standing, as You commanded them by the hand of Moses Your prophet, as it is written in Your Torah:
+SHABBAT 1:269 [Exodus 30:34-36]
+SHABBAT 1:270 And Adonoy said to Moses, “Take for yourself spices— stacte, onycha, and galbanum— spices, and pure frankincense, [they] shall be in equal weights.
+SHABBAT 1:271 You will make it into incense, a compound mixed by a compounder, salted, undefiled, and holy.
+SHABBAT 1:272 You will pulverize some of it very fine, and place it before the [Ark of] Testimony in the Tent of Meeting, where I will meet with you;
+SHABBAT 1:273 it will be to you holy of holies.”
+SHABBAT 1:274 It is also written:
+SHABBAT 1:275 [Exodus 30:7-8]
+SHABBAT 1:276 And Aaron shall burn upon it [the Altar] incense of spices every morning;
+SHABBAT 1:277 when he cleans the lamps he will burn it.
+SHABBAT 1:278 And when Aaron lights the lamps in the afternoon, he will burn it;
+SHABBAT 1:279 a constant incense-offering before Adonoy throughout your generations.
+SHABBAT 1:280 [Maseches Kreisos 6a; Jerusalem Talmud, Maseches Yoma 4:5]
+SHABBAT 1:281 The Rabbis taught:
+SHABBAT 1:282 How was the incense compounded?
+SHABBAT 1:283 Three hundred and sixty-eight manim were comprised therein, three hundred and sixty-five corresponding to the number of days in the solar year, one maneh for each day— half in the morning and half in the afternoon.
+SHABBAT 1:284 From the three remaining manim the Kohein Gadol brought two handfuls [into the Holy of Holies] on Yom Kippur;
+SHABBAT 1:285 [for which purpose] they were put back into the mortar on the eve of Yom Kippur, and ground [again] very thoroughly, in order to make them very fine.
+SHABBAT 1:286 Eleven kinds of spices were used for it.
+SHABBAT 1:287 They were:
+SHABBAT 1:288 1) balm, 2) onycha, 3) galbanum, 4) frankincense— by weight, seventy maneh of each;
+SHABBAT 1:289 5) myrrh, 6) cassia, 7) spikenard and 8) saffron— in weight sixteen maneh of each;
+SHABBAT 1:290 9) twelve maneh of costus, 10) three of aromatic bark, and 11) nine of cinnamon.
+SHABBAT 1:291 [Also used in the incense compound were:] Nine kabin of Carshina lye, Cyprus wine [measuring] three s'in and three kabin— if he had no Cyprus wine, he could use strong white wine— a fourth of a kab of Sodom salt, and a minute quantity of maaleh ashan.
+SHABBAT 1:292 Rabbi Nosson of Babylonia says, “Jordan amber was added of a minute quantity, and if one added honey, it (the incense) became unfit;
+SHABBAT 1:293 and if one omitted any of its spices he was liable to the death penalty.”
+SHABBAT 1:294 Rabbi Shimon ben Gamliel says:
+SHABBAT 1:295 “The balm is nothing but sap which drips from the balsam tree.
+SHABBAT 1:296 the lye of Carshina was used for rubbing the onycha in order to refine its appearance.
+SHABBAT 1:297 The Cyprus wine was used to soak the onycha to give it a pungent odor.
+SHABBAT 1:298 Though the water of Raglayim was well suited for that purpose, they did not bring the water of Raglayim into the Temple because it would be disrespectful.
+SHABBAT 1:299 It was taught in a Boraysa:
+SHABBAT 1:300 Rabbi Nosson says, “While [the Kohein] ground [the incense] he would say, ‘Hodeik heiteiv, heiteiv hodeik,' because the sound is good for the spices.
+SHABBAT 1:301 If half the quantity of incense was prepared it was acceptable, but if only a third or a fourth [of it was prepared] we have not heard [whether it was acceptable.”]
+SHABBAT 1:302 Rabbi Yehuda said, “This is the general rule:
+SHABBAT 1:303 If [it was prepared with all its ingredients] in the correct proportion, it is acceptable even if only half was prepared;
+SHABBAT 1:304 but if he left out any of its spices, he was liable for the death penalty.
+SHABBAT 1:305 It was taught in a Boraysa:
+SHABBAT 1:306 Bar Kappara says, “Once in sixty or seventy years the accumulated surplus was sufficient to provide half [the yearly quantity of incense.”]
+SHABBAT 1:307 Bar Kappara also taught, “If he would have put into it a minute quantity of honey, no one could have withstood [resisted] the scent.
+SHABBAT 1:308 Why was no honey mixed with it?
+SHABBAT 1:309 Because the Torah says, (Leviticus 2:11) For any leaven or honey, do not burn from them, [as] a fire-offering to Adonoy.”
+SHABBAT 1:310 [Recite each of these verses three times:]
+SHABBAT 1:311 Adonoy of Hosts is with us, a stronghold for us is the God of Jacob, Selah!
+SHABBAT 1:312 Adonoy of Hosts, fortunate is the man who trusts in You.
+SHABBAT 1:313 Adonoy, deliver [us]!
+SHABBAT 1:314 The King will answer us on the day we call.
+SHABBAT 1:315 You are my shelter;
+SHABBAT 1:316 from distress You preserve me;
+SHABBAT 1:317 with glad song of rescue, You envelop me, Selah!
+SHABBAT 1:318 Let Adonoy be pleased with the offerings of Judah and Jerusalem, as in the days of old and in earlier years.
+SHABBAT 1:319 Abbaye listed the order of the [daily] Altar service based on tradition, and according to the opinion of Abba Shaul:
+SHABBAT 1:320 the [arranging on the Altar of the] great Pyre precedes the second pyre [from which live coals are taken] for the incense-offering;
+SHABBAT 1:321 the second pyre of the incense-offering [is arranged] before the placement of two logs [on the large pyre ] the placement of the two logs precedes the removal of the ashes from the inner Altar;
+SHABBAT 1:322 the removal of the ashes from the inner Altar precedes the cleaning of five lamps [of the Menorah];
+SHABBAT 1:323 the cleaning of the five lamps precedes [sprinkling] the blood of the daily-offering;
+SHABBAT 1:324 the blood of the daily-offering precedes the cleaning of the [remaining] two lamps;
+SHABBAT 1:325 the cleaning of the two lamps precedes the incense-offering;
+SHABBAT 1:326 the incense-offering precedes [burning] the limbs [of the daily-offering];
+SHABBAT 1:327 burning the limbs [precedes] the meal-offering;
+SHABBAT 1:328 the meal-offering [precedes] the baking-pan-offering;
+SHABBAT 1:329 the baking-pan-offerings [precede] the wine libations;
+SHABBAT 1:330 the wine-libations [precede] the Mussaf-offering;
+SHABBAT 1:331 the Mussaf-offering [precedes] the two bowls of frankincense;
+SHABBAT 1:332 and the two bowls of frankincense precede the daily afternoon-offering, for it is said, (Leviticus 6:5) “And [the Kohein] shall arrange on it the burnt-offering, and burn on it the fat of the peace-offerings.”
+SHABBAT 1:333 Therewith complete all the offerings [of the day.]
+SHABBAT 1:334 [The following is the prayer of Rabbi Nechunya ben Hakanah:]
+SHABBAT 1:335 Please, by the force of Your great right hand, release the bound one.
+SHABBAT 1:336 Accept the prayer of Your people;
+SHABBAT 1:337 strengthen us, purify us, Awesome One!
+SHABBAT 1:338 Please! Mighty One, those who seek Your Unity, preserve them like the pupil [of Your eye].
+SHABBAT 1:339 Bless them, purify them;
+SHABBAT 1:340 the compassion of Your benevolent righteousness [may You] always bestow upon them.
+SHABBAT 1:341 Mighty, Holy One, in Your abundant goodness, lead Your community.
+SHABBAT 1:342 Unique One, Exalted, turn to Your people who are mindful of Your holiness.
+SHABBAT 1:343 Accept our prayer and hear our cry, [You] Who knows hidden thoughts.
+SHABBAT 1:344 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT 1:345 [Some do not say this paragraph on Shabbos and Yom Tov.]
+SHABBAT 1:346 Master of the Worlds, You commanded us to bring the Daily offering at its appointed time;
+SHABBAT 1:347 and have the Kohanim perform their service, and the Levites [sing and play music] on the platform, and the Israelites [attend] at their Ma'amad.
+SHABBAT 1:348 And now, because of our sins, the Holy Temple is destroyed, and the Daily offering discontinued;
+SHABBAT 1:349 we have neither a Kohein at his service, nor a Levite on his platform, nor an Israelite at his Ma'amad.
+SHABBAT 1:350 Therefore let it be Your will Adonoy, our God, and God of our fathers, that the prayer of our lips be considered, and accepted and regarded favorably before You, as if we had offered the Daily offering at its appointed time, and stood in attendance at its service, as it has been said, “Let the offering of our lips replace bullocks.”
+SHABBAT 1:351 And it is said, And he will slaughter it on the north side of the Altar, before Adonoy;
+SHABBAT 1:352 and Aaron's sons, the Kohanim, will sprinkle its blood all around the Altar.
+SHABBAT 1:353 And it is said, This is the law of the burnt-offering, the meal-offering, the sin-offering, the guilt-offering, the inauguration-offerings and the peace-offerings.
+SHABBAT 1:354 On the Sabbath day [the offering is]:
+SHABBAT 1:355 two male yearling lambs without blemish;
+SHABBAT 1:356 two tenths [of an ephah] of fine flour for a meal-offering mixed with the [olive] oil, and its libation.
+SHABBAT 1:357 This is the burnt-offering for every Sabbath, in addition to the daily burnt-offering and its libation.
+SHABBAT 1:358 [On Rosh Chodesh add:]
+SHABBAT 1:359 And on your Rosh Chodesh days you shall bring a burnt-offering to Adonoy.
+SHABBAT 1:360 Two young bullocks, one ram, seven male yearling lambs without blemish.
+SHABBAT 1:361 And three-tenths [of an ephah ] of fine flour for a meal-offering mixed with the [olive] oil, for each bullock;
+SHABBAT 1:362 and two-tenths of fine flour for a meal-offering mixed with the [olive] oil, for the one ram.
+SHABBAT 1:363 And one-tenth of fine flour each for a meal-offering mixed with the [olive] oil, for each lamb;
+SHABBAT 1:364 a burnt-offering of pleasing savor, a fire-offering to Adonoy.
+SHABBAT 1:365 Their libations shall be:
+SHABBAT 1:366 half a hin for [each] bullock, a third of a hin for the ram, and a fourth of a hin for each lamb—wine;
+SHABBAT 1:367 this is the burnt-offering of Rosh Chodesh, each Rosh Chodesh, for [all] the Rosh Chodesh days of the year.
+SHABBAT 1:368 And one he-goat for a sin-offeing to Adonoy, in addition to the daily burnt-offering and its libation.
+SHABBAT 1:369 [The following are Mishnayos found in the fifth chapter of Maseches Zevachim.]
+SHABBAT 1:370 [MISHNAH I]
+SHABBAT 1:371 Where are the offerings slaughtered [in the Holy Temple?] The holiest of offerings are slaughtered on the north side [of the Altar].
+SHABBAT 1:372 The bullock and he-goat of Yom Kippur are slaughtered on the north side, and their blood is received in a sacred vessel, on the north side.
+SHABBAT 1:373 Their blood must be thrown between the poles [of the Ark], and in front of the curtain and upon the Gold Altar;
+SHABBAT 1:374 [omission of] any one of these applications prevents [atonement].
+SHABBAT 1:375 The remainder of the blood [in the vessel] he [the Kohein] would pour on the western base of the Outer Altar;
+SHABBAT 1:376 [but] if he did not do so, it did not prevent [atonement].
+SHABBAT 1:377 [MISHNAH II]
+SHABBAT 1:378 The bullocks that are burned entirely, and the he-goats that are burned entirely, are slaughtered on the north side, and their blood is received in a sacred vessel, on the north side;
+SHABBAT 1:379 their blood must be thrown in front of the curtain and upon the Gold Altar;
+SHABBAT 1:380 [omission of] any one of these applications prevents [atonement].
+SHABBAT 1:381 The remainder of the blood [in the vessel] he [the Kohein] would pour on the western base of the Outer Altar;
+SHABBAT 1:382 [but] if he did not do so, it did not prevent [atonement].
+SHABBAT 1:383 These [offerings] and those are burned at the place where the ashes were put.
+SHABBAT 1:384 [MISHNAH III]
+SHABBAT 1:385 The communal and individual sin-offerings— these are the communal sin-offerings:
+SHABBAT 1:386 The he-goats offered on Rosh Chodesh and on the Festivals are slaughtered on the north side, and their blood must be received in a sacred vessel, on the north side;
+SHABBAT 1:387 their blood requires four applications [one] on each of the four corners.
+SHABBAT 1:388 How [was this done]?
+SHABBAT 1:389 He [the Kohein] went up the ramp [of the Altar] and turned to the ledge [bordering the Altar];
+SHABBAT 1:390 he came to the southeast corner, the northeast corner, the northwest corner, the southwest corner.
+SHABBAT 1:391 He poured the rest of the blood at the southern base [of the Altar].
+SHABBAT 1:392 These offerings were eaten within the Temple Courtyard by the male Kohanim, prepared in any fashion, on that day and [the following] night until midnight.
+SHABBAT 1:393 [MISHNAH IV]
+SHABBAT 1:394 The burnt-offering is one of the holiest offerings.
+SHABBAT 1:395 It is slaughtered on the north side and its blood is received in a sacred vessel on the north side;
+SHABBAT 1:396 its blood requires two applications which are [like] four.
+SHABBAT 1:397 It must be skinned, severed into parts, and totally consumed by the fire.
+SHABBAT 1:398 [MISHNAH V]
+SHABBAT 1:399 Communal peace-offerings and guilt-offerings.
+SHABBAT 1:400 These are the guilt-offerings:
+SHABBAT 1:401 the guilt-offering for robbery, the guilt-offering for unauthorized use of sacred objects, the guilt-offering for violating a betrothed handmaiden, the guilt-offering of a Nazirite, the guilt-offering of a metzora, the guilt-offering for suspension.
+SHABBAT 1:402 These are slaughtered on the north side and their blood received in a sacred vessel on the north side;
+SHABBAT 1:403 their blood requires two applications which are [like] four.
+SHABBAT 1:404 These [offerings] were eaten within the Courtyard by the male Kohanim, prepared for eating in any fashion.
+SHABBAT 1:405 On that day and [the following] night until midnight.
+SHABBAT 1:406 [MISHNAH VI]
+SHABBAT 1:407 The thanksgiving-offering and the ram of the Nazirite are of lesser sanctity.
+SHABBAT 1:408 They are slaughtered anywhere in the Temple Courtyard, and their blood requires two applications which are [like] four;
+SHABBAT 1:409 they may be eaten anywhere in the city by anyone, and prepared for eating in any fashion, [and may be eaten] on that day and the following night until midnight.
+SHABBAT 1:410 The portion given to the Kohanim, has the same rule, but may be eaten only by the Kohanim, their wives, children, and slaves.
+SHABBAT 1:411 [MISHNAH VII]
+SHABBAT 1:412 The peace-offerings are [also] of lesser sanctity.
+SHABBAT 1:413 They are slaughtered anywhere in the Courtyard, and their blood requires two applications which are [like] four.
+SHABBAT 1:414 They may be eaten anywhere in the city by anyone, and prepared for eating in any fashion, for two days and one night.
+SHABBAT 1:415 The portion given to the Kohanim has the same rule, but may be eaten only by the Kohanim, their wives, children, and slaves.
+SHABBAT 1:416 [MISHNAH VIII]
+SHABBAT 1:417 Firstborn animals, the tithe of cattle and the Passover-offering (Pascal lamb) are [also] of lesser sanctity.
+SHABBAT 1:418 They are slaughtered anywhere in the Temple Courtyard, and their blood requires one application provided that it is applied above the base (of the Altar).
+SHABBAT 1:419 They differ in their consumption:
+SHABBAT 1:420 The firstborn is eaten only by Kohanim, while the tithe may be eaten by any person.
+SHABBAT 1:421 They may be eaten anywhere in the city, and prepared for eating in any fashion, and may be eaten for two days and one night.
+SHABBAT 1:422 The Pascal lamb must be eaten only at night and only until midnight;
+SHABBAT 1:423 and it may not be eaten except by those registered for it, and it may only be eaten when spit-roasted.
+SHABBAT 1:424 Rabbi Yishmael says:
+SHABBAT 1:425 through thirteen methods the Torah is expounded:
+SHABBAT 1:426 [1) A conclusion drawn from a minor]
+SHABBAT 1:427 or lenient law, to a major or more strict one.
+SHABBAT 1:428 2) A clarification based on identical words or terms in the Biblical text.
+SHABBAT 1:429 3) A principle derived from one Biblical text or from two Biblical texts.
+SHABBAT 1:430 4) A rule followed by a detail.
+SHABBAT 1:431 5) A detail followed by a rule.
+SHABBAT 1:432 6) A rule followed by a detail, which is in turn followed by a rule, may infer only what is similar to the detail.
+SHABBAT 1:433 7) When a general rule requires an explicit rule;
+SHABBAT 1:434 when an explicit rule requires generalization.
+SHABBAT 1:435 8) Something included in a general rule, which was singled out to teach— was not singled out to teach about itself, but to teach (something new) concerning the rule as a whole.
+SHABBAT 1:436 9) Something that was included in a rule and was singled out in a case similar to its rule, —it was singled out to lessen not to increase the severity of the case.
+SHABBAT 1:437 10) Something that was included in a rule and was singled out in a case which is not similar to its rule, —it was singled out either to lessen or to increase the severity of the case.
+SHABBAT 1:438 11) Something that was included in a rule and was singled out for a new stipulation— does not revert to its rule unless Scripture restores it to its rule expressly.
+SHABBAT 1:439 12) A matter deduced from its context, or from a subsequent expression.
+SHABBAT 1:440 13) Also, two passages that contradict each other until a third passage reconciles them.
+SHABBAT 1:441 May it be Your will Adonoy, our God and God of our fathers, that the Holy Temple be rebuilt speedily in our days:
+SHABBAT 1:442 and grant us our share in Your Torah.
+SHABBAT 1:443 And there we will serve You reverently as in the days of old, and in earlier years.
+SHABBAT 1:444 [Kaddish d'Rabanan]
+SHABBAT 1:445 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+SHABBAT 1:446 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future — and say Amein.
+SHABBAT 1:447 May His great Name be blessed forever and for all eternity.
+SHABBAT 1:448 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 1:449 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 1:450 Upon Israel, and upon our Sages, and upon their disciples, and upon all the disciples of their disciples, and upon all those who engage in Torah study in this land and in every land.
+SHABBAT 1:451 May there be unto them and unto you abundant peace, favor, kindness, compassion, long life, ample sustenance and redemption from their Father Who is in heaven and on earth, —and say Amein.
+SHABBAT 1:452 May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein.
+SHABBAT 1:453 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein.
+SHABBAT 2:1 [Pesukei Dezimrah]
+SHABBAT 2:2 [Hodu]
+SHABBAT 2:3 Give thanks to Adonoy, proclaim His Name;
+SHABBAT 2:4 make His deeds known among the nations.
+SHABBAT 2:5 Sing to Him, compose songs to Him, speak of all His wonders.
+SHABBAT 2:6 Take pride in [uttering] His holy Name, let the heart rejoice of those who seek Adonoy.
+SHABBAT 2:7 Search for Adonoy and His might, seek His presence continually.
+SHABBAT 2:8 Remember the wonders He has performed, His miracles, and the laws from His mouth.
+SHABBAT 2:9 [You,] the seed of Israel His servant, children of Jacob, His chosen ones.
+SHABBAT 2:10 He is Adonoy our God;
+SHABBAT 2:11 the entire earth is governed by His laws.
+SHABBAT 2:12 Remember His covenant forever— the word He commanded to a thousand generations—
+SHABBAT 2:13 which He made as a treaty with Abraham, and [which was] His oath to Isaac.
+SHABBAT 2:14 He established it for Jacob as a statute, for Israel as an everlasting covenant.
+SHABBAT 2:15 Saying, “To you I will give the Land of Canaan, the portion of your inheritance.”
+SHABBAT 2:16 When you were only few in number— very few, and strangers in it.
+SHABBAT 2:17 They wandered from nation to nation, and from one kingdom to another people.
+SHABBAT 2:18 He permitted no one to oppress them, and admonished kings for their sakes.
+SHABBAT 2:19 “Do not touch My anointed ones, and do not harm My prophets.”
+SHABBAT 2:20 Sing to Adonoy all the earth, proclaim His deliverance from day to day.
+SHABBAT 2:21 Recount His glory among the nations, His wonders among all the peoples.
+SHABBAT 2:22 For Adonoy is great and most extolled;
+SHABBAT 2:23 Awesome is He above all gods.
+SHABBAT 2:24 For all the gods of the peoples are idols, whereas Adonoy made the heavens.
+SHABBAT 2:25 Beauty and splendor are before Him, strength and joy are in His presence.
+SHABBAT 2:26 Give to Adonoy families of peoples— give to Adonoy glory and might.
+SHABBAT 2:27 Give to Adonoy the glory due His Name, bring an offering and come before Him, prostrate yourselves before Adonoy in the splendor of holiness.
+SHABBAT 2:28 Tremble before Him all [peoples of] the earth, for He established the inhabited world so that it cannot be moved.
+SHABBAT 2:29 The heavens will rejoice, the earth will exult, and they will proclaim among the nations:
+SHABBAT 2:30 “Adonoy has begun His reign.”
+SHABBAT 2:31 The sea and its fullness will roar;
+SHABBAT 2:32 the field and all that is in it will jubilate.
+SHABBAT 2:33 Then the trees of the forest will sing with joy, [receding] before Adonoy when He comes to judge the earth.
+SHABBAT 2:34 Give thanks to Adonoy, for He is good, for His kindness is everlasting.
+SHABBAT 2:35 And say, “Deliver us, God of our deliverance;
+SHABBAT 2:36 gather us and save us from the nations, to give thanks to Your holy Name, to be extolled in Your praise.”
+SHABBAT 2:37 Blessed is Adonoy, the God of Israel for all eternity, and all the people said: “Amein”
+SHABBAT 2:38 and [they] praised Adonoy.”
+SHABBAT 2:39 [(The following verses are a selection from the Psalms.)]
+SHABBAT 2:40 Exalt Adonoy, our God, and prostrate yourselves at His footstool.
+SHABBAT 2:41 Holy is He!
+SHABBAT 2:42 Exalt Adonoy, our God, and prostrate yourselves at His holy mountain, for Adonoy our God is holy.
+SHABBAT 2:43 And He, the Merciful One, atones iniquity and does not destroy;
+SHABBAT 2:44 He frequently withdraws His anger and does not arouse all His rage.
+SHABBAT 2:45 You, Adonoy, withhold not Your mercy from me;
+SHABBAT 2:46 may Your kindness and Your truth always protect me.
+SHABBAT 2:47 Remember Your mercies Adonoy and kindnesses, for they are from the beginning of the world.
+SHABBAT 2:48 Give might to God, His pride (majesty) hovers over Israel, and His might is in the clouds.
+SHABBAT 2:49 You are awesome, God, from Your Sanctuaries, Almighty of Israel— He grants might and power to the people;
+SHABBAT 2:50 blessed is God.
+SHABBAT 2:51 Almighty of vengeance, Adonoy, Almighty of vengeance, reveal Yourself.
+SHABBAT 2:52 Arise, Judge of the earth!
+SHABBAT 2:53 Repay the arrogant their just reward.
+SHABBAT 2:54 Deliverance is Adonoy's.
+SHABBAT 2:55 Upon Your people is Your blessing. Selah.
+SHABBAT 2:56 Adonoy of Hosts is with us, a stronghold for us is the God of Jacob. Selah.
+SHABBAT 2:57 Adonoy of Hosts!
+SHABBAT 2:58 Fortunate is the man who trusts in You.
+SHABBAT 2:59 Adonoy, deliver [us].
+SHABBAT 2:60 The King will answer us on the day we call.
+SHABBAT 2:61 Deliver Your people and bless Your inheritance, tend them and uplift them forever.
+SHABBAT 2:62 Our soul yearned for Adonoy, our help and our shield is He.
+SHABBAT 2:63 For in Him our hearts will rejoice, for in His holy Name we trusted.
+SHABBAT 2:64 May Your kindness, Adonoy, be upon us, as we have waited for You.
+SHABBAT 2:65 Show us Your kindness, Adonoy, and grant us Your deliverance.
+SHABBAT 2:66 Arise—come to our aid, and redeem us for the sake of Your kindness.
+SHABBAT 2:67 I am Adonoy, Your God, Who brought you up from the land of Egypt;
+SHABBAT 2:68 open your mouth wide, and I will fill it.
+SHABBAT 2:69 Fortunate is the people whose lot is thus, fortunate is the people for whom Adonoy is their God.
+SHABBAT 2:70 In Your loving kindness I trust, My heart will exult in Your deliverance;
+SHABBAT 2:71 I will sing to Adonoy, for He dealt kindly with me.
+SHABBAT 2:72 [Mizmor Shir]
+SHABBAT 2:73 A Psalm, a song for the inauguration of the Temple, by David.
+SHABBAT 2:74 I will exalt You, Adonoy, for You have upheld me, and not let my foes rejoice over me.
+SHABBAT 2:75 Adonoy, my God, I cried out to You, and You healed me.
+SHABBAT 2:76 Adonoy, You have raised my soul from the lower world.
+SHABBAT 2:77 You have kept me alive, lest I descend to the Pit.
+SHABBAT 2:78 Sing to Adonoy, [you,] His pious ones, and give thanks to His holy Name.
+SHABBAT 2:79 For His anger lasts only a moment, but there is [long] life, in His conciliation.
+SHABBAT 2:80 In the evening, one retires weeping, but in the morning there is [a cry of] joy!
+SHABBAT 2:81 I said, in my serenity, I would never be moved.
+SHABBAT 2:82 [But,] Adonoy, it was Your will [alone] that established my mountain as a stronghold.
+SHABBAT 2:83 When You concealed Your Presence, I was terrified.
+SHABBAT 2:84 To You, Adonoy, I called, and my Master I beseeched.
+SHABBAT 2:85 What gain is there in [the shedding of] my blood?
+SHABBAT 2:86 In my going down to destruction?
+SHABBAT 2:87 Will the dust acknowledge You?
+SHABBAT 2:88 Will it proclaim Your truth?
+SHABBAT 2:89 Hear [me] Adonoy, and be gracious to me, Adonoy, be a help to me.
+SHABBAT 2:90 You have turned my mourning into dancing, You have loosened my sackcloth and supported me with joy.
+SHABBAT 2:91 In order that my soul might sing to You and not be stilled, Adonoy, my God, forever will I thank You.
+SHABBAT 2:92 [It is customary to stand while reciting the following paragraph.]
+SHABBAT 2:93 Adonoy is King, Adonoy was King Adonoy will be King forever and ever.
+SHABBAT 2:94 Adonoy is King, Adonoy was King Adonoy will be King forever and ever.
+SHABBAT 2:95 And Adonoy will be King over the whole earth;
+SHABBAT 2:96 on that day Adonoy will be One and His Name One.
+SHABBAT 2:97 Deliver us Adonoy, our God, and gather us from among the nations, to give thanks to Your holy Name— to be extolled in Your praise.
+SHABBAT 2:98 Blessed is Adonoy, God of Israel from the world till the next world and all the people said: “Amen, Praise God.”
+SHABBAT 2:99 Let every soul praise God.
+SHABBAT 2:100 Praise God.
+SHABBAT 2:101 [Psalm 19]
+SHABBAT 2:102 To the Chief Musician, a Psalm of David.
+SHABBAT 2:103 The skies recount the glory of the Almighty, and His handiwork is related by the firmament.
+SHABBAT 2:104 Day to day makes speech flow, and night to night expresses wisdom.
+SHABBAT 2:105 There is no speech, and there are no words;
+SHABBAT 2:106 their voice is never heard.
+SHABBAT 2:107 Throughout the earth, their line extends, and to the edge of the inhabited world their words, for the sun He has set a tent in their midst.
+SHABBAT 2:108 And it [the sun] is like a groom departing his bridal chamber, happy as a warrior to run on course.
+SHABBAT 2:109 From one end of the skies is its rising and its circuit is to their [other] end;
+SHABBAT 2:110 there is no escaping its heat.
+SHABBAT 2:111 The Torah of Adonoy, is perfect, restoring the soul;
+SHABBAT 2:112 the testimony of Adonoy, is trustworthy, making wise the simple [man].
+SHABBAT 2:113 The precepts of Adonoy, are upright, rejoicing the heart;
+SHABBAT 2:114 the commandment of Adonoy, is lucid, enlightening the eyes.
+SHABBAT 2:115 The fear of Adonoy, is pure, it endures forever;
+SHABBAT 2:116 the judgments of Adonoy, are true, they are righteous in unison.
+SHABBAT 2:117 More desirable than gold, even more than quantities of fine gold;
+SHABBAT 2:118 and sweeter than honey, or the drippings of honeycombs.
+SHABBAT 2:119 Even Your servant is careful of them, since they guard great reward.
+SHABBAT 2:120 Errors—who can comprehend?
+SHABBAT 2:121 From hidden [faults], cleanse me.
+SHABBAT 2:122 Also from willful [sins] spare Your servant, let them not rule me, then I will be strong and will be cleansed of gross transgression.
+SHABBAT 2:123 May they be acceptable— the words of my mouth and the thoughts of my heart before You, Adonoy, my Rock and my Redeemer.
+SHABBAT 2:124 [Psalm 33]
+SHABBAT 2:125 Joyfully exult in Adonoy, [you] righteous ones, for the upright, praise is fitting.
+SHABBAT 2:126 Thank Adonoy with the harp, with the ten-stringed lyre sing to Him.
+SHABBAT 2:127 Sing Him a new song, play skillfully with jubilation.
+SHABBAT 2:128 For upright is the word of Adonoy and all His deeds [are done] with faithfulness.
+SHABBAT 2:129 He loves righteousness and justice the kindliness of Adonoy fills the earth.
+SHABBAT 2:130 By the word of God, the heavens were made, and by the breath of His mouth, all their hosts.
+SHABBAT 2:131 He gathers like a mound the waters of the sea, He places in vaults the deep waters.
+SHABBAT 2:132 Fear Adonoy, all the earth, of Him, be in dread all dwellers of the inhabited world.
+SHABBAT 2:133 For He spoke and it became;
+SHABBAT 2:134 He commanded and it stood.
+SHABBAT 2:135 Adonoy annuls the counsel of nations, He disrupts the intention of peoples.
+SHABBAT 2:136 The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations.
+SHABBAT 2:137 Fortunate is the nation for whom Adonoy is their God, the people He chose as His heritage.
+SHABBAT 2:138 From the heavens, Adonoy looks [down], He sees all mankind.
+SHABBAT 2:139 From His dwelling place, He watches intently all the inhabitants of the earth.
+SHABBAT 2:140 He forms their hearts all together;
+SHABBAT 2:141 He perceives all their doings.
+SHABBAT 2:142 A king is not saved by a great army;
+SHABBAT 2:143 a mighty man is not rescued with [his] great strength.
+SHABBAT 2:144 A horse is deceptive [assurance] for deliverance, and with its great strength it provides no escape.
+SHABBAT 2:145 Behold, the eye of Adonoy is on those who fear Him, on those who wait for His kindliness.
+SHABBAT 2:146 To rescue their soul from death, and to keep them alive during famine.
+SHABBAT 2:147 Our soul yearned for Adonoy, our help and our shield is He.
+SHABBAT 2:148 For in Him our heart will rejoice, for in His holy Name we trust,
+SHABBAT 2:149 May Your kindliness, Adonoy, be upon us, as we have waited for You.
+SHABBAT 2:150 [Psalm 34]
+SHABBAT 2:151 Of David, When he acted insane in the presence of Avimelech and he [Avimelech] drove him away, and he [David] left.
+SHABBAT 2:152 I will bless Adonoy at all times constantly is His praise in my mouth.
+SHABBAT 2:153 In Adonoy does my soul take pride, the humble will hear [this] and rejoice.
+SHABBAT 2:154 Declare the greatness of Adonoy with me, and let us exalt His Name together.
+SHABBAT 2:155 I sought Adonoy and He responded to me;
+SHABBAT 2:156 and from all my fears He saved me.
+SHABBAT 2:157 [Those who] look to Him are enlightened and their faces are never darkened [humiliated].
+SHABBAT 2:158 This poor man called and Adonoy heard;
+SHABBAT 2:159 and from all his troubles, He delivered him.
+SHABBAT 2:160 The angel of Adonoy encamps around those who fear Him and sets them free.
+SHABBAT 2:161 Taste and see that Adonoy is good;
+SHABBAT 2:162 fortunate is the man who takes refuge in Him.
+SHABBAT 2:163 Fear Adonoy, [you] His holy ones, for there is no deprivation for those who fear Him.
+SHABBAT 2:164 Young lions feel want and hunger, but those who seek Adonoy will not lack any good thing.
+SHABBAT 2:165 Come children, listen to me, fear of Adonoy will I teach you.
+SHABBAT 2:166 Who is the man who desires life, and loves days that he may see good?
+SHABBAT 2:167 Guard your tongue from evil, and your lips from speaking deceitfully.
+SHABBAT 2:168 Turn from evil and do good, seek peace and pursue it.
+SHABBAT 2:169 The eyes of Adonoy are toward the righteous, and His ears [are open] to their cry.
+SHABBAT 2:170 The face of Adonoy is set against evildoers to excise from earth, their memory.
+SHABBAT 2:171 They cry out and Adonoy hears and from all their troubles, He saves them.
+SHABBAT 2:172 Adonoy is close to the broken-hearted and those crushed in spirit, He delivers.
+SHABBAT 2:173 Many evils befall a righteous man, and from all of them, Adonoy saves him.
+SHABBAT 2:174 He preserves all his bones, not one of them is broken.
+SHABBAT 2:175 The cause of death of the wicked is evil;
+SHABBAT 2:176 and the haters of the righteous are doomed.
+SHABBAT 2:177 Adonoy liberates the soul of His servants, and none are doomed who take refuge in Him.
+SHABBAT 2:178 [Psalm 90]
+SHABBAT 2:179 A prayer of Moses, the man of God:
+SHABBAT 2:180 My Master a dwelling[-place] have You been for us in every generation.
+SHABBAT 2:181 Before the mountains were born, and You brought forth the earth and the inhabited world;
+SHABBAT 2:182 from world to world You are Almighty.
+SHABBAT 2:183 You push man down until the crushing point and You say, “Return, children of man!”
+SHABBAT 2:184 For a thousand years are in Your eyes like the yesterday that has just passed, and like a night watch.
+SHABBAT 2:185 The stream of their life is [but] slumber, in the morning they are as grass, freshly grown.
+SHABBAT 2:186 [If] in the morning it blossoms, and grows afresh by evening it is cut off and shriveled.
+SHABBAT 2:187 So are we consumed by Your anger and by Your rage are we terrified.
+SHABBAT 2:188 You have set our iniquities before You, the sins of our youth before the light of Your countenance.
+SHABBAT 2:189 For all our days vanish in Your wrath;
+SHABBAT 2:190 we terminate our years like an unspoken word.
+SHABBAT 2:191 The days of our years in them [total] seventy years, and with strength, eighty years, and their pride is frustration and falsehood;
+SHABBAT 2:192 for, cut off quickly, we fly away.
+SHABBAT 2:193 Who can [get to] know the force of Your anger?
+SHABBAT 2:194 And like the fear of You so is Your wrath.
+SHABBAT 2:195 To count our days, teach us and we will acquire a heart of wisdom.
+SHABBAT 2:196 Turn Adonoy—how long?
+SHABBAT 2:197 And change Your mind about Your servants.
+SHABBAT 2:198 Satisfy us in the morning with Your kindliness, and we will sing and rejoice throughout our days.
+SHABBAT 2:199 Make us rejoice like the days You afflicted us, the years [when] we saw evil.
+SHABBAT 2:200 Let be revealed to Your servants, Your deeds and Your splendor be upon their children.
+SHABBAT 2:201 May the pleasantness of my Master our God be upon us, and the work of our hands established for us, and the work of our hands—establish it.
+SHABBAT 2:202 [Psalm 91]
+SHABBAT 2:203 He who dwells in the shelter of the Supreme One, under the protection of Shadai he will abide.
+SHABBAT 2:204 I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust.
+SHABBAT 2:205 For He will save you from the snare-trap, from destructive pestilence.
+SHABBAT 2:206 With His wings He will cover you and beneath His wings, you will find refuge;
+SHABBAT 2:207 His truth is a shield, a full shield.
+SHABBAT 2:208 You will not fear the terror of night, nor the arrow that flies by day.
+SHABBAT 2:209 The pestilence that prowls in darkness, nor the deadly plague that ravages at noon.
+SHABBAT 2:210 A thousand will fall at your [left] side, and ten thousand at your [right] side but it shall not come near you.
+SHABBAT 2:211 Only with your eyes will you behold and see the punishment of the wicked.
+SHABBAT 2:212 For you [have proclaimed]:
+SHABBAT 2:213 “Adonoy is my refuge,”
+SHABBAT 2:214 the Supreme One you have made your dwelling.
+SHABBAT 2:215 No evil shall befall you, and no plague shall come near your tent.
+SHABBAT 2:216 For His angels He will command on your behalf— to guard you in all your ways.
+SHABBAT 2:217 They will carry you upon their hands, lest you hurt your foot on a rock.
+SHABBAT 2:218 You will tread upon lion and snake, you will trample young lion and serpent.
+SHABBAT 2:219 Because he clings to Me with desire, I will save him;
+SHABBAT 2:220 I will strengthen him, for he knows My Name.
+SHABBAT 2:221 When he calls upon Me, I will answer him;
+SHABBAT 2:222 I am with him in distress, I will free him and honor him.
+SHABBAT 2:223 I will satiate him with longevity, and will let him see My deliverance.
+SHABBAT 2:224 I will satiate him with longevity, and will let him see My deliverance.
+SHABBAT 2:225 [Psalm 98]
+SHABBAT 2:226 A Psalm.
+SHABBAT 2:227 Sing to Adonoy, a new song for He has performed wonders;
+SHABBAT 2:228 His right hand effected deliverance for Him [as did] His holy arm.
+SHABBAT 2:229 Adonoy has made known His deliverance, before the eyes of the nations He has revealed His justice.
+SHABBAT 2:230 He remembered His kindliness and faithfulness to the House of Israel;
+SHABBAT 2:231 all the ends of the earth have seen the deliverance of our God.
+SHABBAT 2:232 Raise your voice unto Adonoy all [inhabitants of] the earth!
+SHABBAT 2:233 burst forth into exultation, sing, and play music!
+SHABBAT 2:234 Play to Adonoy with a harp, with harp and the sound of music.
+SHABBAT 2:235 With trumpets and the sound of the shofar raise your voices before the King, Adonoy.
+SHABBAT 2:236 The sea and its fullness, will roar with joy!
+SHABBAT 2:237 [also] the world and those who dwell therein.
+SHABBAT 2:238 Rivers will clap hands, together, mountains will sing.
+SHABBAT 2:239 Before Adonoy when He comes to judge the earth;
+SHABBAT 2:240 He will judge mankind with righteousness and peoples with uprightness.
+SHABBAT 2:241 [Psalm 121]
+SHABBAT 2:242 A Song of Ascents.
+SHABBAT 2:243 I will lift my eyes to the mountains:
+SHABBAT 2:244 from where will my help come?
+SHABBAT 2:245 My help comes from Adonoy, Maker of heaven and earth.
+SHABBAT 2:246 He will not let your foot slip, He will not slumber—your Guardian.
+SHABBAT 2:247 Behold, He does not slumber nor does He sleep—the Guardian of Israel!
+SHABBAT 2:248 Adonoy is your Guardian, Adonoy is your shelter at your right hand.
+SHABBAT 2:249 By day the sun will not smite you, nor the moon at night.
+SHABBAT 2:250 Adonoy will guard you from all evil;
+SHABBAT 2:251 He will preserve your soul.
+SHABBAT 2:252 Adonoy will guard your going and coming, from now and forever.
+SHABBAT 2:253 [Psalm 122]
+SHABBAT 2:254 A Song of Ascents of David.
+SHABBAT 2:255 I rejoiced when they said to me, “To the House of Adonoy let us go.”
+SHABBAT 2:256 Our feet stood within your gates, Jerusalem.
+SHABBAT 2:257 Jerusalem which is built as a city that fosters togetherness.
+SHABBAT 2:258 There the tribes went up, the tribes of God, as a testimony of Israel;
+SHABBAT 2:259 to give thanks to the Name of Adonoy.
+SHABBAT 2:260 For there, were set thrones for judgment, thrones of the House of David.
+SHABBAT 2:261 Inquire after the peace of Jerusalem;
+SHABBAT 2:262 may those who love you enjoy serenity.
+SHABBAT 2:263 Peace be within your walls, serenity within your palaces.
+SHABBAT 2:264 For the sake of my brethren and companions, I will say, “Peace be with you.”
+SHABBAT 2:265 For the sake of the House of Adonoy our God, I will seek your good.
+SHABBAT 2:266 [Psalm 123]
+SHABBAT 2:267 A Song of Ascents.
+SHABBAT 2:268 To You I will lift my eyes, [to You] Who dwells in heaven.
+SHABBAT 2:269 Behold, as the eyes of servants [look] toward the hand of their master, as the eyes of a maiden [look] toward the hand of her mistress;
+SHABBAT 2:270 so our eyes [look] toward Adonoy our God until he is gracious to us.
+SHABBAT 2:271 Be gracious to us, Adonoy, be gracious to us for we are fully satiated with humiliation.
+SHABBAT 2:272 Our soul is fully satiated with the scorning of those who are at ease, with the humiliation of the arrogant oppressors.
+SHABBAT 2:273 [Psalm 124]
+SHABBAT 2:274 A Song of Ascents of David.
+SHABBAT 2:275 “Had it not been for Adonoy Who was for us,”
+SHABBAT 2:276 let Israel now say.
+SHABBAT 2:277 “Had it not been for Adonoy Who was for us, when men rose up against us.
+SHABBAT 2:278 They would have then swallowed us alive, when their wrath blazed against us.
+SHABBAT 2:279 The waters would have then swept us away, affliction would have passed over our soul.
+SHABBAT 2:280 Then over our soul would have gone the impetuous waters.
+SHABBAT 2:281 Blessed is Adonoy, Who did not give us as prey to their teeth.
+SHABBAT 2:282 Our soul escaped as a bird out of the fowler's snare;
+SHABBAT 2:283 the snare is broken and we escaped.
+SHABBAT 2:284 Our help is in the Name of Adonoy, Maker of heaven and earth.”
+SHABBAT 2:285 [Psalm 135]
+SHABBAT 2:286 Praise God, Praise the Name of Adonoy, Praise [Him], servants of Adonoy.
+SHABBAT 2:287 [You] who stand in the House of Adonoy, in the courtyards of the House of our God.
+SHABBAT 2:288 Praise God, for Adonoy is good, sing to His Name which is pleasant.
+SHABBAT 2:289 For God chose Jacob to be His, Israel for His treasure.
+SHABBAT 2:290 For I know that Adonoy is great, our Master [is greater] than all gods.
+SHABBAT 2:291 All that was desired by Adonoy, He has done in heaven and on earth, in the seas and all the depths.
+SHABBAT 2:292 He causes clouds to rise from the ends of the earth;
+SHABBAT 2:293 lightning for the rain He makes;
+SHABBAT 2:294 He brings forth winds from His vaults.
+SHABBAT 2:295 He struck down the firstborn of Egypt both man and beast.
+SHABBAT 2:296 He sent signs and wonders into the midst of Egypt, upon Pharaoh and upon all his servants.
+SHABBAT 2:297 For He smote many nations, and slew mighty kings:
+SHABBAT 2:298 Sichon, King of the Amorites, and Og, King of the Bashan, and all the kingdoms of Canaan.
+SHABBAT 2:299 And He gave their lands as an inheritance, an inheritance to Israel, His people.
+SHABBAT 2:300 Adonoy is Your Name forever, Adonoy is Your mention for generations.
+SHABBAT 2:301 For Adonoy judges His people, and upon His servants will He relent.
+SHABBAT 2:302 The idols of the nations, are of silver and gold, products of human hands:
+SHABBAT 2:303 They have a mouth but do not speak;
+SHABBAT 2:304 they have eyes but do not see.
+SHABBAT 2:305 They have ears but do not listen;
+SHABBAT 2:306 nor is there any breath in their mouth.
+SHABBAT 2:307 Like them let their makers be— all who trust in them.
+SHABBAT 2:308 House of Israel, bless Adonoy!
+SHABBAT 2:309 House of Aaron, bless Adonoy!
+SHABBAT 2:310 House of Levi, bless Adonoy!
+SHABBAT 2:311 [You] who fear Adonoy, bless Adonoy!
+SHABBAT 2:312 Blessed is Adonoy from Zion, He Who dwells in Jerusalem.
+SHABBAT 2:313 Praise God.
+SHABBAT 2:314 [Psalm 136]
+SHABBAT 2:315 Thank Adonoy for He is good, for His kindliness endures forever.
+SHABBAT 2:316 Thank the God of gods, for His kindliness endures forever.
+SHABBAT 2:317 Thank the Master of masters, for His kindliness endures forever.
+SHABBAT 2:318 He Who does great wonders, alone, for His kindliness endures forever.
+SHABBAT 2:319 He Who makes the heavens, with understanding, for His kindliness endures forever.
+SHABBAT 2:320 He Who spreads the earth over the waters, for His kindliness endures forever.
+SHABBAT 2:321 He Who makes the great luminaries, for His kindliness endures forever.
+SHABBAT 2:322 The sun to rule by day, for His kindliness endures forever.
+SHABBAT 2:323 The moon and stars to rule by night, for His kindliness endures forever.
+SHABBAT 2:324 He Who struck Egypt through their firstborn, for His kindliness endures forever.
+SHABBAT 2:325 He brought Israel out of their midst, for His kindliness endures forever.
+SHABBAT 2:326 With a strong hand and outstretched arm, for His kindliness endures forever.
+SHABBAT 2:327 He Who parted the Sea of Reeds into parts, for His kindliness endures forever.
+SHABBAT 2:328 And He made Israel pass through it for His kindliness endures forever.
+SHABBAT 2:329 And He threw Pharaoh and his army into the Sea of Reeds, for His kindliness endures forever.
+SHABBAT 2:330 He Who led His people through the wilderness for His kindliness endures forever.
+SHABBAT 2:331 He Who struck great kings, for His kindliness endures forever.
+SHABBAT 2:332 And He slew mighty kings, for His kindliness endures forever.
+SHABBAT 2:333 Sichon, king of the Amorites, for His kindliness endures forever.
+SHABBAT 2:334 And Og, king of the Bashan, for His kindliness endures forever.
+SHABBAT 2:335 And gave their land as an inheritance, for His kindliness endures forever.
+SHABBAT 2:336 An inheritance to Israel, His servant, for His kindliness endures forever.
+SHABBAT 2:337 In our lowliness, He remembered us, for His kindliness endures forever.
+SHABBAT 2:338 And He freed us from our oppressors, for His kindliness endures forever.
+SHABBAT 2:339 He gives food to all flesh, for His kindliness endures forever.
+SHABBAT 2:340 Thank the Almighty of heaven for His kindliness endures forever.
+SHABBAT 2:341 Strength and faithfulness [pertain] to Him Who lives eternally;
+SHABBAT 2:342 understanding and blessing [pertain] to Him Who lives eternally;
+SHABBAT 2:343 loftiness and greatness [pertain] to Him Who lives eternally;
+SHABBAT 2:344 knowledge and speech [pertain] to Him Who lives eternally;
+SHABBAT 2:345 beauty and splendor [pertain] to Him Who lives eternally;
+SHABBAT 2:346 designation of time and steadfastness [pertain] to Him Who lives eternally;
+SHABBAT 2:347 purity and brightness [pertain] to Him Who lives eternally;
+SHABBAT 2:348 valour and might [pertain] to Him Who lives eternally;
+SHABBAT 2:349 order and pureness [pertain] to Him Who lives eternally;
+SHABBAT 2:350 Oneness and awe [pertain] to Him Who lives eternally;
+SHABBAT 2:351 the crown and the honor [pertain] to Him Who lives eternally;
+SHABBAT 2:352 teaching and wisdom [pertain] to Him Who lives eternally;
+SHABBAT 2:353 kingship and rule [pertain] to Him Who lives eternally;
+SHABBAT 2:354 beauty and victory [pertain] to Him Who lives eternally;
+SHABBAT 2:355 eminence and exaltation [pertain] to Him Who lives eternally;
+SHABBAT 2:356 power and humility [pertain] to Him Who lives eternally;
+SHABBAT 2:357 redemption and adornment [pertain] to Him Who lives eternally;
+SHABBAT 2:358 the glory and the righteousness [pertain] to Him Who lives eternally;
+SHABBAT 2:359 the acclaim and the holiness [pertain] to Him Who lives eternally;
+SHABBAT 2:360 shouts of joy and grandeur [pertain] to Him Who lives eternally;
+SHABBAT 2:361 song and praise [pertain] to Him Who lives eternally;
+SHABBAT 2:362 [hymns] of praise and glory [pertain] to Him Who lives eternally.
+SHABBAT 2:363 [Baruch She'amar]
+SHABBAT 2:364 Blessed is He Who spoke, and the world came into being, blessed is He;
+SHABBAT 2:365 blessed is He Who says and does;
+SHABBAT 2:366 blessed is He Who decrees and fulfills;
+SHABBAT 2:367 blessed is He Who maintains the creation;
+SHABBAT 2:368 blessed is He Who has compassion on the earth;
+SHABBAT 2:369 blessed is He Who has compassion on the creatures;
+SHABBAT 2:370 blessed is He Who rewards well those who fear Him, blessed is He Who lives forever and exists eternally;
+SHABBAT 2:371 blessed is He Who redeems and saves blessed is His Name.
+SHABBAT 2:372 Blessed are You, Adonoy, our God, King of the Universe, the Almighty, the merciful Father, Who is verbally extolled by His people, praised and glorified by the tongue of His pious ones, and His servants, and through the songs of David Your servant.
+SHABBAT 2:373 We will extoll You, Adonoy our God, with praises and psalms;
+SHABBAT 2:374 we will exalt, praise, and glorify You;
+SHABBAT 2:375 and proclaim You we will mention Your Name, our King, our God.
+SHABBAT 2:376 Unique One, Life of the worlds, King, praised and glorified forever is His great Name.
+SHABBAT 2:377 Blessed are You, Adonoy, King, Who is extolled with praises.
+SHABBAT 2:378 [Psalm 92]
+SHABBAT 2:379 A Psalm, a song for the Shabbos day.
+SHABBAT 2:380 It is good to thank Adonoy, and sing praise to Your Name, Most High.
+SHABBAT 2:381 To relate Your kindliness in the morning, and Your faithfulness in the nights.
+SHABBAT 2:382 Upon a ten-stringed instrument and lute, in meditation upon the harp.
+SHABBAT 2:383 For You have given me joy, Adonoy, with Your deeds, at the work of Your hands I sing joyously.
+SHABBAT 2:384 How great are Your works, Adonoy;
+SHABBAT 2:385 how infinitely profound are Your thoughts.
+SHABBAT 2:386 An empty-headed man cannot know, nor does a fool understand this:
+SHABBAT 2:387 When the wicked bloom like grass, and all the evildoers blossom— it is so that they may be destroyed forever.
+SHABBAT 2:388 But You will remain on high forever Adonoy.
+SHABBAT 2:389 For behold, Your enemies, Adonoy;
+SHABBAT 2:390 For behold, Your enemies shall perish;
+SHABBAT 2:391 dispersed shall be all evildoers.
+SHABBAT 2:392 You uplifted my horn like that of a unicorn;
+SHABBAT 2:393 I am saturated with fresh oil.
+SHABBAT 2:394 My eye has seen [the defeat of] those who spy on me;
+SHABBAT 2:395 of the wicked who rise against me, my ears have heard [that they are doomed].
+SHABBAT 2:396 The righteous will blossom like a date palm, like a cedar in Lebanon, he will grow tall.
+SHABBAT 2:397 Planted in the House of Adonoy, in the courtyards of our God they will blossom.
+SHABBAT 2:398 They will still be fruitful in old age;
+SHABBAT 2:399 they will be full of sap and freshness.
+SHABBAT 2:400 To declare that Adonoy is upright;
+SHABBAT 2:401 He is my Stronghold;
+SHABBAT 2:402 in Whom there is no injustice.
+SHABBAT 2:403 [Psalm 93]
+SHABBAT 2:404 Adonoy had begun His reign He has clothed Himself with majesty;
+SHABBAT 2:405 Adonoy has clothed Himself, He has girded Himself with strength.
+SHABBAT 2:406 He has firmly established the world so that it cannot be moved.
+SHABBAT 2:407 Your throne stands firm from of old, You are from eternity.
+SHABBAT 2:408 The rivers have raised—Adonoy— the rivers have raised their voice, the rivers raise their raging waves.
+SHABBAT 2:409 More than the sound of many waters, mightier than the breakers of the sea Mighty on high, are You, Adonoy.
+SHABBAT 2:410 Your testimonies are extremely faithful, holiness is becoming to Your House, Adonoy—for the length of days.
+SHABBAT 2:411 [Yehi Chevod]
+SHABBAT 2:412 The glory of Adonoy will endure forever;
+SHABBAT 2:413 Adonoy will rejoice in His works.
+SHABBAT 2:414 The Name of Adonoy will be blessed from now forever.
+SHABBAT 2:415 From the rising of the sun to its setting, praised is the Name of Adonoy.
+SHABBAT 2:416 High above all nations is Adonoy, above the heavens is His glory.
+SHABBAT 2:417 Adonoy, Your Name is forever, Adonoy, Your Mention15 is for generations.
+SHABBAT 2:418 Adonoy has established His throne in heaven, [but] His dominion rules over all.
+SHABBAT 2:419 The heavens will rejoice, the earth will exult, and they will proclaim among the nations:
+SHABBAT 2:420 “Adonoy has begun His reign.
+SHABBAT 2:421 Adonoy is King, Adonoy was King;
+SHABBAT 2:422 Adonoy will be King forever and ever.”
+SHABBAT 2:423 Adonoy will reign for all eternity [when] nations have perished from His earth.
+SHABBAT 2:424 Adonoy annuls the counsel of nations, He disrupts the intention of peoples.
+SHABBAT 2:425 Many thoughts are in the heart of man, but [only] Adonoy's counsel will endure.
+SHABBAT 2:426 The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations.
+SHABBAT 2:427 For He spoke and it came to be;
+SHABBAT 2:428 He commanded and it stood.
+SHABBAT 2:429 For Adonoy has chosen Zion;
+SHABBAT 2:430 He desired it for His dwelling place.
+SHABBAT 2:431 For God chose Jacob to be His, Israel for His treasure.
+SHABBAT 2:432 For Adonoy will not cast off His people, and His inheritance, He will not abandon.
+SHABBAT 2:433 And He, the Merciful One, atones iniquity; and does not destroy.
+SHABBAT 2:434 He frequently withdraws His anger and does not arouse all His rage.
+SHABBAT 2:435 Adonoy, deliver [us!] The King will answer us on the day we call.
+SHABBAT 2:436 [Ashrei]
+SHABBAT 2:437 Fortunate are those who dwell in Your house;
+SHABBAT 2:438 may they continue to praise You, Selah.
+SHABBAT 2:439 Fortunate is the people whose lot is thus;
+SHABBAT 2:440 fortunate is the people for whom Adonoy is their God.
+SHABBAT 2:441 A praise by David!
+SHABBAT 2:442 I will exalt You, my God, the King, and bless Your Name forever and ever.
+SHABBAT 2:443 Every day I will bless You and extol Your Name forever and ever.
+SHABBAT 2:444 Adonoy is great and highly extolled, and His greatness is unfathomable.
+SHABBAT 2:445 One generation to another will praise Your works, and Your mighty acts they will declare.
+SHABBAT 2:446 The splendor of Your glorious majesty, and the words of Your wonders I will speak.
+SHABBAT 2:447 Of Your awesome might, they will speak, and Your greatness I will recount.
+SHABBAT 2:448 Mention of Your bountifulness they will express, and in Your righteousness joyfully exult.
+SHABBAT 2:449 Adonoy is gracious and merciful, slow to anger and great in kindliness.
+SHABBAT 2:450 Adonoy is good to all, His mercy encompasses all His works.
+SHABBAT 2:451 All Your works will thank You, Adonoy, and Your pious ones will bless You.
+SHABBAT 2:452 Of the honor of Your kingship, they will speak, and Your might they will declare.
+SHABBAT 2:453 To reveal to men His mighty acts, and the glorious splendor of His kingship.
+SHABBAT 2:454 Your kingship is the kingship for all times, and Your dominion is in every generation.
+SHABBAT 2:455 Adonoy supports all the fallen, and straightens all the bent.
+SHABBAT 2:456 The eyes of all look expectantly to You, and You give them their food at its proper time.
+SHABBAT 2:457 You open Your hand and satisfy the desire of every living being.
+SHABBAT 2:458 Adonoy is just in all His ways and benevolent in all His deeds.
+SHABBAT 2:459 Adonoy is near to all who call upon Him, to all who call upon Him in truth.
+SHABBAT 2:460 The will of those who fear Him, He fulfills;
+SHABBAT 2:461 He hears their cry and delivers them.
+SHABBAT 2:462 Adonoy watches over all those who love Him, and will destroy all the wicked.
+SHABBAT 2:463 Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever.
+SHABBAT 2:464 And we will bless God from now forever.
+SHABBAT 2:465 Praise God.
+SHABBAT 2:466 [This Psalm acclaims God's loving care as experienced by each Jew in his own life.]
+SHABBAT 2:467 Praise God!
+SHABBAT 2:468 My soul, praise Adonoy.
+SHABBAT 2:469 I will praise Adonoy with my life;
+SHABBAT 2:470 I will sing to my God as long as I live.
+SHABBAT 2:471 Do not place your trust [even] in noble men, in man who has no [power of] deliverance.
+SHABBAT 2:472 [When] his spirit departs, he returns to his earth;
+SHABBAT 2:473 on that day his plans come to naught.
+SHABBAT 2:474 Fortunate [is he] when the Almighty of Jacob is his help, whose expectation is on Adonoy, his God.
+SHABBAT 2:475 He makes heaven and earth, the sea and all that is in them;
+SHABBAT 2:476 He keeps His promises faithfully forever.
+SHABBAT 2:477 He performs justice for the oppressed;
+SHABBAT 2:478 He gives bread to the hungry;
+SHABBAT 2:479 Adonoy releases the imprisoned.
+SHABBAT 2:480 Adonoy gives sight to the blind;
+SHABBAT 2:481 Adonoy straightens the bent.
+SHABBAT 2:482 Adonoy loves the righteous.
+SHABBAT 2:483 Adonoy protects strangers; the orphan and widow He enables to stand firm;
+SHABBAT 2:484 and the way of the wicked He thwarts.
+SHABBAT 2:485 Adonoy will reign forever;
+SHABBAT 2:486 your God, Zion, throughout all generations.
+SHABBAT 2:487 Praise God.
+SHABBAT 2:488 Praise God!
+SHABBAT 2:489 for it is good to sing to our God;
+SHABBAT 2:490 for [His] praise is pleasant, befitting.
+SHABBAT 2:491 The builder of Jerusalem is Adonoy;
+SHABBAT 2:492 the banished ones of Israel He will gather.
+SHABBAT 2:493 [He is] the Healer of the broken-hearted and [also] binds up their wounds.
+SHABBAT 2:494 He fixes the number of stars;
+SHABBAT 2:495 He calls all of them by names.
+SHABBAT 2:496 Great is our Master and abundant in power;
+SHABBAT 2:497 His understanding is beyond reckoning.
+SHABBAT 2:498 Adonoy causes the humble to stand firm;
+SHABBAT 2:499 He casts down the wicked to the ground.
+SHABBAT 2:500 Cry out to Adonoy in thanksgiving;
+SHABBAT 2:501 sing to our God with the harp.
+SHABBAT 2:502 [He] Who covers the heaven with clouds, Who prepares rain for the earth;
+SHABBAT 2:503 Who causes grass to grow upon the hills.
+SHABBAT 2:504 Who gives the animal its fodder;
+SHABBAT 2:505 [also] to the young ravens which call.
+SHABBAT 2:506 Not the power of the horse does He desire, nor the thighs of man does He want.
+SHABBAT 2:507 Adonoy wants those who fear Him, those who hope for His kindliness.
+SHABBAT 2:508 Jerusalem, praise Adonoy; Zion, extol your God.
+SHABBAT 2:509 For He has fortified the bars of your gates;
+SHABBAT 2:510 He has blessed your children in your midst.
+SHABBAT 2:511 He established peace at your border;
+SHABBAT 2:512 with prime wheat He satisfies you.
+SHABBAT 2:513 He dispatches His command earthward;
+SHABBAT 2:514 His word races swiftly.
+SHABBAT 2:515 He provides snow like fleece, He scatters frost like ashes.
+SHABBAT 2:516 He hurls His ice like crumbs;
+SHABBAT 2:517 who can withstand His cold?
+SHABBAT 2:518 He dispatches His word and melts them;
+SHABBAT 2:519 He blows His wind, they flow as water.
+SHABBAT 2:520 He declares His word to Jacob, His statutes and His laws to Israel.
+SHABBAT 2:521 He did not do so to any [other] nation;
+SHABBAT 2:522 and of His laws they were not informed.
+SHABBAT 2:523 Praise God.
+SHABBAT 2:524 Praise God.
+SHABBAT 2:525 Praise Adonoy from the sky;
+SHABBAT 2:526 Praise Him in the heights!
+SHABBAT 2:527 Praise Him, all His angels;
+SHABBAT 2:528 Praise Him, all His hosts!
+SHABBAT 2:529 Praise Him, sun and moon;
+SHABBAT 2:530 Praise Him, all the stars of light.
+SHABBAT 2:531 Praise Him, skies of skies, and the waters that are above the skies.
+SHABBAT 2:532 They will praise the Name of Adonoy, for He commanded it and they were created.
+SHABBAT 2:533 He established them for all time, for as long as the world exists;
+SHABBAT 2:534 He decreed it and it is unalterable.
+SHABBAT 2:535 Praise Adonoy from the earth, sea-monsters and all [that dwell in] the depths.
+SHABBAT 2:536 Fire and hail, snow and vapor, stormwind, [all] fulfilling His word.
+SHABBAT 2:537 The mountains and all the hills, fruit trees and all cedars.
+SHABBAT 2:538 Wild beasts and all animals, creeping things and winged fowl.
+SHABBAT 2:539 Earthly kings and all peoples, ministers and all earthly judges.
+SHABBAT 2:540 Young men and also maidens, elders together with lads.
+SHABBAT 2:541 They will praise the Name of Adonoy, for His Name alone is exalted;
+SHABBAT 2:542 His majesty is over the earth and the skies.
+SHABBAT 2:543 He will raise the might of His people, [which is] praise for all His pious ones, for the Children of Israel, the people near to Him.
+SHABBAT 2:544 Praise God.
+SHABBAT 2:545 [This psalm continues the theme of the previous psalm.]
+SHABBAT 2:546 Praise God.
+SHABBAT 2:547 Sing a new song to Adonoy, His praise in the assembly of the pious.
+SHABBAT 2:548 Israel will rejoice in its Maker;
+SHABBAT 2:549 the children of Zion will exult in their King.
+SHABBAT 2:550 They will praise His Name with dance;
+SHABBAT 2:551 with drum and harp they will make music to Him.
+SHABBAT 2:552 Because Adonoy desires His people;
+SHABBAT 2:553 He will adorn the humble with deliverance.
+SHABBAT 2:554 The pious will rejoice in honor;
+SHABBAT 2:555 they will sing joyously upon their beds.
+SHABBAT 2:556 High praises of the Almighty in their throats, and a double-edged sword in their hand.
+SHABBAT 2:557 To perform vengeance upon the nations, chastisement upon the peoples.
+SHABBAT 2:558 To bind their kings with chains, and their nobles with iron fetters.
+SHABBAT 2:559 To execute upon them [the] written judgment;
+SHABBAT 2:560 it is the splendor of all His pious ones.
+SHABBAT 2:561 Praise God.
+SHABBAT 2:562 [This psalm recapitulates all the previous hymns and tells how God is revealed through His mighty deeds.]
+SHABBAT 2:563 Praise God.
+SHABBAT 2:564 Praise the Almighty in His Sanctuary Praise God in the firmament of His might
+SHABBAT 2:565 Praise Him for His mighty deeds;
+SHABBAT 2:566 Praise Him according to the abundance of His greatness.
+SHABBAT 2:567 Praise Him with the blowing of the shofar;
+SHABBAT 2:568 praise Him with lyre and harp.
+SHABBAT 2:569 Praise Him with drum and dance.
+SHABBAT 2:570 Praise Him with stringed instruments and flute.
+SHABBAT 2:571 Praise Him with resounding cymbals.
+SHABBAT 2:572 Praise Him with clanging cymbals.
+SHABBAT 2:573 Let every soul praise God.
+SHABBAT 2:574 Praise God.
+SHABBAT 2:575 Let every soul praise God.
+SHABBAT 2:576 Praise God.
+SHABBAT 2:577 Blessed is Adonoy forever, Amein and Amein!
+SHABBAT 2:578 Blessed is Adonoy from Zion, Who dwells in Jerusalem.
+SHABBAT 2:579 Praise God.
+SHABBAT 2:580 Blessed is Adonoy, God, God of Israel Who alone performs wonders.
+SHABBAT 2:581 And blessed is the Name of His glory forever, and may His glory fill the whole earth.
+SHABBAT 2:582 Amein and Amein!
+SHABBAT 2:583 [The following until after ישתבח should be said standing.]
+SHABBAT 2:584 And David blessed Adonoy in the presence of all the assembly;
+SHABBAT 2:585 and David said, Blessed are You, Adonoy, God of Israel, our father, forever and ever.
+SHABBAT 2:586 Yours, Adonoy, is the greatness, the might, the glory the victory and the beauty, for all that is in heaven and on earth [is Yours]; Yours, Adonoy, is the kingdom and You are uplifted, [supreme] over all rulers.
+SHABBAT 2:587 The riches and the honor come from You, and You rule over all;
+SHABBAT 2:588 in Your hand are power and might, and [it is] in Your hand to bestow greatness and strength upon all.
+SHABBAT 2:589 And now, our God, we give thanks to You and praise Your glorious Name.
+SHABBAT 2:590 And they will bless Your glorious Name, [You, who are] exalted above all blessing and praise.
+SHABBAT 2:591 You alone are Adonoy;
+SHABBAT 2:592 You have made the skies, the skies of skies78 and all their hosts, the earth and all that is upon it, the seas and all that is in them;
+SHABBAT 2:593 and You give life to all of them, and the heavenly hosts bow before You.
+SHABBAT 2:594 You are Adonoy, the God Who chose Avrom, and brought him out of Ur Kasdim and established his name (as) Avrohom.
+SHABBAT 2:595 And You found his heart faithful before You, and You made the covenant with him to give the land of the Canaanites, the Hittites, the Amorites, the Perizites, the Jebusites, and the Girgashites, to give to his seed;
+SHABBAT 2:596 and You kept Your word, for You are righteous.
+SHABBAT 2:597 And You saw the affliction of our fathers in Egypt, and their cry You heard at the Sea of Reeds.
+SHABBAT 2:598 And You imposed signs and wonders against Pharaoh and all his servants and all the people of his land, for You knew that they acted malevolently against them;
+SHABBAT 2:599 and (thus) You have made a name for Yourself, like this day.
+SHABBAT 2:600 And the sea, You split before them, and they went through the midst of the sea on the dry land;
+SHABBAT 2:601 and their pursuers You hurled into the depths, like a stone into mighty waters.
+SHABBAT 2:602 [Shiras Hayam]
+SHABBAT 2:603 On that day, Adonoy delivered Israel from the hand of Egypt, and Israel saw the Egyptians dead on the seashore.
+SHABBAT 2:604 And Israel saw the great hand which Adonoy wielded against Egypt, and the people feared Adonoy, and they believed in Adonoy, and that Moses was His servant.
+SHABBAT 2:605 Then Moses and the Children of Israel sang this song to Adonoy, and they said:
+SHABBAT 2:606 I will sing to Adonoy for He is most high;
+SHABBAT 2:607 the horse with its rider, He threw into the sea.
+SHABBAT 2:608 The strength and retribution of God was the cause of my deliverance;
+SHABBAT 2:609 this is my Almighty and I will glorify Him, God of my father and I will exalt Him.
+SHABBAT 2:610 Adonoy is master of war Adonoy is His Name.
+SHABBAT 2:611 Pharaoh's chariots and army, He hurled into the sea;
+SHABBAT 2:612 and his elite officers were drowned in the Sea of Reeds.
+SHABBAT 2:613 The deep waters covered them;
+SHABBAT 2:614 they descended into the depths like stone.
+SHABBAT 2:615 Your right hand Adonoy is adorned with power, Your right hand Adonoy crushes the enemy.
+SHABBAT 2:616 And in Your great majesty, You destroyed Your opponents;
+SHABBAT 2:617 You sent forth Your fury, it consumed them like straw.
+SHABBAT 2:618 And with the wind from Your nostrils the waters were heaped up, flowing water stood erect like a wall;
+SHABBAT 2:619 the deep waters congealed in the heart of the sea.
+SHABBAT 2:620 The enemy (Pharaoh) said:
+SHABBAT 2:621 “I will pursue [them], I will overtake [them], I will divide the spoils; I will satisfy myself;
+SHABBAT 2:622 I will unsheathe my sword, my hand will destroy them.
+SHABBAT 2:623 You blew with Your wind, the sea covered them;
+SHABBAT 2:624 they sank like lead in the mighty waters.
+SHABBAT 2:625 Who is like You among the mighty, Adonoy!
+SHABBAT 2:626 who is like You?
+SHABBAT 2:627 [You are] adorned in holiness, awesome in praise, performing wonders.
+SHABBAT 2:628 You stretched out Your right hand, the earth swallowed them.
+SHABBAT 2:629 You led in Your kindliness, the people whom You redeemed;
+SHABBAT 2:630 You guided them with Your might to Your holy dwelling place.
+SHABBAT 2:631 The peoples heard and trembled, pangs of fear gripped the inhabitants of Philistia.
+SHABBAT 2:632 Then the chieftains of Edom panicked, the mighty men of Moab were seized with trembling, all the inhabitants of Canaan melted away.
+SHABBAT 2:633 Terror and dread fall upon them;
+SHABBAT 2:634 at the greatness of Your arm they were still as stone;
+SHABBAT 2:635 until Your people cross over, Adonoy, until [they] cross over, —the people You have acquired.
+SHABBAT 2:636 You will bring them and plant them on the mountain of Your inheritance, the place for Your habitation which You, Adonoy, have made;
+SHABBAT 2:637 the Sanctuary, my Master, [which] Your hands established.
+SHABBAT 2:638 Adonoy will reign forever and ever.
+SHABBAT 2:639 Adonoy will reign forever and ever.
+SHABBAT 2:640 Adonoy! His sovereignty is established forever and to all eternity.
+SHABBAT 2:641 When Pharaoh's horses, with his chariots, and his horsemen, went into the sea, Adonoy turned back on them the waters of the sea;
+SHABBAT 2:642 and the Children of Israel walked on dry land in the midst of the sea.
+SHABBAT 2:643 For the kingship is Adonoy's and He rules over nations.
+SHABBAT 2:644 And deliverers will go up to Mount Zion to judge Mount Esau, and the kingdom will be Adonoy's.
+SHABBAT 2:645 And Adonoy will be King over the whole earth;
+SHABBAT 2:646 on that day Adonoy will be One and His Name One.
+SHABBAT 2:647 [Nishmas]
+SHABBAT 2:648 The soul of every living thing shall bless Your Name, Adonoy, our God;
+SHABBAT 2:649 and the spirit of all flesh shall glorify and exalt Your mention, our King, continually.
+SHABBAT 2:650 From world to world, You are Almighty;
+SHABBAT 2:651 and besides You we have no king, redeemer, or deliverer, [who] liberates, rescues, maintains and responds, and is compassionate in all times of trouble and distress.
+SHABBAT 2:652 We have no king, helper, supporter but You.
+SHABBAT 2:653 God of the first and last [generations], God of all created things, Master of all begotten things, Who is extolled with a multitude of praises, Who conducts His world with kindliness and His creatures with compassion.
+SHABBAT 2:654 Behold, Adonoy neither slumbers nor sleeps.
+SHABBAT 2:655 arouses those who sleep and awakens those who slumber, Resurrector of the dead, and Healer of the sick, Who gives sight to the blind, and He gives speech to the mute, and releases the imprisoned.
+SHABBAT 2:656 He supports those who have fallen and straightens the bent and uncovers that which is concealed.
+SHABBAT 2:657 To You alone we give thanks.
+SHABBAT 2:658 Even if our mouths were filled with song like the sea, and our tongues with exultation like the roaring of its waves, and our lips with praise like the breadth of the firmament, and our eyes were radiant like the sun and the moon, and our hands outspread like [the] eagles of the sky, and our feet light as the deer—
+SHABBAT 2:659 we would never sufficiently thank You, Adonoy, our God and God of our fathers, and bless Your Name Our King for even one thousandth of the billions and trillions of favors, miracles and wonders which You did for our fathers and for us:
+SHABBAT 2:660 from Egypt You redeemed us, Adonoy, our God;
+SHABBAT 2:661 from the house of bondage, You liberated us;
+SHABBAT 2:662 in famine You nourished us, and in [times of] plenty, You fed us;
+SHABBAT 2:663 from the sword You saved us and from pestilence You removed us, and from many severe and lingering sicknesses, have You withdrawn us.
+SHABBAT 2:664 Until now Your compassion has helped us and Your kindliness has not forsaken us.
+SHABBAT 2:665 Do not abandon us, Adonoy, our God, for eternity.
+SHABBAT 2:666 Therefore, the limbs which You apportioned for us, and the spirit and soul that You have breathed into our nostrils, and the tongue You have set in our mouth— behold, they will thank, bless, praise, glorify, sing, exalt, revere, sanctify, and proclaim the sovereignty of Your Name, our King always.
+SHABBAT 2:667 For every mouth will thank You, and every tongue will swear allegiance to You, and every eye looks to You, and every knee will bend to You, and all that stand up will prostrate themselves before You;
+SHABBAT 2:668 all hearts will fear You, and all innards and kidneys will sing to Your Name as is written, “All my bones will say:
+SHABBAT 2:669 Adonoy! who is like unto You?”
+SHABBAT 2:670 You save the poor man from one stronger than he, and the poor and needy from one who would rob him, the cry of the poor You hear, the scream of the impoverished You hear and deliver.
+SHABBAT 2:671 Who is like You?
+SHABBAT 2:672 Who is equal to You?
+SHABBAT 2:673 And who can be compared to You?
+SHABBAT 2:674 The Almighty, the Great, the Powerful, the Awesome most high Almighty, Possessor of heaven and earth.
+SHABBAT 2:675 We will extol You, we will praise You, we will glorify You, and bless Your holy Name
+SHABBAT 2:676 as it is said, “By David:
+SHABBAT 2:677 My soul, bless Adonoy!
+SHABBAT 2:678 and all that is within me [bless] His holy Name!”
+SHABBAT 2:679 [On Yom Tov, the Chazzan begins here]
+SHABBAT 2:680 [You are] Almighty in the power of Your might;
+SHABBAT 2:681 Great in the honor of Your Name, Powerful for ever and awesome through Your awesome deeds;
+SHABBAT 2:682 the King Who sits on a throne [that is] exalted and uplifted.
+SHABBAT 2:683 [On Shabbos, the Chazzan begins here:]
+SHABBAT 2:684 He Who dwells in eternity, exalted and holy is His Name.
+SHABBAT 2:685 And it is written:
+SHABBAT 2:686 “Joyfully exult in God, [you] righteous ones, for the upright, praise is fitting.
+SHABBAT 2:687 Through the mouth of the upright, You are exalted, and with the lips of the righteous You are blessed;
+SHABBAT 2:688 and by the tongue of the pious, You are sanctified;
+SHABBAT 2:689 and in the midst of the holy, You are extolled.
+SHABBAT 2:690 And in the assemblies of myriads of Your people, the House of Israel;
+SHABBAT 2:691 with joyful song glorified will be Your Name, our King, in every generation.
+SHABBAT 2:692 For it is the duty of all beings, before You, Adonoy, our God and God of our fathers, to thank, to extol, and to praise; to eternalize to glorify, to exalt, and to honor;
+SHABBAT 2:693 to bless, to elevate, and to acclaim [You,] even beyond all the words of song and praise of David, son of Yishai, Your servant, Your annointed.
+SHABBAT 2:694 [Yishtabach]
+SHABBAT 2:695 And so:
+SHABBAT 2:696 Praised be Your Name forever, our King, Almighty the great and holy King in heaven and on earth.
+SHABBAT 2:697 For to You it is fitting [to offer] Adonoy, our God, and God of our fathers, song and praise, glorification and hymns, [to proclaim your] strength and dominion, victory, grandeur, and might, praise and glory, holiness and sovereignty, blessings and thanksgivings, to your great and holy name;
+SHABBAT 2:698 and from the highest world to the lowest you are Almighty.
+SHABBAT 2:699 Blessed are You, Adonoy, Almighty, King [Who is] great in [our] praise Almighty, of [to Whom we offer our] thanksgiving, Master of [Whom we praise for His] wonders, creator of all souls master of all creatures the Selector of song-hymns, You are the only King, Almighty, Life of [all] the worlds.
+SHABBAT 2:700 [During the Ten Days of Penitence add:]
+SHABBAT 2:701 A Song of Ascents.
+SHABBAT 2:702 Out of the depths I have called to You, Adonoy.
+SHABBAT 2:703 My Master, hear my voice;
+SHABBAT 2:704 let Your ears be attentive to the voice of my supplications.
+SHABBAT 2:705 If You God should take account of iniquities, my Master, who could survive?
+SHABBAT 2:706 For with You is forgiveness, in order that You be feared.
+SHABBAT 2:707 I hope for Adonoy, my soul hopes;
+SHABBAT 2:708 and for His word, I wait.
+SHABBAT 2:709 My soul [waits] for my Master more than the watchman [waits] for the morning, [more than] the watchman [waits] for the morning.
+SHABBAT 2:710 Wait, Israel, upon Adonoy, for with Adonoy there is loving-kindness, and with Him there is much redemption.
+SHABBAT 2:711 And He will redeem Israel from all its iniquities.
+SHABBAT 2:712 [The Half-Kaddish is recited by the Chazzan]
+SHABBAT 2:713 [It is called the Half-Kaddish, the final three verses of the complete Kaddish having been omitted.]
+SHABBAT 2:714 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 2:715 May His great Name be blessed forever and for all eternity.
+SHABBAT 2:716 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 2:717 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 2:718 [The Chazzan says:]
+SHABBAT 2:719 [Bless Adonoy Who is blessed.]
+SHABBAT 2:720 [The Congregation responds and the Chazzan repeats:]
+SHABBAT 2:721 [Blessed is Adonoy, Who is blessed]
+SHABBAT 2:722 [forever and ever.]
+SHABBAT 2:723 [For a more detailed exposition of these laws, see Metsudah Kitzur Shulchan Aruch, Vol. I, pp. 172-176.]
+SHABBAT 2:724 Blessed are You, Adonoy our God, King of the Universe, Former of light, Creator of darkness, Maker of peace, and Creator of all things.
+SHABBAT 2:725 All will thank You, all will praise You, and all will proclaim:
+SHABBAT 2:726 “There is none holy like Adonoy.”
+SHABBAT 2:727 All will exalt You, forever, Creator of all.
+SHABBAT 2:728 The Almighty Who opens each day the doors of the gates of the east and pierces the windows of the firmament;
+SHABBAT 2:729 Who brings the sun out of its place and the moon from its dwelling-place;
+SHABBAT 2:730 and illuminates the entire world and to its inhabitants, whom He created with [His] attribute of mercy.
+SHABBAT 2:731 He illuminates the earth and those who dwell on it with compassion, and in His goodness renews every day, continually, the work of creation.
+SHABBAT 2:732 How many are Your works, Adonoy;
+SHABBAT 2:733 You made them all with wisdom, the earth is full of Your possessions.
+SHABBAT 2:734 The King Who alone is exalted from then;
+SHABBAT 2:735 Who is praised, glorified, and uplifted from the beginning of time.
+SHABBAT 2:736 Eternal God— in Your abundant mercy, have compassion on us, Master Who is our strength, Rock Who is our stronghold, Shield of our deliverance, [Be] a stronghold for us.
+SHABBAT 2:737 There is none to be compared to You, and there is none other than You, nothing exists without You and who is like You?
+SHABBAT 2:738 There is none to be compared to You, Adonoy, our God, in this world;
+SHABBAT 2:739 and there is none beside You, our King in the life of the World to Come;
+SHABBAT 2:740 Nothing exists without You our Redeemer in the days of the Messiah;
+SHABBAT 2:741 and there will be none like You, our Deliverer, at the time of the resurrection of the dead.
+SHABBAT 3:1 [Shema and Its Blessings]
+SHABBAT 3:2 [Eil Adon]
+SHABBAT 3:3 Almighty, Master over all [created] works, Blessed is He and He is blessed by the mouth of every soul.
+SHABBAT 3:4 His greatness and goodness fill the world, perception and understanding surround His glory.
+SHABBAT 3:5 He is most high, over the holy chayos, and adorned in glory above the chariot;
+SHABBAT 3:6 merit and uprightness are before His throne, kindness and mercy fill His glory.
+SHABBAT 3:7 Good are the luminaries which our God created He formed them with perception, understanding, and wisdom, strength and power He put into them, to be rulers within the inhabited world.
+SHABBAT 3:8 Full of luster and radiating brightness, beautiful is their luster throughout the world, joyous in their rising and happy in their setting, they perform with reverence, the will of their Possessor.
+SHABBAT 3:9 Glory and honor, they give to His Name, jubilation and joyous song at the mention of His kingship.
+SHABBAT 3:10 He called to the sun and it shone with light, He saw and fashioned the form of the moon.
+SHABBAT 3:11 Praise [they] give Him, all hosts on high, glory and greatness [are given Him by] the serafim, the ofanim and the holy chayos.
+SHABBAT 3:12 To the Almighty, Who rested from all the creation.
+SHABBAT 3:13 On the Seventh Day, He elevated Himself and sat upon the throne of His honor.
+SHABBAT 3:14 With glory He enwrapped Himself for the day of rest, a delight, He called the Sabbath Day;
+SHABBAT 3:15 this is the praise of the Seventh Day— that on it, the Almighty rested from all His work.
+SHABBAT 3:16 The Seventh Day [itself] offers praise and says:
+SHABBAT 3:17 “A Psalm, a song by the Sabbath Day:
+SHABBAT 3:18 ‘It is good to give thanks to Adonoy.'”
+SHABBAT 3:19 Therefore glorify and bless the Almighty all beings that He has formed;
+SHABBAT 3:20 praise, esteem, greatness and honor will they give to the Almighty, King, Creator of all, Who apportions rest to His people Israel, in His holiness on the holy Shabbos Day.
+SHABBAT 3:21 Your Name, Adonoy, our God will be sanctified, and Your mention, our King, will be glorified in the heavens above and on the earth below.
+SHABBAT 3:22 Be blessed, our Deliverer for the praiseworthy work of Your hands and for the light-giving luminaries which You formed —they will glorify You forever.
+SHABBAT 3:23 [When Yom Tov occurs on weekdays, say:]
+SHABBAT 3:24 He illuminates the earth [and provides light] for those who dwell on it with compassion;
+SHABBAT 3:25 and in His goodness renews every day, continually, the work of creation.
+SHABBAT 3:26 How many are Your works, Adonoy;
+SHABBAT 3:27 You made them all with wisdom, the earth is full of Your possessions.
+SHABBAT 3:28 The King Who alone is exalted from then, Who is praised and glorified and uplifted, from the beginning of time.
+SHABBAT 3:29 Eternal God, in Your abundant mercy, have compassion on us, Master, Who is our strength, Rock, Who is our stronghold Shield, of our deliverance, [Be] a stronghold for us.
+SHABBAT 3:30 The blessed Almighty, great in knowledge, prepared and made the rays of the sun.
+SHABBAT 3:31 [The] Good [One] created [everything] for the glory of His Name:
+SHABBAT 3:32 the luminaries He set around His strength (His throne).
+SHABBAT 3:33 The chiefs of His hosts are holy beings, the exalters of Shadai continually recount the glory of the Almighty and His holiness.
+SHABBAT 3:34 Be Blessed, Adonoy, our God, in the heavens above and on earth below for the excellent works of Your hands, and for the light-giving luminaries which You formed;
+SHABBAT 3:35 they will glorify You forever.
+SHABBAT 3:36 Be blessed eternally our Former, our King, and our Redeemer—Creator of holy beings.
+SHABBAT 3:37 Praised be Your Name forever, our King, Who forms ministering angels;
+SHABBAT 3:38 and Whose ministering angels all stand at the height of the Universe, and proclaim with reverence, in unison aloud the words of the living God, King of the Universe.
+SHABBAT 3:39 All of them are beloved, all of them are pure, all of them are mighty;
+SHABBAT 3:40 all are holy and all of them perform with awe and reverence the will of their Possessor.
+SHABBAT 3:41 And they all open their mouths in holiness and purity, with song and music, and they bless, and praise, and glorify, and revere, and sanctify, and proclaim the sovereignty of—
+SHABBAT 3:42 the Name of the Almighty, the King, the Great, the Mighty, the awesome One;
+SHABBAT 3:43 holy is He.
+SHABBAT 3:44 And they all take upon themselves the yoke of Divine sovereignty one from the other, and lovingly give leave to one another to sanctify their Former in a spirit of serenity with clear speech and pleasantness, all exclaim Kedushah in unison, with awe, and reverently exclaim:
+SHABBAT 3:45 “Holy, holy, holy
+SHABBAT 3:46 [is Adonoy of Hosts,]
+SHABBAT 3:47 the fullness of all the earth is His glory.”
+SHABBAT 3:48 And the Ofanim and the holy Chayos, with a mighty sound rise toward the Serafim.
+SHABBAT 3:49 Facing them, they offer praise and say,
+SHABBAT 3:50 “Blessed is the glory of Adonoy from His place.”
+SHABBAT 3:51 To the Blessed Almighty, they offer pleasant melodies;
+SHABBAT 3:52 to the King, the Almighty, [Who is] living and enduring, they utter hymns and make praises heard.
+SHABBAT 3:53 For He alone, exalted and holy is the Performer of mighty deeds, Maker of new things;
+SHABBAT 3:54 Master of battles, Sower of acts of righteousness, Causer of deliverance to sprout forth;
+SHABBAT 3:55 Creator of cures.
+SHABBAT 3:56 Awesome in praise, Master of wonders,
+SHABBAT 3:57 He renews in His goodness, each day, continuously, the work of creation,
+SHABBAT 3:58 as it is said: “[Give thanks to Him] Who makes the great luminaries,”
+SHABBAT 3:59 for His kindness is everlasting.”
+SHABBAT 3:60 (and He fashioned the luminaries, bringing joy to the world He created) Shine a new light upon Zion, and may we all soon be privileged to [enjoy] its brightness.
+SHABBAT 3:61 Blessed are You, Adonoy, Former of the luminaries.
+SHABBAT 3:62 [With] everlasting love You have loved us Adonoy, our God;
+SHABBAT 3:63 [With] great and abundant pity have You pitied us.
+SHABBAT 3:64 Our Father, our King!
+SHABBAT 3:65 for the sake of your great Name and for the sake of our forefathers who trusted in You, and whom You taught statutes of life, carry out your will with a perfect heart, so too, be gracious to us and teach us.
+SHABBAT 3:66 Our Father, merciful Father, Who acts with compassion have compassion on us and put into our hearts to understand, to comprehend, and to be intellectually creative, to listen, to learn, and to teach, to preserve, to practice, and to fulfill all the words of instruction in Your Torah with love.
+SHABBAT 3:67 And enlighten our eyes in Your Torah, and cause our hearts to hold fast to Your commandments, and unify our hearts to love and fear Your Name;
+SHABBAT 3:68 and may we not be subject to shame, disgrace or stumbling forever for in Your holy Name— great, mighty and awesome— have we trusted;
+SHABBAT 3:69 may we exult and rejoice in Your deliverance.
+SHABBAT 3:70 And may Your mercy Adonoy our God, and Your abundant kindness never forsake us.
+SHABBAT 3:71 Hasten and bring upon us blessing and peace quickly from the four corners of the earth break the yoke of the nations from our neck and speedily lead us upright to our land.
+SHABBAT 3:72 Because, You are the Almighty, Who performs acts of deliverance, and You have chosen us from among all peoples and tongues, and You have brought us near our king to Your great Name, forever in truth;
+SHABBAT 3:73 with love, that we may give thanks to You, and proclaim Your Oneness, with love.
+SHABBAT 3:74 and love Your Name.
+SHABBAT 3:75 Blessed are You, Adonoy, Who chooses His people Israel with love.
+SHABBAT 3:76 [Recitation of Shema]
+SHABBAT 3:77 [The following three words should be said when praying without aminyan:]
+SHABBAT 3:78 (Almighty, faithful King)
+SHABBAT 3:79 [Hear, Israel:]
+SHABBAT 3:80 [Adonoy is our God,]
+SHABBAT 3:81 Adonoy is One.
+SHABBAT 3:82 [The following three lines are to be said silently:]
+SHABBAT 3:83 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+SHABBAT 3:84 And you shall love Adonoy your God with all your heart and with all your soul and with all your possessions.
+SHABBAT 3:85 And these words which I command you today, shall be upon your heart.
+SHABBAT 3:86 And you shall teach them sharply to your children.
+SHABBAT 3:87 And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+SHABBAT 3:88 And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes.
+SHABBAT 3:89 And you shall write them upon the doorposts of your house and upon your gateways.
+SHABBAT 3:90 And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts and with your entire souls—
+SHABBAT 3:91 that I will give rain for your land in its proper time, the early (autumn) rain and the late (spring) rain;
+SHABBAT 3:92 and you will harvest your grain and your wine and your oil.
+SHABBAT 3:93 And I will put grass in your fields for your cattle, and you will eat and be satisfied.
+SHABBAT 3:94 Beware lest your hearts be swayed and you turn astray, and you worship alien gods and bow to them.
+SHABBAT 3:95 And Adonoy's fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce;
+SHABBAT 3:96 and you will perish swiftly from the good land which Adonoy gives you.
+SHABBAT 3:97 Place these words of Mine upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for totafos between your eyes.
+SHABBAT 3:98 And you shall teach them to your sons, to speak them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+SHABBAT 3:99 And you shall write them upon the doorposts of your house and upon your gateways.
+SHABBAT 3:100 In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.
+SHABBAT 3:101 And Adonoy spoke to Moses saying:
+SHABBAT 3:102 Speak to the children of Israel, and tell them to make for themselves fringes on the corners of their garments throughout their generations;
+SHABBAT 3:103 and they will place with the fringes of each corner a thread of blue.
+SHABBAT 3:104 And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy, and you will perform them;
+SHABBAT 3:105 and you will not turn aside after your hearts and after your eyes which cause you to go astray.
+SHABBAT 3:106 In order that you will remember and perform all My commandments;
+SHABBAT 3:107 and you will be holy unto your God.
+SHABBAT 3:108 I am Adonoy, your God, Who brought you out of the land of Egypt to be your God:
+SHABBAT 3:109 I am Adonoy, your God—
+SHABBAT 3:110 is true—
+SHABBAT 3:111 [The Chazzan repeats:]
+SHABBAT 3:112 Adonoy, your God, is true.
+SHABBAT 3:113 —and firm, certain and enduring, upright and faithful, beloved and cherished, desired and pleasant, awesome and mighty, correct80 and acceptable, good and beautiful is this [affirmation] to us for all eternity.
+SHABBAT 3:114 It is true, that the God of the Universe, is our King, the Stronghold of Jacob is the Shield of our deliverance.
+SHABBAT 3:115 Throughout the generations He endures and His Name endures, and His throne is confirmed;
+SHABBAT 3:116 and His sovereignty and His faithfulness endure forever.
+SHABBAT 3:117 His words are alive and enduring, faithful and desirable forever and to all eternity;
+SHABBAT 3:118 for our fathers and for us, for our children and for our generations, and for all generations of the seed of Israel, Your servants.
+SHABBAT 3:119 Upon the first and upon the last, [generations] [it is] a matter that is good and everlasting.
+SHABBAT 3:120 It is true and faithful, a Law that will never be abrogated.
+SHABBAT 3:121 Truly you Adonoy, are our God, and the God of our fathers, our King the King of our fathers, our Redeemer, Redeemer of our fathers, our Former, Rock of our deliverance;
+SHABBAT 3:122 our Liberator and our Saver which is Your Name from old, and we have no other God besides You, ever.
+SHABBAT 3:123 The help of our fathers You have always been.
+SHABBAT 3:124 A Shield and a Deliverer to them and their children after them in every generation.
+SHABBAT 3:125 The heights of the universe, is Your habitation, and Your judgments and Your righteousness [reach] to the ends of the earth.
+SHABBAT 3:126 Truly fortunate is man who heeds Your commandments;
+SHABBAT 3:127 and Your Torah and Your word he takes to his heart.
+SHABBAT 3:128 Truly, You are the Master of Your people and a mighty King to defend their cause.
+SHABBAT 3:129 for the fathers and [their] sons:
+SHABBAT 3:130 Truly, You are First and You are Last, and besides You we have no king, redeemer, or deliverer.
+SHABBAT 3:131 Truly Your redeemed us from Egypt.
+SHABBAT 3:132 Adonoy, our God, from the house of bondage You liberated us.
+SHABBAT 3:133 All their firstborn You slew, and Israel, Your firstborn, You redeemed.
+SHABBAT 3:134 The Sea of Reeds, You split for them, and the wicked, You drowned.
+SHABBAT 3:135 You caused the beloved ones to pass through, while the waters covered their enemies;
+SHABBAT 3:136 not one of them remained.
+SHABBAT 3:137 Because of this, the beloved ones praised and exalted the Almighty;
+SHABBAT 3:138 and the beloved ones offered hymns, songs, and praises, blessings and thanksgiving to the King, the Almighty, [Who is] living and enduring.
+SHABBAT 3:139 (He is) exalted and uplifted, great and awesome;
+SHABBAT 3:140 He humbles the haughty to the ground.
+SHABBAT 3:141 and raises the lowly, to the heights.
+SHABBAT 3:142 He frees the captives and redeems the humble, (and) helps the impoverished, and He answers His people Israel when they cry out to Him.
+SHABBAT 3:143 Praises to the most high Almighty their redeemer, blessed is He,91 and He is blessed.
+SHABBAT 3:144 Moses and the Children of Israel sang a song to You with great joy, and they all proclaimed:
+SHABBAT 3:145 “Who is like You among the mighty, Adonoy!
+SHABBAT 3:146 Who is like You— [You are] adorned in holiness, awesome in praise, performing wonders!”
+SHABBAT 3:147 With a new song the redeemed people praised Your great Name at the seashore!
+SHABBAT 3:148 All of them in unison gave thanks and proclaimed Your sovereignty, and said:
+SHABBAT 3:149 “Adonoy will reign forever and ever.”
+SHABBAT 3:150 Rock of Israel, arise to the aid of Israel, and liberate Judah and Israel as You promised.
+SHABBAT 3:151 Our Redeemer— ‘Adonoy of hosts' is His Name, the Holy One of Israel
+SHABBAT 3:152 Blessed are You, Adonoy, Who redeemed Israel.
+SHABBAT 4:1 [Amidah — Shacharit]
+SHABBAT 4:2 [Amidah for Shabbos Morning]
+SHABBAT 4:3 [THE VIRTUE OF OUR FOREFATHERS]
+SHABBAT 4:4 My Master, open my lips, and my mouth will declare Your praise.
+SHABBAT 4:5 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+SHABBAT 4:6 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 4:7 Remember us for life King, Who desires life;
+SHABBAT 4:8 and inscribe us in the Book of Life, for Your sake, Living God.)
+SHABBAT 4:9 King, Helper, and Deliverer and Shield.
+SHABBAT 4:10 Blessed are You, Adonoy, Shield of Abraham.
+SHABBAT 4:11 [DIVINE MIGHT]
+SHABBAT 4:12 You are mighty forever, my Master;
+SHABBAT 4:13 You are the Resurrector of the dead the powerful One to deliver us.
+SHABBAT 4:14 [From theMusaf of the first day of Pesach until theMusaf of Shemini Atzeres you should say:]
+SHABBAT 4:15 [He causes the dew to descend.]
+SHABBAT 4:16 [(From theMusaf of Shemini Atzeres until theMusaf of the first day of Pesach you should say:]
+SHABBAT 4:17 [Causer of the wind to blow]
+SHABBAT 4:18 [and of the rain to fall.)]
+SHABBAT 4:19 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+SHABBAT 4:20 Who is like You, Master of mighty deeds, and who can be compared to You?
+SHABBAT 4:21 King Who causes death and restores life, and causes deliverance to sprout forth.
+SHABBAT 4:22 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 4:23 Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
+SHABBAT 4:24 And You are faithful to restore the dead to life.
+SHABBAT 4:25 Blessed are You, Adonoy, Resurrector of the dead.
+SHABBAT 4:26 [When the Chazzan repeats the Shemoneh Esrei, the Kedushah is said here.]
+SHABBAT 4:27 [Kedushah]
+SHABBAT 4:28 [The Congregation says and the Chazzan repeats:]
+SHABBAT 4:29 We will hallow and revere You as [with] the sweet words of the company of the holy Seraphim who thrice repeat “holy” unto You, as is written by the hand of Your prophet, “And they called to one another and said:
+SHABBAT 4:30 [‘Holy, holy, holy]
+SHABBAT 4:31 [is Adonoy of hosts,]
+SHABBAT 4:32 the fullness of all the earth is His glory.'”
+SHABBAT 4:33 Facing them, they offer praise and say:
+SHABBAT 4:34 Then, with the sound of great rushing, mighty and strong, they make their voice heard, raising themselves up toward the Serafim, Facing them, they offer praise and say:
+SHABBAT 4:35 [Congregation says and Chazzan repeats]
+SHABBAT 4:36 “Blessed is the glory of Adonoy
+SHABBAT 4:37 [from its place.”]
+SHABBAT 4:38 From Your place, our King, You will appear and reign over us, for we yearn for You— When will You reign in Zion?
+SHABBAT 4:39 Soon, in our days, forever may You dwell [there].
+SHABBAT 4:40 You will be exalted and sanctified within Jerusalem, Your city for all generations and for all eternity.
+SHABBAT 4:41 May our eyes behold Your kingship, as it is said in the songs of Your might by David, the anointed of Your righteousness:
+SHABBAT 4:42 [Congregation says and Chazzan repeats:]
+SHABBAT 4:43 “Adonoy will reign forever;
+SHABBAT 4:44 [Your God, Zion, throughout all generations!]
+SHABBAT 4:45 [Praise God.”]
+SHABBAT 4:46 [DIVINE SANCTIFICATION]
+SHABBAT 4:47 You are holy and Your Name is holy and holy beings praise You every day, forever.
+SHABBAT 4:48 [Between Rosh Hashanah and Yom Kippur continue at the asterisk (*) below.]
+SHABBAT 4:49 Blessed are You, Adonoy, the Almighty, the Holy One.
+SHABBAT 4:50 *Blessed are You, Adonoy, the King, the Holy One.
+SHABBAT 4:51 []
+SHABBAT 4:52 Moses will rejoice with the gift that was his portion, for a faithful servant You called him.
+SHABBAT 4:53 A crown of glory upon his head You placed when he stood before You on Mount Sinai;
+SHABBAT 4:54 and two tablets of stone he brought down in his hand, upon which is written [the command] to preserve the Sabbath, and so it is written in Your Torah:
+SHABBAT 4:55 “And the Children of Israel shall preserve the Sabbath, to maintain the Sabbath for their generations as an everlasting covenant.
+SHABBAT 4:56 Between Me and between the Children of Israel, it is a sign for all time that in six days Adonoy made the heavens and the earth, and on the seventh day He abstained from work, and rested.”
+SHABBAT 4:57 And You, Adonoy, our God, did not give it to the nations of the lands;
+SHABBAT 4:58 nor did You give it as an inheritance our King, to worshippers of idols, nor in its rest do the uncircumcised dwell.
+SHABBAT 4:59 For only to Israel, Your people, did You give it in love— to the seed of Jacob whom You chose.
+SHABBAT 4:60 They shall rejoice in Your kingship— those who preserve the Sabbath and call it a delight.
+SHABBAT 4:61 The people who sanctify the seventh [day] will all be satisfied and delighted from Your goodness.
+SHABBAT 4:62 And in the seventh [day], You took pleasure and You hallowed it.
+SHABBAT 4:63 “Most desirable of days,” You called it— a commemoration of the work of creation.
+SHABBAT 4:64 Our God, and God of our fathers, be pleased with our rest, sanctify us with Your commandments and give us our share in Your Torah;
+SHABBAT 4:65 satisfy us from Your goodness and gladden us with Your deliverance, and purify our hearts to serve You in truth.
+SHABBAT 4:66 And give us as our inheritance, Adonoy our God, in love and in pleasure Your holy Sabbath;
+SHABBAT 4:67 and may Israel rest thereon— the sanctifiers of Your Name—
+SHABBAT 4:68 Blessed are You Adonoy, Sanctifier of the Sabbath.
+SHABBAT 4:69 [PRAYER FOR RETURN OF DIVINE SERVICE]
+SHABBAT 4:70 Be pleased, Adonoy, our God, with Your people Israel and their prayer, and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+SHABBAT 4:71 and accept their prayer, lovingly and willingly.
+SHABBAT 4:72 And may You always find pleasure with the service of Your people, Israel.
+SHABBAT 4:73 [On a regular Shabbos, continue, “And may our eyes,” on p. 000]
+SHABBAT 4:74 [(On Rosh Chodesh and on Chol HaMoed, the following prayer is added:]
+SHABBAT 4:75 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+SHABBAT 4:76 the remembrance of our fathers;
+SHABBAT 4:77 the remembrance of the Messiah the son of David, Your servant;
+SHABBAT 4:78 the remembrance of Jerusalem, city of Your Sanctuary;
+SHABBAT 4:79 and the remembrance of Your entire people, the House of Israel, before You, for survival, for well-being, for favor, kindliness, compassion, for life and peace on this day of:
+SHABBAT 4:80 Rosh Chodesh the Festival of Matzos the Festival of Sukkos Remember us Adonoy, our God on this day for well-being;
+SHABBAT 4:81 be mindful of us on this day for blessing, and deliver us for life.
+SHABBAT 4:82 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+SHABBAT 4:83 for to You our eyes are directed because You are the Almighty Who is King, Gracious, and Merciful.
+SHABBAT 4:84 And may our eyes behold Your merciful return to Zion.
+SHABBAT 4:85 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+SHABBAT 4:86 [THANKSGIVING]
+SHABBAT 4:87 [At the words, We are thankful,bend forward; at Adonoy return to an upright position.]
+SHABBAT 4:88 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+SHABBAT 4:89 Rock of our lives, the Shield of our deliverance, You are in every generation.
+SHABBAT 4:90 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand.
+SHABBAT 4:91 And for our souls which are entrusted to You, and for Your miracles of every day with us and for Your wonders and benefactions at all times— evening, morning and noon.
+SHABBAT 4:92 (You are) The Beneficent One— for Your compassion is never withheld;
+SHABBAT 4:93 And (You are) the Merciful One— for Your kindliness never ceases;
+SHABBAT 4:94 we have always placed our hope in You.
+SHABBAT 4:95 We are thankful to You, that You Adonoy are our God and God of our fathers, God of all flesh, Our Creator, Creator of the Beginning.
+SHABBAT 4:96 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+SHABBAT 4:97 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes and to do Your will, and to serve You wholeheartedly for we are thankful to You.
+SHABBAT 4:98 Blessed is the Almighty to Whom all thanks are due.
+SHABBAT 4:99 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, and for the wars that You performed for our fathers in those days at this season.
+SHABBAT 4:100 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons.
+SHABBAT 4:101 When the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy stood by them in their time of distress, You defended their cause, You judged their grievances, You avenged them.
+SHABBAT 4:102 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+SHABBAT 4:103 And You made Yourself a great and sanctified Name in Your world.
+SHABBAT 4:104 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+SHABBAT 4:105 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+SHABBAT 4:106 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+SHABBAT 4:107 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 4:108 Inscribe for a good life all the children of Your covenant.)
+SHABBAT 4:109 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+SHABBAT 4:110 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+SHABBAT 4:111 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+SHABBAT 4:112 [To be said by the Chazzan]
+SHABBAT 4:113 Birkas Kohanim Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the kohanim, Your holy people;
+SHABBAT 4:114 as it is said:
+SHABBAT 4:115 Adonoy bless you and guard you.
+SHABBAT 4:116 Adonoy shine His countenance upon you and be gracious unto you.
+SHABBAT 4:117 Adonoy turn His countenance toward you and grant you peace.
+SHABBAT 4:118 [After Birkas Kohanim the congregation says:]
+SHABBAT 4:119 Mighty One on high who dwells in might, You are peace and Your Name is peace.
+SHABBAT 4:120 May it be Your will that You grant us and all of Your people, the House of Israel life and blessing for a safeguard to peace.
+SHABBAT 4:121 [PRAYER FOR PEACE]
+SHABBAT 4:122 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+SHABBAT 4:123 Bless us, our Father, all of us as one with the light of Your countenance.
+SHABBAT 4:124 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+SHABBAT 4:125 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+SHABBAT 4:126 [*(Between Rosh Hashanah and Yom Kippur, continue here:)]
+SHABBAT 4:127 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+SHABBAT 4:128 we and all Your people, the House of Israel for a good life and peace.
+SHABBAT 4:129 [If you forget to say this you need not go back and repeat it.]
+SHABBAT 4:130 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+SHABBAT 4:131 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT 4:132 My God, guard my tongue from evil and my lips from speaking deceitfully.
+SHABBAT 4:133 To those who curse me, may my soul be unresponsive;
+SHABBAT 4:134 and let my soul be like dust to all.
+SHABBAT 4:135 Open my heart to Your Torah and let my soul pursue Your commandments.
+SHABBAT 4:136 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+SHABBAT 4:137 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+SHABBAT 4:138 and save me from the evil inclination, and help me be humble and any modest.
+SHABBAT 4:139 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+SHABBAT 4:140 Gather our exiles, redeem Your people, rejoice Your congregation).
+SHABBAT 4:141 Act for the sake of Your Name.
+SHABBAT 4:142 Act for the sake of Your right hand.
+SHABBAT 4:143 Act for the sake of Your Torah.
+SHABBAT 4:144 Act for the sake of Your holiness.
+SHABBAT 4:145 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+SHABBAT 4:146 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+SHABBAT 4:147 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT 4:148 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+SHABBAT 4:149 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+SHABBAT 4:150 And there we will serve You reverently as in the days of old, and in earlier years.
+SHABBAT 4:151 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+SHABBAT 4:152 [On a regular Shabbos the Chazzan recites the following Kaddish:]
+SHABBAT 4:153 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 4:154 May His great Name be blessed forever and for all eternity.
+SHABBAT 4:155 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 4:156 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 4:157 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+SHABBAT 4:158 And say, Amein.
+SHABBAT 4:159 May there be abundant peace from heaven and life for us and for all Israel, —and say Amein.
+SHABBAT 4:160 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+SHABBAT 4:161 Today is the holy Sabbath on which the Levites used to recite in the Holy Temple:
+SHABBAT 4:162 A psalm, a song for the Sabbath day.
+SHABBAT 4:163 It is good to thank Adonoy, and sing praise to Your Name, Most High.
+SHABBAT 4:164 To relate Your kindliness in the morning, and Your faithfulness in the nights.
+SHABBAT 4:165 Upon a ten-stringed instrument and lute, in meditation upon the harp.
+SHABBAT 4:166 For You have given me joy, Adonoy, with Your deeds, at the work of Your hands I sing joyously.
+SHABBAT 4:167 How great are Your works, Adonoy;
+SHABBAT 4:168 how infinitely profound are Your thoughts.
+SHABBAT 4:169 An empty-headed man cannot know, nor does a fool understand this:
+SHABBAT 4:170 When the wicked bloom like grass, and all the evildoers blossom— it is so that they may be destroyed forever.
+SHABBAT 4:171 But You will remain on high forever Adonoy.
+SHABBAT 4:172 For behold, Your enemies, Adonoy;
+SHABBAT 4:173 for behold, Your enemies shall perish;
+SHABBAT 4:174 dispersed shall be all evildoers.
+SHABBAT 4:175 You uplifted my horn like that of a unicorn;
+SHABBAT 4:176 I am saturated with fresh oil.
+SHABBAT 4:177 My eye has seen [the defeat of] those who spy on me;
+SHABBAT 4:178 of the wicked who rise against me, my ears have heard [that they are doomed].
+SHABBAT 4:179 The righteous will blossom like a date palm, like a cedar in Lebanon, he will grow tall.
+SHABBAT 4:180 Planted in the House of Adonoy, in the courtyards of our God they will blossom.
+SHABBAT 4:181 They will still be fruitful in old age;
+SHABBAT 4:182 they will be full of sap and freshness.
+SHABBAT 4:183 To declare that Adonoy is upright;
+SHABBAT 4:184 He is my Stronghold;
+SHABBAT 4:185 in Whom there is no injustice.
+SHABBAT 4:186 [The Mourner's Kaddish (p. 000) is recited here.]
+SHABBAT 4:187 By David:
+SHABBAT 4:188 Adonoy is my light and my salvation, whom shall I fear?
+SHABBAT 4:189 Adonoy is the strength of my life, of whom shall I be afraid?
+SHABBAT 4:190 When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall.
+SHABBAT 4:191 If an army should encamp against me, my heart would not fear;
+SHABBAT 4:192 if war were to rise against me in this I trust.
+SHABBAT 4:193 One thing I request of Adonoy, [only] that shall I seek:
+SHABBAT 4:194 that I may dwell in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary.
+SHABBAT 4:195 For He will hide me in His Tabernacle on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me.
+SHABBAT 4:196 And now my head is raised high above my enemies around me;
+SHABBAT 4:197 and I will offer in His Tent, sacrifices [accompanied] with trumpets of joy;
+SHABBAT 4:198 I will sing and chant to Adonoy.
+SHABBAT 4:199 Adonoy, hear my voice when I call;
+SHABBAT 4:200 be gracious to me and answer me.
+SHABBAT 4:201 Of You, my heart has said, “Seek My Presence”;
+SHABBAT 4:202 Your Presence, Adonoy I will seek.
+SHABBAT 4:203 Conceal not Your Presence from me, do not turn away Your servant in anger.
+SHABBAT 4:204 You have been my help;
+SHABBAT 4:205 neither cast me off nor abandon me, God of my deliverance.
+SHABBAT 4:206 Altough my father and mother abandon me, Adonoy will gather me up.
+SHABBAT 4:207 Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchful foes.
+SHABBAT 4:208 Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence.
+SHABBAT 4:209 Had I not believed that I would see the goodness of Adonoy in the land of living.
+SHABBAT 4:210 Hope to Adonoy, be strong and He will give you courage;
+SHABBAT 4:211 and hope to Adonoy.
+SHABBAT 5:1 [Torah Reading]
+SHABBAT 5:2 [Va'yehi Binsoa]
+SHABBAT 5:3 Unto you it was made perceptible so that you might know that Adonoy is God, there is nothing else aside from Him.
+SHABBAT 5:4 There is none like You among gods, my master, and nothing like Your works.
+SHABBAT 5:5 Your kingship is the kingship for all worlds and Your dominion is in every generation.
+SHABBAT 5:6 Adonoy is King, Adonoy was King, Adonoy will be King forever and ever.
+SHABBAT 5:7 Adonoy will give strength to His people Adonoy will bless His people with peace.
+SHABBAT 5:8 Father of compassion!
+SHABBAT 5:9 Do good, as You see fit, to Zion.
+SHABBAT 5:10 May You rebuild the walls of Jerusalem.
+SHABBAT 5:11 For in You alone do we trust, King, Almighty, Exalted and Uplifted, Master of worlds.
+SHABBAT 5:12 [When the Holy Ark is opened, the following is said:]
+SHABBAT 5:13 And whenever the Ark traveled Moses would say: “Rise, Adonoy and let Your enemies be scattered, and those who hate You, flee before You.”
+SHABBAT 5:14 For from Zion will go forth the Torah, and the word of Adonoy from Jerusalem.
+SHABBAT 5:15 Blessed is He Who gave the Torah to His people Israel in His holiness.
+SHABBAT 5:16 [When Yom Tov occurs on Weekdays say the following verse three times:]
+SHABBAT 5:17 Adonoy, Adonoy, Almighty, Compassionate, and Gracious, Slow to anger and Abounding in kindness and truth.
+SHABBAT 5:18 He preserves kindness for thousands of generations, forgiving iniquity, transgression and sin, and He cleanses [the penitent].
+SHABBAT 5:19 [and then add:]
+SHABBAT 5:20 Master of the Universe!
+SHABBAT 5:21 Fulfill the requests of my heart for good, gratify my wish, and grant my request.
+SHABBAT 5:22 Make me worthy— Your servant [mention your Hebrew name], son of Your maidservant [mention your mother's Hebrew name] and my wife, sons, and daughters, and all the members of my household, —to do Your will wholeheartedly.
+SHABBAT 5:23 Rescue us from the Evil Inclination, and grant us our share in Your Torah.
+SHABBAT 5:24 Make us worthy of Your Divine Presence resting upon us, and shine upon us the spirit of wisdom and understanding.
+SHABBAT 5:25 May there be fulfilled with us the verse that reads:
+SHABBAT 5:26 “And the spirit of Adonoy will rest upon him— the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of perception and fear of Adonoy.”
+SHABBAT 5:27 And so may it be Your will Adonoy, our God, and God of our fathers, to make us worthy to do good deeds [that are pleasing] in Your eyes, and to walk in the paths of the upright, before You.
+SHABBAT 5:28 Sanctify us with Your holiness that we may be worthy of good and long lives, and life in the World-to-Come.
+SHABBAT 5:29 Guard us from evil deeds and from evil times which assail the world.
+SHABBAT 5:30 And he who trusts in Adonoy, kindliness will surround him. Amein.
+SHABBAT 5:31 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT 5:32 [The following verse is then said three times:]
+SHABBAT 5:33 But as for me, may my prayer to You, Adonoy, be at a favorable time;
+SHABBAT 5:34 God, in the abundance of Your kindness, answer me with the truth of Your deliverance.
+SHABBAT 5:35 [The following prayer is said every Shabbos and on every Yom Tov]
+SHABBAT 5:36 [Berich Shemei]
+SHABBAT 5:37 Blessed is the Name of the Master of the Universe.
+SHABBAT 5:38 Blessed is Your crown and Your place.
+SHABBAT 5:39 May Your good will [be] with Your people Israel forever.
+SHABBAT 5:40 The redemption of Your right hand, show Your people in Your Holy Temple.
+SHABBAT 5:41 Bestow on us Your excellent light, and accept our prayer with compassion.
+SHABBAT 5:42 May it be Your will to prolong our lives in well-being.
+SHABBAT 5:43 Let me be counted among the righteous, so that You will have compassion on me and protect me and all that is mine, and all that belongs to Your people, Israel.
+SHABBAT 5:44 You are He Who nourishes all and maintains all;
+SHABBAT 5:45 You are He Who rules over all;
+SHABBAT 5:46 You are He Who rules over kings, and the kingdom is Yours.
+SHABBAT 5:47 I am a servant of the Holy One, blessed is He, I bow before Him and before the honor of His Torah at all times.
+SHABBAT 5:48 Not in man do I put my trust, nor do I rely on any angel;
+SHABBAT 5:49 but only in the God of heaven Who is the true God, Whose Torah is truth, Whose prophets are true, and Who performs many deeds of goodness and truth.
+SHABBAT 5:50 In Him I put my trust and to His holy, honored Name I utter praises.
+SHABBAT 5:51 May it be Your will to open my heart to Torah, and to fulfill the desires of my heart and of the heart of Your people Israel for goodness, for life, and for peace.
+SHABBAT 5:52 [The Chazzan takes the Torah and says the following verses, each of which is repeated by the congregation.]
+SHABBAT 5:53 [Hear Israel,]
+SHABBAT 5:54 [Adonoy is our God,]
+SHABBAT 5:55 [Adonoy is One.]
+SHABBAT 5:56 [One is our God,]
+SHABBAT 5:57 [great is our Master;]
+SHABBAT 5:58 [holy is His Name.]
+SHABBAT 5:59 [The Chazzan says:]
+SHABBAT 5:60 Declare the greatness of Adonoy with me, and let us exalt His Name together.
+SHABBAT 5:61 [The Congregation responds:]
+SHABBAT 5:62 Yours, Adonoy, is the greatness, the might, the glory, the victory, and the beauty, for everything in heaven and on earth [is Yours]; Yours, Adonoy, is the kingdom, and You are uplifted over all rulers.
+SHABBAT 5:63 Exalt Adonoy, our God and prostrate yourselves at His footstool, Holy is He.
+SHABBAT 5:64 Exalt Adonoy, Our God and prostrate yourselves at His holy mountain for Adonoy, our God, is holy.
+SHABBAT 5:65 May the Father of mercy have compassion on the people borne by Him, and may He remember the covenant with the patriarchs;
+SHABBAT 5:66 may He rescue our souls from evil times;
+SHABBAT 5:67 and may He rebuke the Evil Impulse from those who have been carried by Him;
+SHABBAT 5:68 and may He graciously grant us eternal survival;
+SHABBAT 5:69 and fulfill our requests in beneficent measure, [for] deliverance and compassion.
+SHABBAT 5:70 [When the Torah is unrolled, the Reader says:]
+SHABBAT 5:71 May He help, shield, and deliver all who take refuge in Him, and let us say: Amein.
+SHABBAT 5:72 Let us all ascribe greatness to our God and give honor to the Torah.
+SHABBAT 5:73 Let the Kohein come forward.
+SHABBAT 5:74 Arise, son of , the Kohein, Blessed is He Who gave the Torah to His people, Israel, in His holiness.
+SHABBAT 5:75 [The Congregation responds:]
+SHABBAT 5:76 And you who cling to Adonoy, Your God, are all alive today.
+SHABBAT 5:77 [(The following blessings are recited by every person called to the Torah.)]
+SHABBAT 5:78 [The Kohein walks up to the Torah and says:]
+SHABBAT 5:79 [Blessed Adonoy, Who is blessed.]
+SHABBAT 5:80 [The Congregation responds and the Kohein repeats:]
+SHABBAT 5:81 Blessed is Adonoy, Who is blessed, forever and ever.
+SHABBAT 5:82 [The Kohein says:]
+SHABBAT 5:83 Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah.
+SHABBAT 5:84 Blessed are You, Adonoy, Giver of the Torah.
+SHABBAT 5:85 [After the Torah is read, the Kohein says:]
+SHABBAT 5:86 Blessed are You, Adonoy our God, King of the Universe Who gave us the Torah of truth, and implanted eternal life within us.
+SHABBAT 5:87 Blessed are You, Adonoy, Giver of the Torah.
+SHABBAT 5:88 [Prayer on Behalf of the Oleh to Torah]
+SHABBAT 5:89 [Hebrew only in source]
+SHABBAT 5:90 [Prayer on Behalf of a Sick Person]
+SHABBAT 5:91 []
+SHABBAT 5:92 [Hebrew only in source]
+SHABBAT 5:93 []
+SHABBAT 5:94 Prayer on Behalf of a Woman After giving Birth to a Boy
+SHABBAT 5:95 Prayer on Behalf of a Woman After giving Birth to and the Naming of a Girl
+SHABBAT 5:96 [Birchas Hagomeil]
+SHABBAT 5:97 Blessed are You, Adonoy our God, King of the Universe, Who bestows goodness upon the guilty, Who has bestowed every goodness upon me.
+SHABBAT 5:98 [The congregation responds:]
+SHABBAT 5:99 He Who has bestowed goodness upon you, may He bestow every goodness upon you, forever.
+SHABBAT 5:100 Blessing by the father of a Bar Mitzvah
+SHABBAT 5:101 Blessed are You, Adonoy our God, King of the Universe, Who has released me from the punishment of this [boy].
+SHABBAT 5:102 This is the Torah which Moses placed before the children of Israel.
+SHABBAT 5:103 at Adonoy's command by the hand of Moses.
+SHABBAT 5:104 It is a tree of life to those who grasp to it, and those who support it are fortunate.
+SHABBAT 5:105 Its ways are ways of pleasantness, and all its paths are peace.
+SHABBAT 5:106 Long life is at its right, at its left, riches and honor.
+SHABBAT 5:107 Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it.
+SHABBAT 5:108 [Berachos for the Haftarah]
+SHABBAT 5:109 [Berachah recited before the reading of the Haftarah:]
+SHABBAT 5:110 Blessed are You, Adonoy our God, King of the Universe, Who chose good prophets, and was pleased with their words which were spoken in truth.
+SHABBAT 5:111 Blessed are You, Adonoy, Who chooses the Torah and Moses, His servant, and Israel, His people, and the prophets of truth and righteousness.
+SHABBAT 5:112 [Berachos recited after the reading of the Haftarah:]
+SHABBAT 5:113 Blessed are You, Adonoy our God, King of the Universe, Rock of all the worlds, Righteous in all generations, the Almighty, the Faithful One, Who says and does, Who speaks and fulfills, for all His words are true and right.
+SHABBAT 5:114 Dependable are You, Adonoy, our God, and dependable are Your words, and not one of Your words is ever retracted unfulfilled, for You are the Almighty, a King who is dependable and merciful.
+SHABBAT 5:115 Blessed are You, Adonoy, the Almighty Who is dependable in all His words.
+SHABBAT 5:116 Have compassion on Zion for it is the home of our life, and the one whose soul is humiliated, deliver speedily, in our days.
+SHABBAT 5:117 Blessed are You, Adonoy, Who causes Zion to rejoice with her children.
+SHABBAT 5:118 Cause us to rejoice, Adonoy, our God, with Elijah the prophet, Your servant, and with the kingdom of the House of David, Your anointed.
+SHABBAT 5:119 Speedily may he come and cause our heart to exult.
+SHABBAT 5:120 Upon his throne, no stranger shall sit, and others will no longer inherit his honor.
+SHABBAT 5:121 For by Your holy Name, You swore to him, that his light will never be extinguished.
+SHABBAT 5:122 Blessed are You, Adonoy, Shield of David.
+SHABBAT 5:123 [On Fast-days the berachos end here.]
+SHABBAT 5:124 [On Shabbos conclude with this berachah:]
+SHABBAT 5:125 For the Torah, for the Divine Service for the Prophets, and for this Sabbath Day which You gave us, Adonoy, our God, for holiness and for rest, for honor and for glory.
+SHABBAT 5:126 For all this, Adonoy, our God, we thank You, and bless You;
+SHABBAT 5:127 blessed be Your Name by the mouth of all the living continually forever.
+SHABBAT 5:128 Blessed are You, Adonoy, Sanctifier of the Sabbath.
+SHABBAT 5:129 [On Yom Tov conclude with this berachah:]
+SHABBAT 5:130 For the Torah, for the Divine Service for the Prophets.
+SHABBAT 5:131 [(If a Yom Tov occurs on Shabbos add:]
+SHABBAT 5:132 for this Sabbath Day)
+SHABBAT 5:133 and for this day of (choose the appropriate one:) the Festival of Matzos
+SHABBAT 5:134 the Festival of Shavuous
+SHABBAT 5:135 the Festival of Sukkos
+SHABBAT 5:136 the Festival of Shemini Atzeres
+SHABBAT 5:137 which You gave us, Adonoy, our God (on the Sabbath add: for holiness and for rest) for happiness and for joy, for honor and for glory.
+SHABBAT 5:138 For all this, Adonoy, our God we thank You and bless You;
+SHABBAT 5:139 blessed be Your Name by the mouth of all the living continually forever.
+SHABBAT 5:140 Blessed are You, Adonoy, Sanctifier of Israel and the Seasons.
+SHABBAT 5:141 [(On Shabbos and Yom Tov say:]
+SHABBAT 5:142 Sanctifier of Shabbos and Israel and the Seasons.)
+SHABBAT 5:143 [Yekum Purkon]
+SHABBAT 5:144 [The following three prayers are said only on Sabbath, they are not said on Yom Tov that occurs on weekdays.]
+SHABBAT 5:145 May there arise deliverance from Heaven— favor, kindliness, compassion, long life, ample sustenance, Heavenly assistance, physical health, good vision, and living, thriving children, children who will not interrupt nor desist from studying the words of the Torah—
+SHABBAT 5:146 For our masters, and our sages, the holy fellowships, in the land of Israel and in Babylonia.
+SHABBAT 5:147 For the heads of Torah assemblies, for the heads of the communities in exile, for the heads of the yeshivos, and for the judges in the gateways;
+SHABBAT 5:148 for all their disciples, and for all the disciples of their disciples, and for all who occupy themselves with Torah, the King of the Universe will bless them, prolong their lifespans, increase their days, and give length to their years.
+SHABBAT 5:149 And they will be delivered and saved from all distress and from all severe illness.
+SHABBAT 5:150 The Master in heaven, will help them at all times and at every season.
+SHABBAT 5:151 And let us say Amein.
+SHABBAT 5:152 May there arise deliverance from Heaven— favor, kindliness, compassion, long life, ample sustenance, Heavenly assistance, physical health, good vision, and living, thriving children, children who will not interrupt nor desist from studying the words of Torah—
+SHABBAT 5:153 for this entire holy congregation, adults, and children, infants and women.
+SHABBAT 5:154 The King of the Universe will bless you, prolong your lifespans, increase your days, and give length to your years.
+SHABBAT 5:155 And you will be delivered and saved from all distress and severe illness.
+SHABBAT 5:156 The Master in heaven, will help you at all times and at every season and let us say Amein.
+SHABBAT 5:157 He Who blessed our fathers, Abraham, Isaac and Jacob, will bless this entire holy congregation together with all the holy congregations, them, their wives and their sons and their daughters, and all that belong to them.
+SHABBAT 5:158 Whoever dedicates synagogues for prayer, and whoever enters them to pray, and whoever donates lamps for lighting, wine for Kiddush and Havdalah, food for wayfarers, charity for the poor;
+SHABBAT 5:159 and whoever occupies himself with the needs of the community— in a faithful manner— The Holy One, blessed is He, will pay them their reward, remove from them all sickness, heal their entire body, pardon all their iniquities, and send blessing, and success upon all the work of their hands, together with all of Israel, their brethren, and let us say, Amein.
+SHABBAT 5:160 [Prayer for the Government]
+SHABBAT 5:161 He Who grants deliverance to kings, and dominion to princes, His kingship is a kingship of all worlds;
+SHABBAT 5:162 He [Who] rescued David, His servant, from the evil sword, Who put a road through the sea, and a path amid the mighty waters;
+SHABBAT 5:163 may He bless, preserve, and guard, help, exalt, and make great, and raise high the President of these United States, and the Vice President.
+SHABBAT 5:164 May the Supreme King of kings in His mercy, sustain them in life and preserve them;
+SHABBAT 5:165 and from all distress, sorrow, and hurt, may He save them.
+SHABBAT 5:166 May the Supreme King of kings in His mercy, instill in their hearts compassion to do good with us and with all Israel.
+SHABBAT 5:167 In their days and in ours, may Judah be delivered and Israel dwell in security, and the Redeemer come to Zion.
+SHABBAT 5:168 May this be His will and let us say, Amein.
+SHABBAT 5:169 [Blessings of the New Month]
+SHABBAT 5:170 May it be Your will, Adonoy, our God and God of our fathers, to renew this [coming] month for us for goodness and blessing.
+SHABBAT 5:171 Grant us long life— a life of peace, a life of goodness, a life of blessing, a life of sustenance, a life of bodily vigor, a life in which there is fear of Heaven and fear of sin a life in which there is no shame or disgrace, a life of prosperity and honor, a life in which there will be
+SHABBAT 5:172 love of Torah and fear of Heaven, a life [in which] will be fulfilled the wishes of our hearts for goodness. Amein, Selah.
+SHABBAT 5:173 [The following prayer, is the actual blessing of the month. The Chazzan takes the Torah in his hands and declares:]
+SHABBAT 5:174 He Who performed miracles for our fathers, and redeemed them from slavery to freedom, may He redeem us soon and gather our dispersed from the four corners of the earth;
+SHABBAT 5:175 united in friendship is all of Israel!
+SHABBAT 5:176 And let us say, Amein.
+SHABBAT 5:177 The new month of (name the month), which will be on (name the day or days) will come to us and all Israel for goodness.
+SHABBAT 5:178 May He renew it, the Holy One, blessed is He, for us and for all His people, the House of Israel, for goodness and blessing for happiness and for rejoicing, for deliverance and for consolation, for plentiful sustenance, and support, for good life and for peace, for good tidings, and for good news, for rain at the proper time, for total recovery,
+SHABBAT 5:179 and for early redemption, and let us say, Amein.
+SHABBAT 5:180 [Av Horachamim]
+SHABBAT 5:181 Father of compassion, Who dwells on high, in His profound mercy, He will be compassionately mindful of the pious, the upright, and the blameless ones;
+SHABBAT 5:182 the holy communities who gave their lives for the sanctification of the Divine Name.
+SHABBAT 5:183 They were beloved and pleasant in their lifetime, and in their death are not parted [from Him].
+SHABBAT 5:184 They were swifter than eagles and stronger than lions to do the will of their Possessor and the desire of their Rock.
+SHABBAT 5:185 Our God will recall them favorably together with the other righteous of all time.
+SHABBAT 5:186 And will avenge the blood of His servants that has been shed.
+SHABBAT 5:187 As it is written in the Torah of Moses, the man of God, “Sing [you] nations, [the praise] of His people, for the blood of His servants will He avenge, and vengeance will He repay to His foes;
+SHABBAT 5:188 and His land will be atoned [with the atonement] of His people.”
+SHABBAT 5:189 And by the hands of Your servants, the Prophets, it is written saying:
+SHABBAT 5:190 “I will cleanse them [but] for their blood, I will not cleanse them, and Adonoy [still] dwells in Zion.”
+SHABBAT 5:191 And in the Holy Writings, it is said, “Why should the nations say, ‘Where is their God?'
+SHABBAT 5:192 Let it be known among the nations, before our eyes, the avenging of the blood of Your servants that has been shed.”
+SHABBAT 5:193 And it says, “For He Who is concerned for the blood[shed], He is mindful of them, He has not forgotten the cry of the humble.”
+SHABBAT 5:194 And it says:
+SHABBAT 5:195 “He will judge the nations [the battlefield will be] filled with [their] corpses.
+SHABBAT 5:196 He will crush heads on the earth many times.
+SHABBAT 5:197 From the brook by the wayside will He drink;
+SHABBAT 5:198 therefore [Israel] will hold its head high.
+SHABBAT 6:1 [Musaf and Closing Prayers]
+SHABBAT 6:2 [Ashrei]
+SHABBAT 6:3 Fortunate are those who dwell in Your house;
+SHABBAT 6:4 may they continue to praise You, Selah.
+SHABBAT 6:5 Fortunate is the people whose lot is thus;
+SHABBAT 6:6 fortunate is the people for whom Adonoy is their God.
+SHABBAT 6:7 A praise by David!
+SHABBAT 6:8 I will exalt You, my God, the King, and bless Your Name forever and ever.
+SHABBAT 6:9 Every day I will bless You and extol Your Name forever and ever.
+SHABBAT 6:10 Adonoy is great and highly extolled, and His greatness is unfathomable.
+SHABBAT 6:11 One generation to another will praise Your works and Your mighty acts they will declare.
+SHABBAT 6:12 The splendor of Your glorious majesty, and the words of Your wonders I will speak.
+SHABBAT 6:13 Of Your awesome might, they will speak and Your greatness I will recount.
+SHABBAT 6:14 Mention of Your bountifulness they will express, and in Your righteousness joyfully exult.
+SHABBAT 6:15 Adonoy is gracious and compassionate, slow to anger and great in kindliness.
+SHABBAT 6:16 Adonoy is good to all, His mercy encompasses all His works.
+SHABBAT 6:17 All Your works will thank You, Adonoy, and Your pious ones will bless You.
+SHABBAT 6:18 Of the honor of Your kingship, they will speak and Your might they will declare.
+SHABBAT 6:19 To reveal to men His mighty acts, and the glorious splendor of His kingship.
+SHABBAT 6:20 Your kingship is the kingship for all times, and Your dominion is in every generation.
+SHABBAT 6:21 Adonoy supports all the fallen, and straightens all the bent.
+SHABBAT 6:22 The eyes of all look expectantly to You, and You give them their food at its proper time.
+SHABBAT 6:23 You open Your hand and satisfy the desire of every living being.
+SHABBAT 6:24 Adonoy is just in all His ways, and benevolent in all His deeds.
+SHABBAT 6:25 Adonoy is near to all who call upon Him, to all who call upon Him in truth.
+SHABBAT 6:26 The will of those who fear Him He fulfills;
+SHABBAT 6:27 He hears their cry and delivers them.
+SHABBAT 6:28 Adonoy watches over all those who love Him, and will destroy all the wicked.
+SHABBAT 6:29 Praise of Adonoy, my mouth will declare, and all flesh will bless His holy Name forever and ever.
+SHABBAT 6:30 And we will bless God from now on forever.
+SHABBAT 6:31 Praise God.
+SHABBAT 6:32 [The Chazzan takes the Torah and says:]
+SHABBAT 6:33 They will praise the Name of Adonoy for His Name alone is exalted.
+SHABBAT 6:34 [The congregation then says:]
+SHABBAT 6:35 His majesty is over the earth and the skies.
+SHABBAT 6:36 He will raise the might of His people, [which is] praise for all His pious ones, for the Children of Israel, the people near to Him.
+SHABBAT 6:37 Praise God.
+SHABBAT 6:38 [On Shabbos say:]
+SHABBAT 6:39 A Psalm to David.
+SHABBAT 6:40 Ascribe to Adonoy—you sons of the mighty— ascribe to Adonoy glory and might.
+SHABBAT 6:41 Ascribe to Adonoy the glory due His Name, prostrate yourselves before Adonoy in the splendor of holiness.
+SHABBAT 6:42 Adonoy's voice is upon the waters.
+SHABBAT 6:43 Almighty of glory thunders, Adonoy is upon [the] many waters.
+SHABBAT 6:44 The voice of Adonoy is in power, the voice of Adonoy is in beauty.
+SHABBAT 6:45 The voice of Adonoy breaks cedars, Adonoy shatters the cedars of Lebanon.
+SHABBAT 6:46 He makes them leap like a calf, Lebanon and Sirion like unicorns.
+SHABBAT 6:47 The voice of Adonoy hews out flames of fire.
+SHABBAT 6:48 The voice of Adonoy makes the desert tremble, Adonoy makes the desert of Kadesh tremble.
+SHABBAT 6:49 The voice of Adonoy causes hinds to calve, and strips the forests bare;
+SHABBAT 6:50 and in His Sanctuary all proclaim [His] glory.
+SHABBAT 6:51 Adonoy sat enthroned (even) at the flood, Adonoy is enthroned as King forever.
+SHABBAT 6:52 Adonoy will give strength to His people;
+SHABBAT 6:53 Adonoy will bless His people with peace.
+SHABBAT 6:54 [When Yom Tov occurs on a weekday, continue:]
+SHABBAT 6:55 A Psalm of David:
+SHABBAT 6:56 the earth is Adonoy's and the fullness thereof, the inhabited world and those who dwell in it.
+SHABBAT 6:57 For He founded it upon the seas, and established it upon rivers.
+SHABBAT 6:58 Who may ascend the mountain of Adonoy, and who may stand in the place of His holiness?
+SHABBAT 6:59 The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.
+SHABBAT 6:60 He will bear Adonoy's blessing and righteousness from the God of his deliverance.
+SHABBAT 6:61 This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob, selah.
+SHABBAT 6:62 Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter.
+SHABBAT 6:63 Who is this King of Glory?
+SHABBAT 6:64 Adonoy, strong and mighty;
+SHABBAT 6:65 Adonoy, the Mighty One in battle.
+SHABBAT 6:66 Lift up your heads, gates, and lift up, entranceways to eternity, so that the King of Glory may enter.
+SHABBAT 6:67 Who is He, this King of Glory?
+SHABBAT 6:68 Adonoy of hosts, He is the King of Glory, selah.
+SHABBAT 6:69 [As the Torah is returned to the Ark the following is said:]
+SHABBAT 6:70 And when it rested, he would say:
+SHABBAT 6:71 Return, Adonoy, to the myriads and thousands of Israel.
+SHABBAT 6:72 Arise, Adonoy unto Your resting place, You and the Ark of Your strength.
+SHABBAT 6:73 Let Your priests clothe themselves in righteousness, and let Your devoted ones sing in joy.
+SHABBAT 6:74 For the sake of David, Your servant, do not reject Your anointed.
+SHABBAT 6:75 For I have given you good instruction, do not forsake My Torah.
+SHABBAT 6:76 It is a tree of life to those who grasp it, and those who support it are fortunate.
+SHABBAT 6:77 Its ways are ways of pleasantness and all its paths are peace.
+SHABBAT 6:78 Cause us to return to You, Adonoy, and we shall return;
+SHABBAT 6:79 renew our days as of old.
+SHABBAT 6:80 [The Chazzan recites the Half-Kaddish:]
+SHABBAT 6:81 Exalted and sanctified be His great Name in the world which He created according to His will, and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+SHABBAT 6:82 in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 6:83 May His great Name be blessed forever and for all eternity.
+SHABBAT 6:84 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 6:85 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 6:86 [Amidah]
+SHABBAT 6:87 “When I proclaim Adonoy's Name attribute greatness to our God.”
+SHABBAT 6:88 My Master open my lips and my mouth will declare Your praise.
+SHABBAT 6:89 [THE VIRTUE OF OUR FOREFATHERS]
+SHABBAT 6:90 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+SHABBAT 6:91 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 6:92 Remember us for life King, Who desires life;
+SHABBAT 6:93 and inscribe us in the Book of Life, for Your sake, Living God.)
+SHABBAT 6:94 King, Helper, and Deliverer and Shield.
+SHABBAT 6:95 Blessed are You, Adonoy, Shield of Abraham.
+SHABBAT 6:96 [DIVINE MIGHT]
+SHABBAT 6:97 You are mighty forever, my Master;
+SHABBAT 6:98 You are the Resurrector of the dead the powerful One to deliver us.
+SHABBAT 6:99 [From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres you should say:]
+SHABBAT 6:100 [He causes the dew to descend.]
+SHABBAT 6:101 [(From the Musaf of Shemini Atzeres until the Musaf of the first day of Pesach you should say:]
+SHABBAT 6:102 [Causer of the wind to blow]
+SHABBAT 6:103 [and of the rain to fall.)]
+SHABBAT 6:104 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+SHABBAT 6:105 Who is like You, Master of mighty deeds, and who can be compared to You?
+SHABBAT 6:106 King Who causes death and restores life, and causes deliverance to sprout forth.
+SHABBAT 6:107 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 6:108 Who is like You merciful Father, Who remembers His creatures for life, in His mercy).
+SHABBAT 6:109 And You are faithful to restore the dead to life.
+SHABBAT 6:110 Blessed are You, Adonoy, Resurrector of the dead.
+SHABBAT 6:111 [Kedushah]
+SHABBAT 6:112 [The Congregation says and the Chazzan repeats:]
+SHABBAT 6:113 A crown is given to You Adonoy, our God by the angels on high and by Your people who assemble below:
+SHABBAT 6:114 all of them together thrice repeat “holy” unto You as is said by way of Your prophet, “And they called one to another, and said:
+SHABBAT 6:115 [Congregation and Chazzan:]
+SHABBAT 6:116 [‘Holy, holy, holy,]
+SHABBAT 6:117 [is Adonoy of hosts,]
+SHABBAT 6:118 the fullness of all the earth is His glory.'”
+SHABBAT 6:119 His glory fills the world, His ministering angels ask one another— “Where is the place of His glory?”
+SHABBAT 6:120 Facing them, they offer praise and say:
+SHABBAT 6:121 [Congregation and Chazzan:]
+SHABBAT 6:122 “Blessed is the glory of Adonoy
+SHABBAT 6:123 [from His place.”]
+SHABBAT 6:124 From His place, He will turn in compassion, and favor the people who proclaim the Oneness of His Name;
+SHABBAT 6:125 evening and morning, each day, continually, twice each day, with love, they recite “Shema.”
+SHABBAT 6:126 [Congregation and Chazzan:]
+SHABBAT 6:127 “Hear Israel, Adonoy is our God, Adonoy is One.”
+SHABBAT 6:128 He is our God, He is our Father, He is our King, He is our Deliverer, He will deliver us and redeem us again and He will let us hear in His mercy a second time in the presence of all the living saying:
+SHABBAT 6:129 Behold, I have redeemed you from this final [exile] as from the first, to be your God.
+SHABBAT 6:130 “I am Adonoy, your God.”
+SHABBAT 6:131 And among Your holy words it is written:
+SHABBAT 6:132 [Congregation and Chazzan:]
+SHABBAT 6:133 “Adonoy will reign forever,
+SHABBAT 6:134 [your God, Zion, throughout all generations!]
+SHABBAT 6:135 [Praise God.”]
+SHABBAT 6:136 [The Chazzan concludes:]
+SHABBAT 6:137 From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouths forever and ever;
+SHABBAT 6:138 because You are the Almighty Who is King; Great, and Holy.
+SHABBAT 6:139 [Between Rosh Hashanah and Yom Kippur the Chazzan continues at the asterisk (*) below.]
+SHABBAT 6:140 Blessed are You, Adonoy, the Almighty, the Holy One.
+SHABBAT 6:141 *Blessed are You, Adonoy, the King, the Holy One.
+SHABBAT 6:142 [During the silent Shemoneh Esrei, continue here:]
+SHABBAT 6:143 [DIVINE SANCTIFICATION]
+SHABBAT 6:144 You are holy and Your Name is holy and holy beings praise You every day, forever.
+SHABBAT 6:145 because You are the Almighty Who is King; Great, and Holy.
+SHABBAT 6:146 [Between Rosh Hashanah and Yom Kippur continue at the asterisk (*) below.]
+SHABBAT 6:147 Blessed are You, Adonoy, the Almighty, the Holy One.
+SHABBAT 6:148 *Blessed are You, Adonoy, the King, the Holy One.
+SHABBAT 6:149 You instituted the Sabbath and took pleasure in its offerings.
+SHABBAT 6:150 You commanded its explanatory laws together with the sequential order of its drink-offering.
+SHABBAT 6:151 Those who make it delightful will forever inherit honor;
+SHABBAT 6:152 those who savor it merit [eternal] life;
+SHABBAT 6:153 and also those who love its words [teachings] have chosen greatness.
+SHABBAT 6:154 Then from [before] Sinai they were commanded with the precepts concerning its proper observance and You commanded us, Adonoy our God [at Sinai] to offer on it [the Sabbath] the Musaf sacrifice of the Sabbath, according to its laws.
+SHABBAT 6:155 May it be Your will Adonoy, our God and God of our fathers, to bring us up in joy to our land, and to plant us within our borders.
+SHABBAT 6:156 There we will offer before You our mandatory sacrifices— the daily-offerings in their sequence, and the Musaf-offerings according to their laws.
+SHABBAT 6:157 And the Musaf of this Sabbath Day, we will offer and bring near before You with love, according to the command of Your will;
+SHABBAT 6:158 as You wrote for us in Your Torah, through the hands of Moses, Your servant, from the mouth of Your glory, as it is said:
+SHABBAT 6:159 On the Sabbath day [the offering is]:
+SHABBAT 6:160 two male yearling lambs without blemish;
+SHABBAT 6:161 two tenths [of an ephah] of fine flour for a meal-offering mixed with the [olive] oil, and its libation.
+SHABBAT 6:162 This is the burnt-offering for every Sabbath, in addition to the daily burnt-offering and its libation.
+SHABBAT 6:163 They shall rejoice in Your kingship— those who preserve the Sabbath and call it a delight.
+SHABBAT 6:164 The people who sanctify the seventh day will all be satisfied and delighted from Your goodness.
+SHABBAT 6:165 And in the seventh day—You took pleasure and You hallowed it.
+SHABBAT 6:166 “Most desirable of days,” You called it— a commemoration of the work of creation.
+SHABBAT 6:167 Our God, and God of our fathers, be pleased with our rest, sanctify us with Your commandments and give us our share in Your Torah;
+SHABBAT 6:168 satisfy us from Your goodness and gladden us with Your deliverance, and purify our hearts to serve You in truth.
+SHABBAT 6:169 And give us as our inheritance, Adonoy our God, in love and in pleasure Your holy Sabbath;
+SHABBAT 6:170 and may all Israel rest thereon— the sanctifiers of Your Name—
+SHABBAT 6:171 Blessed are You Adonoy, Sanctifier of the Sabbath.
+SHABBAT 6:172 [When Rosh Chodesh occurs on Shabbos:]
+SHABBAT 6:173 You formed Your world of old, You completed Your work on the seventh day.
+SHABBAT 6:174 You chose us from among all people.
+SHABBAT 6:175 You loved us and took pleasure in us, and exalted us above all tongues and sanctified us with Your commandments.
+SHABBAT 6:176 You drew us near, our King, to Your service;
+SHABBAT 6:177 and Your great and holy Name have You pronounced upon us.
+SHABBAT 6:178 And You, gave us Adonoy our God, with love Sabbaths for rest and Rosh Chodesh days for atonement.
+SHABBAT 6:179 But because we sinned before You— we and our fathers— our city was destroyed, and our Holy Temple was laid waste, and our honor was banished;
+SHABBAT 6:180 and glory was removed from the house of our life.
+SHABBAT 6:181 And we are [therefore] unable to fulfill our obligations in Your Chosen House, in the great and holy house upon which Your Name was called, because of the [violent] hand that was sent to [attack] Your Sanctuary.
+SHABBAT 6:182 May it be Your will Adonoy, our God and God of our fathers, to bring us up in joy to our land and to plant us within our borders, and there we will offer before You our obligatory sacrifices— daily-offerings in their sequence, and Musaf-offerings according to their laws.
+SHABBAT 6:183 And the Musaf-offerings of this Sabbath day, and this Rosh Chodesh day, we will offer and bring near before You with love, according to the command of Your will, as You wrote for us in Your Torah, through the hands of Moses, Your servant, from the mouth of Your glory as it is said:
+SHABBAT 6:184 “And on the Sabbath day the offering is:
+SHABBAT 6:185 two male yearling lambs without blemish;
+SHABBAT 6:186 two tenths [of an epha] of fine flour for a meal-offering mixed with the [olive] oil, and its libation.
+SHABBAT 6:187 This is the burnt-offering for every Sabbath in addition to the daily burnt-offering and its libation.
+SHABBAT 6:188 This is the sacrifice of Shabbos
+SHABBAT 6:189 and the sacrifice of today, as it is said
+SHABBAT 6:190 And on your Rosh Chodesh days you shall bring a burnt-offering to Adonoy two young bullocks, one ram, seven male yearling lambs without blemish.
+SHABBAT 6:191 And their meal-offering and libations as prescribed:
+SHABBAT 6:192 three tenths of an [epha] of fine flour for each bullock, two tenths for the ram, and one tenth for each lamb, and wine according to each libation;
+SHABBAT 6:193 and a he-goat for atonement, and the two daily burnt-offerings according to their law.
+SHABBAT 6:194 They shall rejoice in Your kingship— those who preserve the Sabbath and call it a delight.
+SHABBAT 6:195 The people who sanctify the seventh day they will all be satisfied and delighted from Your goodness.
+SHABBAT 6:196 And in the seventh day—You took pleasure and You hallowed it.
+SHABBAT 6:197 “Most desirable of days,” You called it— a commemoration of the work of creation.
+SHABBAT 6:198 Our God and God of our fathers, be pleased with our rest and renew for us on this Sabbath day this new month for goodness and for blessing, for happiness and for rejoicing, for deliverance and for consolation, for maintenance and for sustenance, for life and for peace, for forgiveness of sins and for pardon of iniquities;
+SHABBAT 6:199 [(on a leap year add:]
+SHABBAT 6:200 and for atonement of transgression).
+SHABBAT 6:201 And may this month be the end and finish of all our troubles, the beginning and prelude of the redemption of our souls, for Your people, Israel have You chosen from among all nations, and Sabbaths, have You made known to them, and the statutes of Rosh Chodesh days, You established for them.
+SHABBAT 6:202 Blessed are You Sanctifier of the Sabbath, and Israel and Rosh Chodesh days.
+SHABBAT 6:203 [PRAYER FOR RETURN OF DIVINE SERVICE]
+SHABBAT 6:204 Be pleased, Adonoy, our God, with Your people Israel and their prayer, and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+SHABBAT 6:205 and accept their prayer, lovingly and willingly.
+SHABBAT 6:206 And may You always find pleasure with the service of Your people, Israel.
+SHABBAT 6:207 And may our eyes behold Your merciful return to Zion.
+SHABBAT 6:208 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+SHABBAT 6:209 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+SHABBAT 6:210 [THANKSGIVING]
+SHABBAT 6:211 We are thankful to You that You Adonoy are our God, and the God of our fathers forever;
+SHABBAT 6:212 Rock of our lives, the Shield of our deliverance, You are in every generation.
+SHABBAT 6:213 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand, and for our souls which are entrusted to You, and for Your miracles of every day with us and for Your wonders and benefactions at all times— evening, morning and noon.
+SHABBAT 6:214 (You are) The Beneficent One— for Your compassion is never withheld;
+SHABBAT 6:215 And (You are) the Merciful One— for Your kindliness never ceases;
+SHABBAT 6:216 we have always placed our hope in You.
+SHABBAT 6:217 We are thankful to You, that You Adonoy are our God and God of our fathers, God of all flesh, our Creator, Creator of the Beginning.
+SHABBAT 6:218 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+SHABBAT 6:219 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes and to do Your will, and to serve You wholeheartedly for we are thankful to You.
+SHABBAT 6:220 Blessed is the Almighty to Whom all thanks are due.
+SHABBAT 6:221 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, and for the wars that You performed for our fathers in those days at this season.
+SHABBAT 6:222 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons.
+SHABBAT 6:223 When the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy stood by them in their time of distress, You defended their cause, You judged their grievances, You avenged them.
+SHABBAT 6:224 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+SHABBAT 6:225 And You made Yourself a great and sanctified Name in Your world.
+SHABBAT 6:226 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+SHABBAT 6:227 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+SHABBAT 6:228 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+SHABBAT 6:229 [(Between Rosh Hashanah and Yom Kippur, add:]
+SHABBAT 6:230 Inscribe for a good life all the children of Your covenant.)
+SHABBAT 6:231 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+SHABBAT 6:232 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+SHABBAT 6:233 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+SHABBAT 6:234 [To be said by the Chazzan]
+SHABBAT 6:235 [Birkas Kohanim]
+SHABBAT 6:236 Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the kohanim, Your holy people;
+SHABBAT 6:237 as it is said:
+SHABBAT 6:238 Adonoy bless you and guard you.
+SHABBAT 6:239 Adonoy shine His countenance upon you and be gracious unto you.
+SHABBAT 6:240 Adonoy turn His countenance toward you and grant you peace.
+SHABBAT 6:241 [After Birkas Kohanim the congregation says:]
+SHABBAT 6:242 Mighty One on high who dwells in might, You are peace and Your Name is peace.
+SHABBAT 6:243 May it be Your will that You grant us and all of Your people, the House of Israel life and blessing for a safeguard to peace.
+SHABBAT 6:244 [PRAYER FOR PEACE]
+SHABBAT 6:245 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+SHABBAT 6:246 Bless us, our Father, all of us as one with the light of Your countenance.
+SHABBAT 6:247 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+SHABBAT 6:248 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+SHABBAT 6:249 [*(Between Rosh Hashanah and Yom Kippur, continue here:)]
+SHABBAT 6:250 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+SHABBAT 6:251 we and all Your people, the House of Israel for a good life and peace.
+SHABBAT 6:252 [If you forget to say this you need not go back and repeat it.]
+SHABBAT 6:253 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+SHABBAT 6:254 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT 6:255 My God, guard my tongue from evil and my lips from speaking deceitfully.
+SHABBAT 6:256 To those who curse me, may my soul be unresponsive;
+SHABBAT 6:257 and let my soul be like dust to all.
+SHABBAT 6:258 Open my heart to Your Torah and let my soul pursue Your commandments.
+SHABBAT 6:259 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+SHABBAT 6:260 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+SHABBAT 6:261 and save me from the evil inclination, and help me be humble and any modest.
+SHABBAT 6:262 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+SHABBAT 6:263 Gather our exiles, redeem Your people, rejoice Your congregation).
+SHABBAT 6:264 Act for the sake of Your Name.
+SHABBAT 6:265 Act for the sake of Your right hand.
+SHABBAT 6:266 Act for the sake of Your Torah.
+SHABBAT 6:267 Act for the sake of Your holiness.
+SHABBAT 6:268 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+SHABBAT 6:269 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+SHABBAT 6:270 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+SHABBAT 6:271 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+SHABBAT 6:272 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+SHABBAT 6:273 And there we will serve You reverently as in the days of old, and in earlier years.
+SHABBAT 6:274 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+SHABBAT 6:275 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 6:276 May His great Name be blessed forever and for all eternity.
+SHABBAT 6:277 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 6:278 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world— and say Amein.
+SHABBAT 6:279 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+SHABBAT 6:280 And say, Amein.
+SHABBAT 6:281 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT 6:282 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+SHABBAT 6:283 [Ein Keiloheinu]
+SHABBAT 6:284 Hope to Adonoy; be strong and He will give you courage and hope to Adonoy.
+SHABBAT 6:285 There is none holy like Adonoy for there is none beside You and there is no stronghold like our God.
+SHABBAT 6:286 For who is a god other than Adonoy and who is a stronghold beside our God.
+SHABBAT 6:287 There is none like our God.
+SHABBAT 6:288 There is none like our Master.
+SHABBAT 6:289 There is none like our King.
+SHABBAT 6:290 There is none like our Deliverer.
+SHABBAT 6:291 Who is like our God?
+SHABBAT 6:292 Who is like our Master?
+SHABBAT 6:293 Who is like our King?
+SHABBAT 6:294 Who is like our Deliverer?
+SHABBAT 6:295 Let us thank our God.
+SHABBAT 6:296 Let us thank our Master.
+SHABBAT 6:297 Let us thank our King.
+SHABBAT 6:298 Let us thank our Deliverer.
+SHABBAT 6:299 Blessed is our God.
+SHABBAT 6:300 Blessed is our Master.
+SHABBAT 6:301 Blessed is our King.
+SHABBAT 6:302 Blessed is our Deliverer.
+SHABBAT 6:303 You are our God.
+SHABBAT 6:304 You are our Master.
+SHABBAT 6:305 You are our King.
+SHABBAT 6:306 You are our Deliverer.
+SHABBAT 6:307 You are He before whom our fathers burned the incense-offering.
+SHABBAT 6:308 The composition of the incense consisted of balm, onycha, galbanum, and frankincense— by weight, seventy maneh of each;
+SHABBAT 6:309 myrrh, cassia, spikenard and saffron by weight— sixteen maneh of each;
+SHABBAT 6:310 twelve maneh of costus, three maneh of aromatic bark, and nine maneh of cinnamon.
+SHABBAT 6:311 [[Also used in compounding the incense were:]]
+SHABBAT 6:312 Nine kabin of Carshina lye, Cyprus wine [measuring] three s'in and three kabin— if he had no Cyprus wine, he could use strong white wine— a fourth of a kab of Sodom salt, and a minute quantity of maaleh ashan.
+SHABBAT 6:313 Rabbi Nosson of Babylonia says, “A minute quantity of Jordan amber
+SHABBAT 6:314 [was added.]
+SHABBAT 6:315 If one added honey, the incense became unfit;
+SHABBAT 6:316 and if one omitted any of its spices he was liable to the death penalty.”
+SHABBAT 6:317 Rabbi Shimon ben Gamliel says:
+SHABBAT 6:318 “The balm is nothing but sap which drips from the balsam tree.
+SHABBAT 6:319 Why was Carshina lye used?
+SHABBAT 6:320 To refine the onycha in order to make it pleasant.
+SHABBAT 6:321 Why was Cyprus wine used?
+SHABBAT 6:322 The onycha was soaked in it to give it a pungent odor.
+SHABBAT 6:323 Though the water of Raglayim was well suited for that purpose, they did not bring the water of Raglayim into the Temple because it would be disrespectful.
+SHABBAT 6:324 These are the Psalms which the Levites recited in the Holy Temple:
+SHABBAT 6:325 On Sunday, they used to recite, “The earth is Adonoy's and the fullness thereof, the inhabited world and those who dwell in it.”
+SHABBAT 6:326 On Monday, they used to recite, “Adonoy is great and highly extolled in the city of our God, the mountain of His Sanctuary.”
+SHABBAT 6:327 On Tuesday, they used to recite, “God stands in the congregation of the Almighty;
+SHABBAT 6:328 in the midst of judges, He gives judgment.”
+SHABBAT 6:329 On Wednesday, they used to recite, “Almighty of vengeance, Adonoy, Almighty of vengeance, reveal Yourself.”
+SHABBAT 6:330 On Thursday, they used to recite, “Sing joyously to God, our strength, shout for joy to the God of Jacob.”
+SHABBAT 6:331 On Friday, they used to recite, “Adonoy has begun His reign, He has clothed Himself with majesty;
+SHABBAT 6:332 Adonoy clothed Himself, He has girded Himself with strength, He has firmly established the world so that it cannot be moved.”
+SHABBAT 6:333 On the Sabbath, they used to recite, “A psalm, a song for the Sabbath day.”
+SHABBAT 6:334 It is a psalm, a song for the future, for the day which will be entirely Sabbath and rest for everlasting life.
+SHABBAT 6:335 It was taught in the school of Elijah;
+SHABBAT 6:336 whoever studies halachos every day, he is assured of life in the World-to-Come, for it is said, “The ways (halichos) of the world are His.”
+SHABBAT 6:337 Do not read halichos, but halachos.
+SHABBAT 6:338 Rabbi Eliezer said on behalf of Rabbi Chanina:
+SHABBAT 6:339 “The disciples of the wise increase peace in the world, for it is said:
+SHABBAT 6:340 ‘And all your children will be disciples of Adonoy's [Torah];
+SHABBAT 6:341 and great will be the peace of your children.'
+SHABBAT 6:342 Do not read banayich [your children] but read bo¯nayich [your builders].”
+SHABBAT 6:343 Great is the peace of those who love Your Torah, and they will have no stumbling block [misfortune].
+SHABBAT 6:344 Let there be peace within your moats, serenity within your palaces.
+SHABBAT 6:345 For the sake of my brethren and companions, I will say: “Peace be with you.”
+SHABBAT 6:346 For the sake of the House of Adonoy, our God, I will seek [pray for] your good.
+SHABBAT 6:347 Adonoy will give strength to His people, Adonoy will bless His people with peace.
+SHABBAT 6:348 [Kaddish d'Rabanan]
+SHABBAT 6:349 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 6:350 May His great Name be blessed forever and for all eternity.
+SHABBAT 6:351 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 6:352 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 6:353 Upon Israel, and upon our Sages, and upon their disciples, and upon all the disciples of their disciples, and upon all those who engage in Torah study in this land and in every land.
+SHABBAT 6:354 May there be unto them and unto you abundant peace, favor, kindness, compassion, long life, ample sustenance and redemption from their Father Who is in heaven and on earth —and say Amein.
+SHABBAT 6:355 May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein.
+SHABBAT 6:356 He Who makes peace in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein.
+SHABBAT 6:357 [Aleinu]
+SHABBAT 6:358 It is our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning:
+SHABBAT 6:359 that He has not made us like the nations of the lands, and has not positioned us like the families of the earth;
+SHABBAT 6:360 that He has not assigned our portion like theirs, nor our lot like that of all their multitudes.
+SHABBAT 6:361 For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver.
+SHABBAT 6:362 But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the Seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights.
+SHABBAT 6:363 He is our God, there is nothing else.
+SHABBAT 6:364 Our King is true, all else is insignificant, as it is written in His Torah:
+SHABBAT 6:365 “And you shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below;
+SHABBAT 6:366 there is nothing else.”
+SHABBAT 6:367 We therefore put our hope in You, Adonoy our God, to soon behold the glory of Your might in banishing idolatry from the earth and the false gods will be utterly exterminated to perfect the world as the kingdom of Shadai.
+SHABBAT 6:368 And all mankind will invoke Your Name, to turn back to You, all the wicked of the earth.
+SHABBAT 6:369 They will realize and know, all the inhabitants of the world, that to You, every knee must bend, every tongue must swear [allegiance to You].
+SHABBAT 6:370 Before You, Adonoy, our God, they will bow and prostrate themselves, and to the glory of Your Name give honor.
+SHABBAT 6:371 And they will all accept [upon themselves] the yoke of Your kingdom, and You will reign over them, soon, forever and ever.
+SHABBAT 6:372 For the kingdom is Yours, and to all eternity You will reign in glory, as it is written in Your Torah:
+SHABBAT 6:373 “Adonoy will reign forever and ever.”
+SHABBAT 6:374 And it is said:
+SHABBAT 6:375 “And Adonoy will be King over the whole earth;
+SHABBAT 6:376 on that day Adonoy will be One and His Name One.”
+SHABBAT 6:377 [Mourner's Kaddish]
+SHABBAT 6:378 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+SHABBAT 6:379 May His great Name be blessed forever and for all eternity.
+SHABBAT 6:380 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+SHABBAT 6:381 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+SHABBAT 6:382 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+SHABBAT 6:383 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+SHABBAT 6:384 Do not fear sudden terror nor the destruction of the wicked when it comes.
+SHABBAT 6:385 Take counsel together and it will be foiled speak the word and it will not stand for God is with us.
+SHABBAT 6:386 To your old age I am [with you], to your older years I will sustain you,
+SHABBAT 6:387 I have made you, and I will carry you, I will sustain you and save you.
+SHABBAT 6:388 [Hymn of Glory]
+SHABBAT 6:389 [Hebrew only in source]
+SHABBAT 6:390 [Adon Olam]
+SHABBAT 6:391 Master of the Universe Who reigned before any creature was created.
+SHABBAT 6:392 At the time when all was made by His will, then was His Name proclaimed King.
+SHABBAT 6:393 And after all things shall cease to be the Awesome One will reign alone.
+SHABBAT 6:394 He was, He is, and He shall be in glory.
+SHABBAT 6:395 He is One, and there is no second to compare to Him, to associate [with Him].
+SHABBAT 6:396 Without beginning, without end, power and dominion are His.
+SHABBAT 6:397 He is my God and my ever-living Redeemer, the Rock of my destiny in times of distress.
+SHABBAT 6:398 He is my flag and my refuge;
+SHABBAT 6:399 He is the portion of my cup on the day I call.
+SHABBAT 6:400 Into His hand I entrust my spirit [both] when I sleep and when I awaken.
+SHABBAT 6:401 And with my spirit my body [too], Adonoy is with me, I shall not fear.

@@ -165,6 +165,18 @@ const WORKS = {
         source:"Babylonian Talmud, Hebrew/Aramaic original, William Davidson Edition, CC BY-NC, via Sefaria (sefaria.org). Chapters are dapim (pages); [2a]/[2b] mark the two sides."}
     }
   },
+  siddur:{
+    title:"Siddur — Shabbat Morning", tradition:"Judaism", glyph:"🕯",
+    blurb:"The Shabbat morning service complete — preparatory prayers, Pesukei Dezimrah, Shema and its blessings, the Amidah, Torah reading, and Musaf — in Hebrew and English. V1 of the siddur; weekday and festival services to come.",
+    meta:"Shabbat morning · 6 sections · Hebrew + English",
+    defaultBook:"SHABBAT",
+    versions:{
+      english:{label:"English — Metsudah (Davis)",short:"English",files:["data/siddur-shabbat-english.txt"],lang:"English",
+        source:"Shabbat morning service, Nusach Sefard. English: The Metsudah Siddur, translation by Avrohom Davis (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Linear segments merged into sentence rows; commentary and footnotes stripped, short stage directions kept in brackets. Chapters are service sections."},
+      hebrew:{label:"Hebrew — Metsudah",short:"Hebrew",files:["data/siddur-shabbat-hebrew.txt"],lang:"Hebrew",rtl:true,
+        source:"Shabbat morning service, Nusach Sefard. Hebrew: The Metsudah Siddur (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Linear segments merged into sentence rows aligned with the English; stage directions in brackets. Chapters are service sections."}
+    }
+  },
   yerushalmi:{
     title:"Jerusalem Talmud", tradition:"Judaism", glyph:"🏛",
     blurb:"The Yerushalmi — the earlier, smaller Talmud from the Land of Israel, finished around 400 CE. Same Mishnah, different rabbis, and it covers the farming tractates the Babylonian skips. Tractates load one at a time.",
