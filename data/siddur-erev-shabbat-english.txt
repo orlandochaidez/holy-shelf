@@ -1,0 +1,378 @@
+# Siddur — EREV_SHABBAT (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
+# commentary/footnotes stripped, short stage directions kept in brackets.
+# Chapters: 1 Psalm 107 and Yedid Nefesh, 2 Ashrei, 3 Amidah, 4 Aleinu and Mourner's Kaddish.
+EREV_SHABBAT 1:1 [Psalm 107 and Yedid Nefesh]
+EREV_SHABBAT 1:2 [Psalm 107]
+EREV_SHABBAT 1:3 Give thanks to Adonoy, for He is good, for His kindness endures forever.
+EREV_SHABBAT 1:4 Let those redeemed by Adonoy say it, those He redeemed from the adversary's hand.
+EREV_SHABBAT 1:5 And from the lands He gathered them, from the east and from the west, from the north and from the south.
+EREV_SHABBAT 1:6 They wandered in the wilderness, in a path of desolation;
+EREV_SHABBAT 1:7 an inhabited city they did not find.
+EREV_SHABBAT 1:8 Hungry, also thirsty their soul fainted within them.
+EREV_SHABBAT 1:9 Then they cried out to Adonoy in their distress;
+EREV_SHABBAT 1:10 from their anguish He rescued them.
+EREV_SHABBAT 1:11 And He led them in a straight path, that they might go to an inhabited city.
+EREV_SHABBAT 1:12 Let them thank Adonoy for His kindness, and for His wonders to the children of man.
+EREV_SHABBAT 1:13 For He satisfied the longing soul, and the hungry soul He filled with good.
+EREV_SHABBAT 1:14 Those who sit in darkness and in the shadow of death, bound in affliction and iron.
+EREV_SHABBAT 1:15 For they defied the words of the Almighty, and the counsel of the Most High they scorned.
+EREV_SHABBAT 1:16 And He humbled their heart with hard labor, they stumbled and there was none to help.
+EREV_SHABBAT 1:17 Then they cried out to Adonoy in their distress;
+EREV_SHABBAT 1:18 from their anguish He delivered them.
+EREV_SHABBAT 1:19 He brought them out from darkness and from the shadow of death, and their shackles He broke.
+EREV_SHABBAT 1:20 Let them thank Adonoy for His kindness, and for His wonders to the children of man.
+EREV_SHABBAT 1:21 For He has broken the gates of bronze, and the bars of iron He has cut asunder.
+EREV_SHABBAT 1:22 They are fools— because of the way of their transgression and their iniquities, they cause their own affliction.
+EREV_SHABBAT 1:23 Their soul abhors all food, and they drew near to the gates of death.
+EREV_SHABBAT 1:24 Then they cried out to Adonoy in their distress;
+EREV_SHABBAT 1:25 from their anguish He delivered them.
+EREV_SHABBAT 1:26 He sends His word and heals them, and delivers them from their destruction.
+EREV_SHABBAT 1:27 Let them thank Adonoy for His kindness, and for His wonders to the children of man.
+EREV_SHABBAT 1:28 And let them offer sacrifices of thanksgiving, and declare His works with singing.
+EREV_SHABBAT 1:29 Those who go down to the sea in ships, that do work in mighty waters.
+EREV_SHABBAT 1:30 They saw the works of Adonoy, and His wonders in the deep.
+EREV_SHABBAT 1:31 He spoke and raised the stormwind, and lifted up its waves.
+EREV_SHABBAT 1:32 They rise to the heavens, they descend to the depths, their soul melts away because of trouble.
+EREV_SHABBAT 1:33 They reel and stagger like a drunkard, and all their skills are swallowed up [useless].
+EREV_SHABBAT 1:34 Then they cried out to Adonoy in their distress, from their anguish He rescued them.
+EREV_SHABBAT 1:35 He turned the storm into calmness, and their waves were stilled.
+EREV_SHABBAT 1:36 They rejoiced because the waves were quieted, and He led them to their desired border.
+EREV_SHABBAT 1:37 Let them thank Adonoy for His kindness, and for His wonders to the children of man.
+EREV_SHABBAT 1:38 Let them exalt Him in an assembly of people, and at a sitting of elders, praise Him.
+EREV_SHABBAT 1:39 He turns rivers into a wilderness, and springs of water into an arid place.
+EREV_SHABBAT 1:40 A fruitful land into a salt waste, because of the wickedness of its inhabitants.
+EREV_SHABBAT 1:41 He turns a wilderness into a pool of water, and a dry land into springs of water.
+EREV_SHABBAT 1:42 And He made the hungry settle there, and they established an inhabited city.
+EREV_SHABBAT 1:43 And they sowed fields and planted vineyards, which yielded fruit for harvest.
+EREV_SHABBAT 1:44 And He blessed them and they multiplied greatly, and their cattle, He did not diminish.
+EREV_SHABBAT 1:45 And they were reduced in numbers and brought low, from oppression, calamity, and sorrow.
+EREV_SHABBAT 1:46 He pours contempt upon nobles, and causes them to wander in the wasteland where there is no path.
+EREV_SHABBAT 1:47 And He lifted up the needy from affliction, and he established families like a flock.
+EREV_SHABBAT 1:48 The upright will see it and rejoice, and all iniquity will shut its mouth.
+EREV_SHABBAT 1:49 Whoever is wise, let him note these things, and they will understand the kindnesses of Adonoy.
+EREV_SHABBAT 1:50 [Yedid Nefesh]
+EREV_SHABBAT 1:51 Beloved of the soul, merciful Father, draw Your servant to Your will.
+EREV_SHABBAT 1:52 [Then] Your servant will run like a deer;
+EREV_SHABBAT 1:53 he will bow before Your splendor.
+EREV_SHABBAT 1:54 To him, Your affections will be sweeter than the drippings of the honeycomb and all [other pleasant] tastes.
+EREV_SHABBAT 1:55 Splendid, Beautiful, Radiance of the world, my soul is lovesick for You.
+EREV_SHABBAT 1:56 I beseech You, Almighty, please, heal her by showing her the pleasantness of Your radiance.
+EREV_SHABBAT 1:57 Then she will be strengthened and healed and she will have everlasting joy.
+EREV_SHABBAT 1:58 Ancient One—let Your mercy be aroused, and please have pity upon Your beloved child;
+EREV_SHABBAT 1:59 for it is long that I have yearned to behold soon the glory of Your strength.
+EREV_SHABBAT 1:60 These my heart has desired, please have pity and do not conceal Yourself.
+EREV_SHABBAT 1:61 Reveal Yourself, please and spread over me, my Beloved, the shelter of Your peace, let the earth be illuminated from Your glory, we will exult and rejoice in You.
+EREV_SHABBAT 1:62 Hasten, show [us Your] love, for the time has come, and be gracious unto us as in days of old.
+EREV_SHABBAT 2:1 [Ashrei]
+EREV_SHABBAT 2:2 Fortunate are those who dwell in Your house;
+EREV_SHABBAT 2:3 may they continue to praise You, Selah.
+EREV_SHABBAT 2:4 Fortunate is the people whose lot is thus;
+EREV_SHABBAT 2:5 fortunate is the people for whom Adonoy is their God.
+EREV_SHABBAT 2:6 A praise by David!
+EREV_SHABBAT 2:7 I will exalt You, my God, the King, and bless Your Name forever and ever.
+EREV_SHABBAT 2:8 Every day I will bless You and extol Your Name forever and ever.
+EREV_SHABBAT 2:9 Adonoy is great and highly extolled, and His greatness is unfathomable.
+EREV_SHABBAT 2:10 One generation to another will praise Your works, and Your mighty acts they will declare.
+EREV_SHABBAT 2:11 The splendor of Your glorious majesty, and the words of Your wonders I will speak.
+EREV_SHABBAT 2:12 Of Your awesome might, they will speak, and Your greatness I will recount.
+EREV_SHABBAT 2:13 Mention of Your bountifulness they will express, and in Your righteousness joyfully exult.
+EREV_SHABBAT 2:14 Adonoy is gracious and merciful, slow to anger and great in kindliness.
+EREV_SHABBAT 2:15 Adonoy is good to all, His mercy encompasses all His works.
+EREV_SHABBAT 2:16 All Your works will thank You, Adonoy, and Your pious ones will bless You.
+EREV_SHABBAT 2:17 Of the honor of Your kingship, they will speak, and Your might they will declare.
+EREV_SHABBAT 2:18 To reveal to men His mighty acts, and the glorious splendor of His kingship.
+EREV_SHABBAT 2:19 Your kingship is the kingship for all times, and Your dominion is in every generation.
+EREV_SHABBAT 2:20 Adonoy supports all the fallen, and straightens all the bent.
+EREV_SHABBAT 2:21 The eyes of all look expectantly to You, and You give them their food at its proper time.
+EREV_SHABBAT 2:22 You open Your hand and satisfy the desire of every living being.
+EREV_SHABBAT 2:23 Adonoy is just in all His ways and benevolent in all His deeds.
+EREV_SHABBAT 2:24 Adonoy is near to all who call upon Him, to all who call upon Him in truth.
+EREV_SHABBAT 2:25 The will of those who fear Him, He fulfills;
+EREV_SHABBAT 2:26 He hears their cry and delivers them.
+EREV_SHABBAT 2:27 Adonoy watches over all those who love Him, and will destroy all the wicked.
+EREV_SHABBAT 2:28 Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever.
+EREV_SHABBAT 2:29 And we will bless God from now forever.
+EREV_SHABBAT 2:30 Praise God.
+EREV_SHABBAT 2:31 [The Chazzan recites the following half-Kaddish]
+EREV_SHABBAT 2:32 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+EREV_SHABBAT 2:33 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+EREV_SHABBAT 2:34 May His great Name be blessed forever and for all eternity.
+EREV_SHABBAT 2:35 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+EREV_SHABBAT 2:36 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+EREV_SHABBAT 3:1 [Amidah]
+EREV_SHABBAT 3:2 [Shemoneh Esrei]
+EREV_SHABBAT 3:3 When I proclaim Adonoy's Name attribute greatness to our God.
+EREV_SHABBAT 3:4 My Master, open my lips, and my mouth will declare Your praise.
+EREV_SHABBAT 3:5 [THE VIRTUE OF OUR FOREFATHERS]
+EREV_SHABBAT 3:6 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+EREV_SHABBAT 3:7 [(During the Ten Days of Penitence add:]
+EREV_SHABBAT 3:8 Remember us for life King, Who desires life;
+EREV_SHABBAT 3:9 and inscribe us in the Book of Life, for Your sake, Living God.)
+EREV_SHABBAT 3:10 King, Helper, and Deliverer and Shield.
+EREV_SHABBAT 3:11 Blessed are You, Adonoy, Shield of Abraham.
+EREV_SHABBAT 3:12 [DIVINE MIGHT]
+EREV_SHABBAT 3:13 You are mighty forever, my Master;
+EREV_SHABBAT 3:14 You are the Resurrector of the dead the Powerful One to deliver us.
+EREV_SHABBAT 3:15 [From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres you should say:]
+EREV_SHABBAT 3:16 [He causes the dew to descend.]
+EREV_SHABBAT 3:17 [From the Musaf of Shemini Atzeres until the Musaf of the first day of Pesach you should say:]
+EREV_SHABBAT 3:18 [Causer of the wind to blow]
+EREV_SHABBAT 3:19 [and of the rain to fall.]
+EREV_SHABBAT 3:20 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+EREV_SHABBAT 3:21 Who is like You, Master of mighty deeds, and who can be compared to You?
+EREV_SHABBAT 3:22 King Who causes death and restores life, and causes deliverance to sprout forth.
+EREV_SHABBAT 3:23 [(During the Ten Days of Penitence add:]
+EREV_SHABBAT 3:24 Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
+EREV_SHABBAT 3:25 And You are faithful to restore the dead to life.
+EREV_SHABBAT 3:26 Blessed are You, Adonoy, Resurrector of the dead.
+EREV_SHABBAT 3:27 [(When the Chazzan repeats the Shemoneh Esrei, the Kedushah is said here)]
+EREV_SHABBAT 3:28 [Kedushah]
+EREV_SHABBAT 3:29 [The Congregation says and the Chazzan repeats:]
+EREV_SHABBAT 3:30 We will hallow and revere You as [with] the sweet words of the company of the holy Seraphim who thrice repeat “holy” unto You, as is written by the hand of Your prophet, “And they called one to another, and said:
+EREV_SHABBAT 3:31 [Congregation says and Chazzan repeats:]
+EREV_SHABBAT 3:32 ‘Holy, holy, holy, is Adonoy of Hosts, the fullness of all the earth is His glory.'”
+EREV_SHABBAT 3:33 [The Chazzan says:]
+EREV_SHABBAT 3:34 Facing them, they offer praise and say:
+EREV_SHABBAT 3:35 [Congregation says and Chazzan repeats:]
+EREV_SHABBAT 3:36 “Blessed is the glory of Adonoy from its place”
+EREV_SHABBAT 3:37 [The Chazzan says:]
+EREV_SHABBAT 3:38 And in Your Holy Words it is written:
+EREV_SHABBAT 3:39 [Congregation says and Chazzan repeats:]
+EREV_SHABBAT 3:40 “Adonoy will reign forever;
+EREV_SHABBAT 3:41 Your God, Zion, throughout all generations!
+EREV_SHABBAT 3:42 Praise God.”
+EREV_SHABBAT 3:43 [DIVINE SANCTIFICATION]
+EREV_SHABBAT 3:44 You are holy and Your Name is holy and holy beings praise You every day, forever.
+EREV_SHABBAT 3:45 For a great and Almighty King— great and holy—are You.
+EREV_SHABBAT 3:46 [During the Ten Days of Penitence, continue at the asterisk (*) below]
+EREV_SHABBAT 3:47 Blessed are You, Adonoy, the Almighty, the Holy One.
+EREV_SHABBAT 3:48 [*During the Ten Days of Penitence:]
+EREV_SHABBAT 3:49 Blessed are You, Adonoy, the King, the Holy One.
+EREV_SHABBAT 3:50 [PRAYER FOR UNDERSTANDING]
+EREV_SHABBAT 3:51 You favor man with perception and teach mankind understanding.
+EREV_SHABBAT 3:52 Grant us from Your wisdom, understanding and knowledge.
+EREV_SHABBAT 3:53 Blessed are You, Adonoy, Grantor of perception.
+EREV_SHABBAT 3:54 [PRAYER FOR PENITENCE]
+EREV_SHABBAT 3:55 Cause us to return, our Father, to Your Torah and bring us near, our King, to Your service;
+EREV_SHABBAT 3:56 and bring us back in whole-hearted repentance before You
+EREV_SHABBAT 3:57 Blessed are You, Adonoy, Who desires penitence.
+EREV_SHABBAT 3:58 [PRAYER FOR PARDON]
+EREV_SHABBAT 3:59 Pardon us, our Father, for we have sinned, forgive us, our King, for we have transgressed;
+EREV_SHABBAT 3:60 for you are a good and forgiving almighty.
+EREV_SHABBAT 3:61 Blessed are You, Adonoy, Gracious One, Who pardons abundantly.
+EREV_SHABBAT 3:62 [PRAYER FOR REDEMPTION]
+EREV_SHABBAT 3:63 Look, please, upon our affliction, and defend our cause:
+EREV_SHABBAT 3:64 and redeem us speedily with complete redemption for the sake of Your Name;
+EREV_SHABBAT 3:65 because You are a Mighty Redeemer.
+EREV_SHABBAT 3:66 Blessed are You, Adonoy, Redeemer of Israel.
+EREV_SHABBAT 3:67 [PRAYER FOR HEALING]
+EREV_SHABBAT 3:68 Heal us, Adonoy, and we will be healed, deliver us and we will be delivered;
+EREV_SHABBAT 3:69 for You are our praise.
+EREV_SHABBAT 3:70 Grant a cure and healing to all our sickness and to all our pain and to all our affliction because You are the Almighty, King, Who is a faithful and merciful Healer.
+EREV_SHABBAT 3:71 Blessed are You, Adonoy, Healer of the sick of His people Israel.
+EREV_SHABBAT 3:72 [PRAYER FOR PROSPERITY]
+EREV_SHABBAT 3:73 Bless for us, Adonoy our God, this year and all the varieties of its produce for good;
+EREV_SHABBAT 3:74 and bestow
+EREV_SHABBAT 3:75 [blessing]
+EREV_SHABBAT 3:76 [dew and rain for a blessing]
+EREV_SHABBAT 3:77 upon the face of the earth;
+EREV_SHABBAT 3:78 satisfy us from its bounty and bless our year as other good years, for blessing, for You are generous Almighty who bestows goodness and blesses the years.
+EREV_SHABBAT 3:79 Blessed are You, Adonoy, Blesser of the years.
+EREV_SHABBAT 3:80 [PRAYER FOR DELIVERANCE]
+EREV_SHABBAT 3:81 Sound the great shofar for our liberty, and raise a banner to gather our exiles, and gather us together quickly from the four corners of the earth.
+EREV_SHABBAT 3:82 into our Land.
+EREV_SHABBAT 3:83 Blessed are You, Adonoy, Gatherer of the dispersed of His people Israel.
+EREV_SHABBAT 3:84 [PRAYER FOR RIGHTEOUS JUDGMENT]
+EREV_SHABBAT 3:85 Restore our judges as before and our counselors as at first.
+EREV_SHABBAT 3:86 Remove from us sorrow and sighing, and reign over us quickly You, Adonoy, alone with kindness and compassion;
+EREV_SHABBAT 3:87 and make us righteous with righteousness and justice,
+EREV_SHABBAT 3:88 [During the Ten Days of Penitence, continue at the asterisk (*) below]
+EREV_SHABBAT 3:89 Blessed are You, Adonoy, King, Lover of righteousness and justice.
+EREV_SHABBAT 3:90 [*During the Ten Days of Penitence:]
+EREV_SHABBAT 3:91 Blessed are You, Adonoy, the King of Justice.
+EREV_SHABBAT 3:92 [PRAYER FOR DIVINE RETRIBUTION]
+EREV_SHABBAT 3:93 For informers let there be no hope and may all wickedness instantly perish may all Your enemies be swiftly cut off, and the insolent may You quickly uproot, crush, rout, disgrace, humble and subdue speedily in our days.
+EREV_SHABBAT 3:94 Blessed are You, Adonoy, Crusher of enemies and Subduer of the insolent.
+EREV_SHABBAT 3:95 [PRAYER FOR THE RIGHTEOUS SCHOLARS]
+EREV_SHABBAT 3:96 Upon the righteous, upon the pious, upon the elders of the remnant of Your people the House of Israel, upon the remnant of their scholars, upon the true proselytes, and upon us, may Your mercy be aroused, Adonoy our God.
+EREV_SHABBAT 3:97 Grant bountiful reward to all who trust in Your Name in truth;
+EREV_SHABBAT 3:98 and place our lot among them, and may we never be put to shame, for in You we have put our trust, and on Your great compassion we truly rely.
+EREV_SHABBAT 3:99 Blessed are You, Adonoy, Support and Trust of the righteous.
+EREV_SHABBAT 3:100 [PRAYER FOR JERUSALEM]
+EREV_SHABBAT 3:101 And to Jerusalem, Your city, return in mercy, and dwell therein as You have spoken;
+EREV_SHABBAT 3:102 and rebuild it soon, in our days, as an everlasting structure, and the throne of David, Your servant may You speedily establish therein.
+EREV_SHABBAT 3:103 Blessed are You, Adonoy, Builder of Jerusalem.
+EREV_SHABBAT 3:104 [PRAYER FOR SALVATION]
+EREV_SHABBAT 3:105 The sprout of David, Your servant, speedily cause to flourish and exalt his power with Your deliverance, For Your deliverance we hope all day.
+EREV_SHABBAT 3:106 and watch for Your deliverance.
+EREV_SHABBAT 3:107 Blessed are You, Adonoy, Who causes to sprout the power of salvation.
+EREV_SHABBAT 3:108 [PRAYER FOR ACCEPTANCE]
+EREV_SHABBAT 3:109 Merciful Father Hear our voice, Adonoy, our God;
+EREV_SHABBAT 3:110 spare us and have compassion on us, and accept our prayers compassionately and willingly, for You are Almighty Who hears prayers and supplications;
+EREV_SHABBAT 3:111 and from Your Presence, our King, do not turn us away empty-handed, be gracious and answer us and hear our prayer
+EREV_SHABBAT 3:112 [On Fast days during Mincha, the following petition is added here:]
+EREV_SHABBAT 3:113 Answer us, Adonoy, answer us on the day of our fasting, for we are in great trouble.
+EREV_SHABBAT 3:114 Do not regard our wickedness, do not conceal Your countenance from us, and do not be unmindful of our supplication.
+EREV_SHABBAT 3:115 Please be near to our cry, let Your loving kindness console us.
+EREV_SHABBAT 3:116 Even before we call unto You, answer us, as it is said:
+EREV_SHABBAT 3:117 “And it shall come to pass that before they call I will answer;
+EREV_SHABBAT 3:118 while they are yet speaking, I will hear.
+EREV_SHABBAT 3:119 For You, Adonoy, are the One Who answers in time of trouble, Who redeems and rescues in all times of trouble and distress.
+EREV_SHABBAT 3:120 [Continue: “for You hear the prayers.” The Chazzan, however, concludes:]
+EREV_SHABBAT 3:121 Blessed are You, Adonoy, Who answers His people Israel in time of trouble.
+EREV_SHABBAT 3:122 for You hear the prayers of every mouth of Your people, Israel, with compassion.
+EREV_SHABBAT 3:123 Blessed are You, Adonoy, Who hears prayers.
+EREV_SHABBAT 3:124 [PRAYER FOR RETURN OF DIVINE SERVICE]
+EREV_SHABBAT 3:125 Be pleased, Adonoy, our God, with Your people Israel and pay heed to their prayer;
+EREV_SHABBAT 3:126 and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+EREV_SHABBAT 3:127 and accept their prayer, lovingly and willingly.
+EREV_SHABBAT 3:128 And may You always find pleasure with the service of Your people, Israel.
+EREV_SHABBAT 3:129 [On regular weekdays continue, “And may our eyes,” on p. 000.]
+EREV_SHABBAT 3:130 [On Rosh Chodesh and on Chol HaMoed, the following prayer is added:]
+EREV_SHABBAT 3:131 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+EREV_SHABBAT 3:132 the remembrance of our fathers;
+EREV_SHABBAT 3:133 the remembrance of the Mashiach the son of David, Your servant;
+EREV_SHABBAT 3:134 the remembrance of Jerusalem, city of Your Sanctuary;
+EREV_SHABBAT 3:135 and the remembrance of Your entire people, the House of Israel, before You for survival, for well-being, for favor, kindliness, compassion, for good life and peace on this day of:
+EREV_SHABBAT 3:136 Rosh Chodesh the Festival of Matzos the Festival of Sukkos Remember us Adonoy, our God, on this day for well-being;
+EREV_SHABBAT 3:137 be mindful of us on this day for blessing, and deliver us for good life.
+EREV_SHABBAT 3:138 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+EREV_SHABBAT 3:139 for to You our eyes are directed because You are the Almighty Who is King, Gracious, and Merciful.
+EREV_SHABBAT 3:140 And may our eyes behold Your merciful return to Zion.
+EREV_SHABBAT 3:141 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+EREV_SHABBAT 3:142 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+EREV_SHABBAT 3:143 [THANKSGIVING]
+EREV_SHABBAT 3:144 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+EREV_SHABBAT 3:145 Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+EREV_SHABBAT 3:146 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand, and for our souls which are entrusted to You, and for Your miracles of every day with us, and for Your wonders and benefactions at all times— evening, morning and noon.
+EREV_SHABBAT 3:147 (You are) The Beneficent One— for Your compassion is never withheld;
+EREV_SHABBAT 3:148 And (You are) the Merciful One— for Your kindliness never ceases;
+EREV_SHABBAT 3:149 for we have always placed our hope in You.
+EREV_SHABBAT 3:150 We are thankful to You, that You Adonoy are our God, and God of our fathers, God of all flesh, Our Creator, Creator of the Beginning.
+EREV_SHABBAT 3:151 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+EREV_SHABBAT 3:152 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes, and to do Your will, and to serve You wholeheartedly, for we are thankful to You.
+EREV_SHABBAT 3:153 Blessed is the Almighty to Whom all thanks are due.
+EREV_SHABBAT 3:154 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, for the wonders for the consolations and for the wars that You performed for our fathers in those days at this season.
+EREV_SHABBAT 3:155 [On Chanukah:]
+EREV_SHABBAT 3:156 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons, when the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy, stood by them in their time of distress, You defended their cause,
+EREV_SHABBAT 3:157 You judged their grievances, You avenged them.
+EREV_SHABBAT 3:158 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+EREV_SHABBAT 3:159 And You made Yourself a great and sanctified name in Your world.
+EREV_SHABBAT 3:160 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+EREV_SHABBAT 3:161 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+EREV_SHABBAT 3:162 [On Purim:]
+EREV_SHABBAT 3:163 In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the evil Haman rose up against them, he sought to destroy, to kill, and to annihilate all the Jews, young and old, infants and women, in one day, the thirteenth day of the twelfth month, which is the month of Adar, and to plunder their wealth—
+EREV_SHABBAT 3:164 And You, in Your abundant mercy, annulled his counsel, frustrated his intention, and brought his evil plan upon his own head, and they hanged him and his sons upon the gallows.
+EREV_SHABBAT 3:165 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+EREV_SHABBAT 3:166 [During the Ten Days of Penitence, add:]
+EREV_SHABBAT 3:167 Inscribe for a good life all the children of Your covenant.
+EREV_SHABBAT 3:168 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+EREV_SHABBAT 3:169 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+EREV_SHABBAT 3:170 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+EREV_SHABBAT 3:171 [Birkas Kohanim is said by the Chazzan on public fast-days:]
+EREV_SHABBAT 3:172 [Birkas Kohanim]
+EREV_SHABBAT 3:173 Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the kohanim, Your holy people;
+EREV_SHABBAT 3:174 as it is said:
+EREV_SHABBAT 3:175 Adonoy bless you and guard you.
+EREV_SHABBAT 3:176 Adonoy shine His countenance upon you and be gracious unto you.
+EREV_SHABBAT 3:177 Adonoy turn His countenance toward you and grant you peace.
+EREV_SHABBAT 3:178 [After Birkas Kohanim the congregation says:]
+EREV_SHABBAT 3:179 Mighty One on high who dwells in might, You are peace and Your Name is peace.
+EREV_SHABBAT 3:180 May it be Your will that You grant us and all of Your people, the House of Israel life and blessing for a safeguard to peace.
+EREV_SHABBAT 3:181 [PRAYER FOR PEACE]
+EREV_SHABBAT 3:182 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+EREV_SHABBAT 3:183 Bless us, our Father, all of us as one with the light of Your countenance.
+EREV_SHABBAT 3:184 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+EREV_SHABBAT 3:185 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+EREV_SHABBAT 3:186 [During the Ten Days of Penitence continue here:]
+EREV_SHABBAT 3:187 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+EREV_SHABBAT 3:188 we and all Your people, the House of Israel for a good life and peace.
+EREV_SHABBAT 3:189 [If you forget to say this you need not go back and repeat it.]
+EREV_SHABBAT 3:190 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+EREV_SHABBAT 3:191 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+EREV_SHABBAT 3:192 My God, guard my tongue from evil and my lips from speaking deceitfully.
+EREV_SHABBAT 3:193 To those who curse me, may my soul be unresponsive;
+EREV_SHABBAT 3:194 and let my soul be like dust to all.
+EREV_SHABBAT 3:195 Open my heart to Your Torah and let my soul pursue Your commandments.
+EREV_SHABBAT 3:196 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+EREV_SHABBAT 3:197 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+EREV_SHABBAT 3:198 and save me from the evil inclination, and help me be humble and any modest.
+EREV_SHABBAT 3:199 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+EREV_SHABBAT 3:200 Gather our exiles, redeem Your people, rejoice Your congregation).
+EREV_SHABBAT 3:201 Act for the sake of Your Name.
+EREV_SHABBAT 3:202 Act for the sake of Your right hand.
+EREV_SHABBAT 3:203 Act for the sake of Your Torah.
+EREV_SHABBAT 3:204 Act for the sake of Your holiness.
+EREV_SHABBAT 3:205 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+EREV_SHABBAT 3:206 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+EREV_SHABBAT 3:207 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+EREV_SHABBAT 3:208 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+EREV_SHABBAT 3:209 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+EREV_SHABBAT 3:210 And there we will serve You reverently as in the days of old, and in earlier years.
+EREV_SHABBAT 3:211 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+EREV_SHABBAT 3:212 [The Chazzan recites the following Kaddish]
+EREV_SHABBAT 3:213 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+EREV_SHABBAT 3:214 May His great Name be blessed forever and for all eternity.
+EREV_SHABBAT 3:215 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+EREV_SHABBAT 3:216 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+EREV_SHABBAT 3:217 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+EREV_SHABBAT 3:218 And say, Amein.
+EREV_SHABBAT 3:219 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+EREV_SHABBAT 3:220 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amein.
+EREV_SHABBAT 4:1 [Aleinu and Mourner's Kaddish]
+EREV_SHABBAT 4:2 [Aleinu]
+EREV_SHABBAT 4:3 It is our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning:
+EREV_SHABBAT 4:4 that He has not made us like the nations of the lands, and has not positioned us like the families of the earth;
+EREV_SHABBAT 4:5 that He has not assigned our portion like theirs, nor our lot like that of all their multitudes.
+EREV_SHABBAT 4:6 For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver.
+EREV_SHABBAT 4:7 But we bow, prostrate ourselves, and offer thanks before the Supreme King of Kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights.
+EREV_SHABBAT 4:8 He is our God, there is nothing else.
+EREV_SHABBAT 4:9 Our King is true, all else is insignificant, as it is written in His Torah:
+EREV_SHABBAT 4:10 “And You shall know this day and take into Your heart that Adonoy is God in the heavens above and upon the earth below;
+EREV_SHABBAT 4:11 there is nothing else.”
+EREV_SHABBAT 4:12 We therefore put our hope in You, Adonoy our God, to soon behold the glory of Your might in banishing idolatry from the earth, and the false gods will be utterly exterminated to perfect the world as the kingdom of Shadai.
+EREV_SHABBAT 4:13 And all mankind will invoke Your Name, to turn back to You, all the wicked of the earth.
+EREV_SHABBAT 4:14 They will realize and know, all the inhabitants of the world, that to You, every knee must bend, every tongue must swear [allegiance to You].
+EREV_SHABBAT 4:15 Before You, Adonoy, our God, they will bow and prostrate themselves, and to the glory of Your Name give honor.
+EREV_SHABBAT 4:16 And they will all accept [upon themselves] the yoke of Your kingdom, and You will reign over them, soon, forever and ever.
+EREV_SHABBAT 4:17 For the kingdom is Yours, and to all eternity You will reign in glory, as it is written in Your Torah:
+EREV_SHABBAT 4:18 “Adonoy will reign forever and ever.”
+EREV_SHABBAT 4:19 And it is said:
+EREV_SHABBAT 4:20 “And Adonoy will be King over the whole earth;
+EREV_SHABBAT 4:21 on that day Adonoy will be One and His Name One.”
+EREV_SHABBAT 4:22 Do not fear sudden terror nor the destruction of the wicked when it comes.
+EREV_SHABBAT 4:23 Take counsel together and it will be foiled speak the word and it will not stand for God is with us.
+EREV_SHABBAT 4:24 To your old age I am [with you], to your older years I will sustain you,
+EREV_SHABBAT 4:25 I have made you, and I will carry you, I will sustain you and save you.
+EREV_SHABBAT 4:26 [Mourner's Kaddish]
+EREV_SHABBAT 4:27 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+EREV_SHABBAT 4:28 May His great Name be blessed forever and for all eternity.
+EREV_SHABBAT 4:29 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+EREV_SHABBAT 4:30 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+EREV_SHABBAT 4:31 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+EREV_SHABBAT 4:32 He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen.
+EREV_SHABBAT 4:33 By David:
+EREV_SHABBAT 4:34 Adonoy is my light and my salvation, whom shall I fear?
+EREV_SHABBAT 4:35 Adonoy is the strength of my life, of whom shall I be afraid?
+EREV_SHABBAT 4:36 When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall.
+EREV_SHABBAT 4:37 If an army should encamp against me, my heart would not fear;
+EREV_SHABBAT 4:38 if war were to rise against me, in this I trust.
+EREV_SHABBAT 4:39 One thing I request of Adonoy, [only] that shall I seek, that I may dwell in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary.
+EREV_SHABBAT 4:40 For He will hide me in His Tabernacle on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me.
+EREV_SHABBAT 4:41 And now my head is raised high above my enemies around me;
+EREV_SHABBAT 4:42 and I will offer in His Tent, sacrifices accompanied by trumpets of joy;
+EREV_SHABBAT 4:43 I will sing and chant to Adonoy.
+EREV_SHABBAT 4:44 Adonoy, hear my voice when I call;
+EREV_SHABBAT 4:45 be gracious to me and answer me.
+EREV_SHABBAT 4:46 Of You, my heart has said, “Seek My Presence”;
+EREV_SHABBAT 4:47 Your Presence, Adonoy I will seek.
+EREV_SHABBAT 4:48 Conceal not Your Presence from me, do not turn away Your servant in anger.
+EREV_SHABBAT 4:49 You have been my help;
+EREV_SHABBAT 4:50 neither cast me off nor abandon me, God of my deliverance.
+EREV_SHABBAT 4:51 When my father and mother abandon me, Adonoy will gather me up.
+EREV_SHABBAT 4:52 Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.
+EREV_SHABBAT 4:53 Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence.
+EREV_SHABBAT 4:54 Had I not believed that I would see the goodness of Adonoy in the land of living.
+EREV_SHABBAT 4:55 Hope to Adonoy, be strong and He will give you courage;
+EREV_SHABBAT 4:56 and hope to Adonoy.

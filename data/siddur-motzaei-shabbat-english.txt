@@ -1,0 +1,641 @@
+# Siddur — MOTZAEI_SHABBAT (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
+# commentary/footnotes stripped, short stage directions kept in brackets.
+# Chapters: 1 Maariv, 2 Amidah, 3 Aleinu and Mourner's Kaddish, 4 Veyiten Lecha, 5 Havdalah, 6 Songs for Motzaei Shabbat, 7 Kiddush Levanah.
+MOTZAEI_SHABBAT 1:1 [Maariv]
+MOTZAEI_SHABBAT 1:2 [Borechu]
+MOTZAEI_SHABBAT 1:3 [The Shema is preceded by two blessings and followed by two other blessings.]
+MOTZAEI_SHABBAT 1:4 And He, the Merciful One, atones iniquity; and does not destroy.
+MOTZAEI_SHABBAT 1:5 He frequently withdraws His anger and does not arouse all His rage.
+MOTZAEI_SHABBAT 1:6 Adonoy, deliver [us!] The King will answer us on the day we call.
+MOTZAEI_SHABBAT 1:7 [The Chazzan says:]
+MOTZAEI_SHABBAT 1:8 [Bless Adonoy Who is blessed.]
+MOTZAEI_SHABBAT 1:9 [The congregation responds and the Chazzan repeats:]
+MOTZAEI_SHABBAT 1:10 [Blessed is Adonoy, Who is blessed]
+MOTZAEI_SHABBAT 1:11 forever and ever.
+MOTZAEI_SHABBAT 1:12 Blessed are You, Adonoy, our God, King of the Universe, With His word He brings on evenings, with wisdom He opens the gates (of heaven);
+MOTZAEI_SHABBAT 1:13 and with understanding changes the times and alternates the seasons, and arranges the stars in their watches, in the sky, according to His will.
+MOTZAEI_SHABBAT 1:14 He creates day and night, He rolls the light away from before darkness, and darkness from before light;
+MOTZAEI_SHABBAT 1:15 He causes day to pass and brings night, and separates between day and night;
+MOTZAEI_SHABBAT 1:16 Adonoy of Hosts is His Name.
+MOTZAEI_SHABBAT 1:17 The Almighty, [Who is] living and enduring will always reign over us forever and ever.
+MOTZAEI_SHABBAT 1:18 Blessed are You, Adonoy, Who brings on evening.
+MOTZAEI_SHABBAT 1:19 [With] An everlasting love You loved the House of Israel, Your people.
+MOTZAEI_SHABBAT 1:20 Torah and commandments, statutes and laws, You taught us.
+MOTZAEI_SHABBAT 1:21 Therefore, Adonoy, our God, when we lie down and when we rise, we will discuss Your statutes, and rejoice in the words of the teachings of Your Torah and in Your commandments forever.
+MOTZAEI_SHABBAT 1:22 For they are our life and they lengthen our days, and on them we will meditate day and night.
+MOTZAEI_SHABBAT 1:23 [May] Your love never be removed from us Blessed are You, Adonoy, Who loves His people Israel.
+MOTZAEI_SHABBAT 1:24 [The following three words should be said when praying without a minyan:]
+MOTZAEI_SHABBAT 1:25 (Almighty, faithful King)
+MOTZAEI_SHABBAT 1:26 [Hear, Israel:]
+MOTZAEI_SHABBAT 1:27 Adonoy is our God, Adonoy is One.
+MOTZAEI_SHABBAT 1:28 [The following three lines are to be said silently:]
+MOTZAEI_SHABBAT 1:29 Blessed [is His] Name, Whose glorious kingdom is forever and ever.
+MOTZAEI_SHABBAT 1:30 And you shall love Adonoy your God with all your heart and with all your soul and with all your possessions.
+MOTZAEI_SHABBAT 1:31 And these words which I command you today, shall be upon your heart.
+MOTZAEI_SHABBAT 1:32 And you shall teach them sharply to your children.
+MOTZAEI_SHABBAT 1:33 And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+MOTZAEI_SHABBAT 1:34 And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes.
+MOTZAEI_SHABBAT 1:35 And you shall write them upon the doorposts of your house and upon your gateways.
+MOTZAEI_SHABBAT 1:36 And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts and with your entire souls—
+MOTZAEI_SHABBAT 1:37 that I will give rain for your land in its proper time, the early (autumn) rain and the late (spring) rain;
+MOTZAEI_SHABBAT 1:38 and you will harvest your grain and your wine and your oil.
+MOTZAEI_SHABBAT 1:39 And I will put grass in your fields for your cattle, and you will eat and be satisfied.
+MOTZAEI_SHABBAT 1:40 Beware lest your hearts be swayed and you turn astray, and you worship alien gods and bow to them.
+MOTZAEI_SHABBAT 1:41 And Adonoy's fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce;
+MOTZAEI_SHABBAT 1:42 and you will perish swiftly from the good land which Adonoy gives you.
+MOTZAEI_SHABBAT 1:43 Place these words of Mine upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for totafos between your eyes.
+MOTZAEI_SHABBAT 1:44 And you shall teach them to your sons, to speak them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+MOTZAEI_SHABBAT 1:45 And you shall write them upon the doorposts of your house and upon your gateways.
+MOTZAEI_SHABBAT 1:46 In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.
+MOTZAEI_SHABBAT 1:47 And Adonoy spoke to Moses saying:
+MOTZAEI_SHABBAT 1:48 Speak to the children of Israel, and tell them to make for themselves fringes on the corners of their garments throughout their generations;
+MOTZAEI_SHABBAT 1:49 and they will place with the fringes of each corner a thread of blue.
+MOTZAEI_SHABBAT 1:50 And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy, and you will perform them;
+MOTZAEI_SHABBAT 1:51 and you will not turn aside after your hearts and after your eyes which cause you to go astray.
+MOTZAEI_SHABBAT 1:52 In order that you will remember and perform all My commandments;
+MOTZAEI_SHABBAT 1:53 and you will be holy unto your God.
+MOTZAEI_SHABBAT 1:54 I am Adonoy, your God, Who brought you out of the land of Egypt to be your God:
+MOTZAEI_SHABBAT 1:55 I am Adonoy, your God—
+MOTZAEI_SHABBAT 1:56 —is true—
+MOTZAEI_SHABBAT 1:57 [The chazan repeats:]
+MOTZAEI_SHABBAT 1:58 Adonoy, your God, is true.
+MOTZAEI_SHABBAT 1:59 [This is the first of the two berachos that follow the Shema.]
+MOTZAEI_SHABBAT 1:60 —and faithful is all this, and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people.
+MOTZAEI_SHABBAT 1:61 [He] Who liberated us from the hand of kings, [is] our King, Who redeemed us from the grasp of all the tyrants.
+MOTZAEI_SHABBAT 1:62 [He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul.
+MOTZAEI_SHABBAT 1:63 He does great things beyond comprehension, miracles and wonders without number.
+MOTZAEI_SHABBAT 1:64 He sustains our soul in life and does not allow our feet to slip.
+MOTZAEI_SHABBAT 1:65 He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us.
+MOTZAEI_SHABBAT 1:66 He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites.
+MOTZAEI_SHABBAT 1:67 He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting freedom.
+MOTZAEI_SHABBAT 1:68 He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths.
+MOTZAEI_SHABBAT 1:69 And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted;
+MOTZAEI_SHABBAT 1:70 Moses and the children of Israel sang unto You with great joy, and they all said:
+MOTZAEI_SHABBAT 1:71 “Who is like You among the mighty, Adonoy!
+MOTZAEI_SHABBAT 1:72 Who is like You?
+MOTZAEI_SHABBAT 1:73 [You are] adorned in holiness, awesome in praise, performing wonders”
+MOTZAEI_SHABBAT 1:74 Your children beheld Your sovereignty when You divided the sea before Moses.
+MOTZAEI_SHABBAT 1:75 “This is my God,” they exclaimed, and declared,
+MOTZAEI_SHABBAT 1:76 “Adonoy will reign forever and ever.”
+MOTZAEI_SHABBAT 1:77 And it is said, “For Adonoy has liberated Jacob and redeemed him from a hand, mightier than his.”
+MOTZAEI_SHABBAT 1:78 Blessed are You, Adonoy Who has redeemed Israel.
+MOTZAEI_SHABBAT 1:79 [This is the second of the benedictions that follow the Sh'ma.]
+MOTZAEI_SHABBAT 1:80 Adonoy our God; make us lie down in peace, our King, raise us again to good life, and peace Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;
+MOTZAEI_SHABBAT 1:81 and deliver us speedily for Your Name's sake.
+MOTZAEI_SHABBAT 1:82 Shield us, and remove from us enemies, pestilence, sword, famine and sorrow.
+MOTZAEI_SHABBAT 1:83 Remove the adversary from before us and from behind us, and shelter us in the shadow of Your wings.
+MOTZAEI_SHABBAT 1:84 For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King.
+MOTZAEI_SHABBAT 1:85 Guard our going out and our coming in for life and peace for now forever.
+MOTZAEI_SHABBAT 1:86 Blessed are You, Adonoy, Who guards His people Israel forever.
+MOTZAEI_SHABBAT 1:87 Blessed is Adonoy forever, Amein and Amein!
+MOTZAEI_SHABBAT 1:88 Blessed is Adonoy from Zion Who dwells in Jerusalem, Praise God.
+MOTZAEI_SHABBAT 1:89 Blessed is Adonoy, God, God of Israel Who alone performs wonders.
+MOTZAEI_SHABBAT 1:90 Blessed is the Name of His glory forever and may His glory fill the whole earth;
+MOTZAEI_SHABBAT 1:91 Amein and Amein!
+MOTZAEI_SHABBAT 1:92 The Glory of Adonoy will endure forever;
+MOTZAEI_SHABBAT 1:93 Adonoy will rejoice in His works.
+MOTZAEI_SHABBAT 1:94 The Name of Adonoy will be blessed from now forever.
+MOTZAEI_SHABBAT 1:95 For Adonoy will not cast off His people, for the sake of His great Name, because Adonoy has determined to make you His people.
+MOTZAEI_SHABBAT 1:96 And all the people saw it and they fell on their faces, and proclaimed, “Adonoy, He is God!
+MOTZAEI_SHABBAT 1:97 Adonoy, He is God!”
+MOTZAEI_SHABBAT 1:98 And Adonoy will be King over the whole earth;
+MOTZAEI_SHABBAT 1:99 on that day Adonoy will be One and His Name One.
+MOTZAEI_SHABBAT 1:100 Adonoy, may Your kindness be upon us as we have hoped for You.
+MOTZAEI_SHABBAT 1:101 Deliver us, Adonoy, our God, gather us from the nations to give thanks to Your Holy Name, to be extolled in Your praise.
+MOTZAEI_SHABBAT 1:102 All the nations which You have made will come and bow down before You, my Master, and they will give honor to Your Name.
+MOTZAEI_SHABBAT 1:103 For You are great and do wondrous things, You alone are God.
+MOTZAEI_SHABBAT 1:104 And we, Your people, the sheep of Your pasture, will give thanks to You forever, from generation to generation we will recount Your praise.
+MOTZAEI_SHABBAT 1:105 Blessed is Adonoy by day, Blessed is Adonoy by night, Blessed is Adonoy when we lie down, Blessed is Adonoy when we rise.
+MOTZAEI_SHABBAT 1:106 For in Your hand are the souls of the living and the dead:
+MOTZAEI_SHABBAT 1:107 [as it is written]: for in His hand is the soul of every living thing, and the spirit of every human being.
+MOTZAEI_SHABBAT 1:108 In Your hand, I commit my spirit;
+MOTZAEI_SHABBAT 1:109 You have liberated me Adonoy, Almighty of truth.
+MOTZAEI_SHABBAT 1:110 Our God in heaven, reveal the unity of Your Name, preserve Your kingdom always and reign over us forever and ever.
+MOTZAEI_SHABBAT 1:111 May our eyes behold, our heart rejoice, and our soul exalt in Your true deliverance, when it will be said to Zion:
+MOTZAEI_SHABBAT 1:112 “Your God has begun His reign.”
+MOTZAEI_SHABBAT 1:113 “Adonoy is King, Adonoy was King Adonoy will reign for ever and ever”
+MOTZAEI_SHABBAT 1:114 For the kingdom is Yours and to all eternity, You will reign in glory;
+MOTZAEI_SHABBAT 1:115 for we have no king except You.
+MOTZAEI_SHABBAT 1:116 Blessed are You, the King in His glory, will always reign over us forever and ever, and over all His creation.
+MOTZAEI_SHABBAT 1:117 [The Chazzan recites the following half-Kaddish]
+MOTZAEI_SHABBAT 1:118 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+MOTZAEI_SHABBAT 1:119 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+MOTZAEI_SHABBAT 1:120 May His great Name be blessed forever and for all eternity.
+MOTZAEI_SHABBAT 1:121 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+MOTZAEI_SHABBAT 1:122 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+MOTZAEI_SHABBAT 2:1 [Amidah]
+MOTZAEI_SHABBAT 2:2 My Master, open my lips, and my mouth will declare Your praise.
+MOTZAEI_SHABBAT 2:3 [THE VIRTUE OF OUR FOREFATHERS]
+MOTZAEI_SHABBAT 2:4 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+MOTZAEI_SHABBAT 2:5 [(During the Ten Days of Penitence add:]
+MOTZAEI_SHABBAT 2:6 Remember us for life King, Who desires life;
+MOTZAEI_SHABBAT 2:7 and inscribe us in the Book of Life, for Your sake, Living God.)
+MOTZAEI_SHABBAT 2:8 King, Helper, and Deliverer and Shield.
+MOTZAEI_SHABBAT 2:9 Blessed are You, Adonoy, Shield of Abraham.
+MOTZAEI_SHABBAT 2:10 [DIVINE MIGHT]
+MOTZAEI_SHABBAT 2:11 You are mighty forever, my Master;
+MOTZAEI_SHABBAT 2:12 You are the Resurrector of the dead the Powerful One to deliver us.
+MOTZAEI_SHABBAT 2:13 [From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres you should say:]
+MOTZAEI_SHABBAT 2:14 [He causes the dew to descend.]
+MOTZAEI_SHABBAT 2:15 [From the Musaf of Shemini Atzeres until the Musaf of the first day of Pesach you should say:]
+MOTZAEI_SHABBAT 2:16 [Causer of the wind to blow]
+MOTZAEI_SHABBAT 2:17 [and of the rain to fall.]
+MOTZAEI_SHABBAT 2:18 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+MOTZAEI_SHABBAT 2:19 Who is like You, Master of mighty deeds, and who can be compared to You?
+MOTZAEI_SHABBAT 2:20 King Who causes death and restores life, and causes deliverance to sprout forth.
+MOTZAEI_SHABBAT 2:21 [(During the Ten Days of Penitence add:]
+MOTZAEI_SHABBAT 2:22 Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)
+MOTZAEI_SHABBAT 2:23 And You are faithful to restore the dead to life.
+MOTZAEI_SHABBAT 2:24 Blessed are You, Adonoy, Resurrector of the dead.
+MOTZAEI_SHABBAT 2:25 [DIVINE SANCTIFICATION]
+MOTZAEI_SHABBAT 2:26 You are holy and Your Name is holy and holy beings praise You every day, forever.
+MOTZAEI_SHABBAT 2:27 For a great and Almighty King— great and holy—are You.
+MOTZAEI_SHABBAT 2:28 [During the Ten Days of Penitence, continue at the asterisk (*) below]
+MOTZAEI_SHABBAT 2:29 Blessed are You, Adonoy, the Almighty, the Holy One.
+MOTZAEI_SHABBAT 2:30 [*During the Ten Days of Penitence:]
+MOTZAEI_SHABBAT 2:31 Blessed are You, Adonoy, the King, the Holy One.
+MOTZAEI_SHABBAT 2:32 [PRAYER FOR UNDERSTANDING]
+MOTZAEI_SHABBAT 2:33 You favor man with perception and teach mankind understanding.
+MOTZAEI_SHABBAT 2:34 (You have favored us [with the ability] to know Your Torah and taught us to fulfill the statutes of Your will.
+MOTZAEI_SHABBAT 2:35 You made a distinction, Adonoy, our God, between sacred and unhallowed, between light and darkness, between Israel and the peoples, between the seventh day and the six work days.
+MOTZAEI_SHABBAT 2:36 Our Father, our King, commence for us the days that approach us, in peace, devoid of all sin, and cleansed of all iniquity, and devoted to the fear of You.) And grant us from Your wisdom, understanding and knowledge.
+MOTZAEI_SHABBAT 2:37 Blessed are You, Adonoy, Grantor of perception.
+MOTZAEI_SHABBAT 2:38 [PRAYER FOR PENITENCE]
+MOTZAEI_SHABBAT 2:39 Cause us to return, our Father, to Your Torah and bring us near, our King, to Your service;
+MOTZAEI_SHABBAT 2:40 and bring us back in whole-hearted repentance before You
+MOTZAEI_SHABBAT 2:41 Blessed are You, Adonoy, Who desires penitence.
+MOTZAEI_SHABBAT 2:42 [PRAYER FOR PARDON]
+MOTZAEI_SHABBAT 2:43 Pardon us, our Father, for we have sinned, forgive us, our King, for we have transgressed;
+MOTZAEI_SHABBAT 2:44 for you are a good and forgiving almighty.
+MOTZAEI_SHABBAT 2:45 Blessed are You, Adonoy, Gracious One, Who pardons abundantly.
+MOTZAEI_SHABBAT 2:46 [PRAYER FOR REDEMPTION]
+MOTZAEI_SHABBAT 2:47 Look, please, upon our affliction, and defend our cause:
+MOTZAEI_SHABBAT 2:48 and redeem us speedily with complete redemption for the sake of Your Name;
+MOTZAEI_SHABBAT 2:49 because You are a Mighty Redeemer.
+MOTZAEI_SHABBAT 2:50 Blessed are You, Adonoy, Redeemer of Israel.
+MOTZAEI_SHABBAT 2:51 [PRAYER FOR HEALING]
+MOTZAEI_SHABBAT 2:52 Heal us, Adonoy, and we will be healed, deliver us and we will be delivered;
+MOTZAEI_SHABBAT 2:53 for You are our praise.
+MOTZAEI_SHABBAT 2:54 Grant a cure and healing to all our sickness and to all our pain and to all our affliction because You are the Almighty, King, Who is a faithful and merciful Healer.
+MOTZAEI_SHABBAT 2:55 Blessed are You, Adonoy, Healer of the sick of His people Israel.
+MOTZAEI_SHABBAT 2:56 [PRAYER FOR PROSPERITY]
+MOTZAEI_SHABBAT 2:57 Bless for us, Adonoy our God, this year and all the varieties of its produce for good;
+MOTZAEI_SHABBAT 2:58 and bestow
+MOTZAEI_SHABBAT 2:59 [blessing]
+MOTZAEI_SHABBAT 2:60 [dew and rain for a blessing]
+MOTZAEI_SHABBAT 2:61 upon the face of the earth;
+MOTZAEI_SHABBAT 2:62 satisfy us from its bounty and bless our year as other good years, for blessing, for You are generous Almighty who bestows goodness and blesses the years.
+MOTZAEI_SHABBAT 2:63 Blessed are You, Adonoy, Blesser of the years.
+MOTZAEI_SHABBAT 2:64 [PRAYER FOR DELIVERANCE]
+MOTZAEI_SHABBAT 2:65 Sound the great shofar for our liberty, and raise a banner to gather our exiles, and gather us together quickly from the four corners of the earth.
+MOTZAEI_SHABBAT 2:66 into our Land.
+MOTZAEI_SHABBAT 2:67 Blessed are You, Adonoy, Gatherer of the dispersed of His people Israel.
+MOTZAEI_SHABBAT 2:68 [PRAYER FOR RIGHTEOUS JUDGMENT]
+MOTZAEI_SHABBAT 2:69 Restore our judges as before and our counselors as at first.
+MOTZAEI_SHABBAT 2:70 Remove from us sorrow and sighing, and reign over us quickly You, Adonoy, alone with kindness and compassion;
+MOTZAEI_SHABBAT 2:71 and make us righteous with righteousness and justice,
+MOTZAEI_SHABBAT 2:72 [During the Ten Days of Penitence, continue at the asterisk (*) below]
+MOTZAEI_SHABBAT 2:73 Blessed are You, Adonoy, King, Lover of righteousness and justice.
+MOTZAEI_SHABBAT 2:74 [*During the Ten Days of Penitence:]
+MOTZAEI_SHABBAT 2:75 Blessed are You, Adonoy, the King of Justice.
+MOTZAEI_SHABBAT 2:76 [PRAYER FOR DIVINE RETRIBUTION]
+MOTZAEI_SHABBAT 2:77 For informers let there be no hope and may all wickedness instantly perish may all Your enemies be swiftly cut off, and the insolent may You quickly uproot, crush, rout, disgrace, humble and subdue speedily in our days.
+MOTZAEI_SHABBAT 2:78 Blessed are You, Adonoy, Crusher of enemies and Subduer of the insolent.
+MOTZAEI_SHABBAT 2:79 [PRAYER FOR THE RIGHTEOUS SCHOLARS]
+MOTZAEI_SHABBAT 2:80 Upon the righteous, upon the pious, upon the elders of the remnant of Your people the House of Israel, upon the remnant of their scholars, upon the true proselytes, and upon us, may Your mercy be aroused, Adonoy our God.
+MOTZAEI_SHABBAT 2:81 Grant bountiful reward to all who trust in Your Name in truth;
+MOTZAEI_SHABBAT 2:82 and place our lot among them, and may we never be put to shame, for in You we have put our trust, and on Your great compassion we truly rely.
+MOTZAEI_SHABBAT 2:83 Blessed are You, Adonoy, Support and Trust of the righteous.
+MOTZAEI_SHABBAT 2:84 [PRAYER FOR JERUSALEM]
+MOTZAEI_SHABBAT 2:85 And to Jerusalem, Your city, return in mercy, and dwell therein as You have spoken;
+MOTZAEI_SHABBAT 2:86 and rebuild it soon, in our days, as an everlasting structure, and the throne of David, Your servant may You speedily establish therein.
+MOTZAEI_SHABBAT 2:87 Blessed are You, Adonoy, Builder of Jerusalem.
+MOTZAEI_SHABBAT 2:88 [PRAYER FOR SALVATION]
+MOTZAEI_SHABBAT 2:89 The sprout of David, Your servant, speedily cause to flourish and exalt his power with Your deliverance, For Your deliverance we hope all day.
+MOTZAEI_SHABBAT 2:90 and watch for Your deliverance.
+MOTZAEI_SHABBAT 2:91 Blessed are You, Adonoy, Who causes to sprout the power of salvation.
+MOTZAEI_SHABBAT 2:92 [PRAYER FOR ACCEPTANCE]
+MOTZAEI_SHABBAT 2:93 Merciful Father Hear our voice, Adonoy, our God;
+MOTZAEI_SHABBAT 2:94 spare us and have compassion on us, and accept our prayers compassionately and willingly, for You are Almighty Who hears prayers and supplications;
+MOTZAEI_SHABBAT 2:95 and from Your Presence, our King, do not turn us away empty-handed, be gracious and answer us and hear our prayer for You hear the prayers of every mouth of Your people, Israel, with compassion.
+MOTZAEI_SHABBAT 2:96 Blessed are You, Adonoy, Who hears prayers.
+MOTZAEI_SHABBAT 2:97 [PRAYER FOR RETURN OF DIVINE SERVICE]
+MOTZAEI_SHABBAT 2:98 Be pleased, Adonoy, our God, with Your people Israel and pay heed to their prayer;
+MOTZAEI_SHABBAT 2:99 and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+MOTZAEI_SHABBAT 2:100 and accept their prayer, lovingly and willingly.
+MOTZAEI_SHABBAT 2:101 And may You always find pleasure with the service of Your people, Israel.
+MOTZAEI_SHABBAT 2:102 [On regular weekdays continue, “And may our eyes,” on p. 000.]
+MOTZAEI_SHABBAT 2:103 [On Rosh Chodesh and on Chol HaMoed, the following prayer is added:]
+MOTZAEI_SHABBAT 2:104 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+MOTZAEI_SHABBAT 2:105 the remembrance of our fathers;
+MOTZAEI_SHABBAT 2:106 the remembrance of the Mashiach the son of David, Your servant;
+MOTZAEI_SHABBAT 2:107 the remembrance of Jerusalem, city of Your Sanctuary;
+MOTZAEI_SHABBAT 2:108 and the remembrance of Your entire people, the House of Israel, before You for survival, for well-being, for favor, kindliness, compassion, for good life and peace on this day of:
+MOTZAEI_SHABBAT 2:109 Rosh Chodesh the Festival of Matzos the Festival of Sukkos Remember us Adonoy, our God, on this day for well-being;
+MOTZAEI_SHABBAT 2:110 be mindful of us on this day for blessing, and deliver us for good life.
+MOTZAEI_SHABBAT 2:111 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+MOTZAEI_SHABBAT 2:112 for to You our eyes are directed because You are the Almighty Who is King, Gracious, and Merciful.
+MOTZAEI_SHABBAT 2:113 And may our eyes behold Your merciful return to Zion.
+MOTZAEI_SHABBAT 2:114 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+MOTZAEI_SHABBAT 2:115 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+MOTZAEI_SHABBAT 2:116 [THANKSGIVING]
+MOTZAEI_SHABBAT 2:117 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+MOTZAEI_SHABBAT 2:118 our Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+MOTZAEI_SHABBAT 2:119 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand, and for our souls which are entrusted to You, and for Your miracles of every day with us, and for Your wonders and benefactions at all times— evening, morning and noon.
+MOTZAEI_SHABBAT 2:120 (You are) The Beneficent One— for Your compassion is never withheld;
+MOTZAEI_SHABBAT 2:121 And (You are) the Merciful One— for Your kindliness never ceases;
+MOTZAEI_SHABBAT 2:122 for we have always placed our hope in You.
+MOTZAEI_SHABBAT 2:123 [We thank You] for the miracles for the redemption, for the mighty deeds, for the deliverances, for the wonders for the consolations and for the wars that You performed for our fathers in those days at this season.
+MOTZAEI_SHABBAT 2:124 [On Chanukah:]
+MOTZAEI_SHABBAT 2:125 In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons, when the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy, stood by them in their time of distress, You defended their cause,
+MOTZAEI_SHABBAT 2:126 You judged their grievances, You avenged them.
+MOTZAEI_SHABBAT 2:127 You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah.
+MOTZAEI_SHABBAT 2:128 And You made Yourself a great and sanctified name in Your world.
+MOTZAEI_SHABBAT 2:129 And for Your people, Israel, You performed a great deliverance and redemption unto this very day.
+MOTZAEI_SHABBAT 2:130 Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.
+MOTZAEI_SHABBAT 2:131 [On Purim:]
+MOTZAEI_SHABBAT 2:132 In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the evil Haman rose up against them, he sought to destroy, to kill, and to annihilate all the Jews, young and old, infants and women, in one day, the thirteenth day of the twelfth month, which is the month of Adar, and to plunder their wealth—
+MOTZAEI_SHABBAT 2:133 And You, in Your abundant mercy, annulled his counsel, frustrated his intention, and brought his evil plan upon his own head, and they hanged him and his sons upon the gallows.
+MOTZAEI_SHABBAT 2:134 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+MOTZAEI_SHABBAT 2:135 [During the Ten Days of Penitence, add:]
+MOTZAEI_SHABBAT 2:136 Inscribe for a good life all the children of Your covenant.
+MOTZAEI_SHABBAT 2:137 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+MOTZAEI_SHABBAT 2:138 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+MOTZAEI_SHABBAT 2:139 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+MOTZAEI_SHABBAT 2:140 [PRAYER FOR PEACE]
+MOTZAEI_SHABBAT 2:141 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+MOTZAEI_SHABBAT 2:142 Bless us, our Father, all of us as one with the light of Your countenance.
+MOTZAEI_SHABBAT 2:143 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+MOTZAEI_SHABBAT 2:144 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+MOTZAEI_SHABBAT 2:145 [During the Ten Days of Penitence continue here:]
+MOTZAEI_SHABBAT 2:146 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+MOTZAEI_SHABBAT 2:147 we and all Your people, the House of Israel for a good life and peace.
+MOTZAEI_SHABBAT 2:148 [If you forget to say this you need not go back and repeat it.]
+MOTZAEI_SHABBAT 2:149 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+MOTZAEI_SHABBAT 2:150 Abundant peace upon Israel, Your people, bestow forever, for You King are the Master of all peace.
+MOTZAEI_SHABBAT 2:151 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace.
+MOTZAEI_SHABBAT 2:152 [During the Ten Days of Penitence continue here:]
+MOTZAEI_SHABBAT 2:153 In the book of life, blessing, peace and abundant maintenance, good decrees, salvations and condolences, may we be remembered and inscribed before You;
+MOTZAEI_SHABBAT 2:154 we and all Your people, the House of Israel for a good life and peace.
+MOTZAEI_SHABBAT 2:155 [If you forget to say this you need not go back and repeat it.]
+MOTZAEI_SHABBAT 2:156 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+MOTZAEI_SHABBAT 2:157 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+MOTZAEI_SHABBAT 2:158 My God, guard my tongue from evil and my lips from speaking deceitfully.
+MOTZAEI_SHABBAT 2:159 To those who curse me, may my soul be unresponsive;
+MOTZAEI_SHABBAT 2:160 and let my soul be like dust to all.
+MOTZAEI_SHABBAT 2:161 Open my heart to Your Torah and let my soul pursue Your commandments.
+MOTZAEI_SHABBAT 2:162 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+MOTZAEI_SHABBAT 2:163 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+MOTZAEI_SHABBAT 2:164 and save me from the evil inclination, and help me be humble and any modest.
+MOTZAEI_SHABBAT 2:165 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+MOTZAEI_SHABBAT 2:166 Gather our exiles, redeem Your people, rejoice Your congregation).
+MOTZAEI_SHABBAT 2:167 Act for the sake of Your Name.
+MOTZAEI_SHABBAT 2:168 Act for the sake of Your right hand.
+MOTZAEI_SHABBAT 2:169 Act for the sake of Your Torah.
+MOTZAEI_SHABBAT 2:170 Act for the sake of Your holiness.
+MOTZAEI_SHABBAT 2:171 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+MOTZAEI_SHABBAT 2:172 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+MOTZAEI_SHABBAT 2:173 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+MOTZAEI_SHABBAT 2:174 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+MOTZAEI_SHABBAT 2:175 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+MOTZAEI_SHABBAT 2:176 And there we will serve You reverently as in the days of old, and in earlier years.
+MOTZAEI_SHABBAT 2:177 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+MOTZAEI_SHABBAT 2:178 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach.
+MOTZAEI_SHABBAT 2:179 In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+MOTZAEI_SHABBAT 2:180 May His great Name be blessed forever and for all eternity.
+MOTZAEI_SHABBAT 2:181 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+MOTZAEI_SHABBAT 2:182 above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+MOTZAEI_SHABBAT 2:183 May the pleasantness of my Master our God be upon us, and the work of our hands established for us, and the work of our hands—establish it.
+MOTZAEI_SHABBAT 2:184 He who dwells in the shelter of the Supreme One, under the protection of Shadai he will abide.
+MOTZAEI_SHABBAT 2:185 I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust.
+MOTZAEI_SHABBAT 2:186 For He will save you from the snare-trap, from destructive pestilence.
+MOTZAEI_SHABBAT 2:187 With His wings He will cover you and beneath His wings, you will find refuge;
+MOTZAEI_SHABBAT 2:188 His truth is a shield, a full shield.
+MOTZAEI_SHABBAT 2:189 You will not fear the terror of night, nor the arrow that flies by day.
+MOTZAEI_SHABBAT 2:190 The pestilence that prowls in darkness, nor the deadly plague that ravages at noon.
+MOTZAEI_SHABBAT 2:191 A thousand will fall at your [left] side, and ten thousand at your [right] side but it shall not come near you.
+MOTZAEI_SHABBAT 2:192 Only with your eyes will you behold and see the punishment of the wicked.
+MOTZAEI_SHABBAT 2:193 For you [have proclaimed]:
+MOTZAEI_SHABBAT 2:194 “Adonoy is my refuge,”
+MOTZAEI_SHABBAT 2:195 the Supreme One you have made your dwelling.
+MOTZAEI_SHABBAT 2:196 No evil shall befall you, and no plague shall come near your tent.
+MOTZAEI_SHABBAT 2:197 For His angels He will command on your behalf— to guard you in all your ways.
+MOTZAEI_SHABBAT 2:198 They will carry you upon their hands, lest you hurt your foot on a rock.
+MOTZAEI_SHABBAT 2:199 You will tread upon lion and snake, you will trample young lion and serpent.
+MOTZAEI_SHABBAT 2:200 Because he clings to Me with desire, I will save him;
+MOTZAEI_SHABBAT 2:201 I will strengthen him, for he knows My Name.
+MOTZAEI_SHABBAT 2:202 When he calls upon Me, I will answer him;
+MOTZAEI_SHABBAT 2:203 I am with him in distress, I will free him and honor him.
+MOTZAEI_SHABBAT 2:204 I will satiate him with longevity, and will let him see My deliverance.
+MOTZAEI_SHABBAT 2:205 I will satiate him with longevity, and will let him see My deliverance.
+MOTZAEI_SHABBAT 2:206 And You, Holy One, are enthroned upon the praises of Israel.
+MOTZAEI_SHABBAT 2:207 And [the angels] call one to another and say:
+MOTZAEI_SHABBAT 2:208 “Holy, holy, holy is Adonoy of Hosts:
+MOTZAEI_SHABBAT 2:209 the fullness of all the earth is His glory.”
+MOTZAEI_SHABBAT 2:210 And they receive [sanction] one from another, and say, “Holy in the highest heights of heaven, the abode of His Divine Presence;
+MOTZAEI_SHABBAT 2:211 holy upon earth, the work of His mighty power;
+MOTZAEI_SHABBAT 2:212 holy forever and to all eternity— is Adonoy of Hosts;
+MOTZAEI_SHABBAT 2:213 the whole earth is filled with the radiance of His glory.”
+MOTZAEI_SHABBAT 2:214 And a wind lifted me;
+MOTZAEI_SHABBAT 2:215 and I heard behind me the sound of a great rushing;
+MOTZAEI_SHABBAT 2:216 “Blessed is the glory of Adonoy from His place.”
+MOTZAEI_SHABBAT 2:217 “And a wind lifted me and I heard behind me a sound of a great rushing of those who uttered praises and said, “Blessed is the glory of Adonoy from the place, the abode of His Divine Presence.”
+MOTZAEI_SHABBAT 2:218 Adonoy will reign forever and ever.
+MOTZAEI_SHABBAT 2:219 Adonoy, His kingdom is established forever and to all eternity.
+MOTZAEI_SHABBAT 2:220 Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.
+MOTZAEI_SHABBAT 2:221 And He, the merciful One, atons iniquity and does ot destroy;
+MOTZAEI_SHABBAT 2:222 He frequently withdraws His anger and does not arouse all His rage.
+MOTZAEI_SHABBAT 2:223 For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.
+MOTZAEI_SHABBAT 2:224 Your righteousness is everlasting and Your Torah is truth.
+MOTZAEI_SHABBAT 2:225 You will grant truth to Jacob kindliness to Abraham, as You have sworn to our fathers from the days of old.
+MOTZAEI_SHABBAT 2:226 Blessed is my Master day by day;
+MOTZAEI_SHABBAT 2:227 He loads us, the Almighty Who is our deliverance, forever.
+MOTZAEI_SHABBAT 2:228 Adonoy of Hosts is with us a stronghold for us is the God of Jacob, selah.
+MOTZAEI_SHABBAT 2:229 Adonoy of Hosts, fortunate is the man who trusts in You.
+MOTZAEI_SHABBAT 2:230 Adonoy, deliver [us]; the King will answer us on the day we call.
+MOTZAEI_SHABBAT 2:231 Blessed is He, our God, Who created us for His glory, and set us apart from those who go astray;
+MOTZAEI_SHABBAT 2:232 and gave us the Torah of truth, and eternal life He implanted within us.
+MOTZAEI_SHABBAT 2:233 May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.
+MOTZAEI_SHABBAT 2:234 May it be Your will, Adonoy, our God, and God of our fathers, that we keep Your statutes in this world, and [thus] be privileged to live and behold, and to inherit the goodness and blessing of the Messianic days and in the life of the World to Come.
+MOTZAEI_SHABBAT 2:235 In order that my soul sing to You and not be stilled;
+MOTZAEI_SHABBAT 2:236 Adonoy, my God, forever will I thank You.
+MOTZAEI_SHABBAT 2:237 Blessed is the man who trusts in Adonoy, so that Adonoy is his security.
+MOTZAEI_SHABBAT 2:238 Trust in Adonoy until the end of days, for in God, Adonoy, is the strength of the worlds.
+MOTZAEI_SHABBAT 2:239 Those who know your Name will trust in You, for You have never forsaken those who seek You, Adonoy.
+MOTZAEI_SHABBAT 2:240 Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it.
+MOTZAEI_SHABBAT 2:241 [The Chazzan recites the following Kaddish:]
+MOTZAEI_SHABBAT 2:242 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+MOTZAEI_SHABBAT 2:243 May His great Name be blessed forever and for all eternity.
+MOTZAEI_SHABBAT 2:244 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+MOTZAEI_SHABBAT 2:245 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+MOTZAEI_SHABBAT 2:246 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+MOTZAEI_SHABBAT 2:247 And say, Amein.
+MOTZAEI_SHABBAT 2:248 May there be abundant peace from heaven and life for us and for all Israel, —and say Amein.
+MOTZAEI_SHABBAT 2:249 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+MOTZAEI_SHABBAT 3:1 [Aleinu and Mourner's Kaddish]
+MOTZAEI_SHABBAT 3:2 [Aleinu]
+MOTZAEI_SHABBAT 3:3 It is our obligation to praise the Master of all, to ascribe greatness to the Creator of the [world in the] beginning:
+MOTZAEI_SHABBAT 3:4 that He has not made us like the nations of the lands, and has not positioned us like the families of the earth;
+MOTZAEI_SHABBAT 3:5 that He has not assigned our portion like theirs, nor our lot like that of all their multitudes.
+MOTZAEI_SHABBAT 3:6 For they prostrate themselves to vanity and nothingness, and pray to a god that cannot deliver.
+MOTZAEI_SHABBAT 3:7 But we bow, prostrate ourselves, and offer thanks before the Supreme King of kings, the Holy One blessed is He, Who spreads the heavens, and establishes the earth, and the Seat of His glory is in heaven above, and the abode of His invincible might is in the loftiest heights.
+MOTZAEI_SHABBAT 3:8 He is our God, there is nothing else.
+MOTZAEI_SHABBAT 3:9 Our King is true, all else is insignificant, as it is written in His Torah:
+MOTZAEI_SHABBAT 3:10 “And you shall know this day and take into your heart that Adonoy is God in the heavens above and upon the earth below;
+MOTZAEI_SHABBAT 3:11 there is nothing else.”
+MOTZAEI_SHABBAT 3:12 We therefore put our hope in You, Adonoy our God, to soon behold the glory of Your might in banishing idolatry from the earth and the false gods will be utterly exterminated to perfect the world as the kingdom of Shadai.
+MOTZAEI_SHABBAT 3:13 And all mankind will invoke Your Name, to turn back to You, all the wicked of the earth.
+MOTZAEI_SHABBAT 3:14 They will realize and know, all the inhabitants of the world, that to You, every knee must bend, every tongue must swear [allegiance to You].
+MOTZAEI_SHABBAT 3:15 Before You, Adonoy, our God, they will bow and prostrate themselves, and to the glory of Your Name give honor.
+MOTZAEI_SHABBAT 3:16 And they will all accept [upon themselves] the yoke of Your kingdom, and You will reign over them, soon, forever and ever.
+MOTZAEI_SHABBAT 3:17 For the kingdom is Yours, and to all eternity You will reign in glory, as it is written in Your Torah:
+MOTZAEI_SHABBAT 3:18 “Adonoy will reign forever and ever.”
+MOTZAEI_SHABBAT 3:19 And it is said:
+MOTZAEI_SHABBAT 3:20 “And Adonoy will be King over the whole earth;
+MOTZAEI_SHABBAT 3:21 on that day Adonoy will be One and His Name One.”
+MOTZAEI_SHABBAT 3:22 Do not fear sudden terror nor the destruction of the wicked when it comes.
+MOTZAEI_SHABBAT 3:23 Take counsel together and it will be foiled speak the word and it will not stand for God is with us.
+MOTZAEI_SHABBAT 3:24 To your old age I am [with you], to your older years I will sustain you,
+MOTZAEI_SHABBAT 3:25 I have made you, and I will carry you, I will sustain you and save you.
+MOTZAEI_SHABBAT 3:26 [Mourner's Kaddish]
+MOTZAEI_SHABBAT 3:27 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+MOTZAEI_SHABBAT 3:28 May His great Name be blessed forever and for all eternity.
+MOTZAEI_SHABBAT 3:29 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+MOTZAEI_SHABBAT 3:30 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+MOTZAEI_SHABBAT 3:31 May there be abundant peace from heaven and life for us and for all Israel, —and say Amein.
+MOTZAEI_SHABBAT 3:32 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+MOTZAEI_SHABBAT 4:1 [Veyiten Lecha]
+MOTZAEI_SHABBAT 4:2 [The Blessing of Heaven and Earth]
+MOTZAEI_SHABBAT 4:3 And may God grant you of the dew of heaven, and of the riches of the land, and an abundance of grain and wine.
+MOTZAEI_SHABBAT 4:4 Peoples will serve you and nations bow to you;
+MOTZAEI_SHABBAT 4:5 be master over your brothers and your mother's sons will bow to you.
+MOTZAEI_SHABBAT 4:6 Those who curse you are cursed, and those who bless you, are blessed.
+MOTZAEI_SHABBAT 4:7 May the Almighty, Shadai, bless you and make you fruitful and multiply you, and you will become a congregation of peoples.
+MOTZAEI_SHABBAT 4:8 May He give you the blessing of Abraham, to you and to your descendants with you, that you inherit the land of your dwelling which God gave to Abraham.
+MOTZAEI_SHABBAT 4:9 From the Almighty of your father, And He will help you;
+MOTZAEI_SHABBAT 4:10 and from Shadai, and He will bless you— the blessings of heaven above, the blessings of the deep that lie below, the blessings of breast and womb.
+MOTZAEI_SHABBAT 4:11 The blessings of your father have exceeded the blessings of my parents to the utmost bounds of the eternal hills;
+MOTZAEI_SHABBAT 4:12 —may they rest upon the head of Joseph, on the head [of the one] separated from his brothers.
+MOTZAEI_SHABBAT 4:13 He will love you and bless you and multiply you;
+MOTZAEI_SHABBAT 4:14 He will bless the fruit of your womb, and the fruit of your land— your grain, your wine, and your oil, the offspring of your cattle, and the flocks of your sheep, on the land which He swore to your fathers, to give to you.
+MOTZAEI_SHABBAT 4:15 Blessed will you be above all peoples;
+MOTZAEI_SHABBAT 4:16 there will be among you no barren man or barren woman, or among your livestock.
+MOTZAEI_SHABBAT 4:17 Adonoy will remove from you all sickness, and all the severe illnesses of Egypt, which you know about, He will not set upon you but will place them upon all who hate you.
+MOTZAEI_SHABBAT 4:18 [The Blessing of Children]
+MOTZAEI_SHABBAT 4:19 The angel who redeems me from all evil, will bless the boys and call upon them my name and the name of my fathers, Abraham and Isaac, and like fish they will multiply in the midst of the world.
+MOTZAEI_SHABBAT 4:20 Adonoy, your God, has multiplied you, and you are today like the stars of the sky, abundant.
+MOTZAEI_SHABBAT 4:21 May Adonoy, God of your fathers, increase your present numbers a thousandfold, and bless you as He has spoken to you.
+MOTZAEI_SHABBAT 4:22 [The Blessing of Prosperity]
+MOTZAEI_SHABBAT 4:23 Blessed will you be in the city, and blessed will you be in the field.
+MOTZAEI_SHABBAT 4:24 Blessed will you be upon entering and blessed will you be upon leaving.
+MOTZAEI_SHABBAT 4:25 Blessed is your basket and your kneading-bowl.
+MOTZAEI_SHABBAT 4:26 Blessed will be the fruit of your womb and the fruit of your land;
+MOTZAEI_SHABBAT 4:27 the fruit of your livestock, the offspring of your cattle and the flocks of your sheep.
+MOTZAEI_SHABBAT 4:28 Adonoy will command on your behalf the blessing in your storehouses and in everything to which you put your hand;
+MOTZAEI_SHABBAT 4:29 and He will bless you in the land which Adonoy, your God, gives you.
+MOTZAEI_SHABBAT 4:30 Adonoy will open for you His good treasure—the heavens— to provide the rain of your land in its proper time, and bless all the work of your hand;
+MOTZAEI_SHABBAT 4:31 you will lend [to] many nations but you will not borrow.
+MOTZAEI_SHABBAT 4:32 For Adonoy, your God, has blessed you as He has spoken to you;
+MOTZAEI_SHABBAT 4:33 and you will make loans to many nations, but you will not need loans;
+MOTZAEI_SHABBAT 4:34 you will rule many nations but they will not rule you.
+MOTZAEI_SHABBAT 4:35 Fortunate [are you,] Israel; who is like you— a people delivered by Adonoy— Who is your helping shield and the sword of Your pride;
+MOTZAEI_SHABBAT 4:36 your enemies will try to deceive you but you will tread on their high places.
+MOTZAEI_SHABBAT 4:37 [Blessing of Redemption]
+MOTZAEI_SHABBAT 4:38 I have blotted out your transgressions like a mist, and your sins like a cloud;
+MOTZAEI_SHABBAT 4:39 return to Me for I have redeemed you.
+MOTZAEI_SHABBAT 4:40 Sing joyously heavens, for Adonoy has made [you], shout for joy, depths of the earth.
+MOTZAEI_SHABBAT 4:41 Burst out, mountains, in joyous song, forest and every tree therein— for Adonoy has redeemed Jacob and through Israel He will be glorified.
+MOTZAEI_SHABBAT 4:42 Our Redeemer— Adonoy of Hosts is His Name, the Holy One of Israel.
+MOTZAEI_SHABBAT 4:43 [Blessing of Deliverance]
+MOTZAEI_SHABBAT 4:44 Israel will be delivered by Adonoy [for] an everlasting deliverance;
+MOTZAEI_SHABBAT 4:45 you will not be shamed or humiliated for all eternity.
+MOTZAEI_SHABBAT 4:46 You will eat and be satisfied, and will praise the Name of Adonoy, your God, Who has dealt with you wondrously;
+MOTZAEI_SHABBAT 4:47 and My people will never be ashamed.
+MOTZAEI_SHABBAT 4:48 And you will know that in the midst of Israel am I;
+MOTZAEI_SHABBAT 4:49 I am Adonoy, your God, there is no other;
+MOTZAEI_SHABBAT 4:50 and My people will never be ashamed.
+MOTZAEI_SHABBAT 4:51 For in joy will you go out [of exile] and in peace will you be brought [homeward], the mountains and the hills will burst out before you in joyous song, and all the trees of the field will clap hands.
+MOTZAEI_SHABBAT 4:52 Behold the Almighty is my deliverance;
+MOTZAEI_SHABBAT 4:53 I am secure and will not fear, for the strength and retribution of Yah, Adonoy was the cause of my deliverance.
+MOTZAEI_SHABBAT 4:54 And you will draw water with gladness, from the wellsprings of the deliverance.
+MOTZAEI_SHABBAT 4:55 And you will say on that day— give thanks to Adonoy, proclaim His Name, make known His ways among the peoples;
+MOTZAEI_SHABBAT 4:56 cause it to be mentioned that His Name is exalted.
+MOTZAEI_SHABBAT 4:57 Sing to Adonoy for glorious things has He done, this is known throughout the earth.
+MOTZAEI_SHABBAT 4:58 Jubilate and sing joyously, dweller in Zion, for great in your midst is the Holy One of Israel.
+MOTZAEI_SHABBAT 4:59 And it will be said on that day, ‘Behold, this our God, we have hoped for Him and He delivered us;
+MOTZAEI_SHABBAT 4:60 this is Adonoy for Him, we have hoped.
+MOTZAEI_SHABBAT 4:61 We will exult and rejoice in His deliverance.'
+MOTZAEI_SHABBAT 4:62 [Blessing of Relief, Rescue and Joy]
+MOTZAEI_SHABBAT 4:63 House of Jacob, go forth, let us walk in the light of Adonoy.
+MOTZAEI_SHABBAT 4:64 The trust of your times the strength of [all] deliverances [will be] wisdom and perception— the fear of Adonoy is their protection.
+MOTZAEI_SHABBAT 4:65 And David was successful in all his ways, and Adonoy was with him.
+MOTZAEI_SHABBAT 4:66 He redeemed my soul in peace from the battle that threatened me because many were with me.
+MOTZAEI_SHABBAT 4:67 And the people said to Saul, “Shall Jonathan die, who has achieved this great deliverance in Israel?
+MOTZAEI_SHABBAT 4:68 Far be it!
+MOTZAEI_SHABBAT 4:69 As Adonoy lives, not a hair of his head will fall to the ground!
+MOTZAEI_SHABBAT 4:70 For with the help of God did he accomplish [it] this day.
+MOTZAEI_SHABBAT 4:71 And the people redeemed Jonathan, and he did not die.
+MOTZAEI_SHABBAT 4:72 Those redeemed by Adonoy will return and come to Zion with joyous song and everlasting joy on their heads;
+MOTZAEI_SHABBAT 4:73 gladness and joy will they attain, and sorrow and grief will flee.
+MOTZAEI_SHABBAT 4:74 You have turned my mourning into dancing You have loosened my sackcloth and supported me with joy.
+MOTZAEI_SHABBAT 4:75 And Adonoy your God would not consent to heed Bilaam;
+MOTZAEI_SHABBAT 4:76 and Adonoy, your God, turned for you the curse into a blessing, for Adonoy, your God, loves you.
+MOTZAEI_SHABBAT 4:77 Then the maiden will rejoice in dance, young men and elders [will dance] together;
+MOTZAEI_SHABBAT 4:78 I will turn their mourning into gladness, I will comfort them and provide them joy from their sorrow.
+MOTZAEI_SHABBAT 4:79 [Blessing of Peace]
+MOTZAEI_SHABBAT 4:80 The Creator of the speech of the lips [says]:
+MOTZAEI_SHABBAT 4:81 “Peace, peace, to him who is far and to him who is near”;
+MOTZAEI_SHABBAT 4:82 Adonoy says—“and I will heal him.”
+MOTZAEI_SHABBAT 4:83 A spirit enwrapped Amassai, the chief of the captains, “We are yours, David, we are with you, son of Yishai;
+MOTZAEI_SHABBAT 4:84 peace, peace to you, and peace to your helpers;
+MOTZAEI_SHABBAT 4:85 for God has helped you.”
+MOTZAEI_SHABBAT 4:86 And David accepted them, and placed them at the heads of the troop.
+MOTZAEI_SHABBAT 4:87 And you will say, “Let it be so with the living!
+MOTZAEI_SHABBAT 4:88 May you be at peace and your household at peace, and all that is yours at peace.”
+MOTZAEI_SHABBAT 4:89 Adonoy will grant strength to His people, Adonoy will bless His people with peace.
+MOTZAEI_SHABBAT 4:90 Rabbi Yochanan said:
+MOTZAEI_SHABBAT 4:91 “Wherever you find the greatness of the Holy One, blessed is He, there you will find His humility.
+MOTZAEI_SHABBAT 4:92 This is written in the Torah, reiterated in the Prophets and stated a third time in the [Holy] Writings.
+MOTZAEI_SHABBAT 4:93 It is Written in the Torah:
+MOTZAEI_SHABBAT 4:94 “For Adonoy, your God, He is the God of gods, and Master of masters, the Almighty, the Great, the Powerful, the Awesome, Who has no regard for personages and takes no bribes.
+MOTZAEI_SHABBAT 4:95 And following it is written:
+MOTZAEI_SHABBAT 4:96 “He does justice for the orphan and widow, and loves the stranger, giving him food and clothing.”
+MOTZAEI_SHABBAT 4:97 It is reiterated in the Prophets, where it is written:
+MOTZAEI_SHABBAT 4:98 “Thus says He Who is exalted uplifted, He Who dwells eternally, and holy is His Name, in the exalted and holy [place] I dwell— and with the contrite and humble of spirit, to revive the spirit of the humble and to revive the heart of the contrite.”
+MOTZAEI_SHABBAT 4:99 And a third time in the [Holy] Writings as it is written:
+MOTZAEI_SHABBAT 4:100 “Sing to God, compose hymns to His Name, extol Him Who rides over the heavens, with His Name, Yah, and exult before Him.”
+MOTZAEI_SHABBAT 4:101 And thereafter it is written:
+MOTZAEI_SHABBAT 4:102 “The Father of orphans and Judge of widows, is God, in His holy dwelling.”
+MOTZAEI_SHABBAT 4:103 May Adonoy, our God, be with us as He was with our fathers, may He never abandon us or cast us off.
+MOTZAEI_SHABBAT 4:104 And you who hold fast to Adonoy, your God, are all alive today.
+MOTZAEI_SHABBAT 4:105 For Adonoy comforts Zion, He comforts all of her ruins, He will make her wilderness like Eden, and her desolate places like a garden of Adonoy;
+MOTZAEI_SHABBAT 4:106 gladness and joy will be found there— thanksgiving and the sound of song.
+MOTZAEI_SHABBAT 4:107 Adonoy desired for the sake of His righteousness to make the Torah great and to glorify it.
+MOTZAEI_SHABBAT 4:108 A song of ascents.
+MOTZAEI_SHABBAT 4:109 Fortunate is everyone who fears Adonoy, who walks in His ways.
+MOTZAEI_SHABBAT 4:110 The toil of your hands, when you eat thereof— fortunate are you, good will be yours.
+MOTZAEI_SHABBAT 4:111 Your wife is a fruitful vine in the innermost parts of your home, your children are like olive plants around your table.
+MOTZAEI_SHABBAT 4:112 Behold, so is blessed the man who fears Adonoy.
+MOTZAEI_SHABBAT 4:113 May Adonoy bless you out of Zion, and may you look upon the good of Jerusalem all the days of your life.
+MOTZAEI_SHABBAT 4:114 May you see [the] children of your childrn, peace upon Israel.
+MOTZAEI_SHABBAT 5:1 [Havdalah]
+MOTZAEI_SHABBAT 5:2 Behold! The Almighty is my deliverance— I will trust in Him and will not fear;
+MOTZAEI_SHABBAT 5:3 for the strength and retribution of God Adonoy was the cause of my deliverance.
+MOTZAEI_SHABBAT 5:4 And you will draw water with joy, from the wellsprings of deliverance.
+MOTZAEI_SHABBAT 5:5 To Adonoy belongs deliverance upon Your people is Your blessing, selah.
+MOTZAEI_SHABBAT 5:6 Adonoy of Hosts is with us a stronghold for us is the God of Jacob, selah.
+MOTZAEI_SHABBAT 5:7 Adonoy of hosts, fortunate is the man who trusts in You.
+MOTZAEI_SHABBAT 5:8 Adonoy, deliver [us,] the King will answer us on the day we call.
+MOTZAEI_SHABBAT 5:9 For the Jews there was light and joy, gladness and honor.
+MOTZAEI_SHABBAT 5:10 So be it with us.
+MOTZAEI_SHABBAT 5:11 The cup of deliverance, I will raise and upon the Name, Adonoy, will I call.
+MOTZAEI_SHABBAT 5:12 [Over the wine:]
+MOTZAEI_SHABBAT 5:13 Blessed are You, Adonoy, our God, King of the Universe, Creator of the fruit of the vine.
+MOTZAEI_SHABBAT 5:14 [Over the spices:]
+MOTZAEI_SHABBAT 5:15 Blessed are You, Adonoy, our God, King of the Universe, Creator of the kinds of spices.
+MOTZAEI_SHABBAT 5:16 [Over the fire:]
+MOTZAEI_SHABBAT 5:17 Blessed are You, Adonoy, our God, King of the Universe Creator of the lights of fire.
+MOTZAEI_SHABBAT 5:18 Blessed are You, Adonoy, our God, King of the Universe, Who makes distinction between sacred and unhallowed, between light and darkness, between Israel and the peoples, between the seventh day and the six work days.
+MOTZAEI_SHABBAT 5:19 Blessed are You, Adonoy, Who makes distinction between sacred and unhallowed.
+MOTZAEI_SHABBAT 6:1 [Songs for Motzaei Shabbat]
+MOTZAEI_SHABBAT 6:2 [Songs for Motzoei Shabbos]
+MOTZAEI_SHABBAT 6:3 He Who makes distinction between sacred and unhallowed our sins, will He forgive, our seed and our wealth, will He increase like sand and like the stars of the night.
+MOTZAEI_SHABBAT 6:4 The day is gone like the shade of palm, I call to the Almighty to fulfill for me— what the Watchman said, “Morning came and also night.”
+MOTZAEI_SHABBAT 6:5 Your righteousness is like Mount Tabor, as for my sins, pass over them like the yesterday that has passed, and a watch in the night.
+MOTZAEI_SHABBAT 6:6 Gone is the time when I brought the afternoon sacrifice;
+MOTZAEI_SHABBAT 6:7 who will grant me my rest?
+MOTZAEI_SHABBAT 6:8 I am worn out with my sighing, I float in tears each night.
+MOTZAEI_SHABBAT 6:9 My voice—let it not be removed, open for me the uplifted gates, for my head is drenched [as though] with dew my sidelocks drip with dew drops of night.
+MOTZAEI_SHABBAT 6:10 Be receptive Awesome and Fearsome One— I beseech You: grant redemption, in the twilight, the evening of day, in the darkness of night.
+MOTZAEI_SHABBAT 6:11 I call upon You, God: deliver me, the way of life make known to me;
+MOTZAEI_SHABBAT 6:12 from poverty cause me to break out, from day until night.
+MOTZAEI_SHABBAT 6:13 Cleanse the filth of my deeds lest my provokers say, “Where is God” Who made me— Who inspires song [Torah-study] at night!
+MOTZAEI_SHABBAT 6:14 We are in Your hand like clay;
+MOTZAEI_SHABBAT 6:15 pardon, please, our sins, small and great.
+MOTZAEI_SHABBAT 6:16 Day after day bring words of praise and night after night.
+MOTZAEI_SHABBAT 6:17 He Who makes distinction between sacred and unhallowed our sins, will He forgive, our seed and our wealth, will He increase like sand and like the stars of the night.
+MOTZAEI_SHABBAT 6:18 [Hebrew only in source]
+MOTZAEI_SHABBAT 7:1 [Kiddush Levanah]
+MOTZAEI_SHABBAT 7:2 Praise God.
+MOTZAEI_SHABBAT 7:3 Praise Adonoy from the sky, praise Him in the heavens!
+MOTZAEI_SHABBAT 7:4 Praise Him all His angels, praise Him all His hosts!
+MOTZAEI_SHABBAT 7:5 Praise Him sun and moon;
+MOTZAEI_SHABBAT 7:6 praise Him all the stars of light.
+MOTZAEI_SHABBAT 7:7 Praise Him skies of skies and the waters that are above the skies.
+MOTZAEI_SHABBAT 7:8 They will praise the Name of Adonoy, for He commanded and they were created.
+MOTZAEI_SHABBAT 7:9 He established them for all time, as long as the world exists.
+MOTZAEI_SHABBAT 7:10 He decreed [it] unalterable.
+MOTZAEI_SHABBAT 7:11 Blessed are You, Adonoy, our God, King of the Universe, Who with His utterance created the heavens, and with the breath of His mouth, all their host.
+MOTZAEI_SHABBAT 7:12 Law and season did He give them, that they not deviate from their set function.
+MOTZAEI_SHABBAT 7:13 They are glad and rejoice to do the will of their Possessor —the Worker of truth Whose work is true.
+MOTZAEI_SHABBAT 7:14 The moon He directed to renew itself— a crown of glory to those who are borne by him from the womb, who are also destined to be renewed, and to glorify their Creator for the Name of His glorious kingdom.
+MOTZAEI_SHABBAT 7:15 Blessed are You, Adonoy, Renewer of the months.
+MOTZAEI_SHABBAT 7:16 [Recite three times:]
+MOTZAEI_SHABBAT 7:17 Blessed is your Former, blessed is your Maker, blessed is your Possessor, blessed is your Creator.
+MOTZAEI_SHABBAT 7:18 [Recite three times:]
+MOTZAEI_SHABBAT 7:19 Just as I leap toward you but cannot touch you, so may all my enemies be unable to touch me with evil intent.
+MOTZAEI_SHABBAT 7:20 [Recite three times:]
+MOTZAEI_SHABBAT 7:21 Let fall upon them terror and dread at the greatness of Your arm let them be still as stone.
+MOTZAEI_SHABBAT 7:22 [Recite three times:]
+MOTZAEI_SHABBAT 7:23 As a stone, let them be still by [virtue of] Your arm's greatness;
+MOTZAEI_SHABBAT 7:24 and may dread and terror upon them fall.
+MOTZAEI_SHABBAT 7:25 [Recite three times:]
+MOTZAEI_SHABBAT 7:26 David, King of Israel, lives and endures [forever.]
+MOTZAEI_SHABBAT 7:27 [The following greeting is exchanged with three different people]
+MOTZAEI_SHABBAT 7:28 Peace unto you,
+MOTZAEI_SHABBAT 7:29 [the other responds:]
+MOTZAEI_SHABBAT 7:30 Unto you be peace.
+MOTZAEI_SHABBAT 7:31 [Recite three times:]
+MOTZAEI_SHABBAT 7:32 A good sign and good fortune let there be for us and for all Israel.
+MOTZAEI_SHABBAT 7:33 Amein.
+MOTZAEI_SHABBAT 7:34 The voice of my beloved!
+MOTZAEI_SHABBAT 7:35 Behold—He is coming, leaping over the mountains bounding over the hills.
+MOTZAEI_SHABBAT 7:36 My Beloved is like a hart or a young deer.
+MOTZAEI_SHABBAT 7:37 Behold!—He stands behind our wall, observing through the windows, looking through the lattice.
+MOTZAEI_SHABBAT 7:38 A song of ascents.
+MOTZAEI_SHABBAT 7:39 I lift my eyes to the mountains— from where will my help come?
+MOTZAEI_SHABBAT 7:40 My help [comes] from Adonoy, Maker of heaven and earth.
+MOTZAEI_SHABBAT 7:41 He will not let your foot slip, He will not slumber—your Guardian.
+MOTZAEI_SHABBAT 7:42 Behold—He does not slumber nor does He sleep—the Guardian of Israel.
+MOTZAEI_SHABBAT 7:43 Adonoy is your guardian, Adonoy is your shelter at your right hand.
+MOTZAEI_SHABBAT 7:44 By day the sun will not smite you, nor the moon at night.
+MOTZAEI_SHABBAT 7:45 Adonoy will guard you from all evil, He will preserve your soul,
+MOTZAEI_SHABBAT 7:46 Adonoy will guard your going and coming from now and forever.
+MOTZAEI_SHABBAT 7:47 Praise God.
+MOTZAEI_SHABBAT 7:48 Praise the Almighty in His Sanctuary.
+MOTZAEI_SHABBAT 7:49 Praise God in the firmament of His might.
+MOTZAEI_SHABBAT 7:50 Praise Him for His mighty deeds;
+MOTZAEI_SHABBAT 7:51 praise Him according to the abundance of His greatness.
+MOTZAEI_SHABBAT 7:52 Praise Him with the blowing of the shofar;
+MOTZAEI_SHABBAT 7:53 Praise Him with lyre and harp.
+MOTZAEI_SHABBAT 7:54 Praise Him with drum and dance.
+MOTZAEI_SHABBAT 7:55 Praise Him with stringed instuments and flute.
+MOTZAEI_SHABBAT 7:56 Praise Him with resounding cymbals.
+MOTZAEI_SHABBAT 7:57 Praise Him with clanging cymbals.
+MOTZAEI_SHABBAT 7:58 Let every soul praise God.
+MOTZAEI_SHABBAT 7:59 Praise God.
+MOTZAEI_SHABBAT 7:60 Let every soul praise God.
+MOTZAEI_SHABBAT 7:61 Praise God.
+MOTZAEI_SHABBAT 7:62 It was taught in the school of Rabbi Yishmael:
+MOTZAEI_SHABBAT 7:63 Even if Israel was privileged only to greet their Father in heaven, once a month, it would be sufficient for them.
+MOTZAEI_SHABBAT 7:64 Abbaye said:
+MOTZAEI_SHABBAT 7:65 “Therefore it must be recited standing.”
+MOTZAEI_SHABBAT 7:66 Who is this coming up from the wilderness clinging to her beloved?
+MOTZAEI_SHABBAT 7:67 May it be Your will, Adonoy, our God, and God of our fathers, to fill the deficiency of the moon, so that it will no longer be diminished;
+MOTZAEI_SHABBAT 7:68 and may the light of the moon be like the light of the sun, —and like the light of the seven days of creation— as it was before it was diminished, as it is said:
+MOTZAEI_SHABBAT 7:69 “The two great luminaries.”
+MOTZAEI_SHABBAT 7:70 And may there be fulfilled for us the Scriptural verse which says:
+MOTZAEI_SHABBAT 7:71 “They will seek Adonoy, their God, and David, their king.
+MOTZAEI_SHABBAT 7:72 Amein.
+MOTZAEI_SHABBAT 7:73 To the Chief Musician:
+MOTZAEI_SHABBAT 7:74 a Psalm with instrumental music, a song.
+MOTZAEI_SHABBAT 7:75 [May] God favor us and bless us, [may He] cause His countenance to shine among us selah;
+MOTZAEI_SHABBAT 7:76 [so] that Your way become known on earth, [and] Your deliverance among all nations.
+MOTZAEI_SHABBAT 7:77 Peoples will thank You, God, all the peoples will thank You.
+MOTZAEI_SHABBAT 7:78 Nations will rejoice and sing when You judge the peoples justly, and lead the nations upon the earth selah.
+MOTZAEI_SHABBAT 7:79 Peoples will thank You, God, all the peoples will thank You.
+MOTZAEI_SHABBAT 7:80 The earth will have yielded its produce;
+MOTZAEI_SHABBAT 7:81 God, our God, will have blessed us.
+MOTZAEI_SHABBAT 7:82 God will bless us, and they will fear Him— all [men even from] the ends of the earth.
+MOTZAEI_SHABBAT 7:83 [עלינו is said, see p. 000.]

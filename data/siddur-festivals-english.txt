@@ -1,0 +1,949 @@
+# Siddur — FESTIVALS (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
+# (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
+# commentary/footnotes stripped, short stage directions kept in brackets.
+# Chapters: 1 Candle Lighting for Yom Tov, 2 Hallel, 3 Blessings on the Lulav and Ushpizin, 4 Kiddush for Yom Tov Evenings, 5 Yom Tov Amidah, 6 Yizkor, 7 Musaf for Yom Tov, 8 Counting the Omer.
+FESTIVALS 1:1 [Candle Lighting for Yom Tov]
+FESTIVALS 1:2 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to kindle the Yom Tov light.
+FESTIVALS 1:3 Blessed are You, Adonoy our God, King of the Universe, Who has kept us alive and sustained us and brought us to this season.
+FESTIVALS 1:4 [Candle Lighting when Shabbos occurs on Yom Tov]
+FESTIVALS 1:5 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to kindle the Shabbos light and Yom Tov light.
+FESTIVALS 1:6 Blessed are You, Adonoy our God, King of the Universe, Who has kept us alive and sustained us and brought us to this season.
+FESTIVALS 2:1 [Hallel]
+FESTIVALS 2:2 [Hallel is omitted in a house of mourning (during the week of shiv'ah) on Rosh Chodesh and Chanukah.]
+FESTIVALS 2:3 Blessed are You, Adonoy, our God, King of the Universe, Who sanctified us with His commandments and commanded us to read the Hallel.
+FESTIVALS 2:4 [Psalm 113]
+FESTIVALS 2:5 Praise God!
+FESTIVALS 2:6 Praise, you servants of Adonoy, praise the Name of Adonoy.
+FESTIVALS 2:7 The name of Adonoy will be blessed from now forever.
+FESTIVALS 2:8 From the rising of the sun to its setting, praised is the Name of Adonoy.
+FESTIVALS 2:9 High above all nations, is Adonoy above the heavens, is His Glory.
+FESTIVALS 2:10 Who is like Adonoy, our God, Who dwells on high,
+FESTIVALS 2:11 [yet] looks down so low in the heavens and [upon] the earth?
+FESTIVALS 2:12 He raises up the poor from the dust, from the dunghills He lifts up the needy,
+FESTIVALS 2:13 to seat [them] with nobles, with the nobles of His people.
+FESTIVALS 2:14 He returns the barren woman to the home [as] a joyful mother of children.
+FESTIVALS 2:15 Praise God!
+FESTIVALS 2:16 [Psalm 114]
+FESTIVALS 2:17 When Israel went out of Egypt, the House of Jacob from a people of an alien language,
+FESTIVALS 2:18 Judah became His holy nation, Israel, His dominion.
+FESTIVALS 2:19 The sea saw and fled, the Jordan turned back.
+FESTIVALS 2:20 The mountains skipped like rams, the hills like young sheep.
+FESTIVALS 2:21 What startles you, sea, that you flee;
+FESTIVALS 2:22 Jordan, that you turn backwards?
+FESTIVALS 2:23 Mountains, that you skip like rams hills, like young sheep?
+FESTIVALS 2:24 Tremble, earth, before the Master, from before the God of Jacob,
+FESTIVALS 2:25 Who turns the rock into a pool of water, the flintstone into a fountain of water.
+FESTIVALS 2:26 [Psalm 115]
+FESTIVALS 2:27 Not for our sake, Adonoy, not for our sake, but unto Your Name give honor, for the sake of Your kindliness, for the sake of Your truth.
+FESTIVALS 2:28 Why should the nations say, “Where now is their God?”
+FESTIVALS 2:29 And [indeed,] our God is in heaven, whatever He desires, He does.
+FESTIVALS 2:30 Their idols are silver and gold, products of human hands.
+FESTIVALS 2:31 They have a mouth but cannot speak, they have eyes but cannot see,
+FESTIVALS 2:32 they have ears but cannot hear, they have a nose, but cannot smell.
+FESTIVALS 2:33 Their hands cannot feel.
+FESTIVALS 2:34 Their feet cannot walk, they cannot speak with their throat.
+FESTIVALS 2:35 Like them shall be their makers— all who put their trust in them.
+FESTIVALS 2:36 Israel, trust in Adonoy;
+FESTIVALS 2:37 He is their help and their shield.
+FESTIVALS 2:38 House of Aaron, trust in Adonoy;
+FESTIVALS 2:39 He is their help and their shield.
+FESTIVALS 2:40 [You] who fear Adonoy, trust in Adonoy;
+FESTIVALS 2:41 He is their help and their shield.
+FESTIVALS 2:42 Adonoy, mindful of us, will bless— He will bless the House of Israel;
+FESTIVALS 2:43 He will bless the House of Aaron.
+FESTIVALS 2:44 He will bless those who fear Adonoy, the small ones along with the great.
+FESTIVALS 2:45 May Adonoy increase you, you and your children.
+FESTIVALS 2:46 Blessed are you unto Adonoy, the Maker of heaven and earth.
+FESTIVALS 2:47 The heaven is the heaven of Adonoy, but the earth He gave to mankind.
+FESTIVALS 2:48 The dead do not praise God, nor do those who go down into the silence (of the grave).
+FESTIVALS 2:49 But we will bless God from now forever.
+FESTIVALS 2:50 Praise God!
+FESTIVALS 2:51 [Psalm 116]
+FESTIVALS 2:52 I love when Adonoy hears my voice, my prayers.
+FESTIVALS 2:53 Because He turned His ear to me, throughout my days I will call [upon Him].
+FESTIVALS 2:54 I am encompassed with pangs of death and the narrow confines of the grave come upon me;
+FESTIVALS 2:55 trouble and sorrow I encounter.
+FESTIVALS 2:56 And upon the Name, Adonoy, I call “I beseech You, Adonoy, save my soul.”
+FESTIVALS 2:57 Gracious is Adonoy and righteous, and our God is compassionate.
+FESTIVALS 2:58 Adonoy protects the simple;
+FESTIVALS 2:59 I was brought low and He delivered me.
+FESTIVALS 2:60 Return, my soul, to your restfulness, for Adonoy has rewarded you bountifully.
+FESTIVALS 2:61 For You freed my soul from death, my eye from tears, my foot from stumbling.
+FESTIVALS 2:62 I will walk before Adonoy in the land of the living.
+FESTIVALS 2:63 I had faith (even) when I said, “I suffer greatly.”
+FESTIVALS 2:64 I said in my haste, “All men are deceitful.”
+FESTIVALS 2:65 How can I repay Adonoy for all the rewards He bestowed on me?
+FESTIVALS 2:66 The cup of deliverance I will raise, and upon the Name, Adonoy, I will call.
+FESTIVALS 2:67 My vows to Adonoy I will fulfill in the presence of all His people.
+FESTIVALS 2:68 Precious in the eyes of Adonoy is the death of His pious ones.
+FESTIVALS 2:69 I beseech You, Adonoy, for I am Your servant— I am Your servant, the son of Your handmaid;
+FESTIVALS 2:70 You have loosened my bonds.
+FESTIVALS 2:71 To You I will offer offerings of thanksgiving, and upon the Name, Adonoy, I will call.
+FESTIVALS 2:72 My vows to Adonoy I will fulfill.
+FESTIVALS 2:73 in the presence of all His people.
+FESTIVALS 2:74 In the courtyards of the House of God, in Your midst, Jerusalem.
+FESTIVALS 2:75 Praise God!
+FESTIVALS 2:76 [Psalm 117]
+FESTIVALS 2:77 Praise Adonoy, all nations extol Him, all peoples.
+FESTIVALS 2:78 For His kindness overwhelmed us, and Adonoy's truth is forever.
+FESTIVALS 2:79 Praise God!
+FESTIVALS 2:80 [The following four verses are chanted by the Chazzan and congregation with the congregation responding “Thank Adonoy” after each verse.]
+FESTIVALS 2:81 [Psalm 118]
+FESTIVALS 2:82 Thank Adonoy for He is good, for His kindness endures forever.
+FESTIVALS 2:83 Let Israel declare:
+FESTIVALS 2:84 for His kindness endures forever.
+FESTIVALS 2:85 Response: Thank Adonoy for He is good, for His kindness endures forever.
+FESTIVALS 2:86 Let the House of Aaron declare:
+FESTIVALS 2:87 for His kindness endures forever.
+FESTIVALS 2:88 Response: Thank Adonoy for He is good, for His kindness endures forever.
+FESTIVALS 2:89 Let those who fear Adonoy declare:
+FESTIVALS 2:90 for His kindness endures is forever.
+FESTIVALS 2:91 Response: Thank Adonoy for He is good, for His kindness endures forever.
+FESTIVALS 2:92 From the narrowness (of distress) I called [to] God, He answered me with the breadth of Divine relief.
+FESTIVALS 2:93 Adonoy is with me, I will not fear, what can man do to me?
+FESTIVALS 2:94 Adonoy is with me, to help me, and I will see my enemies' (defeat).
+FESTIVALS 2:95 It is better to take refuge in Adonoy than to trust in man.
+FESTIVALS 2:96 It is better to take refuge in Adonoy than to trust in nobles.
+FESTIVALS 2:97 All nations surround me;
+FESTIVALS 2:98 in Adonoy's Name, I cut them down.
+FESTIVALS 2:99 They surrounded me, they surround me;
+FESTIVALS 2:100 in Adonoy's Name, I cut them down.
+FESTIVALS 2:101 They surrounded me like bees, [but] they were extinguished like a thorn fire;
+FESTIVALS 2:102 in Adonoy's Name, I cut them down.
+FESTIVALS 2:103 You pushed me again and again to fall, but Adonoy helped me.
+FESTIVALS 2:104 The strength and retribution of God was (the cause of) my deliverance.
+FESTIVALS 2:105 The sound of joyous song and deliverance is in the tents of the righteous:
+FESTIVALS 2:106 the right hand of Adonoy performs deeds of valor.
+FESTIVALS 2:107 The right hand of Adonoy is exalted, the right hand of Adonoy performs deeds of valor.
+FESTIVALS 2:108 I shall not die; for I shall live and relate the deeds of God.
+FESTIVALS 2:109 God has severely chastised me, but unto death He has not handed me.
+FESTIVALS 2:110 Open for me the gates of righteousness;
+FESTIVALS 2:111 I will enter them, I will give thanks unto God.
+FESTIVALS 2:112 This gate is Adonoy's the righteous shall enter it.
+FESTIVALS 2:113 I thank You for You answered me, and You have been my deliverance.
+FESTIVALS 2:114 I thank You for You answered me, and You have been my deliverance.
+FESTIVALS 2:115 The stone which the builders scorned became the cornerstone.
+FESTIVALS 2:116 The stone which the builders scorned became the cornerstone.
+FESTIVALS 2:117 This is Adonoy's doing, it is a marvel in our eyes.
+FESTIVALS 2:118 This is Adonoy's doing, it is a marvel in our eyes.
+FESTIVALS 2:119 This day was made by Adonoy, let us exult and rejoice in Him.
+FESTIVALS 2:120 This day was made by Adonoy.
+FESTIVALS 2:121 let us exult and rejoice in Him.
+FESTIVALS 2:122 [The Chazzan chants each of the following four lines and the congregation repeats after him.]
+FESTIVALS 2:123 We implore You, Adonoy, deliver us!
+FESTIVALS 2:124 We beseech You, Adonoy, deliver us!
+FESTIVALS 2:125 We beseech You, Adonoy, make us successful!
+FESTIVALS 2:126 We beseech You, Adonoy, make us successful!
+FESTIVALS 2:127 Blessed be he who comes in the Name of Adonoy;
+FESTIVALS 2:128 we bless you from Adonoy's House.
+FESTIVALS 2:129 Blessed be he who comes in the Name of Adonoy;
+FESTIVALS 2:130 we bless you from Adonoy's House.
+FESTIVALS 2:131 Almighty, Adonoy, He gave us light;
+FESTIVALS 2:132 bind the festival sacrifices with ropes (until they are brought) to the corners of the Altar.
+FESTIVALS 2:133 Almighty, Adonoy, He gave us light;
+FESTIVALS 2:134 bind the festival sacrifices with ropes (until they are brought) to the corners of the Altar.
+FESTIVALS 2:135 You are my Almighty and I will give thanks to You;
+FESTIVALS 2:136 My God, I will exalt You.
+FESTIVALS 2:137 You are my Almighty and I will give thanks to You;
+FESTIVALS 2:138 My God, I will exalt You.
+FESTIVALS 2:139 Thank Adonoy for He is good;
+FESTIVALS 2:140 for His kindness endures forever.
+FESTIVALS 2:141 Thank Adonoy for He is good;
+FESTIVALS 2:142 for His kindness endures forever.
+FESTIVALS 2:143 Your praise, Adonoy our God, [will be proclaimed by] all Your works, Your pious ones, the righteous, who do Your will;
+FESTIVALS 2:144 and all Your people, the House of Israel, will joyfully thank and bless, praise and glorify and sing, exalt and revere, sanctify and proclaim the sovereignty of Your Name, our King continuously.
+FESTIVALS 2:145 For to You it is good to give thanks, and to Your Name it is fitting to sing praises, for from this world to the next, You are Almighty.
+FESTIVALS 2:146 Blessed are You, Adonoy, King, Who is extolled with praises.
+FESTIVALS 2:147 [As a segulah for long life, some people say the following verse on Rosh Chodesh:]
+FESTIVALS 2:148 And Avrohom was old, well-on in years, and Adonoy blessed Avrohom with everything.
+FESTIVALS 2:149 [The Chazzan recites the following Kaddish:]
+FESTIVALS 2:150 Exalted and sanctified be His great Name in the world which He created according to His will and may He rule His kingdom bring forth His redemption and hasten the coming of His Mashiach in your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.
+FESTIVALS 2:151 May His great Name be blessed forever and for all eternity.
+FESTIVALS 2:152 Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;
+FESTIVALS 2:153 above (Shabbos Shuva: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.
+FESTIVALS 2:154 May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven.
+FESTIVALS 2:155 And say, Amein.
+FESTIVALS 2:156 May there be abundant peace from heaven and good life for us and for all Israel, —and say Amein.
+FESTIVALS 2:157 He Who makes peace in His high heavens may He, make peace for us and for all Israel, —and say Amein.
+FESTIVALS 3:1 [Blessings on the Lulav and Ushpizin]
+FESTIVALS 3:2 [Blessings on the Lulav]
+FESTIVALS 3:3 [Many recite the following prayer before taking the four species (Lulav).]
+FESTIVALS 3:4 Blessed are You, Adonoy, our God, King of the Universe Who sanctified us with His commandments and commanded us concerning the taking of the lulav.
+FESTIVALS 3:5 [If you are taking the lulav for the first time on Sukkos, you should also recite:]
+FESTIVALS 3:6 Blessed are You, Adonoy, our God, King of the Universe Who has kept us alive and sustained us and brought us to this time.
+FESTIVALS 3:7 [Ushpizin]
+FESTIVALS 3:8 [Prayers Said Upon Entering the Sukkah]
+FESTIVALS 3:9 Enter, esteemed holy guests, come in, esteemed holy Patriarchs, to sit in the shade of sublime faithfulness, in the shade of the Holy One, blessed is He.
+FESTIVALS 3:10 Enter Abraham, and with him Isaac, Jacob, Moses, Aaron, Joseph and David.
+FESTIVALS 3:11 Behold, I am prepared and ready to perform the mitzvah [to sit in the] sukkah, as I was commanded by the Creator, blessed is His Name:
+FESTIVALS 3:12 “In sukkos you shall dwell seven days;
+FESTIVALS 3:13 every born Israelite shall dwell in sukkos, in order that your generations may know that in sukkos, I caused the Children of Israel to dwell when I took them out of the land of Egypt.”
+FESTIVALS 3:14 Be seated, be seated, esteemed guests, be seated, be seated, holy guests, be seated, be seated, guests of faithfulness, [be seated] in the shade of the Holy One, blessed is He.
+FESTIVALS 3:15 Worthy is our portion, and worthy is the portion of Israel, as it is written:
+FESTIVALS 3:16 “For Adonoy's portion is His people;
+FESTIVALS 3:17 Jacob, the lot of His inheritance.”
+FESTIVALS 3:18 For the sake of the unity of the Holy One, blessed is He, and His Presence, to unify the Name Yud-Kay with Vov-Kay in complete unity through Him Who is Most Hidden, in the name of all Israel.
+FESTIVALS 3:19 May the pleasantness of my Master, our God, be upon us, and the work of our hands establish for us;
+FESTIVALS 3:20 and the work of our hands may He establish.
+FESTIVALS 3:21 May it be Your will, Adonoy, our God, and the God of our fathers, to cause Your Presence to dwell among us;
+FESTIVALS 3:22 and spread over us the shelter of Your peace in the merit of the mitzvah of sukkah that we are performing, to unify the Name of the Holy One, blessed is He and His Presence, with reverence and love, to unify the Name Yud-Kay with Vov-Kay in complete unity, in the name of all Israel;
+FESTIVALS 3:23 and to surround us with the splendor of Your honor, holy and pure, spread over their [our] heads from above as an eagle arousing its nestlings;
+FESTIVALS 3:24 and from there [may there be,] bountiful outpourings of life for Your servant (son of), Your handmaid.
+FESTIVALS 3:25 And in the merit of my leaving my house, to go out [into the sukkah], and the path of Your commandments, I will eagerly follow, may this be considered for me as though I have wandered far off [in exile].
+FESTIVALS 3:26 Cleanse me thoroughly from my iniquity, and from my sin, purify me.
+FESTIVALS 3:27 From the exalted guests, the guests of faithfulness, may Your ears hear bountiful blessings.
+FESTIVALS 3:28 To the hungry and thirsty, give them their food and their water in a reliable manner.
+FESTIVALS 3:29 Grant me the privilege to dwell and take refuge in the sheltering shadow of Your wings— at the time I leave this world— to take refuge from the stream [of fire] and from the rain [of fiery coals] when You rain snare-traps upon the wicked.
+FESTIVALS 3:30 May it be considered— the mitzvah of sukkah that I perform— as though I had fulfilled it in all its particulars, exactness, specifications, and all the mitzvos dependent on it.
+FESTIVALS 3:31 May it be for our good when You seal [the judgements of Rosh Hashanah —Yom Kippur,] and may we be privileged to dwell many days upon the land, the Holy Land, in Your service and in Your reverence.
+FESTIVALS 3:32 Blessed is Adonoy forever, amein and amein.
+FESTIVALS 3:33 I invite to my meal the exalted guests:
+FESTIVALS 3:34 Abraham, Isaac, Jacob, Moses, Aaron, Joseph and David.
+FESTIVALS 3:35 [On the first day say:]
+FESTIVALS 3:36 I beg of you, Abraham, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Isaac, Jacob, Moses, Aaron, Joseph, and David.
+FESTIVALS 3:37 [On the second day say:]
+FESTIVALS 3:38 I beg of you, Isaac, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Jacob, Moses, Aaron, Joseph, and David.
+FESTIVALS 3:39 [On the third day say:]
+FESTIVALS 3:40 I beg of you, Jacob, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Isaac, Moses, Aaron, Joseph, and David.
+FESTIVALS 3:41 [On the fourth day say:]
+FESTIVALS 3:42 I beg of you, Moses, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Isaac, Jacob, Aaron, Joseph and David.
+FESTIVALS 3:43 [On the fifth day say:]
+FESTIVALS 3:44 I beg of you, Aaron, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Isaac, Jacob, Moses, Joseph and David.
+FESTIVALS 3:45 [On the sixth day say:]
+FESTIVALS 3:46 I beg of you, Joseph, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Isaac, Jacob, Moses, Aaron and David.
+FESTIVALS 3:47 [On the seventh day say:]
+FESTIVALS 3:48 I beg of you, David, my esteemed guest, may there be seated with me and with you— all the other esteemed guests— Abraham, Isaac, Jacob, Moses, Aaron and Joseph.
+FESTIVALS 3:49 Master of all the worlds, may it be Your will to consider before You— this mitzvah of sitting in the sukkah as though I had fulfilled it in all of its particulars and exactness, and the six hundred thirteen mitzvos dependent on it;
+FESTIVALS 3:50 as though I had in mind all the intended purposes that were intended therein by the Men of the Great Assembly.
+FESTIVALS 4:1 [Kiddush for Yom Tov Evenings]
+FESTIVALS 4:2 [When Yom Tov occurs on Shabbos, begin here:]
+FESTIVALS 4:3 [Recite quietly:]
+FESTIVALS 4:4 And evening came, then morning came,
+FESTIVALS 4:5 [Recite aloud:]
+FESTIVALS 4:6 the sixth day.
+FESTIVALS 4:7 And the heavens and the earth were completed and [so were] all their hosts.
+FESTIVALS 4:8 And God completed, by the seventh day, His work which He had done;
+FESTIVALS 4:9 and He abstained on the seventh day from all His work which He had done.
+FESTIVALS 4:10 And God blessed the seventh day and sanctified it, for on it He abstained from all His work which God had created to do.
+FESTIVALS 4:11 [(When reciting Kiddush on wine)]
+FESTIVALS 4:12 Attention! Our masters and our teachers
+FESTIVALS 4:13 Blessed are You, Adonoy, our God, King of the Universe, Creator of the fruit of the vine.
+FESTIVALS 4:14 [(When reciting Kiddush on challah)]
+FESTIVALS 4:15 With your permission!
+FESTIVALS 4:16 Our masters and our teachers
+FESTIVALS 4:17 Blessed are You, Adonoy, our God, King of the Universe, Who takes bread out from the earth.
+FESTIVALS 4:18 Blessed are You, Adonoy, our God, King of the Universe Who chose us from among all peoples, and exalted us above all (tongues) languages, and sanctified us with His commandments.
+FESTIVALS 4:19 And [You] gave us Adonoy, our God, in love
+FESTIVALS 4:20 [(Add on Shabbos:]
+FESTIVALS 4:21 Shabbosos for rest, and) appointed festivals for rejoicing festivals and seasons for happiness, this day of:
+FESTIVALS 4:22 [(Add on Shabbos:]
+FESTIVALS 4:23 this Shabbos day, and)
+FESTIVALS 4:24 [On Pesach]
+FESTIVALS 4:25 the Festival of Matzos, the season of our Freedom,
+FESTIVALS 4:26 [On Shavuos]
+FESTIVALS 4:27 the Festival of Shavuos, the season of the giving of our Torah,
+FESTIVALS 4:28 [On Sukkos]
+FESTIVALS 4:29 the Festival of Sukkos, the season of our rejoicing,
+FESTIVALS 4:30 [On Shemini Atseres and Simchas Torah]
+FESTIVALS 4:31 the Festival of Shemini Atseres the season of our rejoicing
+FESTIVALS 4:32 [(Add on Shabbos:]
+FESTIVALS 4:33 with love) a day of holy assembly commemorating the exodus from Egypt.
+FESTIVALS 4:34 For us have You chosen and us have You sanctified from among all peoples;
+FESTIVALS 4:35 [(Add on Shabbos:]
+FESTIVALS 4:36 and Shabbos) and Your appointed festivals of holiness
+FESTIVALS 4:37 [(Add on Shabbos:]
+FESTIVALS 4:38 with love and pleasure) in joy and in happiness You gave us for a heritage.
+FESTIVALS 4:39 Blessed are You, Adonoy, Sanctifier of
+FESTIVALS 4:40 [(Add on Shabbos:]
+FESTIVALS 4:41 Shabbos, and) Israel and the seasons.
+FESTIVALS 4:42 [(On the last two nights of Pesach the following berachah is omitted)]
+FESTIVALS 4:43 Blessed are You, Adonoy, our God, King of the Universe Who has kept us alive and sustained us and brought us to this season.
+FESTIVALS 4:44 Blessed are You, Adonoy, our God, King of the Universe Who sanctified us with His commandments and commanded us to dwell in the Sukkah.
+FESTIVALS 4:45 Blessed are You, Adonoy, our God, King of the Universe, Creator of the lights of fire.
+FESTIVALS 4:46 Blessed are You, Adonoy, our God, King of the Universe, Who has made a distinction between the sacred and the unhallowed, between light and darkness, between Israel and the peoples, between the seventh day and the six work days.
+FESTIVALS 4:47 Between the sanctity of Shabbos and the sanctity of Yom Tov You have distinguished, and the seventh day [from] the six work days You have sanctified.
+FESTIVALS 4:48 You have distinguished and sanctified Your people Israel with Your holiness.
+FESTIVALS 4:49 Blessed are You, Adonoy Who distinguished between sacred and sacred.
+FESTIVALS 5:1 [Yom Tov Amidah]
+FESTIVALS 5:2 [Amidah for Yom Tov Maariv, Shacharis and Minchah]
+FESTIVALS 5:3 [At Minchah begin here:]
+FESTIVALS 5:4 “When I proclaim Adonoy's Name attribute greatness to our God.”
+FESTIVALS 5:5 [At Maariv and Shacharis, begin here:]
+FESTIVALS 5:6 My Master open my lips and my mouth will declare Your praise.
+FESTIVALS 5:7 [THE VIRTUE OF OUR FOREFATHERS]
+FESTIVALS 5:8 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+FESTIVALS 5:9 King, Helper, and Deliverer and Shield.
+FESTIVALS 5:10 Blessed are You, Adonoy, Shield of Abraham.
+FESTIVALS 5:11 [DIVINE MIGHT]
+FESTIVALS 5:12 You are mighty forever, my Master;
+FESTIVALS 5:13 You are the Resurrector of the dead the powerful One to deliver us.
+FESTIVALS 5:14 [(On Pesach except for Shacharis of the first day, on Shavuos and Sukkos including Shacharis of Shemini Atzeres say:]
+FESTIVALS 5:15 [He causes the dew to descend.]
+FESTIVALS 5:16 [(From Mincha of Shemini Atzeres until after Shacharis on the first day of Pesach say:]
+FESTIVALS 5:17 [Causer of the wind to blow]
+FESTIVALS 5:18 [and of the rain to fall.)]
+FESTIVALS 5:19 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+FESTIVALS 5:20 Who is like You, Master of mighty deeds, and who can be compared to You?
+FESTIVALS 5:21 King Who causes death and restores life, and causes deliverance to sprout forth.
+FESTIVALS 5:22 And You are faithful to restore the dead to life.
+FESTIVALS 5:23 Blessed are You, Adonoy, Resurrector of the dead.
+FESTIVALS 5:24 [Kedushah for Shacharis]
+FESTIVALS 5:25 [The Congregation says and the Chazzan repeats:]
+FESTIVALS 5:26 We will hallow and revere You as [with] the sweet words of the company of the holy Seraphim who thrice repeat “holy” unto You, as is written by the hand of Your prophet, “And they called to one another and said:
+FESTIVALS 5:27 [‘Holy, holy, holy]
+FESTIVALS 5:28 [is Adonoy of hosts,]
+FESTIVALS 5:29 the fullness of all the earth is His glory.'”
+FESTIVALS 5:30 Facing them, they offer praise and say:
+FESTIVALS 5:31 Then, with the sound of great rushing, mighty and strong, they make their voice heard, raising themselves up toward the Serafim, Facing them, they offer praise and say:
+FESTIVALS 5:32 [Congregation says and Chazzan repeats]
+FESTIVALS 5:33 “Blessed is the glory of Adonoy
+FESTIVALS 5:34 [from its place.”]
+FESTIVALS 5:35 From Your place, our King, You will appear and reign over us, for we yearn for You— When will You reign in Zion?
+FESTIVALS 5:36 Soon, in our days, forever may You dwell [there].
+FESTIVALS 5:37 You will be exalted and sanctified within Jerusalem, Your city for all generations and for all eternity.
+FESTIVALS 5:38 May our eyes behold Your kingship, as it is said in the songs of Your might by David, the anointed of Your righteousness:
+FESTIVALS 5:39 [Congregation says and Chazzan repeats:]
+FESTIVALS 5:40 “Adonoy will reign forever;
+FESTIVALS 5:41 [Your God, Zion, throughout all generations!]
+FESTIVALS 5:42 [Praise God.”]
+FESTIVALS 5:43 [Kedushah for Mincha]
+FESTIVALS 5:44 [The Congregation says and the Chazzan repeats:]
+FESTIVALS 5:45 We will hallow and revere You as [with] the sweet words of the company of the holy Seraphim who thrice repeat “holy” unto You, as is written by the hand of Your prophet, “And they called one to another, and said:
+FESTIVALS 5:46 [Congregation says and Chazzan repeats:]
+FESTIVALS 5:47 [‘Holy, holy, holy,]
+FESTIVALS 5:48 [is Adonoy of Hosts,]
+FESTIVALS 5:49 the fullness of all the earth is His glory.'”
+FESTIVALS 5:50 [The Chazzan says:]
+FESTIVALS 5:51 Facing them, they offer praise and say:
+FESTIVALS 5:52 [Congregation says and Chazzan repeats:]
+FESTIVALS 5:53 “Blessed is the glory of Adonoy
+FESTIVALS 5:54 [from its place”]
+FESTIVALS 5:55 [The Chazzan says:]
+FESTIVALS 5:56 And in Your Holy Words it is written:
+FESTIVALS 5:57 [Congregation says and Chazzan repeats:]
+FESTIVALS 5:58 “Adonoy will reign forever;
+FESTIVALS 5:59 [Your God, Zion, throughout all generations!]
+FESTIVALS 5:60 [Praise God.”]
+FESTIVALS 5:61 [DIVINE SANCTIFICATION]
+FESTIVALS 5:62 You are holy and Your Name is holy and holy beings praise You every day, forever.
+FESTIVALS 5:63 For a great and Almighty King— great and holy—are You.
+FESTIVALS 5:64 Blessed are You, Adonoy, the Almighty, the Holy One.
+FESTIVALS 5:65 You chose us from [among] all the peoples;
+FESTIVALS 5:66 You loved us and took pleasure in us;
+FESTIVALS 5:67 You exalted us above all tongues, and You sanctified us with Your commandments;
+FESTIVALS 5:68 You drew us near, our King, to Your servitude, and Your great and holy Name You have pronounced upon us.
+FESTIVALS 5:69 [When the Festival falls on Motzoei Shabbos say:]
+FESTIVALS 5:70 You have made known to us, Adonoy, our God, Your righteous judgments and have taught us to perform the statutes of Your will.
+FESTIVALS 5:71 And [You] gave us, Adonoy our God, upright judgments and teachings of truth, statutes and commandments that are good.
+FESTIVALS 5:72 You have given us as a heritage seasons of happiness, appointed festivals of holiness, and festivals for voluntary-offerings;
+FESTIVALS 5:73 and You bequeathed to us the sanctity of the Sabbath, the glory of appointed festivals, and the feasts of the pilgrimage festival.
+FESTIVALS 5:74 You have made a distinction Adonoy, our God, between the sacred and the unhallowed, between light and darkness, between Israel and the peoples;
+FESTIVALS 5:75 between the seventh day and the six work days.
+FESTIVALS 5:76 Between the sanctity of Shabbos and the sanctity of Yom Tov You have distinguished, and the seventh day [from] the six work days You have sanctified.
+FESTIVALS 5:77 You have distinguished and sanctified Your people Israel with Your holiness.
+FESTIVALS 5:78 And [You] gave us Adonoy, our God, in love
+FESTIVALS 5:79 [(On Shabbos, add:]
+FESTIVALS 5:80 Sabbath days for rest, and) appointed festivals for rejoicing, festivals and seasons for happiness, this day of
+FESTIVALS 5:81 [(On Shabbos, add:]
+FESTIVALS 5:82 this Sabbath day, and)
+FESTIVALS 5:83 [On Pesach:]
+FESTIVALS 5:84 the Festival of Matzos, the season of our freedom,
+FESTIVALS 5:85 [On Shavuos:]
+FESTIVALS 5:86 the Festival of Shavuos, the season of the giving of the Torah,
+FESTIVALS 5:87 [On Sukkos:]
+FESTIVALS 5:88 the Festival of Sukkos, the season of our rejoicing,
+FESTIVALS 5:89 [On Shemini Atseres and Simchas Torah:]
+FESTIVALS 5:90 Shemini Atseres this Festival the season of our rejoicing.
+FESTIVALS 5:91 [(On Shabbos, add:]
+FESTIVALS 5:92 with love) a day of holy assembly commemorating the exodus from Egypt.
+FESTIVALS 5:93 Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning;
+FESTIVALS 5:94 the remembrance of our fathers;
+FESTIVALS 5:95 the remembrance of the Messiah the son of David, Your servant;
+FESTIVALS 5:96 the remembrance of Jerusalem, city of Your Sanctuary and the remembrance of Your entire people, the House of Israel, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this day of:
+FESTIVALS 5:97 the Festival of Pesach the Festival of Shavuos the Festival of Sukkos the Festival of Shemini Atseres Remember us Adonoy, our God on this day for well-being;
+FESTIVALS 5:98 be mindful of us on this day for blessing, and deliver us for good life.
+FESTIVALS 5:99 In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us;
+FESTIVALS 5:100 for to You our eyes are directed because You are the Almighty, Who is King, Gracious and Merciful.
+FESTIVALS 5:101 And load us up Adonoy, our God, with the blessing of Your appointed seasons for life and peace, for joy and for happiness, as You desired;
+FESTIVALS 5:102 and You promised to bless us.
+FESTIVALS 5:103 [(On Shabbos, add:]
+FESTIVALS 5:104 Our God and God of our fathers:
+FESTIVALS 5:105 be pleased with our rest) Sanctify us with Your commandments, and give us a share in Your Torah, satisfy us from Your goodness, and gladden our souls with Your deliverance, and purify our hearts to serve You in truth, and give us as a heritage, Adonoy, our God,
+FESTIVALS 5:106 [(On Shabbos, add:]
+FESTIVALS 5:107 in love and in pleasure) in joy and in happiness
+FESTIVALS 5:108 [(On Shabbos, add:]
+FESTIVALS 5:109 the Sabbath, and) Your appointed festivals of holiness and may Israel rejoice in You— [they who are] sanctifiers of Your Name.
+FESTIVALS 5:110 Blessed are You, Adonoy, Sanctifier of
+FESTIVALS 5:111 [(On Shabbos, add:]
+FESTIVALS 5:112 the Sabbath, and) Israel and the seasons.
+FESTIVALS 5:113 [PRAYER FOR RETURN OF DIVINE SERVICE]
+FESTIVALS 5:114 Be pleased, Adonoy, our God, with Your people Israel and their prayer, and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+FESTIVALS 5:115 and accept their prayer, lovingly and willingly.
+FESTIVALS 5:116 And may You always find pleasure with the service of Your people, Israel.
+FESTIVALS 5:117 And may our eyes behold Your merciful return to Zion.
+FESTIVALS 5:118 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+FESTIVALS 5:119 [At the words,We are thankful, bend forward; at Adonoy return to an upright position.]
+FESTIVALS 5:120 [THANKSGIVING]
+FESTIVALS 5:121 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+FESTIVALS 5:122 our Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+FESTIVALS 5:123 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand.
+FESTIVALS 5:124 And for our souls which are entrusted to You, and for Your miracles of every day with us and for Your wonders and benefactions at all times— evening, morning and noon.
+FESTIVALS 5:125 (You are) The Beneficent One— for Your compassion is never withheld;
+FESTIVALS 5:126 And (You are) the Merciful One— for Your kindliness never ceases;
+FESTIVALS 5:127 we have always placed our hope in You.
+FESTIVALS 5:128 We are thankful to You, that You Adonoy are our God and God of our fathers, God of all flesh, Our Creator, Creator of the Beginning.
+FESTIVALS 5:129 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+FESTIVALS 5:130 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes and to do Your will, and to serve You wholeheartedly for we are thankful to You.
+FESTIVALS 5:131 Blessed is the Almighty to Whom all thanks are due.
+FESTIVALS 5:132 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+FESTIVALS 5:133 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+FESTIVALS 5:134 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+FESTIVALS 5:135 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+FESTIVALS 5:136 [To be said by the Chazzan at Shacharis Priestly Blessings]
+FESTIVALS 5:137 Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the kohanim, Your holy people;
+FESTIVALS 5:138 as it is said:
+FESTIVALS 5:139 Adonoy bless you and guard you.
+FESTIVALS 5:140 Adonoy shine His countenance upon you and be gracious unto you.
+FESTIVALS 5:141 Adonoy turn His countenance toward you and grant you peace.
+FESTIVALS 5:142 [PRAYER FOR PEACE]
+FESTIVALS 5:143 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+FESTIVALS 5:144 Bless us, our Father, all of us as one with the light of Your countenance.
+FESTIVALS 5:145 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+FESTIVALS 5:146 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+FESTIVALS 5:147 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+FESTIVALS 5:148 Abundant peace upon Israel, Your people, bestow forever, for You King are the Master of all peace.
+FESTIVALS 5:149 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace.
+FESTIVALS 5:150 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+FESTIVALS 5:151 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+FESTIVALS 5:152 My God, guard my tongue from evil and my lips from speaking deceitfully.
+FESTIVALS 5:153 To those who curse me, may my soul be unresponsive;
+FESTIVALS 5:154 and let my soul be like dust to all.
+FESTIVALS 5:155 Open my heart to Your Torah and let my soul pursue Your commandments.
+FESTIVALS 5:156 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+FESTIVALS 5:157 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+FESTIVALS 5:158 and save me from the evil inclination, and help me be humble and any modest.
+FESTIVALS 5:159 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+FESTIVALS 5:160 Gather our exiles, redeem Your people, rejoice Your congregation).
+FESTIVALS 5:161 Act for the sake of Your Name.
+FESTIVALS 5:162 Act for the sake of Your right hand.
+FESTIVALS 5:163 Act for the sake of Your Torah.
+FESTIVALS 5:164 Act for the sake of Your holiness.
+FESTIVALS 5:165 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+FESTIVALS 5:166 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+FESTIVALS 5:167 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+FESTIVALS 5:168 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+FESTIVALS 5:169 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+FESTIVALS 5:170 And there we will serve You reverently as in the days of old, and in earlier years.
+FESTIVALS 5:171 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+FESTIVALS 5:172 [Kah Keili]
+FESTIVALS 5:173 [Hebrew only in source]
+FESTIVALS 6:1 [Yizkor]
+FESTIVALS 6:2 [Memorial Service for the Souls of the Departed]
+FESTIVALS 6:3 [In memory of a father:]
+FESTIVALS 6:4 May God remember the soul of my father, my teacher,
+FESTIVALS 6:5 [(Mention his Hebrew name and that of his father)]
+FESTIVALS 6:6 (son of) who has gone to his world, because I pledge [without vowing] to donate charity for his sake.
+FESTIVALS 6:7 In this merit, may his soul be bound up in the bond of life, with the souls of Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah, and with the other righteous men and women who are in the Gan Eiden (Paradise) and let us say Amein.
+FESTIVALS 6:8 [In memory of a mother:]
+FESTIVALS 6:9 May God remember the soul of my mother, my teacher,
+FESTIVALS 6:10 [(Mention her Hebrew name and that of her father)]
+FESTIVALS 6:11 (daughter of) who has gone to her world.
+FESTIVALS 6:12 because I pledge [without vowing] to donate charity for her sake.
+FESTIVALS 6:13 In this merit, may her soul be bound up in the bond of life, with the souls of Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah, and with the other righteous men and women who are in Gan Eiden (Paradise) and let us say, Amein.
+FESTIVALS 6:14 [In memory of relatives:]
+FESTIVALS 6:15 May God remember the soul of my grandfathers — grandmothers uncles — aunts brothers — sisters who have gone to their world, because I pledge [without vowing] to donate charity for their sake.
+FESTIVALS 6:16 In this merit may their soul be bound up in the bond of life, with the souls of Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah and with the other righteous men and women who are in Gan Eiden (Paradise) and let us say, Amein.
+FESTIVALS 6:17 [In memory of Jewish martyrs:]
+FESTIVALS 6:18 May God remember the souls of all my relatives and all the hallowed martyrs who were killed, slaughtered, burned, drowned and strangled for the sanctification of Your Name, because I pledge [without vowing] to donate charity for the sake of their memories.
+FESTIVALS 6:19 In this merit, may their souls be bound up in the bond of life, with the souls of Abraham, Isaac, and Jacob, Sarah, Rebecca, Rachel, and Leah, and with the other righteous men and women who are in Gan Eiden (Paradise) and let us say Amein.
+FESTIVALS 6:20 [Prayer for the departed]
+FESTIVALS 6:21 [For a man:]
+FESTIVALS 6:22 Almighty, [Who is] full of compassion, Who dwells on the highest heights, find true repose on the wings of [Your] Divine Presence, in the exalted spheres of the holy and pure who shine like the brightness of the firmament, for the soul of
+FESTIVALS 6:23 [(Mention the name of the deceased and that of his father)]
+FESTIVALS 6:24 (son of) who has gone to his world, for charity has been donated in remembrance of his soul.
+FESTIVALS 6:25 May Gan Eiden (Paradise) be his resting place.
+FESTIVALS 6:26 Therefore, may the Merciful One shelter him in the shelter of His wings, forever, and bind his soul with the bond of eternal life.
+FESTIVALS 6:27 [May] Adonoy [be] his heritage, and may he rest in his repose in peace, and let us say, Amein.
+FESTIVALS 6:28 [For a woman:]
+FESTIVALS 6:29 Almighty, [Who is] full of compassion, Who dwells on the highest heights find true repose on the wings of [Your] Divine Presence, in the exalted spheres of the holy and the pure who shine like the brightness of the firmament, for the soul of
+FESTIVALS 6:30 [(mention the name of the deceased and that of her father)]
+FESTIVALS 6:31 (daughter of) who has gone to her world, for charity has been donated in remembrance of her soul.
+FESTIVALS 6:32 May Gan Eiden (Paradise) be her resting place.
+FESTIVALS 6:33 Therefore, may the Merciful One shelter her in the shelter of His wings, forever, and bind her soul with the bond of life.
+FESTIVALS 6:34 [May] Adonoy [be] her heritage, and may she rest in her repose in peace, and let us say, Amein.
+FESTIVALS 7:1 [Musaf for Yom Tov]
+FESTIVALS 7:2 [Amidah]
+FESTIVALS 7:3 “When I proclaim Adonoy's Name attribute greatness to our God.”
+FESTIVALS 7:4 My Master open my lips and my mouth will declare Your praise.
+FESTIVALS 7:5 [THE VIRTUE OF OUR FOREFATHERS]
+FESTIVALS 7:6 Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children's children, for the sake of His Name, with love.
+FESTIVALS 7:7 King, Helper, and Deliverer and Shield.
+FESTIVALS 7:8 Blessed are You, Adonoy, Shield of Abraham.
+FESTIVALS 7:9 [DIVINE MIGHT]
+FESTIVALS 7:10 You are mighty forever, my Master;
+FESTIVALS 7:11 You are the Resurrector of the dead the powerful One to deliver us.
+FESTIVALS 7:12 [(On Pesach (except on the first day of Pesach in the silent Amidah), Shavuos and Sukkos say:]
+FESTIVALS 7:13 [He causes the dew to descend.)]
+FESTIVALS 7:14 [(On Shemini Atzeres, Simchas Torah and on the first day of Pesach (in the silent Amidah) say:]
+FESTIVALS 7:15 [Causer of the wind to blow]
+FESTIVALS 7:16 [and of the rain to fall.)]
+FESTIVALS 7:17 Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.
+FESTIVALS 7:18 Who is like You, Master of mighty deeds, and who can be compared to You?
+FESTIVALS 7:19 King Who causes death and restores life, and causes deliverance to sprout forth.
+FESTIVALS 7:20 And You are faithful to restore the dead to life.
+FESTIVALS 7:21 Blessed are You, Adonoy, Resurrector of the dead.
+FESTIVALS 7:22 [Kedushah]
+FESTIVALS 7:23 [The Congregation says and the Chazzan repeats:]
+FESTIVALS 7:24 A crown is given to You Adonoy, our God by the angels on high and by Your people who assemble below:
+FESTIVALS 7:25 all of them together thrice repeat “holy” unto You as is said by way of Your prophet, “And they called one to another, and said:
+FESTIVALS 7:26 [Congregation and Chazzan:]
+FESTIVALS 7:27 ‘Holy, holy, holy, is Adonoy of hosts, the fullness of all the earth is His glory.'”
+FESTIVALS 7:28 His glory fills the world, His ministering angels ask one another— “Where is the place of His glory?”
+FESTIVALS 7:29 to revere Him Facing them, they offer praise and say:
+FESTIVALS 7:30 [Congregation and Chazzan:]
+FESTIVALS 7:31 “Blessed is the glory of Adonoy from His place.”
+FESTIVALS 7:32 From His place, He will turn in his compassion to his people, and favor the people who proclaim the Oneness of His Name;
+FESTIVALS 7:33 evening and morning, each day, continually, twice each day, with love, they recite “Shema.”
+FESTIVALS 7:34 [Congregation and Chazzan:]
+FESTIVALS 7:35 “Hear Israel, Adonoy is our God, Adonoy is One.”
+FESTIVALS 7:36 He is our God, He is our Father, He is our King, He is our Deliverer, He will deliver us and redeem us again and He will let us hear in His mercy a second time in the presence of all the living saying:
+FESTIVALS 7:37 Behold, I have redeemed you from this final [exile] as from the first, to be your God.
+FESTIVALS 7:38 [Congregation and Chazzan:]
+FESTIVALS 7:39 “I am Adonoy, your God.”
+FESTIVALS 7:40 Mighty One, our Mighty One, Adonoy, our Master.
+FESTIVALS 7:41 How mighty is Your Name throughout the earth.
+FESTIVALS 7:42 And Adonoy will be King over the whole earth;
+FESTIVALS 7:43 on that day Adonoy will be One, and His Name One.
+FESTIVALS 7:44 [The Chazzan says:]
+FESTIVALS 7:45 And among Your holy words it is written:
+FESTIVALS 7:46 [Congregation and Chazzan:]
+FESTIVALS 7:47 “Adonoy will reign forever, your God, Zion, throughout all generations!
+FESTIVALS 7:48 Praise God.”
+FESTIVALS 7:49 [The Chazzan concludes:]
+FESTIVALS 7:50 From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouths forever and ever;
+FESTIVALS 7:51 because You are the Almighty Who is King; Great, and Holy.
+FESTIVALS 7:52 Blessed are You, Adonoy, the Almighty, the Holy One.
+FESTIVALS 7:53 [During the silent Shemoneh Esrei, continue here:]
+FESTIVALS 7:54 [DIVINE SANCTIFICATION]
+FESTIVALS 7:55 You are holy and Your Name is holy and holy beings praise You every day, forever.
+FESTIVALS 7:56 because You are the Almighty Who is King; Great, and Holy.
+FESTIVALS 7:57 Blessed are You, Adonoy, the Almighty, the Holy One.
+FESTIVALS 7:58 [Kedusha for Chol Hamoed]
+FESTIVALS 7:59 [The Congregation says and the Chazzan repeats:]
+FESTIVALS 7:60 A crown is given to You Adonoy, our God by the angels on high and by Your people who assemble below:
+FESTIVALS 7:61 all of them together thrice repeat “holy” unto You as is said by way of Your prophet, “And they called one to another, and said:
+FESTIVALS 7:62 [Congregation and Chazzan:]
+FESTIVALS 7:63 ‘Holy, holy, holy, is Adonoy of hosts, the fullness of all the earth is His glory.'”
+FESTIVALS 7:64 Facing them, they offer praise and say:
+FESTIVALS 7:65 [Congregation and Chazzan:]
+FESTIVALS 7:66 “Blessed is the glory of Adonoy from His place.”
+FESTIVALS 7:67 And among Your holy words it is written:
+FESTIVALS 7:68 [Congregation and Chazzan:]
+FESTIVALS 7:69 “Adonoy will reign forever, your God, Zion, throughout all generations!
+FESTIVALS 7:70 Praise God.”
+FESTIVALS 7:71 [The Chazzan concludes:]
+FESTIVALS 7:72 From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouths forever and ever;
+FESTIVALS 7:73 because You are the Almighty Who is King; Great, and Holy.
+FESTIVALS 7:74 Blessed are You, Adonoy, the Almighty, the Holy One.
+FESTIVALS 7:75 [Divine Sanctification]
+FESTIVALS 7:76 [During the silent Shemoneh Esrei, continue here:]
+FESTIVALS 7:77 [DIVINE SANCTIFICATION]
+FESTIVALS 7:78 You are holy and Your Name is holy and holy beings praise You every day, forever.
+FESTIVALS 7:79 because You are the Almighty Who is King; Great, and Holy.
+FESTIVALS 7:80 Blessed are You, Adonoy, the Almighty, the Holy One.
+FESTIVALS 7:81 You chose us from [among] all the peoples;
+FESTIVALS 7:82 You loved us and took pleasure in us;
+FESTIVALS 7:83 You exalted us above all tongues, and You sanctified us with Your commandments;
+FESTIVALS 7:84 You drew us near, our King, to Your servitude, and Your great and holy Name You have pronounced upon us.
+FESTIVALS 7:85 And [You] gave us Adonoy, our God, in love
+FESTIVALS 7:86 [(On Shabbos, add:]
+FESTIVALS 7:87 Sabbath days for rest, and) appointed festivals for rejoicing, festivals and seasons for happiness, this day of
+FESTIVALS 7:88 [(On Shabbos, add:]
+FESTIVALS 7:89 this Sabbath day, and)
+FESTIVALS 7:90 [On Pesach:]
+FESTIVALS 7:91 the Festival of Matzos, the season of our freedom,
+FESTIVALS 7:92 [On Shavuos:]
+FESTIVALS 7:93 the Festival of Shavuos, the season of the giving of the Torah,
+FESTIVALS 7:94 [On Sukkos:]
+FESTIVALS 7:95 the Festival of Sukkos, the season of our rejoicing,
+FESTIVALS 7:96 [On Shemini Atseres and Simchas Torah:]
+FESTIVALS 7:97 the Festival of Shemini Atseres the season of our rejoicing.
+FESTIVALS 7:98 [(On Shabbos, add:]
+FESTIVALS 7:99 with love) a day of holy assembly commemorating the exodus from Egypt.
+FESTIVALS 7:100 But because of our sins, we were exiled from our land, and driven far away from our soil;
+FESTIVALS 7:101 and we are unable to go up, [in order] to appear and to prostrate ourselves before You, and to perform our obligatory offerings in Your chosen House, in the great and holy House upon which Your Name is proclaimed, because of the hand [of violence] that was sent against Your Sanctuary.
+FESTIVALS 7:102 May it be Your will Adonoy, our God and God of our fathers, merciful King, to once again have compassion on us, and on Your Sanctuary in Your abundant mercy;
+FESTIVALS 7:103 and rebuild it soon and greatly enhance its glory.
+FESTIVALS 7:104 Our Father, our King!
+FESTIVALS 7:105 Reveal the glory of Your kingship upon us soon, appear and be uplifted over us before the eyes of all living things.
+FESTIVALS 7:106 Bring near our scattered [people] from among the nations, and gather our dispersed from the ends of the earth.
+FESTIVALS 7:107 Bring us to Zion, Your city, with joyous song, to Jerusalem, house of Your Sanctuary, with everlasting joy.
+FESTIVALS 7:108 And there we will offer before You our obligatory sacrifices, the daily [burnt]-offerings in their order, and the Musaf-offerings according to their rule.
+FESTIVALS 7:109 And the Musaf-offering of:
+FESTIVALS 7:110 [(On Shabbos, say:]
+FESTIVALS 7:111 and the additional offerings of this Sabbath, and)
+FESTIVALS 7:112 [On Pesach]
+FESTIVALS 7:113 this Festival of Matzos
+FESTIVALS 7:114 [On Shavuos]
+FESTIVALS 7:115 this Festival of Shavuos
+FESTIVALS 7:116 [On Sukkos]
+FESTIVALS 7:117 this Festival of Sukkos
+FESTIVALS 7:118 [On Shemini Atseres and Simchas Torah]
+FESTIVALS 7:119 this Festival of Shemini Atseres we will prepare and bring before You with love according to the command of Your will;
+FESTIVALS 7:120 as You wrote for us in Your Torah, through the hands of Moses, Your servant, from the mouth of Your glory, as it is said:
+FESTIVALS 7:121 [(On the Sabbath:]
+FESTIVALS 7:122 And on the Sabbath day [the offering is]:
+FESTIVALS 7:123 two male yearling lambs, without blemish;
+FESTIVALS 7:124 two tenths [of an epha] of fine flour for a meal offering mixed with the [olive] oil; and its libation.
+FESTIVALS 7:125 [This is] the burnt-offering for every Sabbath win addition to the daily burnt offering and its libation.
+FESTIVALS 7:126 On the first two days of Pesach:
+FESTIVALS 7:127 And in the first month, on the fourteenth day of the month [bring] the Pesach-offering [dedicated] to Adonoy.
+FESTIVALS 7:128 And on the fifteenth day of this month, there will be a festival— for seven days matzos shall be eaten.
+FESTIVALS 7:129 The first day will be a holy assembly all work of labor you shall not do.
+FESTIVALS 7:130 And you shall bring a fire-offering, a burnt-offering to Adonoy:
+FESTIVALS 7:131 two young bullocks and one ram, and seven male yearling lambs without blemish they shall be for you.
+FESTIVALS 7:132 And their meal-offerings and libations as stated:
+FESTIVALS 7:133 three-tenths [of an epha of fine flour] for each bullock, two-tenths for the ram, and one-tenth for each lamb, and wine according to each libation;
+FESTIVALS 7:134 and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:135 On Chol Hamoed and on the last two days of Pesach:
+FESTIVALS 7:136 “And you shall bring a fire-offering, a burnt-offering to Adonoy:
+FESTIVALS 7:137 two young bullocks and one ram, and seven male yearling lambs without blemish they shall be for you.
+FESTIVALS 7:138 And their meal-offerings and libations as stated:
+FESTIVALS 7:139 three-tenths [of an ephah of fine flour] for each bullock, two-tenths for the ram, and one-tenth for each lamb, and wine according to each libation;
+FESTIVALS 7:140 and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:141 [On Shavuos:]
+FESTIVALS 7:142 And on the day of the first fruits, when you bring a new meal-offering to Adonoy on your [Festival of] Weeks, a holy assembly it shall be for you;
+FESTIVALS 7:143 all work of labor you shall not do.
+FESTIVALS 7:144 And you will bring a burnt-offering for a pleasing savor to Adonoy;
+FESTIVALS 7:145 two young bullocks, one ram, seven male yearling lambs.
+FESTIVALS 7:146 And their meal-offerings and libations as stated:
+FESTIVALS 7:147 three tenths [of an epha of fine flour] for each bullock, two tenths for the ram, and one tenth for each lamb, and wine according to each libation;
+FESTIVALS 7:148 and a he-goat for atonement, and the two daily burnt-offerings according to their law.
+FESTIVALS 7:149 On the first two days of Sukkos:
+FESTIVALS 7:150 “And on the fifteenth day of the seventh month a holy assembly it shall be for you;
+FESTIVALS 7:151 all work of labor you shall not do, and you shall celebrate a Festival to Adonoy for seven days.
+FESTIVALS 7:152 And you shall bring a burnt offering, a fire-offering of pleasing savor to Adonoy, thirteen young bullocks two rams, fourteen male yearling lambs, without blemish shall they be.
+FESTIVALS 7:153 And their meal-offerings and libations as prescribed:
+FESTIVALS 7:154 three tenths [of an epha of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:155 On the first day of Chol HaMoed Sukkos:
+FESTIVALS 7:156 And on the second day [you will offer] twelve young bullocks two rams fourteen male yearling lambs without blemish.
+FESTIVALS 7:157 And their meal offerings and libations as perscribed:
+FESTIVALS 7:158 three tenths [of an ephah of the fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:159 And on the third day [you will offer] eleven bullocks two rams fourteen male yearling lambs without blemish.
+FESTIVALS 7:160 And their meal offerings and libations as prescribed:
+FESTIVALS 7:161 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:162 On the second day of Chol HaMoed Sukkos:
+FESTIVALS 7:163 And on the third day [you will offer] eleven bullocks two rams fourteen male yearling lambs without blemish.
+FESTIVALS 7:164 And their meal offerings and libations as prescribed:
+FESTIVALS 7:165 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:166 And on the fourth day [you will offer] ten bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:167 And their meal offerings and libations as prescribed:
+FESTIVALS 7:168 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:169 On the third day of Chol HaMoed Sukkos:
+FESTIVALS 7:170 And on the fourth day [you will offer] ten bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:171 And their meal offerings and libations as prescribed:
+FESTIVALS 7:172 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:173 And on the fifth day [You will offer] nine bullocks two rams fourteen male yearling lambs without blemish.
+FESTIVALS 7:174 And their meal offerings and libations as prescribed:
+FESTIVALS 7:175 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:176 On the fourth day of Chol HaMoed Sukkos:
+FESTIVALS 7:177 And on the fifth day [you will offer] nine bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:178 And their meal offerings and libations as prescribed:
+FESTIVALS 7:179 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:180 And on the sixth day [you will offer] eight bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:181 And their meal offerings and libations as prescribed:
+FESTIVALS 7:182 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:183 [On Hoshanah Rabbah:]
+FESTIVALS 7:184 And on the sixth day [you will offer] eight bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:185 And their meal offerings and libations as prescribed:
+FESTIVALS 7:186 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:187 And on the seventh day [you will offer] seven bullocks two rams fourteen male yearling lambs without blemish
+FESTIVALS 7:188 And their meal offerings and libations as prescribed:
+FESTIVALS 7:189 three tenths [of an ephah of fine flour] for each bullock, two tenths for each ram, and one tenth for each lamb, and wine according to each libation, and a he-goat for atonement, and the two daily burnt offerings according to their law.
+FESTIVALS 7:190 [On Shemini Atseres and Simchas Torah:]
+FESTIVALS 7:191 “On the eighth day, let it be [a time] of remaining over for you, all work of labor you shall not do.
+FESTIVALS 7:192 And you shall bring a burnt-offering, a fire-offering of pleasing savor to Adonoy:
+FESTIVALS 7:193 one bullock, one ram, seven male yearling lambs without blemish.”
+FESTIVALS 7:194 And their meal offerings and libations as prescribed:
+FESTIVALS 7:195 three-tenths [of an epha of fine flour] for the bullock, two-tenths for the ram, and one-tenth for each lamb, and wine according to each libation;
+FESTIVALS 7:196 and a he-goat for atonement, and the two daily burnt-offerings according to their law.
+FESTIVALS 7:197 [(Add on the Sabbath:]
+FESTIVALS 7:198 They will rejoice in Your kingship— those who preserve the Sabbath— and call it a delight.
+FESTIVALS 7:199 The people who sanctify the seventh [day] will all be satisfied and delighted with Your goodness.
+FESTIVALS 7:200 And the seventh [day]—You took pleasure in it and You hallowed it.
+FESTIVALS 7:201 “Most desirable of days,” You called it— a commemoration of the work of creation.)
+FESTIVALS 7:202 Our God and God of our fathers, merciful King, have compassion on us;
+FESTIVALS 7:203 Good and Beneficent One, make Yourself accessible to us;
+FESTIVALS 7:204 return to us in Your abundant mercy, for the sake of the Patriarchs who did Your will.
+FESTIVALS 7:205 Rebuild Your House as it was originally, and establish Your Sanctuary on its site;
+FESTIVALS 7:206 let us see its rebuilding and make us rejoice in its reinstation.
+FESTIVALS 7:207 Restore the Kohanim (Priests) to their service, and the Levites to their song and music, and restore Israel to their dwelling places.
+FESTIVALS 7:208 And there we will go up and appear, and prostrate ourselves before You at the three seasons of our pilgrimage, as it is written in Your Torah:
+FESTIVALS 7:209 Three times a year shall all your males appear before the countenance of Adonoy, your God, in the place He will choose— on the Festival of Matzos, on the Festival of Shavuos, and on the Festival of Sukkos;
+FESTIVALS 7:210 and they shall not appear before the countenance of Adonoy empty handed.
+FESTIVALS 7:211 [But] every man [shall bring offerings] according to the gift of his hand according to the blessing of Adonoy your God which He gave you.
+FESTIVALS 7:212 And load us up Adonoy, our God, with the blessing of Your appointed seasons for life and peace, for joy and for happiness, as You desired;
+FESTIVALS 7:213 and You promised to bless us.
+FESTIVALS 7:214 [(On Shabbos, add:]
+FESTIVALS 7:215 Our God and God of our fathers:
+FESTIVALS 7:216 be pleased with our rest) Sanctify us with Your commandments, and give us a share in Your Torah, satisfy us from Your goodness, and gladden us with Your deliverance, and purify our hearts to serve You in truth, and give us as a heritage, Adonoy, our God,
+FESTIVALS 7:217 [(On Shabbos, add:]
+FESTIVALS 7:218 in love and in pleasure) in joy and in happiness
+FESTIVALS 7:219 [(On Shabbos, add:]
+FESTIVALS 7:220 the Sabbath, and) Your appointed festivals of holiness and may Israel rejoice in You— [they who are] sanctifiers of Your Name.
+FESTIVALS 7:221 Blessed are You, Adonoy, Sanctifier of
+FESTIVALS 7:222 [(On Shabbos, add:]
+FESTIVALS 7:223 the Sabbath, and) Israel and the seasons.
+FESTIVALS 7:224 [PRAYER FOR RETURN OF DIVINE SERVICE]
+FESTIVALS 7:225 Be pleased, Adonoy, our God, with Your people Israel and their prayer, and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel;
+FESTIVALS 7:226 and accept their prayer, lovingly and willingly.
+FESTIVALS 7:227 And may You always find pleasure with the service of Your people, Israel.
+FESTIVALS 7:228 And may our eyes behold Your merciful return to Zion.
+FESTIVALS 7:229 Blessed are You, Adonoy, Who returns His Divine Presence to Zion.
+FESTIVALS 7:230 [At the words, We are thankful, bend forward; at Adonoy return to an upright position.]
+FESTIVALS 7:231 We are thankful to You that You Adonoy are our God and the God of our fathers forever;
+FESTIVALS 7:232 our Rock, Rock of our lives, the Shield of our deliverance, You are in every generation.
+FESTIVALS 7:233 We will give thanks to You and recount Your praise, for our lives which are committed into Your hand.
+FESTIVALS 7:234 And for our souls which are entrusted to You, and for Your miracles of every day with us and for Your wonders and benefactions at all times— evening, morning and noon.
+FESTIVALS 7:235 (You are) The Beneficent One— for Your compassion is never withheld;
+FESTIVALS 7:236 And (You are) the Merciful One— for Your kindliness never ceases;
+FESTIVALS 7:237 we have always placed our hope in You.
+FESTIVALS 7:238 We are thankful to You, that You Adonoy are our God and God of our fathers, God of all flesh, Our Creator, Creator of the Beginning.
+FESTIVALS 7:239 Blessings and thanksgivings to Your great and holy Name for keeping us alive, and sustaining us;
+FESTIVALS 7:240 so may You always keep us alive and sustain us, and gather our exiles to the Courtyards of Your Sanctuary to observe Your statutes and to do Your will, and to serve You wholeheartedly for we are thankful to You.
+FESTIVALS 7:241 Blessed is the Almighty to Whom all thanks are due.
+FESTIVALS 7:242 And for all the foregoing blessed, exalted and extolled your Name, our King constantly, forever and ever.
+FESTIVALS 7:243 And all the living shall thank You forever and praise and bless Your great Name with sincerity forever;
+FESTIVALS 7:244 for You are goodness— the Almighty, Who is our deliverance and our help forever— the benevolent Almighty.
+FESTIVALS 7:245 Blessed are You, Adonoy, “The Beneficent” is Your Name and You it is fitting to praise.
+FESTIVALS 7:246 Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the kohanim, Your holy people;
+FESTIVALS 7:247 as it is said:
+FESTIVALS 7:248 Adonoy bless you and guard you.
+FESTIVALS 7:249 Adonoy shine His countenance upon you and be gracious unto you.
+FESTIVALS 7:250 Adonoy turn His countenance toward you and grant you peace.
+FESTIVALS 7:251 [PRAYER FOR PEACE]
+FESTIVALS 7:252 Grant peace, goodness, and blessing, life favor, kindness and compassion upon us and upon all Israel, Your people.
+FESTIVALS 7:253 Bless us, our Father, all of us as one with the light of Your countenance.
+FESTIVALS 7:254 For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness, righteousness, blessing, compassion, life, and peace.
+FESTIVALS 7:255 And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace (with much strength and peace).
+FESTIVALS 7:256 Blessed are You, Adonoy, Who blesses His people Israel with peace.
+FESTIVALS 7:257 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+FESTIVALS 7:258 My God, guard my tongue from evil and my lips from speaking deceitfully.
+FESTIVALS 7:259 To those who curse me, may my soul be unresponsive;
+FESTIVALS 7:260 and let my soul be like dust to all.
+FESTIVALS 7:261 Open my heart to Your Torah and let my soul pursue Your commandments.
+FESTIVALS 7:262 And all who plan evil against me, quickly annul their counsel and frustrate their intention.
+FESTIVALS 7:263 (May it it be Your will Adonoy, my God and God of my fathers, that no person be envious of me and that I not be envious of others, that I not be brought to anger this day, and that I not cause Your anger;
+FESTIVALS 7:264 and save me from the evil inclination, and help me be humble and any modest.
+FESTIVALS 7:265 Our King and our Father, unify Your Name in Your world, rebuild Your city, establish Your house and perfect your sanctuary.
+FESTIVALS 7:266 Gather our exiles, redeem Your people, rejoice Your congregation).
+FESTIVALS 7:267 Act for the sake of Your Name.
+FESTIVALS 7:268 Act for the sake of Your right hand.
+FESTIVALS 7:269 Act for the sake of Your Torah.
+FESTIVALS 7:270 Act for the sake of Your holiness.
+FESTIVALS 7:271 In order that Your loved ones be released, deliver [with] Your right hand and answer me.
+FESTIVALS 7:272 [Biblical phrases applicable to one's name may be found on pp. 000-000.]
+FESTIVALS 7:273 May they be acceptable— the words of my mouth and the thoughts of my heart—before You Adonoy, my Rock and my Redeemer.
+FESTIVALS 7:274 He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.
+FESTIVALS 7:275 May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.
+FESTIVALS 7:276 And there we will serve You reverently as in the days of old, and in earlier years.
+FESTIVALS 7:277 And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.
+FESTIVALS 7:278 [Birkas Kohanim]
+FESTIVALS 7:279 May our prayer be sweet before You as a burnt-offering and as a sacrifice.
+FESTIVALS 7:280 Please, Merciful One, in Your abundant mercy return Your Divine Presence to Zion, Your city, and the order of the [Temple] Service to Jerusalem.
+FESTIVALS 7:281 And may our eyes behold Your merciful return to Zion.
+FESTIVALS 7:282 And there we will serve You reverently as in the days of old, and in earlier years.
+FESTIVALS 7:283 [The Chazzan concludes:]
+FESTIVALS 7:284 Blessed are You, Adonoy, You alone, in reverence do we serve.
+FESTIVALS 7:285 [The following prayer is said silently by the Kohanim.]
+FESTIVALS 7:286 May it be Your will Adonoy, our God and the God of our fathers, that this blessing which You have commanded us to bless Your people Israel, be a perfect blessing;
+FESTIVALS 7:287 that there be in it neither stumbling nor iniquity from now, forever.
+FESTIVALS 7:288 [The Chazzan then says:]
+FESTIVALS 7:289 Kohanim
+FESTIVALS 7:290 [The Congregation responds:]
+FESTIVALS 7:291 Your holy people, as it is said.
+FESTIVALS 7:292 Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with the holiness of Aaron and commanded us to bless His people, Israel, with love.
+FESTIVALS 7:293 [(The Congregation but not the Chazzan answer:]
+FESTIVALS 7:294 Amen)
+FESTIVALS 7:295 May [He] bless you Adonoy and guard you.
+FESTIVALS 7:296 Master of the world!
+FESTIVALS 7:297 I am Yours and my dreams are Yours.
+FESTIVALS 7:298 I have dreamed a dream and I do not know its meaning.
+FESTIVALS 7:299 May it be Your will, Adonoy, my God, and God of my fathers, that all my dreams regarding myself, and regarding all of Israel be for the good;
+FESTIVALS 7:300 those I have dreamed concerning myself, and those I have dreamed about others, and those that others have dreamed about me.
+FESTIVALS 7:301 If they are good dreams, strengthen and reinforce them and may they be fulfilled in me and in them, like the dreams of Joseph, the righteous.
+FESTIVALS 7:302 But if they require curing, cure them like Hezekiah, king of Judah, [who was healed] from his sickness;
+FESTIVALS 7:303 like Miriam, the prophetess from her tsoraas;
+FESTIVALS 7:304 and like Naaman, from his tsoraas;
+FESTIVALS 7:305 like the waters of Marah through Moses, our teacher and like the waters of Jericho through Elisha.
+FESTIVALS 7:306 As You transformed the curse of the wicked Bilaam, from a curse to a blessing, so may you transform all my dreams regarding myself and regarding all of Israel for goodness.
+FESTIVALS 7:307 [May You] guard me, [May You] be gracious to me, and [may You] accept me favorably, Amen.
+FESTIVALS 7:308 [After the Kohanim pronounce the word וְיִשְׁמְרֶךָ , the Congregation and the Chazzan say: Amen.]
+FESTIVALS 7:309 May [He] shine Adonoy His countenance upon you and be gracious to you.
+FESTIVALS 7:310 [While the Kohanim sing an extended chant before saying וִיחֻנֶךָ , the congregation says the following prayer in an undertone:]
+FESTIVALS 7:311 Master of the world!
+FESTIVALS 7:312 I am Yours and my dreams are Yours.
+FESTIVALS 7:313 I have dreamed a dream and I do not know its meaning.
+FESTIVALS 7:314 May it be Your will, Adonoy, my God, and God of my fathers, that all my dreams regarding myself, and regarding all of Israel be for the good;
+FESTIVALS 7:315 those I have dreamed concerning myself, and those I have dreamed about others, and those that others have dreamed about me.
+FESTIVALS 7:316 If they are good dreams, strengthen and reinforce them and may they be fulfilled in me and in them, like the dreams of Joseph, the righteous.
+FESTIVALS 7:317 But if they require curing, cure them like Hezekiah, king of Judah, [who was healed] from his sickness;
+FESTIVALS 7:318 like Miriam, the prophetess from her tsoraas;
+FESTIVALS 7:319 and like Naaman, from his tsoraas;
+FESTIVALS 7:320 like the waters of Marah through Moses, our teacher and like the waters of Jericho through Elisha.
+FESTIVALS 7:321 As You transformed the curse of the wicked Bilaam, from a curse to a blessing, so may you transform all my dreams regarding myself and regarding all of Israel for goodness.
+FESTIVALS 7:322 [May You] preserve me, [May You] be gracious to me, and [may You] accept me favorably, Amen.
+FESTIVALS 7:323 [After the Kohanim pronounce the word וִיחֻנֶךָ , the Congregation and the Chazzan say: Amen.]
+FESTIVALS 7:324 May [He] turn Adonoy His countenance toward you and grant you peace.
+FESTIVALS 7:325 [While the Kohanim sing an extended chant before saying שָׁלוֹם , the congregation says the following prayer in an undertone.]
+FESTIVALS 7:326 Master of the world!
+FESTIVALS 7:327 I am Yours and my dreams are Yours.
+FESTIVALS 7:328 I have dreamed a dream and I do not know its meaning.
+FESTIVALS 7:329 May it be Your will, Adonoy, my God, and God of my fathers, that all my dreams regarding myself, and regarding all of Israel be for the good;
+FESTIVALS 7:330 those I have dreamed concerning myself, and those I have dreamed about others, and those that others have dreamed about me.
+FESTIVALS 7:331 If they are good dreams, strengthen and reinforce them and may they be fulfilled in me and in them, like the dreams of Joseph, the righteous.
+FESTIVALS 7:332 But if they require curing, cure them like Hezekiah, king of Judah, [who was healed] from his sickness;
+FESTIVALS 7:333 like Miriam, the prophetess from her tsoraas;
+FESTIVALS 7:334 and like Naaman, from his tsoraas;
+FESTIVALS 7:335 like the waters of Marah through Moses, our teacher and like the waters of Jericho through Elisha.
+FESTIVALS 7:336 As You transformed the curse of the wicked Bilaam, from a curse to a blessing, so may you transform all my dreams regarding myself and regarding all of Israel for goodness.
+FESTIVALS 7:337 [May You] preserve me, [May You] be gracious to me, and [may You] accept me favorably, Amen.
+FESTIVALS 7:338 [After the Kohanim pronounce the word שָׁלוֹם , the Congregation and the Chazzan say: Amen.]
+FESTIVALS 7:339 [After the Kohanim conclude the blessing, the Congregation says:]
+FESTIVALS 7:340 Mighty One on high, abiding in power, You are peace and Your Name is peace.
+FESTIVALS 7:341 May it be Your will, to bestow on us and on all of Your people, the House of Israel, life and blessing for the preservation of peace.
+FESTIVALS 7:342 [(After the Kohanim conclude their blessing, they turn to the Ark and recite:)]
+FESTIVALS 7:343 Master of the universe, we have done what You have decreed upon us, now may You also do for us as You have promised:
+FESTIVALS 7:344 “Gaze from Your sacred dwelling, from the heavens, and bless Your people, Israel, and the land which You have given us— just as You swore to our fathers— a land flowing with milk and honey.”
+FESTIVALS 7:345 [Prayer for Dew]
+FESTIVALS 7:346 With His knowledge, speak of puzzling things.
+FESTIVALS 7:347 Amidst this people, with this [prayer for dew] with dew to make [them] joyful.
+FESTIVALS 7:348 Dew— the valley and its herbage to make joyful;
+FESTIVALS 7:349 glad in His protective shade to be made joyful.
+FESTIVALS 7:350 The symbol of our rejuvenation—dew— to protect [our] offspring.
+FESTIVALS 7:351 Blessed are You, Adonoy, Shield of Abraham.
+FESTIVALS 7:352 You are mighty forever, my Master;
+FESTIVALS 7:353 You are the Resurrector of the dead, the Powerful One, to deliver [us].
+FESTIVALS 7:354 The depths of the footstool, [the earth] yearn for His dewdrop, and all the grasslands yearn for it.
+FESTIVALS 7:355 Dew—The mention of it increases [our praise of] His might;
+FESTIVALS 7:356 [therefore,] it was etched into the prayer of Musaf.
+FESTIVALS 7:357 Dew—to revive [those who rest in] the clefts of rocks.
+FESTIVALS 7:358 Our God and God of our fathers!
+FESTIVALS 7:359 Dew—grant it to favor Your land.
+FESTIVALS 7:360 Designate us for blessing in Your joy— with abundant grain and wine— by Your bounty.
+FESTIVALS 7:361 Re-establish [Jerusalem] the city of Your desire —through dew!
+FESTIVALS 7:362 Dew—decree it for a year that is good, and crowned [with] the fruit of the land, proud and glorious.
+FESTIVALS 7:363 The city [Jerusalem] left like a booth, turn it, by Your hand, into a crown —through dew.
+FESTIVALS 7:364 Dew—let it fall upon the blessed land.
+FESTIVALS 7:365 From heaven's best satiate us with blessing, to illuminate from out of the darkness the stem that is drawn to You— through dew.
+FESTIVALS 7:366 Dew—let it invigorate the honey of the mountains.
+FESTIVALS 7:367 Let Your chosen ones savor Your bounty.
+FESTIVALS 7:368 Your favored ones—free them from bonds.
+FESTIVALS 7:369 [Then] in song, we will harmonize and raise our voices— through dew!
+FESTIVALS 7:370 Through dew, fill our silos with plenty.
+FESTIVALS 7:371 If now You would rejuvenate our days.
+FESTIVALS 7:372 Beloved One, as befits You, [re]affirm our name, make us a well-watered [fruitful] garden— through dew!
+FESTIVALS 7:373 Through dew bless [our] food, in our bounty let there be no scarcity.
+FESTIVALS 7:374 To the people You had led like sheep, please, fulfill her desire— through dew!
+FESTIVALS 7:375 [Chazzan:]
+FESTIVALS 7:376 For You, Adonoy, our God, are Causer of the wind to blow, and the dew to fall—
+FESTIVALS 7:377 [Congregation and Chazzan:]
+FESTIVALS 7:378 For blessing and not for curse.
+FESTIVALS 7:379 Amein.
+FESTIVALS 7:380 For life and not for death.
+FESTIVALS 7:381 Amein.
+FESTIVALS 7:382 For plenty and not for scarcity.
+FESTIVALS 7:383 Amein.
+FESTIVALS 7:384 [The Chazzan continues his repetition of the Shemoneh Esrei.]
+FESTIVALS 7:385 [Prayer for Rain]
+FESTIVALS 7:386 Af-Bri is the designated name of the rain angel, who overcasts [the sky], and makes clouds, to empty them and cause rain to fall.
+FESTIVALS 7:387 Water with currents with which to adorn the valley;
+FESTIVALS 7:388 let it not be withheld because of [our] unpaid debts.
+FESTIVALS 7:389 Let [the merit of] the faithful shield those who pray for rain.
+FESTIVALS 7:390 Blessed are You, Adonoy, Shield of Abraham.
+FESTIVALS 7:391 You are mighty forever, my Master;
+FESTIVALS 7:392 You are the Resurrector of the dead, the Powerful One, to deliver [us].
+FESTIVALS 7:393 He will impose [upon Af-Bri] to divert rain from streams of water;
+FESTIVALS 7:394 to soften the surface of the earth with sparkling, gem-like drops.
+FESTIVALS 7:395 Water [symbolizes] Your might, as You labeled it in Scripture.
+FESTIVALS 7:396 It reassures, with its drops, those in whom was blown the breath [of life], to keep alive those who mention the powers of rain.
+FESTIVALS 7:397 Our God and God of our fathers!
+FESTIVALS 7:398 Remember the patriarch who was drawn to You like water.
+FESTIVALS 7:399 You blessed him like a tree planted beside streams of water.
+FESTIVALS 7:400 You protected him, You rescued him from fire and from water;
+FESTIVALS 7:401 You sought him out when he sowed beside all waters.
+FESTIVALS 7:402 [Congregation:]
+FESTIVALS 7:403 For his sake, do not withhold water.
+FESTIVALS 7:404 Remember the one whose birth was foretold [when Abraham said:] “Let a little water be brought.”
+FESTIVALS 7:405 You told his father to sacrifice him, to spill his blood like water.
+FESTIVALS 7:406 He too [Isaac] was dutiful to spill his blood like water.
+FESTIVALS 7:407 He dug and found wells of water.
+FESTIVALS 7:408 [Congregation:]
+FESTIVALS 7:409 In [the merit of] his righteousness grant us abundant water.
+FESTIVALS 7:410 Remember the one who, carrying his staff, crossed the Jordan's water.
+FESTIVALS 7:411 He [Jacob] was single-hearted, and rolled the stone off the mouth of the well of water.
+FESTIVALS 7:412 When he was attacked by an angel comprised of fire and water, You promised to be with him through fire and through water.
+FESTIVALS 7:413 [Congregation:]
+FESTIVALS 7:414 For his sake, do not withhold water.
+FESTIVALS 7:415 Remember the one [Moses] who was drawn out, in a reed basket, from the water.
+FESTIVALS 7:416 [About whom] they said, “He drew water and watered the sheep.”
+FESTIVALS 7:417 When Your treasured ones, thirsted for water, he struck the rock and water gushed out.
+FESTIVALS 7:418 [Congregation:]
+FESTIVALS 7:419 In [the merit of] his righteousness grant us abundant water.
+FESTIVALS 7:420 Remember the Holy Temple appointee, who immersed himself five times in water.
+FESTIVALS 7:421 He cleansed and washed his hands to sanctify them with water.
+FESTIVALS 7:422 He read, and was sprinkled with purifying water.
+FESTIVALS 7:423 He was separated from the people [who were described as] “turbulent as water”
+FESTIVALS 7:424 [Congregation:]
+FESTIVALS 7:425 For his sake, do not withhold water.
+FESTIVALS 7:426 Remember the twelve tribes, whom You brought through the divided waters;
+FESTIVALS 7:427 for whom You sweetened the bitterness of water.
+FESTIVALS 7:428 Their descendants, their blood was spilled for Your sake like water.
+FESTIVALS 7:429 Turn [to us], for our soul is engulfed [with woes] like water.
+FESTIVALS 7:430 [Congregation:]
+FESTIVALS 7:431 In [the merit of] their righteousness grant us abundant water.
+FESTIVALS 7:432 [Chazzan:]
+FESTIVALS 7:433 For You Adonoy, our God, are Causer of the wind to blow and of the rain to fall—
+FESTIVALS 7:434 [Congregation and Chazzan:]
+FESTIVALS 7:435 For blessing and not for curse
+FESTIVALS 7:436 Amein For life and not for death
+FESTIVALS 7:437 Amein For plenty and not for scarcity
+FESTIVALS 7:438 Amein
+FESTIVALS 7:439 [The Chazzan continues his repetition of the Shemoneh Esrei.]
+FESTIVALS 8:1 [Counting the Omer]
+FESTIVALS 8:2 I am prepared and ready to perform the affirmative command to count the Omer, as is written in the Torah:
+FESTIVALS 8:3 “And you shall count for yourselves, from the day after the day of rest, from the day you bring the omer as the wave-offering, seven complete weeks shall there be;
+FESTIVALS 8:4 until the day following the seventh week shall you count fifty days;
+FESTIVALS 8:5 and you shall bring a new meal-offering unto Adonoy.”
+FESTIVALS 8:6 Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with His commandments and commanded us to count the Omer.
+FESTIVALS 8:7 The Merciful One, may He return to us the service of the Beis Hamikdash in its place speedily in our days, Amein, Selah.
+FESTIVALS 8:8 [Psalm 67]
+FESTIVALS 8:9 To Him, Who grants victory:
+FESTIVALS 8:10 a psalm with instrumental music, a song.
+FESTIVALS 8:11 [May] God favor us and bless us, [may He] cause His countenance to shine among us forever;
+FESTIVALS 8:12 [so] that Your way become known on earth, [and] Your deliverance among all nations.
+FESTIVALS 8:13 Peoples will thank You, God, all the peoples will thank You.
+FESTIVALS 8:14 Nations will rejoice and sing when You judge the peoples justly, and lead the nations upon the earth forever.
+FESTIVALS 8:15 Peoples will thank You, God, all the peoples will thank You.
+FESTIVALS 8:16 The earth will have yielded its produce;
+FESTIVALS 8:17 God, our God, will have blessed us.
+FESTIVALS 8:18 God will bless us, and they will fear Him— all [men even from] the ends of the earth.
+FESTIVALS 8:19 Please, by the force of Your great right hand, release the bound one.
+FESTIVALS 8:20 Accept the prayer of Your people;
+FESTIVALS 8:21 strengthen us, purify us, awesome One!
+FESTIVALS 8:22 Please mighty One— those who seek Your unity— preserve them like the apple [of Your eye.]
+FESTIVALS 8:23 Bless them, purify them, have mercy on them;
+FESTIVALS 8:24 Your benevolent righteousness [may You] always bestow upon them.
+FESTIVALS 8:25 Mighty, Holy One in Your abundant goodness lead Your community.
+FESTIVALS 8:26 Unique One, Exalted, turn to Your people who are mindful of Your holiness.
+FESTIVALS 8:27 Accept our prayer and hear our cry, [You] Who knows hidden thoughts.
+FESTIVALS 8:28 Blessed [is His] Name, Whose glorious Kingdom is forever and ever.
+FESTIVALS 8:29 Master of the universe, You commanded us through the hands of Your servant, Moses, to count the Omer in order to purify us from our evil and defilement.
+FESTIVALS 8:30 As You have written in Your Torah:
+FESTIVALS 8:31 “And you shall count for yourselves, from the day after the day of rest, from the day you bring the omer as the wave-offering, seven complete weeks, shall there be;
+FESTIVALS 8:32 until the day following the seventh week shall you count fifty days,”
+FESTIVALS 8:33 in order that there be purification for the souls of Your people Israel from their impurities.
+FESTIVALS 8:34 Therefore, may it be Your will, Adonoy, our God, and God of our fathers, that in the merit of the Omer which I counted today, may any defect I have caused be rectified.
+FESTIVALS 8:35 May I be purified and sanctified with sublime holiness, and thereby may abundant bounty be bestowed upon all the worlds.
+FESTIVALS 8:36 May it rectify our being, our spirit and our souls from every baseness and defect, and may it purify us and sanctify us with Your sublime holiness.
+FESTIVALS 8:37 Amein, Selah.

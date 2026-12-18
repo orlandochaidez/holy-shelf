@@ -1,7 +1,7 @@
 # Siddur — SHABBAT_MINCHA (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
 # (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
 # commentary/footnotes stripped, short stage directions kept in brackets.
-# Chapters: 1 Korbanot, 2 Ashrei and Torah Reading, 3 Amidah and Closing Prayers, 4 Seasonal Psalms and Pirkei Avot.
+# Chapters: 1 Korbanot, 2 Ashrei and Torah Reading, 3 Amidah and Closing Prayers, 4 Seasonal Psalms and Pirkei Avot, 5 Songs for Seudah Shelishis.
 SHABBAT_MINCHA 1:1 [Korbanot]
 SHABBAT_MINCHA 1:2 [Korbanos (Sacrificial Offerings)]
 SHABBAT_MINCHA 1:3 [Exodus 30:17-21]
@@ -699,3 +699,30 @@ SHABBAT_MINCHA 4:215 Behold, bless Adonoy all [you] servants of Adonoy, who stan
 SHABBAT_MINCHA 4:216 Lift your hands to the Sanctuary and bless Adonoy.
 SHABBAT_MINCHA 4:217 Adonoy will bless you out of Zion, [He Who is] Maker of heaven and earth.
 SHABBAT_MINCHA 4:218 [Pirkei Avos]
+SHABBAT_MINCHA 5:1 [Songs for Seudah Shelishis]
+SHABBAT_MINCHA 5:2 [Hebrew only in source]
+SHABBAT_MINCHA 5:3 [Mizmor L'Dovid]
+SHABBAT_MINCHA 5:4 [Some have the custom to repeat this Psalm thre times]
+SHABBAT_MINCHA 5:5 A psalm to David, Adonoy is my shepherd, I shall lack nothing.
+SHABBAT_MINCHA 5:6 In lush pastures He makes me lie, besides tranquil waters, He leads me.
+SHABBAT_MINCHA 5:7 My soul, He restores, He directs me in paths righteousness for the sake of His Name.
+SHABBAT_MINCHA 5:8 Though I walk in the valley of the shadow of death, I will fear no evil for You are with me;
+SHABBAT_MINCHA 5:9 Your rod and Your staff, they comfort me.
+SHABBAT_MINCHA 5:10 You prepare a table for me in the full presence of my enemies.
+SHABBAT_MINCHA 5:11 You annointed my head with oil;
+SHABBAT_MINCHA 5:12 my cup overflows.
+SHABBAT_MINCHA 5:13 [May] only good and kindness pursue me all the days of my life, and I shall dwell in the House of Adonoy for long days.
+SHABBAT_MINCHA 5:14 [Yedid Nefesh]
+SHABBAT_MINCHA 5:15 Beloved of the soul, merciful Father, draw Your servant to Your will.
+SHABBAT_MINCHA 5:16 [Then] Your servant will run like a deer;
+SHABBAT_MINCHA 5:17 he will bow before Your splendor.
+SHABBAT_MINCHA 5:18 To him, Your affections will be sweeter than the drippings of the honeycomb and all [other pleasant] tastes.
+SHABBAT_MINCHA 5:19 Splendid, Beautiful, Radiance of the world, my soul is lovesick for You.
+SHABBAT_MINCHA 5:20 I beseech You, Almighty, please, heal her by showing her the pleasantness of Your radiance.
+SHABBAT_MINCHA 5:21 Then she will be strengthened and healed and she will have everlasting joy.
+SHABBAT_MINCHA 5:22 Ancient One—let Your mercy be aroused, and please have pity upon Your beloved child;
+SHABBAT_MINCHA 5:23 for it is long that I have yearned to behold soon the glory of Your strength.
+SHABBAT_MINCHA 5:24 These my heart has desired, please have pity and do not conceal Yourself.
+SHABBAT_MINCHA 5:25 Reveal Yourself, please and spread over me, my Beloved, the shelter of Your peace, let the earth be illuminated from Your glory, we will exult and rejoice in You.
+SHABBAT_MINCHA 5:26 Hasten, show [us Your] love, for the time has come, and be gracious unto us as in days of old.
+SHABBAT_MINCHA 5:27 [Hebrew only in source]

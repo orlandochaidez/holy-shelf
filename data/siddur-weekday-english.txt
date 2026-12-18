@@ -1,7 +1,7 @@
 # Siddur — WEEKDAY (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
 # (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
 # commentary/footnotes stripped, short stage directions kept in brackets.
-# Chapters: 1 Upon Arising, 2 Weekday Shacharit, 3 Additional Prayers, 4 Weekday Mincha, 5 Weekday Maariv, 6 Bedtime Shema.
+# Chapters: 1 Upon Arising, 2 Weekday Shacharit, 3 Additional Prayers, 4 Weekday Mincha, 5 Weekday Maariv, 6 Bedtime Shema, 7 Prayer Before Retiring at Night.
 WEEKDAY 1:1 [Upon Arising]
 WEEKDAY 1:2 [Modeh Ani]
 WEEKDAY 1:3 Upon waking in the morning, even before washing your hands, say:
@@ -1107,3 +1107,125 @@ WEEKDAY 6:32 He is my God and my ever-living Redeemer, the Rock of my destiny in
 WEEKDAY 6:33 He is my flag and my refuge; He is the portion of my cup on the day I call.
 WEEKDAY 6:34 Into His hand I entrust my spirit [both] when I sleep and when I awaken.
 WEEKDAY 6:35 And with my spirit my body [too], Adonoy is with me, I shall not fear.
+WEEKDAY 7:1 [Prayer Before Retiring at Night]
+WEEKDAY 7:2 [The following is Omitted on the Shabbos and Festivals.]
+WEEKDAY 7:3 Master of the universe!
+WEEKDAY 7:4 I hearby forgive anyone who has angered me, or sinned against me, whether against me physically or financially, against my honor or anything that is mine, whether accidentally or intentionally, inadvertently or deliberately, by speech or by deed, in this incarnation or in any other— I forgive every Jew, may no man be punished on my account.
+WEEKDAY 7:5 May it be Your will, Adonoy, my God and God of my fathers, that I shall sin no more nor repeat my sins, neither shall I again anger You nor do what is wrong in Your eyes.
+WEEKDAY 7:6 The sins I have committed, erase in your abounding mercies, but not through suffering or severe illnesses.
+WEEKDAY 7:7 May they be acceptable the words of my mouth and the thoughts of my heart, before You Adonoy, my Rock and my Redeemer.
+WEEKDAY 7:8 Blessed are You, Adonoy, our God, King of the Universe, Who causes the fetters of sleep to fall upon my eyes, and slumber upon my eyelids, and illuminates the pupil of the eye.
+WEEKDAY 7:9 May it be Your will, Adonoy, my God and God of my fathers to make me lie down in peace, and to raise me (again) to good life and peace, and grant me my portion in Your Torah, make me accustomed to do Your commands, and let me not become accustomed to sin, Do not bring me into the grasp of sin,
+WEEKDAY 7:10 Do not cause me to be tested, or brought to disgrace.
+WEEKDAY 7:11 May I be ruled by the Good Inclination and let me not be ruled by the Evil Inclination.
+WEEKDAY 7:12 Protect me from Satan, from an evil mishap and from illnesses.
+WEEKDAY 7:13 Let my thoughts not terrify me— nor evil dreams or evil fancies (disturb me), and may my bed be perfect before You.
+WEEKDAY 7:14 And light up my eyes lest I sleep the sleep of death,
+WEEKDAY 7:15 Blessed are You, Adonoy, Who illuminates the whole world with His glory.
+WEEKDAY 7:16 Almighty, faithful King Hear, Israel Adonoy is our God Adonoy is One
+WEEKDAY 7:17 [The following three lines are to be said silently:]
+WEEKDAY 7:18 Blessed [is His] Name, Whose glorious Kingdom is forever and ever.
+WEEKDAY 7:19 And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions.
+WEEKDAY 7:20 And these words which I command you today shall be upon your heart.
+WEEKDAY 7:21 And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise.
+WEEKDAY 7:22 And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes.
+WEEKDAY 7:23 And you shall write them upon the doorposts of your house and upon your gateways.
+WEEKDAY 7:24 May the pleasantness of my Master, our God, be upon us, and the work of our hands establish for us and the work of our hands may He establish.
+WEEKDAY 7:25 He who dwells in the shelter of the Supreme One, under the protection of Shadai He will abide.
+WEEKDAY 7:26 I say of Adonoy, “[He is] my refuge and my stronghold, my God in Whom I trust.
+WEEKDAY 7:27 For He will save you from the snare-trap, from destructive pestilence.
+WEEKDAY 7:28 With His wings He will cover you and beneath His wings, you will find refuge;
+WEEKDAY 7:29 His truth is a shield, a full shield.
+WEEKDAY 7:30 You will not fear the terror of night, nor the arrow that flies by day,
+WEEKDAY 7:31 the pestilence that prowls in darkness, nor the deadly plague that ravages at noon.
+WEEKDAY 7:32 A thousand will fall at your [left] side, and ten thousand at your [right] side but it shall not come near you.
+WEEKDAY 7:33 Only with your eyes will you behold and see the punishment of the wicked.
+WEEKDAY 7:34 For you [have proclaimed]:
+WEEKDAY 7:35 “Adonoy is my refuge, the Supreme One you have made your dwelling
+WEEKDAY 7:36 No evil shall befall you, and no plague shall come near your tent.
+WEEKDAY 7:37 For His angels He will command on your behalf— to guard you in all your ways.
+WEEKDAY 7:38 They will carry you upon their hands, lest you hurt your foot on a rock.
+WEEKDAY 7:39 You will tread upon lion and snake, you will trample young lion and serpent.
+WEEKDAY 7:40 Because he clings to Me with desire, I will save him;
+WEEKDAY 7:41 I will strengthen him, for he knows My Name.
+WEEKDAY 7:42 When he calls upon Me, I will answer him;
+WEEKDAY 7:43 I am with him in distress, I will free him and honor him.
+WEEKDAY 7:44 I will satiate him with longevity, and will let him see My deliverance.
+WEEKDAY 7:45 I will satiate him with longevity and will let him see My deliverance.
+WEEKDAY 7:46 [Psalms 3:2-9]
+WEEKDAY 7:47 Adonoy, how many are my tormentors;
+WEEKDAY 7:48 many rise up against me.
+WEEKDAY 7:49 Many say of my soul:
+WEEKDAY 7:50 “There is no deliverance for him through God, forever.”
+WEEKDAY 7:51 But You, Adonoy, are a shield for me;
+WEEKDAY 7:52 my glory and Raiser of my head.
+WEEKDAY 7:53 With my voice, I call out to Adonoy, and He answers me from His holy mountain, forever.
+WEEKDAY 7:54 I lay down and slept;
+WEEKDAY 7:55 I awake for Adonoy supports me.
+WEEKDAY 7:56 I fear not the tens of thousands of people deployed against me from every side.
+WEEKDAY 7:57 Rise Adonoy, deliver me, my God, for You have struck all my enemies on the cheek;
+WEEKDAY 7:58 You have broken the teeth of the wicked.
+WEEKDAY 7:59 Deliverance is Adonoy's; upon Your people is Your blessing, selah.
+WEEKDAY 7:60 Adonoy, our God, make us lie down in peace, our King, raise us [again] to good life and peace.
+WEEKDAY 7:61 Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;
+WEEKDAY 7:62 and deliver us speedily for Your Name's sake.
+WEEKDAY 7:63 Shield us, and remove from us enemies, pestilence, sword, famine and sorrow.
+WEEKDAY 7:64 Remove the adversary from before us and from behind us, and in the shadow of Your wings shelter us.
+WEEKDAY 7:65 For You are the Almighty Who is our protector and rescuer.
+WEEKDAY 7:66 For You are the Almighty Who is King, Gracious, and Merciful.
+WEEKDAY 7:67 Guard our going out and our coming in for life and peace from now, forever.
+WEEKDAY 7:68 Blessed is Adonoy by day, Blessed is Adonoy by night.
+WEEKDAY 7:69 Blessed is Adonoy when we lie down Blessed is Adonoy when we rise.
+WEEKDAY 7:70 For in Your hand are the souls of the living and the dead, (as it is written): For in His hand is the soul of every living thing and the spirit of every human being.
+WEEKDAY 7:71 In Your hand, I commit my spirit;
+WEEKDAY 7:72 You have liberated me, Adonoy, Almighty of truth.
+WEEKDAY 7:73 Our God in heaven, reveal the unity of Your Name, preserve Your kingdom always, and reign over us forever and ever.
+WEEKDAY 7:74 May our eyes behold, may our heart rejoice and our soul exalt in Your true deliverance, when it will be said to Zion:
+WEEKDAY 7:75 Your God has begun His reign Adonoy is King, Adonoy was King, Adonoy will reign forever and ever
+WEEKDAY 7:76 For the Kingdom is Yours and to all eternity, You will reign in glory, for we have no king except You.
+WEEKDAY 7:77 The angel who redeemed me from all evil May he bless the lads;
+WEEKDAY 7:78 and may they be called by my name and the names of my fathers, Abraham and Isaac;
+WEEKDAY 7:79 and may they multiply like fish within the land.
+WEEKDAY 7:80 And He said, “If you will diligently heed the voice of Adonoy, your God, and do what is upright in His eyes, and listen carefully to His commandments, and guard all His statutes— [then] every sickness that I put in Egypt, I will not put upon you, for I am Adonoy, your Healer.
+WEEKDAY 7:81 And Adonoy said to Satan:
+WEEKDAY 7:82 “Adonoy rebukes you, Satan, Adonoy rebukes you, He Who chose Jerusalem;
+WEEKDAY 7:83 for is this one not a firebrand plucked out of the fire?”
+WEEKDAY 7:84 Behold the bed of Solomon!
+WEEKDAY 7:85 Sixty mighty men [are set] around it, of the mighty men of Israel.
+WEEKDAY 7:86 All of them armed with swords, trained in warfare;
+WEEKDAY 7:87 each man has his sword at his side, because of the dread of the night.
+WEEKDAY 7:88 [Each unit until “A song of ascents,” is said three times:]
+WEEKDAY 7:89 Adonoy bless you and guard you!
+WEEKDAY 7:90 Adonoy shine His countenance upon you and be gracious unto You!
+WEEKDAY 7:91 Adonoy turn His countenance toward you and grant you peace!
+WEEKDAY 7:92 Behold, He neither slumbers nor sleeps!
+WEEKDAY 7:93 the Guardian of Israel.
+WEEKDAY 7:94 For your deliverance, I hope, Adonoy;
+WEEKDAY 7:95 I hope, Adonoy, for Your deliverance;
+WEEKDAY 7:96 Adonoy, for Your deliverance I hope.
+WEEKDAY 7:97 In the Name of Adonoy, God of Israel:
+WEEKDAY 7:98 at my right [hand] Michael, at my left [hand] Gabriel, before me Uriel, behind me Raphael, and above my head, the Presence of Almighty.
+WEEKDAY 7:99 [Psalm 128]
+WEEKDAY 7:100 A song of ascents Fortunate are all who fear Adonoy, who walk in His ways.
+WEEKDAY 7:101 When you eat of the toil of your hands you are fortunate and it is good with you.
+WEEKDAY 7:102 Your wife will be like a fruitful vine in the innermost parts of your house;
+WEEKDAY 7:103 your children like olive plants around your table.
+WEEKDAY 7:104 Behold! thus shall be blessed the man who fears Adonoy.
+WEEKDAY 7:105 Adonoy bless you from Zion!
+WEEKDAY 7:106 and [may you] see the good of Jerusalem all the days of your life!
+WEEKDAY 7:107 May you [live to] see your children's children!
+WEEKDAY 7:108 Peace upon Israel!
+WEEKDAY 7:109 [To be said three times:]
+WEEKDAY 7:110 Tremble and do not sin;
+WEEKDAY 7:111 commune with your hearts upon your bed, and be silent, selah!
+WEEKDAY 7:112 Master of the Universe Who reigned before any creature was created.
+WEEKDAY 7:113 At the time when all was made by His will, then was His Name proclaimed King.
+WEEKDAY 7:114 And after all things shall cease to be the Awesome One will reign alone.
+WEEKDAY 7:115 He was, He is, and He shall be in glory.
+WEEKDAY 7:116 He is One, and there is no second to compare to Him, to associate [with Him].
+WEEKDAY 7:117 Without beginning, without end, power and dominion are His.
+WEEKDAY 7:118 He is my God and my ever-living Redeemer, the Rock of my destiny in times of distress.
+WEEKDAY 7:119 He is my flag and my refuge;
+WEEKDAY 7:120 He is the portion of my cup on the day I call.
+WEEKDAY 7:121 Into His hand I entrust my spirit [both] when I sleep and when I awaken.
+WEEKDAY 7:122 And with my spirit my body [too], Adonoy is with me, I shall not fear.

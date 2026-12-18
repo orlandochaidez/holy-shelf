@@ -1,9 +1,10 @@
-# Siddur — Shabbat morning (v1). English: The Metsudah Siddur, translation by Avrohom Davis
+# Siddur — Shabbat morning. English: The Metsudah Siddur, translation by Avrohom Davis
 # (Metsudah Publications, 1981), Nusach Sefard, via Sefaria (sefaria.org), CC BY.
 # Linear segments merged into sentence rows; commentary/footnotes stripped,
 # short stage directions kept in brackets.
 # Chapters: 1 Preparatory Prayers, 2 Pesukei Dezimrah, 3 Shema and Its Blessings,
-# 4 Amidah (Shacharit), 5 Torah Reading, 6 Musaf and Closing Prayers.
+# 4 Amidah (Shacharit), 5 Torah Reading, 6 Musaf and Closing Prayers,
+# 7 Kiddush for Shabbat Day, 8 Songs for Shabbat Morning.
 SHABBAT 1:1 [Preparatory Prayers]
 SHABBAT 1:2 [Upon Arising in the Morning]
 SHABBAT 1:3 [Upon waking in the morning, even before washing your hands, say:]
@@ -2160,3 +2161,165 @@ SHABBAT 6:398 He is my flag and my refuge;
 SHABBAT 6:399 He is the portion of my cup on the day I call.
 SHABBAT 6:400 Into His hand I entrust my spirit [both] when I sleep and when I awaken.
 SHABBAT 6:401 And with my spirit my body [too], Adonoy is with me, I shall not fear.
+SHABBAT 7:1 [Kiddush for Shabbat Day]
+SHABBAT 7:2 [Kiddush for Shabbos day]
+SHABBAT 7:3 [The Great Kiddush]
+SHABBAT 7:4 “And the Children of Israel shall preserve the Sabbath, to maintain the Sabbath for their generations as an everlasting covenant.
+SHABBAT 7:5 Between Me and between the Children of Israel, it is a sign for all time that in six days Adonoy made the heavens and the earth, and on the seventh day He abstained from work, and rested.”
+SHABBAT 7:6 Remember the Sabbath day to sanctify it.
+SHABBAT 7:7 Six days will you labor and do all your work.
+SHABBAT 7:8 But the seventh day is a Sabbath for Adonoy, your God;
+SHABBAT 7:9 you may do no work— you, your son, and your daughter, your manservant and your maidservant, your animals and the stranger who is within your gates.
+SHABBAT 7:10 For in six days, Adonoy made the heavens and the earth, the sea and all that is in them, and He rested on the seventh day—
+SHABBAT 7:11 Therefore, Adonoy blessed the Sabbath day, and made it holy.
+SHABBAT 7:12 [On wine say:]
+SHABBAT 7:13 Attention! Our masters and our teachers.
+SHABBAT 7:14 Blessed are You, Adonoy our God, King of the Universe, Creator of the fruit of the vine.
+SHABBAT 7:15 [On whiskey or brandy say:]
+SHABBAT 7:16 Attention! Our masters and our teachers.
+SHABBAT 7:17 Blessed are You, Adonoy our God, King of the Universe, through Whose word all came to be.
+SHABBAT 8:1 [Songs for Shabbat Morning]
+SHABBAT 8:2 [Baruch Hashem Yom Yom]
+SHABBAT 8:3 Blessed is my Master day by day.
+SHABBAT 8:4 He will load us with deliverance and redemption, and in His Name we shall exult all day, and by His deliverance, we will raise our head to the heights— For He is the [source of] strength for the poor, and a refuge for the needy.
+SHABBAT 8:5 The tribes of Yah bear witness to [the purity of] Israel.
+SHABBAT 8:6 In their distress He feels distress, [as they were] burdened and enslaved.
+SHABBAT 8:7 By a sapphire brick, He showed them the might of [His] love;
+SHABBAT 8:8 And revealed Himself to lift them from the depths of the pit and dungeon.
+SHABBAT 8:9 “For with Adonoy is kindliness, and with Him, is abundant redemption.”
+SHABBAT 8:10 How precious is His kindliness, with His shadow to shield them!
+SHABBAT 8:11 Into exile in Babylon, was He sent for their sake;
+SHABBAT 8:12 when ships were sent down [to carry them away] He included Himself among them;
+SHABBAT 8:13 and He made them [objects of] compassion before their captors— “For Adonoy will not forsake His people for the sake of His great Name.”
+SHABBAT 8:14 In Elam He placed His throne to save His loved ones;
+SHABBAT 8:15 to remove from there the strongholds of those who rebelled against Him.
+SHABBAT 8:16 From beneath the sword He redeemed His servants.
+SHABBAT 8:17 The power of His people, He will exalt, praise for all His pious ones.
+SHABBAT 8:18 “For though He afflicts, He is compassionate, according to His mercy and His abundant kindliness.”
+SHABBAT 8:19 The he-goat, [so] great was its might, that the (vision of the) four [horns] ascended to His ennobled ones?
+SHABBAT 8:20 In their hearts they intended to destroy His cherished ones;
+SHABBAT 8:21 [but] through His priests He destroyed those who rose against Him.
+SHABBAT 8:22 “The kindlinesses of Adonoy have never ended, for His mercies are inexhaustible.”
+SHABBAT 8:23 I was handed over to Edom— into the hands of my quarrelsome brothers who daily filled their bellies from my wealth.
+SHABBAT 8:24 His help is with me to support my pillars;
+SHABBAT 8:25 and You have not abandoned me all the days of my times.
+SHABBAT 8:26 “For my Master will not cast [me] away forever.”
+SHABBAT 8:27 When He comes from Edom with bloodied clothes having slain in Botzrah and executed traitors— the splashing of their lifeblood having reddened His garments.
+SHABBAT 8:28 With His great power, He will diminish the [haughty] spirit of princes— “Afflicting them with His harsh wind on the day of the East Wind.”
+SHABBAT 8:29 On seeing that it is so, Edom's guardian angel will think that Botzrah is a refuge like Betzer.
+SHABBAT 8:30 That an angel, like a man, is protected within it, and that the premeditated [killer] like the unpremeditated [killer] is held in the refuge.
+SHABBAT 8:31 “Love Adonoy, all His pious ones, the faithful ones whom He preserves.”
+SHABBAT 8:32 May the Rock command His kindliness His communities to gather;
+SHABBAT 8:33 from the four winds unto Him to be gathered.
+SHABBAT 8:34 And upon the mountain exalted above all mountains to grant us rest;
+SHABBAT 8:35 and with us, He will return;
+SHABBAT 8:36 the banished ones He will gather.
+SHABBAT 8:37 “He will bring back,” is not said but “He will return and gather.”
+SHABBAT 8:38 Blessed is our God Who has done good with us;
+SHABBAT 8:39 according to His mercy, and abundant kindliness, He did great things for us.
+SHABBAT 8:40 These things and similar ones may He increase for us, to magnify His great Name, powerful, and awesome which is pronounced upon us.
+SHABBAT 8:41 Blessed is He, our God Who created us for His glory to extol Him, to praise Him;
+SHABBAT 8:42 and to recount His majesty.
+SHABBAT 8:43 Of all peoples, His kindliness has been powerful over us.
+SHABBAT 8:44 Therefore, with [our] whole heart, and with [our] whole soul, and with all [our] possessions, we proclaim Him King, and declare His Unity.
+SHABBAT 8:45 May the Possessor of peace grant us blessing and peace, —from left (north) and from right (south) peace upon Israel.
+SHABBAT 8:46 The merciful One, He will bless His people with peace, and they will merit to see children and grandchildren occupying themselves with Torah and with commandments, [bringing] peace upon Israel.
+SHABBAT 8:47 Advisor, Almighty, Powerful One, Eternal Father, Prince of peace.
+SHABBAT 8:48 [Baruch El Elyon]
+SHABBAT 8:49 Blessed is the most high Almighty Who gave rest— for our souls relief—from calamity and woe;
+SHABBAT 8:50 and He will seek out Zion, the outcast city.
+SHABBAT 8:51 How much longer will there be grief for a sighing soul?
+SHABBAT 8:52 [Refrain:]
+SHABBAT 8:53 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:54 He Who rides atop the heavens, King of the worlds, that His people rest on the Sabbath He caused them to hear pleasantly;
+SHABBAT 8:55 [to enjoy the Sabbath] with tasty foods, with varied delicacies, with elegant garments, and a family feast.
+SHABBAT 8:56 [Refrain:]
+SHABBAT 8:57 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:58 Fortunate is everyone who anticipates the double reward from the One Who sees all Who dwells in the dense cloud.
+SHABBAT 8:59 An inheritance he will merit for himself in the mountain and in the valley;
+SHABBAT 8:60 an inheritance and a resting-place like him for whom the sun shone.
+SHABBAT 8:61 [Refrain:]
+SHABBAT 8:62 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:63 Whoever preserves the Sabbath properly, not permitting its desecration, is qualified that love of holiness be his lot.
+SHABBAT 8:64 And if he fulfills the obligations of the day, fortunate is he.
+SHABBAT 8:65 To the Almighty Master, his Creator, it is an offered gift.
+SHABBAT 8:66 [Refrain:]
+SHABBAT 8:67 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:68 “Most desired of days”
+SHABBAT 8:69 it was acclaimed by my God, [my] strength.
+SHABBAT 8:70 Fortunate are the perfect ones— if it is kept.
+SHABBAT 8:71 A fitted crown is formed on their heads;
+SHABBAT 8:72 the Rock of the Worlds, His spirit rests within them.
+SHABBAT 8:73 [Refrain:]
+SHABBAT 8:74 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:75 Mention the Sabbath to sanctify it;
+SHABBAT 8:76 its glory when raised high is a crown on his head.
+SHABBAT 8:77 Therefore, let each man provide himself delight and joy— through them to exalt himself.
+SHABBAT 8:78 [Refrain:]
+SHABBAT 8:79 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:80 Holy is she to you—Sabbath the Queen— within your homes to place blessing.
+SHABBAT 8:81 In all your dwellings you are to do no work— [neither] your sons and daughters, manservant and maidservant.
+SHABBAT 8:82 [Refrain:]
+SHABBAT 8:83 -The preserver of the Sabbath— man and woman alike— are to the Almighty as pleasing as a meal-offering in a [sacred] pan.
+SHABBAT 8:84 [Yom Zeh Mechubod]
+SHABBAT 8:85 This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:86 “Six days do your work”
+SHABBAT 8:87 but the seventh day is your God's— the Sabbath—do no work on it for He did everything in six days.
+SHABBAT 8:88 [Refrain:]
+SHABBAT 8:89 This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:90 It is the first of the holy convocations, a day of rest, the holy Sabbath day.
+SHABBAT 8:91 Therefore, let every man recite kiddush with his wine, over two complete loaves let him break bread.
+SHABBAT 8:92 [Refrain:]
+SHABBAT 8:93 -This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:94 Eat rich foods, drink sweet drinks, for the Almighty will give to all who cling to Him— garments to wear, bread as needed, meat and fish and all delicacies.
+SHABBAT 8:95 [Refrain:]
+SHABBAT 8:96 -This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:97 You will lack nothing on it, and will eat and be satisfied, and will bless Adonoy, your God, whom you love;
+SHABBAT 8:98 —for He has blessed you above all peoples.
+SHABBAT 8:99 [Refrain:]
+SHABBAT 8:100 -This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:101 The heavens recount His glory and the earth, too, is filled with His kindliness.
+SHABBAT 8:102 [Behold] see that all these, His hand made, for He is the Former, His work is perfect.
+SHABBAT 8:103 [Refrain:]
+SHABBAT 8:104 -This day is honored above all days, for on it rested the Rock of the Worlds.
+SHABBAT 8:105 []
+SHABBAT 8:106 [Hebrew only in source]
+SHABBAT 8:107 []
+SHABBAT 8:108 [Hebrew only in source]
+SHABBAT 8:109 []
+SHABBAT 8:110 [Hebrew only in source]
+SHABBAT 8:111 [Dror Yikra]
+SHABBAT 8:112 Freedom He will proclaim for man and woman.
+SHABBAT 8:113 and preserve you like the apple of the eye.
+SHABBAT 8:114 Pleasant will be your name, it will not cease.
+SHABBAT 8:115 Rest and be tranquil on the Sabbath day.
+SHABBAT 8:116 Seek My resting place, and My sanctuary, and a sign of deliverance, make for me.
+SHABBAT 8:117 Plant a branch within my vineyard, consider the cry of my people.
+SHABBAT 8:118 Trample the wine-press within Botzrah and also Babylon which grew powerful.
+SHABBAT 8:119 Destroy my adversaries with anger and rage, hear my voice on the day I call.
+SHABBAT 8:120 God, cause the wilderness to blossom with myrtle, acacia, cypress and elm to those who encourage Sabbath observance and to those who preserve the Sabbath— give them [abundant] peace as the waters of a flowing river.
+SHABBAT 8:121 Crush those who stand up against me Almighty of vengeance, [smite them] with melting hearts and grief.
+SHABBAT 8:122 May we open our mouth wide and let it be filled [with praise] our tongue will sing joyous songs to You.
+SHABBAT 8:123 Cause your soul to know the Torah and it will be a crown on your head.
+SHABBAT 8:124 Preserve the commandments of your holy One, preserve the Sabbath of your holiness.
+SHABBAT 8:125 [Shabbos Hayom]
+SHABBAT 8:126 Sabbath is the day for Adonoy Great jubilation with my joyous songs, Also add many of my delicacies;
+SHABBAT 8:127 to preserve it like Adonoy's command.
+SHABBAT 8:128 [Refrain:]
+SHABBAT 8:129 -Sabbath is the day for Adonoy
+SHABBAT 8:130 It is forbidden to travel on the road or to overstep the boundaries;
+SHABBAT 8:131 or to engage in creative labor today;
+SHABBAT 8:132 eat and drink while praising God, this day was created by Adonoy.
+SHABBAT 8:133 [Refrain:]
+SHABBAT 8:134 -Sabbath is the day for Adonoy
+SHABBAT 8:135 And if you preserve it— God will preserve you like the apple of an eye, you, your son and daughter as well.
+SHABBAT 8:136 Proclaim the pleasures of the Sabbath, Then you will be granted pleasure by Adonoy.
+SHABBAT 8:137 [Refrain:]
+SHABBAT 8:138 -Sabbath is the day for Adonoy
+SHABBAT 8:139 Eat rich foods and delicacies, and tasty foods of many varieties, soft-shelled nuts and pomegranates, eat and be filled and bless Adonoy.
+SHABBAT 8:140 [Refrain:]
+SHABBAT 8:141 -Sabbath is the day for Adonoy
+SHABBAT 8:142 To prepare for the table delightful breads, to make for this day, three meals;
+SHABBAT 8:143 the glorious Name to bless and thank, be diligent and preserve [the Sabbath] and do it my son!
+SHABBAT 8:144 [Refrain:]
+SHABBAT 8:145 -Sabbath is the day for Adonoy

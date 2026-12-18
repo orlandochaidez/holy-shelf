@@ -167,18 +167,18 @@ const WORKS = {
   },
   siddur:{
     title:"Siddur", tradition:"Judaism", glyph:"🕯",
-    blurb:"The daily and Shabbat prayer book, Nusach Sefard — Kabbalat Shabbat and Shabbat Maariv, Shabbat morning complete, Shabbat Mincha, weekday Shacharit/Mincha/Maariv, and blessings including Birkat Hamazon — in Hebrew and English. Festival services still to come.",
-    meta:"Weekday + Shabbat + blessings · Hebrew + English",
+    blurb:"The complete prayer book, Nusach Sefard — Erev Shabbat Mincha through Kabbalat Shabbat, Shabbat morning and Mincha, Motzaei Shabbat Maariv and Havdalah, weekday Shacharit/Mincha/Maariv, festivals with Hallel and Yom Tov Musaf, and blessings including Birkat Hamazon — in Hebrew and English.",
+    meta:"Shabbat + weekday + festivals + blessings · Hebrew + English",
     defaultBook:"SHABBAT_EVE",
     versions:{
       english:{label:"English — Metsudah (Davis)",short:"English",lang:"English",
-        bookOrder:["SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","WEEKDAY","BLESSINGS"],
-        files:["data/siddur-shabbat-eve-english.txt","data/siddur-shabbat-english.txt","data/siddur-shabbat-mincha-english.txt","data/siddur-weekday-english.txt","data/siddur-blessings-english.txt"],
-        source:"Nusach Sefard throughout. English: The Metsudah Siddur, translation by Avrohom Davis (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows; commentary and footnotes stripped, short stage directions kept in brackets. Books are service groups, chapters are service sections. Festival services not yet shelved."},
+        bookOrder:["EREV_SHABBAT","SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","MOTZAEI_SHABBAT","WEEKDAY","FESTIVALS","BLESSINGS"],
+        files:["data/siddur-erev-shabbat-english.txt","data/siddur-shabbat-eve-english.txt","data/siddur-shabbat-english.txt","data/siddur-shabbat-mincha-english.txt","data/siddur-motzaei-shabbat-english.txt","data/siddur-weekday-english.txt","data/siddur-festivals-english.txt","data/siddur-blessings-english.txt"],
+        source:"Nusach Sefard throughout. English: The Metsudah Siddur, translation by Avrohom Davis (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat, festivals and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows; commentary and footnotes stripped, short stage directions kept in brackets. Books are service groups, chapters are service sections."},
       hebrew:{label:"Hebrew — Metsudah",short:"Hebrew",lang:"Hebrew",rtl:true,
-        bookOrder:["SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","WEEKDAY","BLESSINGS"],
-        files:["data/siddur-shabbat-eve-hebrew.txt","data/siddur-shabbat-hebrew.txt","data/siddur-shabbat-mincha-hebrew.txt","data/siddur-weekday-hebrew.txt","data/siddur-blessings-hebrew.txt"],
-        source:"Nusach Sefard throughout. Hebrew: The Metsudah Siddur (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows aligned with the English; stage directions in brackets. Books are service groups, chapters are service sections. Festival services not yet shelved."}
+        bookOrder:["EREV_SHABBAT","SHABBAT_EVE","SHABBAT","SHABBAT_MINCHA","MOTZAEI_SHABBAT","WEEKDAY","FESTIVALS","BLESSINGS"],
+        files:["data/siddur-erev-shabbat-hebrew.txt","data/siddur-shabbat-eve-hebrew.txt","data/siddur-shabbat-hebrew.txt","data/siddur-shabbat-mincha-hebrew.txt","data/siddur-motzaei-shabbat-hebrew.txt","data/siddur-weekday-hebrew.txt","data/siddur-festivals-hebrew.txt","data/siddur-blessings-hebrew.txt"],
+        source:"Nusach Sefard throughout. Hebrew: The Metsudah Siddur (Metsudah Publications, 1981), CC BY, via Sefaria (sefaria.org). Shabbat, festivals and blessings from the linear Shabbat siddur; weekday from Siddur Sefard. Segments merged into sentence rows aligned with the English; stage directions in brackets. Books are service groups, chapters are service sections."}
     }
   },
   yerushalmi:{
@@ -750,8 +750,9 @@ function bookName(workId, code){
     return s ? `${n}. ${s[0]}` : code;
   }
   if (workId === "siddur")
-    return {SHABBAT_EVE:"Kabbalat Shabbat & Maariv", SHABBAT:"Shabbat Morning",
-      SHABBAT_MINCHA:"Shabbat Mincha", WEEKDAY:"Weekday", BLESSINGS:"Blessings"}[code] || code;
+    return {EREV_SHABBAT:"Erev Shabbat Mincha", SHABBAT_EVE:"Kabbalat Shabbat & Maariv", SHABBAT:"Shabbat Morning",
+      SHABBAT_MINCHA:"Shabbat Mincha", MOTZAEI_SHABBAT:"Motzaei Shabbat & Havdalah",
+      WEEKDAY:"Weekday", FESTIVALS:"Festivals", BLESSINGS:"Blessings"}[code] || code;
   if (workId === "talmud" || workId === "yerushalmi")
     return (workId === "yerushalmi" ? "Yerushalmi " : "Talmud ") + code.toLowerCase().replace(/_/g, " ")
       .replace(/\b\w/g, c => c.toUpperCase());

@@ -1,7 +1,7 @@
 # Siddur — BLESSINGS (Nusach Sefard). English: The Metsudah Siddur, translation by Avrohom Davis
 # (Metsudah Publications, 1981), via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows;
 # commentary/footnotes stripped, short stage directions kept in brackets.
-# Chapters: 1 Birkat Hamazon, 2 Concluding Blessings, 3 Blessings Before Eating or Drinking, 4 Birkat Hamazon for Sheva Berachot, 5 The Seven Marriage Blessings, 6 Birkat Hamazon for Brit Milah, 7 Blessings on Phenomenal Sights, 8 Various Other Blessings.
+# Chapters: 1 Birkat Hamazon, 2 Concluding Blessings, 3 Blessings Before Eating or Drinking, 4 Birkat Hamazon for Sheva Berachot, 5 The Seven Marriage Blessings, 6 Birkat Hamazon for Brit Milah, 7 Blessings on Phenomenal Sights, 8 Various Other Blessings, 9 Eruvin, 10 Service at a Circumcision.
 BLESSINGS 1:1 [Birkat Hamazon]
 BLESSINGS 1:2 [Birchas Hamazon]
 BLESSINGS 1:3 Psalm 126
@@ -359,3 +359,75 @@ BLESSINGS 8:11 [When you smell fragrant shrubs or flowers, say:]
 BLESSINGS 8:12 Blessed are You, Adonoy our God, King of the Universe, Who creates fragrant trees.
 BLESSINGS 8:13 [When you smell fragrant herbs, say:]
 BLESSINGS 8:14 Blessed are You, Adonoy our God, King of the Universe, Who creates fragrant herbs.
+BLESSINGS 9:1 [Eruvin]
+BLESSINGS 9:2 [Eiruv Tavshilin]
+BLESSINGS 9:3 Blessed are You, Adonoy, our God, King of the Universe Who sanctified us with His commandments and commanded us concerning the mitzvah of eiruv.
+BLESSINGS 9:4 By means of this eiruv it will be permissible for us to bake, cook, keep dishes warm, to kindle a light (from an existing flame), and to prepare and do all our necessities on the Festival for the needs of Shabbos, for us and for all Jews who live in this city.
+BLESSINGS 9:5 [The food of the eiruv should be eaten at one of the Shabbos meals.]
+BLESSINGS 9:6 [Eiruvei Chatzeiros]
+BLESSINGS 9:7 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the mitzvah of eiruv.
+BLESSINGS 9:8 By means of this eiruv it will be permissible for us to take out and to bring in from the houses into the courtyard and from the courtyard into the houses and from one house into another, for all the Jews who live in the houses of the courtyard.
+BLESSINGS 9:9 [Eiruvei Techumin]
+BLESSINGS 9:10 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the mitzvah of eiruv.
+BLESSINGS 9:11 By means of this eiruv it will be permissible for me to walk from this place two thousand amos in each direction.”
+BLESSINGS 10:1 [Service at a Circumcision]
+BLESSINGS 10:2 [Upon the arrival of the child, all those present at the service rise and say:]
+BLESSINGS 10:3 Blessed is he that comes!
+BLESSINGS 10:4 This is the Throne of Elijah, may he be remembered for good.
+BLESSINGS 10:5 For Your deliverance I have hoped, Adonoy.
+BLESSINGS 10:6 I have longed for Your deliverance, Adonoy;
+BLESSINGS 10:7 and I have fulfilled Your commandments.
+BLESSINGS 10:8 Elijah, messenger of the circumcision!
+BLESSINGS 10:9 Behold, yours is now before you, stand at my right hand and support me.
+BLESSINGS 10:10 I have longed for Your deliverance.
+BLESSINGS 10:11 I am happy with Your word like one who finds great gain.
+BLESSINGS 10:12 Great is the peace of those who love Your Torah, and there is no stumbling for them.
+BLESSINGS 10:13 Fortunate is he whom You choose and bring near, that he may dwell in Your courts.
+BLESSINGS 10:14 [All those present respond:]
+BLESSINGS 10:15 May we be satisfied with the goodness of Your House, the holy place of Your Sanctuary.
+BLESSINGS 10:16 [Before the Mohel performs the circumcision, the father of the child says:]
+BLESSINGS 10:17 Behold, I am prepared and ready to fulfill the positive commandment commanded me by the Creator, blessed is He, to circumcise my son.
+BLESSINGS 10:18 [The Mohel takes the child and proclaims:]
+BLESSINGS 10:19 The Holy One, blessed is He, said to our father, Abraham, “Walk before me and be perfect.”
+BLESSINGS 10:20 Behold, I am prepared and ready to fulfill the positive commandment that the Creator, blessed is He, commanded us to circumcise.
+BLESSINGS 10:21 [The Mohel places the child upon the knees of the Sandek, and before performing the actual circumcision, he says:]
+BLESSINGS 10:22 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments, and commanded us concerning the circumcision.
+BLESSINGS 10:23 [As the Mohel performs the act of circumcision the father of the child says:]
+BLESSINGS 10:24 Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments, and commanded us to bring him into the covenant of our father, Abraham.
+BLESSINGS 10:25 [All those present proclaim:]
+BLESSINGS 10:26 Amein!
+BLESSINGS 10:27 Even as he has entered into the covenant, so may he enter into the [study of] Torah, chupah [the nuptial canopy], and good deeds.
+BLESSINGS 10:28 [One of the distinguished relatives or guests is given the honor of reciting the following Berachos:]
+BLESSINGS 10:29 Blessed are You, Adonoy our God, King of the verse, Who creates the fruit of the vine.
+BLESSINGS 10:30 Blessed are You, Adonoy our God, King of the Universe, Who sanctified [Isaac] the beloved one, from birth, and set Your statute in his flesh, and sealed his offspring with the sign of the holy covenant.
+BLESSINGS 10:31 Therefore, on this account, living Almighty, our Portion, our Rock, give the command to rescue the beloved soul within our flesh from destruction, for the sake of His covenant that He has set in our flesh.
+BLESSINGS 10:32 Blessed are You, Adonoy, Maker of the covenant.
+BLESSINGS 10:33 [Another distinguished relative or guest is given the honor of announcing the name of the child.]
+BLESSINGS 10:34 Our God and God of our fathers, preserve this child to his father and his mother, and let his name be called in Israel (the child's Hebrew name) son of (father's Hebrewname).
+BLESSINGS 10:35 May his father rejoice in his offspring and may his mother exult in the fruit of her womb;
+BLESSINGS 10:36 as it is written:
+BLESSINGS 10:37 “Let your father and your mother rejoice, and let her who gave birth to you exult.”
+BLESSINGS 10:38 And it is said:
+BLESSINGS 10:39 “And I passed by you and saw you staggering in your blood, ‘and I said to you, In your blood live!'
+BLESSINGS 10:40 ‘And I said to you, in your blood live!'”
+BLESSINGS 10:41 And it is said:
+BLESSINGS 10:42 “He remembered His covenant forever, the word which He commanded to a thousand generations.
+BLESSINGS 10:43 Which He made as a treaty with Abraham, and which was His oath to Isaac.
+BLESSINGS 10:44 And He established it for Jacob as a statute, for Israel as an everlasting covenant.”
+BLESSINGS 10:45 And it is said:
+BLESSINGS 10:46 “Abraham circumcised his son Isaac when he was eight days old, as God had commanded him.”
+BLESSINGS 10:47 Thank Adonoy for He is good, for His kindness endures forever.
+BLESSINGS 10:48 Thank Adonoy, for He is good, for His kindness endures forever.
+BLESSINGS 10:49 This little child— (child's Hebrew name) son of (father's Hebrew name) may he become great.
+BLESSINGS 10:50 Even as he entered into the covenant, so may he enter into the [study of] Torah, chupah [the nuptial canopy] and good deeds.
+BLESSINGS 10:51 [The person who recited the Berachos drinks some wine,]
+BLESSINGS 10:52 [The Mohel blesses the child:]
+BLESSINGS 10:53 He who blessed our fathers, Abraham, Isaac and Jacob, may He bless this tender, circumcised child (child's Hebrew name) son of (father's Hebrew name) and grant him a complete recovery, because he has entered into the covenant.
+BLESSINGS 10:54 And even as he has entered into the covenant, so may he enter into the [study of] Torah, chupah [the nuptial canopy] and good deeds.
+BLESSINGS 10:55 And let us [all] say Amein.
+BLESSINGS 10:56 [The Mohel and the father of the child recite this prayer:]
+BLESSINGS 10:57 Master of the Universe, may it be Your will that he be considered and regarded favorably, and accepted before You, as though I had offered him before the Throne of Your Glory.
+BLESSINGS 10:58 And May You in Your abundant mercy send through Your holy angels a holy and pure soul to my son (Child's Hebrew name) son of (father's Hebrew name) who was now circumcised for Your great Name.
+BLESSINGS 10:59 And may his heart be as open as the Temple entrance, to be receptive to Your holy Torah, to learn it, to teach it, to observe it and to perform [its commandments).
+BLESSINGS 10:60 Grant him long days, years, a life of fear of sin, a life of richness and honor, a life in which You will fulfill the wishes of his heart for good.
+BLESSINGS 10:61 Amein, may it so be Your will.

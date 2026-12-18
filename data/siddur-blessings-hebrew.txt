@@ -1,7 +1,7 @@
 # Siddur — BLESSINGS (Nusach Sefard). Hebrew: The Metsudah Siddur (Metsudah Publications, 1981),
 # via Sefaria (sefaria.org), CC BY. Segments merged into sentence rows aligned with the English;
 # commentary/footnotes stripped, short stage directions kept in brackets.
-# Chapters: 1 Birkat Hamazon, 2 Concluding Blessings, 3 Blessings Before Eating or Drinking, 4 Birkat Hamazon for Sheva Berachot, 5 The Seven Marriage Blessings, 6 Birkat Hamazon for Brit Milah, 7 Blessings on Phenomenal Sights, 8 Various Other Blessings.
+# Chapters: 1 Birkat Hamazon, 2 Concluding Blessings, 3 Blessings Before Eating or Drinking, 4 Birkat Hamazon for Sheva Berachot, 5 The Seven Marriage Blessings, 6 Birkat Hamazon for Brit Milah, 7 Blessings on Phenomenal Sights, 8 Various Other Blessings, 9 Eruvin, 10 Service at a Circumcision.
 BLESSINGS 1:1 [Birkat Hamazon]
 BLESSINGS 1:2 [ברכת המזון]
 BLESSINGS 1:3 תהלים קכו
@@ -359,3 +359,75 @@ BLESSINGS 8:11 [When you smell fragrant shrubs or flowers, say:]
 BLESSINGS 8:12 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עֲצֵי בְשָׂמִים:
 BLESSINGS 8:13 [When you smell fragrant herbs, say:]
 BLESSINGS 8:14 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא עִשְׂבֵי בְשָׂמִים:
+BLESSINGS 9:1 [Eruvin]
+BLESSINGS 9:2 [Eiruv Tavshilin]
+BLESSINGS 9:3 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּ֒שָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל מִצְוַת עֵירוּב:
+BLESSINGS 9:4 בְּדֵין עֵרוּבָא. יְהֵא שָׁרָא לָנָא. לַאֲפוּיֵי וּלְבַשׁוּלֵי וּלְאַטְמוּנֵי וּלְאַדְלוּקֵי שְׁרָגָא וּלְתַקָנָא וּלְמֶעְבַּד כָּל צָרְכָנָא. מִיוֹמָא טָבָא לְשַׁבַּתָּא. לָנָא וּלְכָל יִשְׂרָאֵל הַדָּרִים בָּעִיר הַזֹּאת:
+BLESSINGS 9:5 [The food of the eiruv should be eaten at one of the Shabbos meals.]
+BLESSINGS 9:6 [Eiruvei Chatzeiros]
+BLESSINGS 9:7 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּ֒שָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל מִצְוַת עֵירוּב:
+BLESSINGS 9:8 בַּהֲדֵין עֵירוּבָא יְהֵא שָׁרָא לָנָא לְאַפּוּקֵי וּלְעַיוּלֵי. מִבָּתִּים לֶחָצֵר. וּמֵחָצֵר לְבָתִּים. וּמִבַּיִת לְבַיִת. לָֽנוּ וּלְכָל יִשְׂרָאֵל. הַדָּרִים בֶּחָצֵר הַזֶּה:
+BLESSINGS 9:9 [Eiruvei Techumin]
+BLESSINGS 9:10 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּ֒שָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל מִצְוַת עֵירוּב:
+BLESSINGS 9:11 בַּהֲדֵין עֵירוּבָא יְהֵא שָׁרָא לָנָא לֵילֵךְ מִמָקוֹם זֶה אַלְפַּיִם אַמָּה לְכָל רוּחַ:
+BLESSINGS 10:1 [Service at a Circumcision]
+BLESSINGS 10:2 [Upon the arrival of the child, all those present at the service rise and say:]
+BLESSINGS 10:3 בָּרוּךְ הַבָּא:
+BLESSINGS 10:4 זֶה הַכִּסֵּא שֶׁל אֵלִיָּֽהוּ הַנָּבִיא זָכוּר לַטּוֹב:
+BLESSINGS 10:5 לִישׁוּעָתְךָ קִוִּיתִי יְהֹוָה:
+BLESSINGS 10:6 שִׂבַּרְתִּי לִישׁוּעָתְךָ יְהֹוָה,
+BLESSINGS 10:7 וּמִצְוֹתֶֽיךָ עָשִׂיתִי:
+BLESSINGS 10:8 אֵלִיָֽהוּ מַלְאַךְ הַבְּרִית,
+BLESSINGS 10:9 הִנֵּה שֶׁלְךָ לְפָנֶֽיךָ, עֲמוֹד עַל יְמִינִי וְסָמְכֵֽנִי.
+BLESSINGS 10:10 שִׂבַּֽרְתִּי לִישׁוּעָתְךָ יְהֹוָה.
+BLESSINGS 10:11 שָׂשׂ אָנֹכִי עַל אִמְרָתֶֽךָ, כְּמוֹצֵא שָׁלָל רָב.
+BLESSINGS 10:12 שָׁלוֹם רָב לְאֹהֲבֵי תוֹרָתֶֽךָ, וְאֵין לָֽמוֹ מִכְשׁוֹל,
+BLESSINGS 10:13 אַשְׁרֵי תִּבְחַר וּתְקָרֵב יִשְׁכּוֹן חֲצֵרֶֽיךָ,
+BLESSINGS 10:14 [All those present respond:]
+BLESSINGS 10:15 נִשְׂבְּעָה בְּטוּב בֵּיתֶֽךָ, קְדוֹשׁ הֵיכָלֶֽךָ:
+BLESSINGS 10:16 [Before the Mohel performs the circumcision, the father of the child says:]
+BLESSINGS 10:17 הִנְנִי מוּכָן וּמְזוּמָן לְקַיֵּם מִצְוַת עֲשֵׂה שֶׁצִוַּֽנִי הַבּוֹרֵא יִתְבָּרַךְ לָמוֹל אֶת בְּנִי:
+BLESSINGS 10:18 [The Mohel takes the child and proclaims:]
+BLESSINGS 10:19 אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לְאַבְרָהָם אָבִֽינוּ, הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים.
+BLESSINGS 10:20 הִנְנִי מוּכָן וּמְזֻמָּן לְקַיֵּם מִצְוַת עֲשֵׂה שֶׁצִּוָּֽנוּ הַבּוֹרֵא יִתְבָּרַךְ לָמוֹל:
+BLESSINGS 10:21 [The Mohel places the child upon the knees of the Sandek, and before performing the actual circumcision, he says:]
+BLESSINGS 10:22 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ עַל הַמִּילָה:
+BLESSINGS 10:23 [As the Mohel performs the act of circumcision the father of the child says:]
+BLESSINGS 10:24 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּֽנוּ לְהַכְנִיסוֹ בִּבְרִיתוֹ שֶׁל אַבְרָהָם אָבִֽינוּ:
+BLESSINGS 10:25 [All those present proclaim:]
+BLESSINGS 10:26 אָמֵן.
+BLESSINGS 10:27 כְּשֵׁם שֶׁנִּכְנַס לַבְּרִית, כֵּן יִכָּנֵס לְתּוֹרָה וּלְחֻפָּה וּלְמַעֲשִׂים טוֹבִים:
+BLESSINGS 10:28 [One of the distinguished relatives or guests is given the honor of reciting the following Berachos:]
+BLESSINGS 10:29 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, בּוֹרֵא פְּרִי הַגָּֽפֶן:
+BLESSINGS 10:30 בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, אֲשֶׁר קִדַּשׁ יְדִיד מִבֶּֽטֶן, וְחוֹק בִּשְׁאֵֽרוֹ שָׂם, וְצֶאֱצָאָיו חָתַם בְּאוֹת בְּרִית קֽוֹדֶשׁ,
+BLESSINGS 10:31 עַל כֵּן בִּשְׂכַר זֹאת, אֵל חַי חֶלְקֵֽנוּ צוּרֵֽנוּ, צַוֵּה לְהַצִּיל יְדִידוּת שְׁאֵרֵֽנוּ מִשַּֽׁחַת. לְמַֽעַן בְּרִיתוֹ אֲשֶׁר שָׂם בִּבְשָׂרֵֽנוּ.
+BLESSINGS 10:32 בָּרוּךְ אַתָּה יְיָ, כּוֹרֵת הַבְּרִית:
+BLESSINGS 10:33 [Another distinguished relative or guest is given the honor of announcing the name of the child.]
+BLESSINGS 10:34 אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, קַיֵּם אֶת הַיֶּלֶד הַזֶּה לְאָבִיו וּלְאִמּוֹ וְיִקָּרֵא שְׁמוֹ בְּיִשְׂרָאֵל (פלוני) בֶּן (פלוני)
+BLESSINGS 10:35 יִשְׂמַח הָאָב בְּיוֹצֵא חֲלָצָיו, וְתָגֵל אִמּוֹ בִּפְרִי בִטְנָהּ.
+BLESSINGS 10:36 כַּכָּתוּב,
+BLESSINGS 10:37 יִשְׂמַח אָבִֽיךָ וְאִמֶּֽךָ וְתָגֵל יוֹלַדְתֶּֽךָ.
+BLESSINGS 10:38 וְנֶאֱמַר,
+BLESSINGS 10:39 וָאֶעֱבוֹר עָלַֽיִךְ וָאֶרְאֵךְ מִתְבּוֹסֶֽסֶת בְּדָמָֽיִךְ, וָאֹֽמַר לָךְ בְּדָמַֽיִךְ חֲיִי,
+BLESSINGS 10:40 וָאֹֽמַר לָךְ בְּדָמַֽיִךְ חֲיִי.
+BLESSINGS 10:41 וְנֶאֱמַר,
+BLESSINGS 10:42 זָכַר לְעוֹלָם בְּרִיתוֹ, דָּבָר צִוָּה לְאֶֽלֶף דּוֹר.
+BLESSINGS 10:43 אֲשֶׁר כָּרַת אֶת אַבְרָהָם וּשְׁבוּעָתוֹ לְיִשְׂחָק
+BLESSINGS 10:44 וַיַּעֲמִידֶֽהָ לְיַעֲקֹב לְחוֹק, לְיִשְׂרָאֵל בְּרִית עוֹלָם.
+BLESSINGS 10:45 וְנֶאֱמַר,
+BLESSINGS 10:46 וַיָּמָל אַבְרָהָם אֶת יִצְחָק בְּנוֹ בֶּן שְׁמוֹנַת יָמִים, כַּאֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים:
+BLESSINGS 10:47 הוֹדוּ לַיהֹוָה כִּי טוֹב, כִּי לְעוֹלָם חַסְדּוֹ
+BLESSINGS 10:48 הוֹדוּ לַיהֹוָה כִּי טוֹב, כִּי לְעוֹלָם חַסְדּוֹ
+BLESSINGS 10:49 זֶה הַקָּטוֹן (פלוני) בֶּן (פלוני) גָדוֹל יִהְיֶה,
+BLESSINGS 10:50 כְּשֵׁם שֶׁנִכְנַס לַבְּרִית, כֵּן יִכָּנֵס לְתּוֹרָה וּלְחֻפָּה וּלְמַעֲשִׂים טוֹבִים:
+BLESSINGS 10:51 [The person who recited the Berachos drinks some wine,]
+BLESSINGS 10:52 [The Mohel blesses the child:]
+BLESSINGS 10:53 מִי שֶׁבֵּרַךְ אֲבוֹתֵינוּ אַבְרָהָם יִצְחָק וְיַעֲקֹב, הוּא יְבָרֵךְ אֶת הַיֶּֽלֶד רַךְ הַנִּימוֹל (פלוני) בֶּן (פלוני) וְיִשְׁלַח לוֹ רְפוּאָה שְׁלֵמָה, בַּעֲבוּר שֶׁנִּכְנַס לַבְּרִית.
+BLESSINGS 10:54 וּכְשֵׁם שֶׁנִּכְנַס לַבְּרִית כֵּן יִכָּנֵס לְתוֹרָה, וּלְחֻפָּה, וּלְמַעֲשִׂים טוֹבִים.
+BLESSINGS 10:55 וְנֹאמַר אָמֵן:
+BLESSINGS 10:56 [The Mohel and the father of the child recite this prayer:]
+BLESSINGS 10:57 רִבּוֹנוֹ שֶׁל עוֹלָם, יְהִי רָצוֹן מִלְּפָנֶֽיךָ, שֶׁיְּהֵא חָשׁוּב וּמְרֻצֶּה וּמְקֻבָּל לְפָנֶֽיךָ, כְּאִלּוּ הִקְרַבְתִּֽיהוּ לִפְנֵי כִּסֵּא כְבוֹדֶֽךָ.
+BLESSINGS 10:58 וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים, שְׁלַח עַל יְדֵי מַלְאָכֶֽיךָ הַקְּדוֹשִׁים נְשָׁמָה קְדוֹשָׁה וּטְהוֹרָה, לִבְנִי (פלוני) בֶּן (פלוני) הַנִּימוֹל עַתָּה לְשִׁמְךָ הַגָּדוֹל,
+BLESSINGS 10:59 וְשֶׁיִּהְיֶה לִבּוֹ פָּתֽוּחַ כְּפִתְחוֹ שֶׁל אוּלָם, בְּתוֹרָתְךָ הַקְּדוֹשָׁה, לִלְמֹד וּלְלַמֵּד, לִשְׁמֹר וְלַעֲשׂוֹת.
+BLESSINGS 10:60 וְתֶן לוֹ אֲרִיכוּת יָמִים וְשָׁנִים, חַיִּים שֶׁל יִרְאַת חֵטְא, חַיִּים שֶׁל עֹֽשֶׁר וְכָבוֹד, חַיִּים שֶׁתְּמַלֵּא מִשְׁאֲלוֹת לִבּוֹ לְטוֹבָה.
+BLESSINGS 10:61 אָמֵן וְכֵן יְהִי רָצוֹן:
