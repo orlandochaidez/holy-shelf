@@ -257,3 +257,18 @@ html[data-theme="light"] .btn{color:#fff}
 .tts-panel select{max-width:220px}
 .tts-note{font-size:.85rem;opacity:.75}
 .verse.tts-current{background:var(--hl);outline:2px solid var(--gold);outline-offset:2px}
+
+/* continuous chapter flow */
+.chapter-nav-top{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.chapter-nav-top a{flex:1;text-align:center;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;border-radius:12px;padding:10px}
+.chapter-nav-top a:hover{border-color:var(--gold);color:var(--gold2)}
+.chapter-nav-top .dir{display:block;color:var(--faint);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.chapter-nav a.nav-next,.chapter-nav-top a.nav-next{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:600}
+.chapter-nav a.nav-next .dir,.chapter-nav-top a.nav-next .dir{color:rgba(255,255,255,.85)}
+.chapter-nav a.nav-next:hover,.chapter-nav-top a.nav-next:hover{filter:brightness(1.07);color:#fff}
+.chapter-section{scroll-margin-top:16px}
+.chapter-divider{border-top:1px solid var(--line);padding-top:28px;margin-top:36px}
+#flow-sentinel{text-align:center;margin-top:30px}
+.flow-next{background:var(--gold);color:#fff;border:1px solid var(--gold);border-radius:999px;padding:14px 26px;font-size:1.05rem;font-weight:600;min-height:52px}
+.flow-next:hover{filter:brightness(1.07)}
+.flow-end{color:var(--faint);text-align:center}

@@ -811,6 +811,24 @@ function refLabel(workId, code, chapter, verse){
 function readHash(workId, versionId, code, chapter, verse){
   return `#/read/${workId}/${versionId}/${code}/${chapter}` + (verse ? `?v=${verse}` : "");
 }
+function flatChapters(parsed){
+  const flat = [];
+  for (const c of parsed.order){
+    if (!parsed.books.has(c)) continue; // lazy shelves load one book at a time
+    const nums = [...parsed.books.get(c).chapters.keys()].sort((a,b)=>a-b);
+    for (const n of nums) flat.push([c, n]);
+  }
+  return flat;
+}
+function savePlace(workId, versionId, code, chapter){
+  const work = WORKS[workId], version = work.versions[versionId];
+  const label = `${work.title} · ${version.short} · ${refLabel(workId, code, chapter)}`;
+  store.set("holy-shelf-last", {hash:readHash(workId, versionId, code, chapter), label});
+  const recent = store.get("holy-shelf-recent", []).filter(r => r.workId !== workId);
+  recent.unshift({workId, hash:readHash(workId, versionId, code, chapter), label});
+  store.set("holy-shelf-recent", recent.slice(0, 6));
+  return label;
+}
 
 /* ---------- bookmarks / prefs ---------- */
 const store = {
@@ -854,6 +872,9 @@ const ES = {
   "Meaning search could not load.":"No se pudo cargar la búsqueda por significado.",
   "Try keyword search instead":"Prueba la búsqueda por palabras",
   "Listen":"Escuchar","Pause":"Pausar","Resume":"Seguir","Stop":"Detener","Speed":"Velocidad","Voice":"Voz",
+  "Previous":"Anterior","Next":"Siguiente","Previous chapter":"Capítulo anterior","Next chapter":"Capítulo siguiente",
+  "Keep scrolling — the next chapter loads below.":"Sigue bajando: el siguiente capítulo se carga abajo.",
+  "Loading next chapter…":"Cargando el siguiente capítulo…","End of this text.":"Fin de este texto.",
   "Read aloud is not available in this browser.":"La lectura en voz alta no está disponible en este navegador.",
   "No voice for this language on this device — using the default voice.":"No hay voz para este idioma en este aparato; se usa la voz predeterminada.",
   "No close passages found. Try describing the idea in other words.":
@@ -1158,21 +1179,10 @@ async function renderReader(workId, versionId, code, chapter, verse){
   const chapterNums = [...book.chapters.keys()].sort((a,b)=>a-b);
   if (!book.chapters.has(chapter)) chapter = chapterNums[0];
   const compareId = readerState && readerState.workId === workId ? readerState.compareId : "";
-  readerState = {workId, versionId, code, chapter, compareId};
-  const label = `${work.title} · ${version.short} · ${refLabel(workId, code, chapter)}`;
-  store.set("holy-shelf-last", {hash:readHash(workId, versionId, code, chapter), label});
-  const recent = store.get("holy-shelf-recent", []).filter(r => r.workId !== workId);
-  recent.unshift({workId, hash:readHash(workId, versionId, code, chapter), label});
-  store.set("holy-shelf-recent", recent.slice(0, 6));
-
-  const flat = [];
-  for (const c of parsed.order){
-    if (!parsed.books.has(c)) continue; // lazy shelves load one book at a time
-    const nums = [...parsed.books.get(c).chapters.keys()].sort((a,b)=>a-b);
-    for (const n of nums) flat.push([c, n]);
-  }
-  const idx = flat.findIndex(([c,n]) => c === code && n === chapter);
-  const prev = flat[idx - 1], next = flat[idx + 1];
+  if (readerState && readerState.flowObserver) readerState.flowObserver.disconnect();
+  if (readerState && readerState.flowScroll) window.removeEventListener("scroll", readerState.flowScroll);
+  readerState = {workId, versionId, code, chapter, compareId, startCode:code, startChapter:chapter};
+  const label = savePlace(workId, versionId, code, chapter);
 
   const versionOptions = Object.entries(work.versions).map(([id,v]) =>
     `<option value="${id}"${id===versionId?" selected":""}>${esc(v.label)}</option>`).join("");
@@ -1221,24 +1231,24 @@ async function renderReader(workId, versionId, code, chapter, verse){
       ${chapterNums.length > 1 ? `<div class="chapter-row">${chapterNums.map(n =>
         `<a href="${readHash(workId, versionId, code, n)}" class="${n===chapter?"current":""}">${n}</a>`).join("")}</div>` : ""}
     </div>
+    <nav class="chapter-nav-top" id="chapter-nav-top"></nav>
     <article class="chapter-card">
-      <h2>${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h2>
-      <p class="chapter-note">${workId==="talmud" ? "Talmud pages (dapim) start at 2a — page 1 was the title page in printed editions, so no chapter is missing. " : ""}Tap a verse number to bookmark it.</p>
+      <h2 id="chapter-heading">${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h2>
+      <p class="chapter-note">${workId==="talmud" ? "Talmud pages (dapim) start at 2a — page 1 was the title page in printed editions, so no chapter is missing. " : ""}Tap a verse number to bookmark it. ${esc(t("Keep scrolling — the next chapter loads below."))}</p>
       <div id="chapter-body" class="verses"><div class="loading">Loading…</div></div>
+      <div id="flow-sentinel"></div>
     </article>
-    <nav class="chapter-nav">
-      ${prev ? `<a href="${readHash(workId, versionId, prev[0], prev[1])}"><span class="dir">← Previous</span>${esc(refLabel(workId, prev[0], prev[1]))}</a>` : "<span></span>"}
-      ${next ? `<a href="${readHash(workId, versionId, next[0], next[1])}"><span class="dir">Next →</span>${esc(refLabel(workId, next[0], next[1]))}</a>` : "<span></span>"}
-    </nav>
+    <nav class="chapter-nav" id="chapter-nav-bottom"></nav>
     <p class="source-line">${esc(version.source)}</p>`;
 
   await paintChapter(workId, versionId, code, chapter, compareId, verse);
 
   $("#ctl-version").addEventListener("change", e =>
-    location.hash = readHash(workId, e.target.value, code, chapter));
+    location.hash = readHash(workId, e.target.value, readerState.code, readerState.chapter));
   $("#ctl-compare").addEventListener("change", async e => {
     readerState.compareId = e.target.value;
-    await paintChapter(workId, versionId, code, chapter, e.target.value, verse);
+    await paintChapter(workId, versionId, readerState.code, readerState.chapter, e.target.value, null);
+    $("#chapter-heading").scrollIntoView({block:"start"});
   });
   $("#ctl-book").addEventListener("change", e =>
     location.hash = readHash(workId, versionId, e.target.value, 1));
@@ -1252,7 +1262,7 @@ async function renderReader(workId, versionId, code, chapter, verse){
   });
   $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
   $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
-  $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, code));
+  $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, readerState.code));
   ttsStop();
   $("#ctl-listen").addEventListener("click", e => {
     const panel = $("#tts-panel");
@@ -1267,11 +1277,14 @@ async function renderReader(workId, versionId, code, chapter, verse){
     const next = store.get("holy-shelf-mode","scroll")==="flip" ? "scroll" : "flip";
     store.set("holy-shelf-mode", next);
     e.currentTarget.textContent = next==="flip" ? "↕ Scroll" : "📖 Flip";
-    await paintChapter(workId, versionId, code, chapter, readerState.compareId, verse);
+    await paintChapter(workId, versionId, readerState.code, readerState.chapter, readerState.compareId, null);
+    $("#chapter-heading").scrollIntoView({block:"start"});
   });
   $("#ctl-bookmark").addEventListener("click", () => {
-    toggleBookmark({id:`${workId}/${versionId}/${code}/${chapter}`,
-      label, hash:readHash(workId, versionId, code, chapter)});
+    const c = readerState.code, n = readerState.chapter;
+    toggleBookmark({id:`${workId}/${versionId}/${c}/${n}`,
+      label:`${work.title} · ${version.short} · ${refLabel(workId, c, n)}`,
+      hash:readHash(workId, versionId, c, n)});
   });
   if (!verse) window.scrollTo(0, 0);
 }
@@ -1298,7 +1311,10 @@ function ttsFillVoices(){
   if (note) note.textContent = voices.length ? "" : t("No voice for this language on this device — using the default voice.");
 }
 function ttsInitPanel(workId, versionId, verse){
-  tts.startVerse = verse || null;
+  tts.workId = workId; tts.versionId = versionId;
+  // Deep-link verse only applies while still on the chapter it pointed at.
+  tts.startVerse = verse && readerState && readerState.code === readerState.startCode &&
+    readerState.chapter === readerState.startChapter ? verse : null;
   tts.lang = TTS_LANG[WORKS[workId].versions[versionId].lang] || "en";
   if (!ttsAvailable()){
     const note = $("#tts-note"); if (note) note.textContent = t("Read aloud is not available in this browser.");
@@ -1327,36 +1343,44 @@ function ttsChunks(text){
   if (cur.trim()) out.push(cur.trim());
   return out.filter(Boolean);
 }
+function ttsQueueFrom(verses){
+  const queue = [];
+  for (const v of verses){
+    const text = (v.text||"").trim();
+    if (!text) continue;
+    if (/^\[.*\]$/.test(text)) continue; // skip bracketed titles / stage directions
+    for (const chunk of ttsChunks(text))
+      queue.push({code:v.code, chapter:v.chapter, verse:v.v, text:chunk});
+  }
+  return queue;
+}
 function ttsBuildQueue(){
   const verses = (readerState && readerState.verses) || [];
   let start = 0;
   if (tts.startVerse){
-    const i = verses.findIndex(v => v.v >= tts.startVerse);
+    const i = verses.findIndex(v => v.code === readerState.startCode &&
+      v.chapter === readerState.startChapter && v.v >= tts.startVerse);
     if (i >= 0) start = i;
   } else {
-    // start at the first verse visible on screen
-    const els = document.querySelectorAll("#chapter-body .verse[data-verse]");
+    // start at the first verse visible on screen (main version in compare mode)
+    const els = document.querySelectorAll(`#chapter-body .verse[data-version="${tts.versionId}"]`);
     for (const el of els){
       if (el.getBoundingClientRect().bottom > 120){
-        const i = verses.findIndex(v => v.v === +el.dataset.verse);
+        const i = verses.findIndex(v => v.code === el.dataset.code &&
+          v.chapter === +el.dataset.chapter && v.v === +el.dataset.verse);
         if (i >= 0) start = i;
         break;
       }
     }
   }
-  const queue = [];
-  for (const v of verses.slice(start)){
-    const text = (v.text||"").trim();
-    if (!text) continue;
-    if (/^\[.*\]$/.test(text)) continue; // skip bracketed titles / stage directions
-    for (const chunk of ttsChunks(text)) queue.push({verse:v.v, text:chunk});
-  }
-  return queue;
+  tts.versesQueued = verses.length;
+  return ttsQueueFrom(verses.slice(start));
 }
-function ttsHighlight(verseNum){
+function ttsHighlight(item){
   document.querySelectorAll(".verse.tts-current").forEach(el => el.classList.remove("tts-current"));
-  if (verseNum == null) return;
-  const el = document.querySelector(`#chapter-body .verse[data-verse="${verseNum}"]`);
+  if (!item) return;
+  const el = document.querySelector(
+    `#chapter-body .verse[data-version="${tts.versionId}"][data-code="${item.code}"][data-chapter="${item.chapter}"][data-verse="${item.verse}"]`);
   if (el){ el.classList.add("tts-current"); el.scrollIntoView({block:"center", behavior:"smooth"}); }
 }
 function ttsSetButtons(){
@@ -1365,11 +1389,19 @@ function ttsSetButtons(){
   if (pause){ pause.disabled = !tts.playing; pause.textContent = tts.paused ? "▶ " + t("Resume") : "⏸ " + t("Pause"); }
   if (stop) stop.disabled = !tts.playing;
 }
-function ttsSpeakNext(){
+async function ttsSpeakNext(){
   if (!tts.playing) return;
-  if (tts.idx >= tts.queue.length){ ttsStop(); return; }
+  if (tts.idx >= tts.queue.length){
+    // Continuous flow: pull the next chapter in and keep reading.
+    const before = (readerState && readerState.verses || []).length;
+    if (await appendNextChapter()){
+      tts.queue.push(...ttsQueueFrom(readerState.verses.slice(before)));
+      if (tts.playing && tts.idx < tts.queue.length){ ttsSpeakNext(); return; }
+    }
+    ttsStop(); return;
+  }
   const item = tts.queue[tts.idx];
-  ttsHighlight(item.verse);
+  ttsHighlight(item);
   const u = new SpeechSynthesisUtterance(item.text);
   u.lang = tts.lang;
   u.rate = store.get("holy-shelf-tts-rate", 1);
@@ -1412,45 +1444,200 @@ window.addEventListener("hashchange", ttsStop);
 function verseHtml(workId, versionId, code, chapter, verse, rtl){
   const id = `${workId}/${versionId}/${code}/${chapter}:${verse.v}`;
   const marked = isBookmarked(id) ? " bookmarked" : "";
-  return `<p class="verse${marked}" data-verse="${verse.v}">
+  return `<p class="verse${marked}" data-version="${esc(versionId)}" data-code="${esc(code)}" data-chapter="${chapter}" data-verse="${verse.v}">
     <button class="vnum" type="button" data-bookmark="${esc(id)}"
       data-label="${esc(WORKS[workId].title + " · " + WORKS[workId].versions[versionId].short + " · " + refLabel(workId, code, chapter, verse.v))}"
       data-hash="${esc(readHash(workId, versionId, code, chapter, verse.v))}"
       title="Bookmark this verse">${verse.v}</button><span${rtl ? ' class="rtl"' : ""}>${esc(verse.text)}</span></p>`;
 }
 
-async function paintChapter(workId, versionId, code, chapter, compareId, highlightVerse){
-  const body = $("#chapter-body");
-  if (!body) return;
+async function chapterSectionHtml(workId, versionId, code, chapter, compareId, first){
   const work = WORKS[workId];
   const parsed = await loadVersion(workId, versionId, code);
-  const verses = parsed.books.get(code).chapters.get(chapter) || [];
-  if (readerState) readerState.verses = verses;
+  const verses = (parsed.books.has(code) && parsed.books.get(code).chapters.get(chapter)) || [];
   const rtl = !!work.versions[versionId].rtl;
+  const heading = first ? "" :
+    `<h2 class="chapter-divider">${esc(bookName(workId, code))}${workId==="quran" ? "" : " " + chapter}</h2>`;
+  let inner;
   if (!compareId){
-    body.innerHTML = verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
+    inner = verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
   } else {
     let other = null;
     try{ other = await loadVersion(workId, compareId, code); }catch(e){ /* fall through */ }
     const otherVerses = other && other.books.has(code) && other.books.get(code).chapters.has(chapter)
       ? other.books.get(code).chapters.get(chapter) : null;
     if (!otherVerses){
-      body.innerHTML = `<p class="chapter-note">${esc(work.versions[compareId].label)} does not carry this ${workId==="quran" ? "surah" : "book/chapter"} — showing ${esc(work.versions[versionId].short)} alone.</p>` +
+      inner = `<p class="chapter-note">${esc(work.versions[compareId].label)} does not carry this ${workId==="quran" ? "surah" : "book/chapter"} — showing ${esc(work.versions[versionId].short)} alone.</p>` +
         verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");
     } else {
       const otherMap = new Map(otherVerses.map(v => [v.v, v]));
       const nums = [...new Set([...verses.map(v=>v.v), ...otherVerses.map(v=>v.v)])].sort((a,b)=>a-b);
       const mainMap = new Map(verses.map(v => [v.v, v]));
       const otherRtl = !!work.versions[compareId].rtl;
-      body.innerHTML =
-        `<div class="compare-head"><span>${esc(work.versions[versionId].label)}</span><span>${esc(work.versions[compareId].label)}</span></div>` +
+      inner =
+        (first ? `<div class="compare-head"><span>${esc(work.versions[versionId].label)}</span><span>${esc(work.versions[compareId].label)}</span></div>` : "") +
         nums.map(n => `<div class="compare-row">
           <div>${mainMap.has(n) ? verseHtml(workId, versionId, code, chapter, mainMap.get(n), rtl) : ""}</div>
           <div>${otherMap.has(n) ? verseHtml(workId, compareId, code, chapter, otherMap.get(n), otherRtl) : ""}</div>
         </div>`).join("") +
-        `<p class="source-line">${esc(work.versions[compareId].source)}</p>`;
+        (first ? `<p class="source-line">${esc(work.versions[compareId].source)}</p>` : "");
     }
   }
+  return {
+    html:`<section class="chapter-section" data-code="${esc(code)}" data-chapter="${chapter}">${heading}${inner}</section>`,
+    verses: verses.map(v => ({code, chapter, v:v.v, text:v.text}))
+  };
+}
+function bindVerseBookmarks(root){
+  root.querySelectorAll("[data-bookmark]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      toggleBookmark({id:btn.dataset.bookmark, label:btn.dataset.label, hash:btn.dataset.hash});
+      btn.closest(".verse").classList.toggle("bookmarked", isBookmarked(btn.dataset.bookmark));
+    });
+  });
+}
+function navLink(workId, versionId, target, dirLabel, cls){
+  if (!target) return "<span></span>";
+  return `<a class="${cls}" data-code="${esc(target[0])}" data-chapter="${target[1]}" href="${readHash(workId, versionId, target[0], target[1])}"><span class="dir">${dirLabel}</span>${esc(refLabel(workId, target[0], target[1]))}</a>`;
+}
+function updateChapterNav(){
+  if (!readerState || !readerState.flat) return;
+  const {workId, versionId, flat} = readerState;
+  const cur = flat.findIndex(([c,n]) => c === readerState.code && n === readerState.chapter);
+  const top = $("#chapter-nav-top"), bottom = $("#chapter-nav-bottom");
+  if (top) top.innerHTML =
+    navLink(workId, versionId, flat[cur - 1], "← " + t("Previous chapter"), "nav-prev") +
+    navLink(workId, versionId, flat[cur + 1], t("Next chapter") + " →", "nav-next");
+  if (bottom) bottom.innerHTML =
+    navLink(workId, versionId, flat[readerState.flowFirst - 1], "← " + t("Previous"), "nav-prev") +
+    navLink(workId, versionId, flat[readerState.flowLast + 1], t("Next") + " →", "nav-next");
+  // If the target chapter is already loaded below/above, scroll to it instead of reloading.
+  document.querySelectorAll("#chapter-nav-top a, #chapter-nav-bottom a").forEach(a => {
+    a.addEventListener("click", e => {
+      const sec = document.querySelector(
+        `.chapter-section[data-code="${a.dataset.code}"][data-chapter="${a.dataset.chapter}"]`);
+      if (sec){ e.preventDefault(); sec.scrollIntoView({block:"start", behavior:"smooth"}); }
+    });
+  });
+}
+function updateSentinel(){
+  const sentinel = $("#flow-sentinel");
+  if (!sentinel || !readerState || !readerState.flat) return;
+  if (store.get("holy-shelf-mode","scroll") === "flip" && !readerState.compareId){
+    sentinel.innerHTML = ""; return;
+  }
+  const next = readerState.flat[readerState.flowLast + 1];
+  if (!next){
+    sentinel.innerHTML = `<p class="flow-end">${esc(t("End of this text."))}</p>`;
+    return;
+  }
+  sentinel.innerHTML =
+    `<button class="flow-next" type="button">${esc(t("Next chapter"))}: ${esc(refLabel(readerState.workId, next[0], next[1]))} ↓</button>`;
+  sentinel.querySelector(".flow-next").addEventListener("click", async () => {
+    await appendNextChapter();
+    const sec = document.querySelector(
+      `.chapter-section[data-code="${next[0]}"][data-chapter="${next[1]}"]`);
+    if (sec) sec.scrollIntoView({block:"start", behavior:"smooth"});
+  });
+}
+async function appendNextChapter(){
+  if (!readerState || !readerState.flat || readerState.flowLoading) return false;
+  if (store.get("holy-shelf-mode","scroll") === "flip" && !readerState.compareId) return false;
+  const next = readerState.flat[readerState.flowLast + 1];
+  if (!next) return false;
+  const token = readerState.flowToken;
+  readerState.flowLoading = true;
+  const sentinel = $("#flow-sentinel");
+  if (sentinel) sentinel.innerHTML = `<p class="flow-end">${esc(t("Loading next chapter…"))}</p>`;
+  try{
+    const sec = await chapterSectionHtml(readerState.workId, readerState.versionId,
+      next[0], next[1], readerState.compareId, false);
+    if (!readerState || readerState.flowToken !== token) return false;
+    const body = $("#chapter-body");
+    if (!body) return false;
+    body.insertAdjacentHTML("beforeend", sec.html);
+    bindVerseBookmarks(body.lastElementChild);
+    readerState.verses.push(...sec.verses);
+    readerState.flowLast++;
+    updateChapterNav();
+    return true;
+  } finally {
+    if (readerState && readerState.flowToken === token){
+      readerState.flowLoading = false;
+      updateSentinel();
+    }
+  }
+}
+async function maybeAppendChapters(){
+  // Keep a buffer of reading below the fold; short chapters (Tao) chain several.
+  for (let i = 0; i < 24; i++){
+    const sentinel = $("#flow-sentinel");
+    if (!sentinel || !readerState) return;
+    if (sentinel.getBoundingClientRect().top > window.innerHeight + 700) return;
+    if (!await appendNextChapter()) return;
+  }
+}
+function flowOnScroll(){
+  if (!readerState || readerState.flowRaf) return;
+  readerState.flowRaf = requestAnimationFrame(() => {
+    if (!readerState) return;
+    readerState.flowRaf = null;
+    const sections = document.querySelectorAll(".chapter-section");
+    let current = null;
+    for (const sec of sections){
+      if (sec.getBoundingClientRect().top <= window.innerHeight * 0.35) current = sec;
+      else break;
+    }
+    if (!current) return;
+    const code = current.dataset.code, chapter = +current.dataset.chapter;
+    if (code === readerState.code && chapter === readerState.chapter) return;
+    // Crossed into a new chapter: update place without reloading or stopping read-aloud.
+    const bookChanged = code !== readerState.code;
+    readerState.code = code; readerState.chapter = chapter;
+    const {workId, versionId} = readerState;
+    document.title = `${refLabel(workId, code, chapter)} · ${WORKS[workId].versions[versionId].short} · The Holy Shelf`;
+    const title = $(".reader-title");
+    if (title) title.textContent = bookName(workId, code) + (workId === "quran" ? "" : " " + chapter);
+    const heading = $("#chapter-heading");
+    if (heading) heading.textContent = bookName(workId, code) + (workId === "quran" ? "" : " " + chapter);
+    const bookSel = $("#ctl-book"); if (bookSel) bookSel.value = code;
+    const chapterSel = $("#ctl-chapter");
+    if (chapterSel){
+      if (bookChanged){
+        const parsed = cache.get(workId + "/" + versionId);
+        const nums = parsed && parsed.books.has(code)
+          ? [...parsed.books.get(code).chapters.keys()].sort((a,b)=>a-b) : [chapter];
+        chapterSel.innerHTML = nums.map(n =>
+          `<option value="${n}">${workId==="quran" ? "Surah" : workId==="talmud" ? "Daf" : "Chapter"} ${n}</option>`).join("");
+      }
+      chapterSel.value = String(chapter);
+    }
+    savePlace(workId, versionId, code, chapter);
+    history.replaceState(null, "", readHash(workId, versionId, code, chapter));
+    updateChapterNav();
+  });
+}
+async function paintChapter(workId, versionId, code, chapter, compareId, highlightVerse){
+  const body = $("#chapter-body");
+  if (!body) return;
+  if (readerState && readerState.flowObserver) readerState.flowObserver.disconnect();
+  if (readerState && readerState.flowScroll) window.removeEventListener("scroll", readerState.flowScroll);
+  const token = readerState ? (readerState.flowToken = (readerState.flowToken || 0) + 1) : 0;
+  const parsed = await loadVersion(workId, versionId, code);
+  if (readerState && readerState.flowToken !== token) return;
+  const flat = flatChapters(parsed);
+  const idx = Math.max(0, flat.findIndex(([c,n]) => c === code && n === chapter));
+  if (readerState){
+    readerState.flat = flat;
+    readerState.flowFirst = idx;
+    readerState.flowLast = idx;
+    readerState.code = code; readerState.chapter = chapter;
+    readerState.compareId = compareId;
+  }
+  const sec = await chapterSectionHtml(workId, versionId, code, chapter, compareId, true);
+  if (readerState && readerState.flowToken !== token) return;
+  body.innerHTML = sec.html;
+  if (readerState) readerState.verses = sec.verses;
 
   if (!compareId && store.get("holy-shelf-mode","scroll")==="flip"){
     const nodes=[...body.querySelectorAll(".verse")];
@@ -1478,21 +1665,30 @@ async function paintChapter(workId, versionId, code, chapter, compareId, highlig
       if (dir) track.scrollBy({left:dir*r.width,behavior:"smooth"});
     });
   }
-  body.querySelectorAll("[data-bookmark]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      toggleBookmark({id:btn.dataset.bookmark, label:btn.dataset.label, hash:btn.dataset.hash});
-      btn.closest(".verse").classList.toggle("bookmarked", isBookmarked(btn.dataset.bookmark));
-    });
-  });
+  bindVerseBookmarks(body);
+  updateChapterNav();
+  updateSentinel();
   if (highlightVerse){
-    const el = body.querySelector(`.verse[data-verse="${highlightVerse}"]`);
+    const el = body.querySelector(`.chapter-section .verse[data-version="${versionId}"][data-verse="${highlightVerse}"]`);
     if (el){
       el.classList.add("hl");
       setTimeout(() => el.scrollIntoView({block:"center", behavior:"smooth"}), 60);
     }
   }
+  // Continuous flow (scroll mode; compare included, flip excluded).
+  if (readerState && (compareId || store.get("holy-shelf-mode","scroll") !== "flip")){
+    readerState.flowScroll = flowOnScroll;
+    window.addEventListener("scroll", flowOnScroll, {passive:true});
+    const sentinel = $("#flow-sentinel");
+    if (sentinel && "IntersectionObserver" in window){
+      readerState.flowObserver = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting)) maybeAppendChapters();
+      }, {rootMargin:"700px 0px"});
+      readerState.flowObserver.observe(sentinel);
+    }
+    maybeAppendChapters();
+  }
 }
-
 function bumpFont(delta){
   const cur = store.get("holy-shelf-font", 1.16);
   const next = Math.min(1.7, Math.max(0.92, +(cur + delta).toFixed(2)));
@@ -2247,7 +2443,9 @@ function route(){
 window.addEventListener("hashchange", route);
 document.addEventListener("keydown", e => {
   if (!readerState || /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
-  const nav = document.querySelectorAll(".chapter-nav a");
+  const nav = document.querySelectorAll("#chapter-nav-top a").length
+    ? document.querySelectorAll("#chapter-nav-top a")
+    : document.querySelectorAll(".chapter-nav a");
   if (e.key === "ArrowLeft" && nav[0]) location.hash = nav[0].getAttribute("href");
   if (e.key === "ArrowRight" && nav[nav.length - 1]) location.hash = nav[nav.length - 1].getAttribute("href");
 });
