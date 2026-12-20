@@ -853,6 +853,9 @@ const ES = {
   "Searching by meaning…":"Buscando por significado…",
   "Meaning search could not load.":"No se pudo cargar la búsqueda por significado.",
   "Try keyword search instead":"Prueba la búsqueda por palabras",
+  "Listen":"Escuchar","Pause":"Pausar","Resume":"Seguir","Stop":"Detener","Speed":"Velocidad","Voice":"Voz",
+  "Read aloud is not available in this browser.":"La lectura en voz alta no está disponible en este navegador.",
+  "No voice for this language on this device — using the default voice.":"No hay voz para este idioma en este aparato; se usa la voz predeterminada.",
   "No close passages found. Try describing the idea in other words.":
   "No se encontraron pasajes cercanos. Describe la idea con otras palabras.",
   "passages closest in meaning to":"pasajes más cercanos en significado a",
@@ -1200,6 +1203,15 @@ async function renderReader(workId, versionId, code, chapter, verse){
       <button class="ctl-btn" id="ctl-bookmark" type="button">🔖 Chapter</button>
       <button class="ctl-btn" id="ctl-mode" type="button">${store.get("holy-shelf-mode","scroll")==="flip" ? "↕ Scroll" : "📖 Flip"}</button>
       <button class="ctl-btn" id="ctl-epub" type="button">⬆ Share / Books${version.bookFiles ? " (this tractate)" : ""}</button>
+      <button class="ctl-btn" id="ctl-listen" type="button" aria-expanded="false">▶ ${t("Listen")}</button>
+    </div>
+    <div class="tts-panel" id="tts-panel" hidden>
+      <button class="ctl-btn" id="tts-play" type="button">▶ ${t("Listen")}</button>
+      <button class="ctl-btn" id="tts-pause" type="button" disabled>⏸ ${t("Pause")}</button>
+      <button class="ctl-btn" id="tts-stop" type="button" disabled>⏹ ${t("Stop")}</button>
+      <label>${t("Speed")}<select id="tts-speed">${[0.8,1,1.25,1.5].map(r=>`<option value="${r}"${r===store.get("holy-shelf-tts-rate",1)?" selected":""}>${r}×</option>`).join("")}</select></label>
+      <label>${t("Voice")}<select id="tts-voice"></select></label>
+      <span class="tts-note" id="tts-note"></span>
     </div>
     <div class="books-panel" id="books-panel" hidden>
       <h3>${esc(work.title)} — ${esc(version.short)}</h3>
@@ -1241,6 +1253,13 @@ async function renderReader(workId, versionId, code, chapter, verse){
   $("#ctl-smaller").addEventListener("click", () => bumpFont(-0.08));
   $("#ctl-bigger").addEventListener("click", () => bumpFont(0.08));
   $("#ctl-epub").addEventListener("click", () => downloadEpub(workId, versionId, code));
+  ttsStop();
+  $("#ctl-listen").addEventListener("click", e => {
+    const panel = $("#tts-panel");
+    panel.hidden = !panel.hidden;
+    e.currentTarget.setAttribute("aria-expanded", String(!panel.hidden));
+    if (!panel.hidden) ttsInitPanel(workId, versionId, verse);
+  });
   prepareEpub(workId, versionId, code).then(built => {
     epubCache[workId+"|"+versionId+"|"+(code||"")] = {ready: built};
   }).catch(()=>{});
@@ -1256,6 +1275,139 @@ async function renderReader(workId, versionId, code, chapter, verse){
   });
   if (!verse) window.scrollTo(0, 0);
 }
+
+
+/* ---------- read aloud (built-in voice) ---------- */
+const TTS_LANG = {English:"en",Spanish:"es",Hebrew:"he",Arabic:"ar",German:"de",French:"fr",Italian:"it",Latin:"la",Sanskrit:"hi",Pali:"hi",Chinese:"zh",Japanese:"ja"};
+let tts = {queue:[], idx:0, playing:false, paused:false, keepAlive:null, lang:"en", startVerse:null};
+function ttsAvailable(){ return "speechSynthesis" in window && "SpeechSynthesisUtterance" in window; }
+function ttsVoicesFor(lang){
+  if (!ttsAvailable()) return [];
+  const all = speechSynthesis.getVoices();
+  const match = all.filter(v => (v.lang||"").toLowerCase().startsWith(lang));
+  return match.length ? match : [];
+}
+function ttsFillVoices(){
+  const sel = $("#tts-voice"); if (!sel) return;
+  const voices = ttsVoicesFor(tts.lang);
+  const saved = store.get("holy-shelf-tts-voice-"+tts.lang, "");
+  sel.innerHTML = voices.map(v =>
+    `<option value="${esc(v.name)}"${v.name===saved?" selected":""}>${esc(v.name)} (${esc(v.lang)})</option>`).join("");
+  sel.disabled = !voices.length;
+  const note = $("#tts-note");
+  if (note) note.textContent = voices.length ? "" : t("No voice for this language on this device — using the default voice.");
+}
+function ttsInitPanel(workId, versionId, verse){
+  tts.startVerse = verse || null;
+  tts.lang = TTS_LANG[WORKS[workId].versions[versionId].lang] || "en";
+  if (!ttsAvailable()){
+    const note = $("#tts-note"); if (note) note.textContent = t("Read aloud is not available in this browser.");
+    ["#tts-play","#tts-pause","#tts-stop","#tts-speed","#tts-voice"].forEach(id=>{ const el=$(id); if(el) el.disabled=true; });
+    return;
+  }
+  ttsFillVoices();
+  speechSynthesis.onvoiceschanged = ttsFillVoices; // iOS loads voices async
+  $("#tts-play").onclick = ttsPlay;
+  $("#tts-pause").onclick = ttsPauseResume;
+  $("#tts-stop").onclick = ttsStop;
+  $("#tts-speed").onchange = e => store.set("holy-shelf-tts-rate", +e.target.value);
+  $("#tts-voice").onchange = e => store.set("holy-shelf-tts-voice-"+tts.lang, e.target.value);
+}
+function ttsChunks(text){
+  // iOS/Chrome cut off long utterances — split long verses at sentence ends.
+  const clean = text.replace(/\s+/g," ").trim();
+  if (clean.length <= 220) return [clean];
+  const parts = clean.match(/[^.!?;:…]+[.!?;:…]+["'»)]?\s*|[^.!?;:…]+$/g) || [clean];
+  const out = []; let cur = "";
+  for (const part of parts){
+    if ((cur + part).length > 220 && cur){ out.push(cur.trim()); cur = part; }
+    else cur += part;
+    while (cur.length > 280){ const cut = cur.lastIndexOf(" ", 280); out.push(cur.slice(0,cut).trim()); cur = cur.slice(cut+1); }
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out.filter(Boolean);
+}
+function ttsBuildQueue(){
+  const verses = (readerState && readerState.verses) || [];
+  let start = 0;
+  if (tts.startVerse){
+    const i = verses.findIndex(v => v.v >= tts.startVerse);
+    if (i >= 0) start = i;
+  } else {
+    // start at the first verse visible on screen
+    const els = document.querySelectorAll("#chapter-body .verse[data-verse]");
+    for (const el of els){
+      if (el.getBoundingClientRect().bottom > 120){
+        const i = verses.findIndex(v => v.v === +el.dataset.verse);
+        if (i >= 0) start = i;
+        break;
+      }
+    }
+  }
+  const queue = [];
+  for (const v of verses.slice(start)){
+    const text = (v.text||"").trim();
+    if (!text) continue;
+    if (/^\[.*\]$/.test(text)) continue; // skip bracketed titles / stage directions
+    for (const chunk of ttsChunks(text)) queue.push({verse:v.v, text:chunk});
+  }
+  return queue;
+}
+function ttsHighlight(verseNum){
+  document.querySelectorAll(".verse.tts-current").forEach(el => el.classList.remove("tts-current"));
+  if (verseNum == null) return;
+  const el = document.querySelector(`#chapter-body .verse[data-verse="${verseNum}"]`);
+  if (el){ el.classList.add("tts-current"); el.scrollIntoView({block:"center", behavior:"smooth"}); }
+}
+function ttsSetButtons(){
+  const play = $("#tts-play"), pause = $("#tts-pause"), stop = $("#tts-stop");
+  if (play) play.disabled = tts.playing;
+  if (pause){ pause.disabled = !tts.playing; pause.textContent = tts.paused ? "▶ " + t("Resume") : "⏸ " + t("Pause"); }
+  if (stop) stop.disabled = !tts.playing;
+}
+function ttsSpeakNext(){
+  if (!tts.playing) return;
+  if (tts.idx >= tts.queue.length){ ttsStop(); return; }
+  const item = tts.queue[tts.idx];
+  ttsHighlight(item.verse);
+  const u = new SpeechSynthesisUtterance(item.text);
+  u.lang = tts.lang;
+  u.rate = store.get("holy-shelf-tts-rate", 1);
+  const voices = ttsVoicesFor(tts.lang);
+  const saved = store.get("holy-shelf-tts-voice-"+tts.lang, "");
+  const voice = voices.find(v => v.name === saved) || voices[0];
+  if (voice) u.voice = voice;
+  u.onend = () => { if (tts.playing && !tts.paused){ tts.idx++; ttsSpeakNext(); } };
+  u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled" && tts.playing){ tts.idx++; ttsSpeakNext(); } };
+  speechSynthesis.speak(u);
+}
+function ttsPlay(){
+  if (!ttsAvailable()) return;
+  speechSynthesis.cancel(); // clear any stuck queue (iOS)
+  tts.queue = ttsBuildQueue();
+  tts.idx = 0; tts.playing = true; tts.paused = false;
+  ttsSetButtons();
+  clearInterval(tts.keepAlive);
+  // Chrome/Android pause long speech after ~15s; nudge it awake.
+  tts.keepAlive = setInterval(() => {
+    if (tts.playing && !tts.paused && speechSynthesis.speaking){ speechSynthesis.pause(); speechSynthesis.resume(); }
+  }, 10000);
+  ttsSpeakNext(); // called from tap = user gesture iOS requires
+}
+function ttsPauseResume(){
+  if (!ttsAvailable() || !tts.playing) return;
+  if (tts.paused){ tts.paused = false; speechSynthesis.resume(); }
+  else { tts.paused = true; speechSynthesis.pause(); }
+  ttsSetButtons();
+}
+function ttsStop(){
+  tts.playing = false; tts.paused = false; tts.idx = 0; tts.queue = [];
+  clearInterval(tts.keepAlive);
+  if (ttsAvailable()) speechSynthesis.cancel();
+  ttsHighlight(null);
+  ttsSetButtons();
+}
+window.addEventListener("hashchange", ttsStop);
 
 function verseHtml(workId, versionId, code, chapter, verse, rtl){
   const id = `${workId}/${versionId}/${code}/${chapter}:${verse.v}`;
@@ -1273,6 +1425,7 @@ async function paintChapter(workId, versionId, code, chapter, compareId, highlig
   const work = WORKS[workId];
   const parsed = await loadVersion(workId, versionId, code);
   const verses = parsed.books.get(code).chapters.get(chapter) || [];
+  if (readerState) readerState.verses = verses;
   const rtl = !!work.versions[versionId].rtl;
   if (!compareId){
     body.innerHTML = verses.map(v => verseHtml(workId, versionId, code, chapter, v, rtl)).join("");

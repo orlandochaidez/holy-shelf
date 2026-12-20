@@ -251,3 +251,9 @@ html[data-theme="light"] .btn{color:#fff}
 .shelf.featured{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 @media(max-width:560px){.shelf{grid-template-columns:repeat(3,1fr);gap:12px}.shelf.featured{grid-template-columns:repeat(2,1fr)}.cover .glyph{font-size:1.7rem}.cover .cover-title{font-size:.85rem}.book-card h2{font-size:.85rem}}
 .site-footer{font-size:.85rem;padding:28px 16px}
+
+.tts-panel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.tts-panel label{display:flex;gap:6px;align-items:center;font-size:.9rem}
+.tts-panel select{max-width:220px}
+.tts-note{font-size:.85rem;opacity:.75}
+.verse.tts-current{background:var(--hl);outline:2px solid var(--gold);outline-offset:2px}
