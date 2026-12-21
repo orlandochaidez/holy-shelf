@@ -500,3 +500,9 @@ Anderson (1879) PG #18947 rebuilt clean: Foreword, Gylfe's Fooling
 file had Anderson's notes/appendices as chapters 22-36 and mega-rows.
 Preface, introduction, notes, vocabulary omitted; footnotes stripped.
 420 rows / ~38,015 words, 34 chapters. No Hattatal in Anderson.
+
+## Prose Edda en español (2026-12-20, app.js v178)
+In-house Spanish translation from Anderson (1879), AI-assisted, 6 chunks,
+420 rows / ~37,926 words, row-parallel prefixes verified exact. Norse
+names kept in Anderson's forms (Odin, Thor, Loke, Balder); asas/asynjes,
+escaldo, kenning. File: data/norse-prose-edda-spanish.txt.
