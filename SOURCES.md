@@ -492,3 +492,11 @@ Songs of the Sabbath Sacrifice (4Q400-407), Melchizedek (11Q13), Copper Scroll (
 
 ## Confesiones libros XI–XIII completados (2026-12-20)
 - Spanish Confessions completed: Zeballos 1888 covers libros I–X only, and the classic Ribadeneyra translation reaches only Libro XI (Planeta 1993 pairs Ribadeneyra 1–11 with Ángel Custodio Vega 11–13, still in copyright), with no clean digital Ribadeneyra text available. Libros XI–XIII therefore translated in-house from Pusey's English, AI-assisted, clean Mexican Spanish (Tú), 139 rows / ~32k words row-parallel with the English paragraphs, appended to the Zeballos file (972 rows total). Voice difference vs Zeballos disclosed in file header and source line. app.js v176.
+
+## Prose Edda English rebuild (2026-12-20, app.js v177)
+Anderson (1879) PG #18947 rebuilt clean: Foreword, Gylfe's Fooling
+(Gylfaginning) I-XVII + afterword, Brage's Talk I-IV + afterword, and
+10 Extracts from the Poetical Diction (Skaldskaparmal). Previous shelved
+file had Anderson's notes/appendices as chapters 22-36 and mega-rows.
+Preface, introduction, notes, vocabulary omitted; footnotes stripped.
+420 rows / ~38,015 words, 34 chapters. No Hattatal in Anderson.
