@@ -2015,7 +2015,7 @@ function renderPizza(){
         <a class="btn ghost" href="https://tonyspizzanapoletana.com/tonys-books/" target="_blank" rel="noopener">Tony's books page</a>
         <a class="btn ghost" href="https://tonyspizzanapoletana.com/about/" target="_blank" rel="noopener">Tony's Pizza Napoletana</a>
       </div>
-      <p class="lede"><a href="#/">← Back to the shelf</a></p>
+      <p class="lede"><a href="#/">← Back to the shelf</a> &nbsp;<a href="https://orlandochaidez.com/arcade/cooking-papa/" aria-label="🍕" style="text-decoration:none">🍕</a></p>
     </div>`;
   window.scrollTo(0, 0);
 }
