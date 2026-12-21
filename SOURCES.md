@@ -522,3 +522,5 @@ completion + 10.86.14; 10.86.16-17 passed over by Griffith, marked in
 place. Token audit: every pre-cleanup word preserved except markers/junk
 above. No Spanish Rigveda on shelf, so no desync. Meaning-search index
 still holds pre-split passages until next rebuild.
+
+- Buddhist Legends vv.1–32 restored 2026-12-21: Burlingame Part 1 (Harvard Oriental Series 28, Books 1–2 Yamaka/Appamada vaggas), IA buddhistlegends01budd djvu OCR; running heads/page numbers stripped, 1,000 rows / ~80k words prepended, 6 title-page OCR-garble rows at old head removed, all 4,776 rows renumbered 40/chapter (deep links shift; v.33 now at LEGENDS 26:1). Now complete Dhammapada vv.1–423.
