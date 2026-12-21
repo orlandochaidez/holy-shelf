@@ -506,3 +506,19 @@ In-house Spanish translation from Anderson (1879), AI-assisted, 6 chunks,
 420 rows / ~37,926 words, row-parallel prefixes verified exact. Norse
 names kept in Anderson's forms (Odin, Thor, Loke, Balder); asas/asynjes,
 escaldo, kenning. File: data/norse-prose-edda-spanish.txt.
+
+## Rigveda verse-splitting cleanup (2026-12-21, app.js v180)
+Griffith (1896) via Wikisource split from 2,102 rows (615 mega-rows >200
+words holding ~239k of ~304k words, embedded verse numbers) into 11,549
+rows: 1,028 hymn chapters + 10,521 verse rows, max verse 71 words. Hymns
+4.27 and 10.191 were merged into the preceding hymn behind Wikisource
+navigation junk and are restored as their own chapters (chapters after
+4.26 renumbered +1). Stripped: 9,430 embedded verse-number markers, 26
+bracket footnote markers, navigation junk, one Griffith footnote block
+shelved as a row at 4.27, footnote junk at 10.86.14. Restored from the
+sacred-texts Griffith transcription: hymn 1.179 entire (was appendix note
+only; vv. 3-4 in Griffith's Latin), 10.61.5-9 (vv. 5-8 Latin), 10.86.13
+completion + 10.86.14; 10.86.16-17 passed over by Griffith, marked in
+place. Token audit: every pre-cleanup word preserved except markers/junk
+above. No Spanish Rigveda on shelf, so no desync. Meaning-search index
+still holds pre-split passages until next rebuild.
