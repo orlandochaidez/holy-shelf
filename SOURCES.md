@@ -650,3 +650,17 @@ for Yajurveda ES + rebuilt English until next rebuild.
 - Pistis Sophia English split Dec 22, 2026: 207 mega-rows (avg 472 words, synthetic 40-row chapters) rebuilt from PG #76266 Horner primary text — five documents as chapters, 1,426 paragraph/sentence-group rows, max 110 words, ~97.7k words conserved; introduction, indexes, footnote 114 omitted; manuscript page markers kept. Deep links shift.
 
 - Pistis Sophia en español Dec 22, 2026: in-house translation from Horner 1924 (no clean public-domain Spanish edition; García Bazán 2007 in copyright), 1,426 rows / ~87.4k words row-parallel across the five documents, split in two files. Glossary: Pistis Sophia kept, eones, Tesoro de la Luz, Primer Misterio, Gobernantes, Caos, Jesús, María Magdalena; manuscript markers kept.
+
+- Rigveda en español Dec 22, 2026 (app.js v196): in-house translation
+  from Griffith 1896 (no clean public-domain Spanish edition found;
+  modern ones in copyright or AI-assisted/CC BY-NC-SA selections),
+  11,549 rows / ~307k words row-parallel to the verse-split English
+  (1,028 hymns, 10,521 verses), split in five files. 45 translator
+  chunks, prefixes verified exact. Griffith name forms kept per row;
+  Dios/dioses, Cielo, Tierra, Aurora, Ley, Orden. Latin verses
+  Griffith left untranslated (1.126.6-7, 1.179.3-4, 10.61.5-8)
+  translated from the Latin and marked [en latín en Griffith:];
+  10.86.16-17 passed over by Griffith, marked. Third Veda in Spanish
+  on the shelf (after Samaveda, Yajurveda); Atharvaveda remains
+  English-only. Meaning-search index stale for Rigveda ES until next
+  rebuild.
