@@ -664,3 +664,12 @@ for Yajurveda ES + rebuilt English until next rebuild.
   on the shelf (after Samaveda, Yajurveda); Atharvaveda remains
   English-only. Meaning-search index stale for Rigveda ES until next
   rebuild.
+
+## Atharvaveda English rebuilt — Dec 22, 2026 (app.js v197)
+Shelved Whitney (1905) was IA OCR with front matter, contents and
+critical commentary shelved as verses (12,245 rows / ~636k words).
+Replaced with Griffith, Hymns of the Atharva-Veda (1895-96), primary
+text only: 724 hymns, Books I-XX, 6,382 rows / ~150k words, chapter =
+hymn in sequence. Griffith commentary/preface/indexes omitted; hymns
+Griffith omitted (e.g. 2.20-23, 4.2, 7.3, 19.8) absent; Latin
+Kuntapa hymns (20.127-136) kept as printed. Deep links shift.
