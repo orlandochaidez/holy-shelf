@@ -563,3 +563,12 @@ queries verified hits in Rigveda (Agni), Legends (Cakkhupala),
 Paradise Vol I (Anthony), Odes 1:1 (Guan-guan), Exercises,
 Confessions XI (time). Spanish remains weaker (English-trained model),
 disclosed in UI.
+
+## Book of Jubilees English rebuilt (2026-12-22, app.js v184)
+Shelved Charles text was IA OCR with footnotes, index and printer's
+matter shelved as verses (chapters collapsed to 1-6, ending 6:1583).
+Rebuilt from the sacred-texts.com transcription (Hare, redactor):
+Prologue (1:0) + 50 chapters, 1,293 verse rows, ~51.7k words, primary
+text only. Marginal A.M. dates kept inline; source verse-number typos
+corrected by sequence (3:23, 13:13). Deep links shift. Rebuilt ahead
+of in-house Spanish translation.

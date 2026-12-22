@@ -397,7 +397,7 @@ const WORKS = {
     meta:"50 chapters · English",defaultBook:"JUBILEES",
     versions:{charles:{label:"English — R. H. Charles (1917)",short:"Charles",lang:"English",
       files:["data/ancient-jubilees-charles.txt"],
-      source:"The Book of Jubilees, translated by R. H. Charles (1917), public domain in the USA. OCR via Internet Archive."}}},
+      source:"The Book of Jubilees, translated from the Ethiopic by R. H. Charles (1917), public domain in the USA. Primary text only: Prologue + 50 chapters; introduction, footnotes and indexes omitted. Sacred-texts.com transcription."}}},
   gnostic:{title:"Pistis Sophia",tradition:"Gnostic",glyph:"📜",
     blurb:"The great Gnostic gospel — the risen Jesus teaching the mysteries, and Sophia's fall and repentances.",
     meta:"English",defaultBook:"PISTIS",
