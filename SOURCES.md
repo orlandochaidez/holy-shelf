@@ -673,3 +673,10 @@ text only: 724 hymns, Books I-XX, 6,382 rows / ~150k words, chapter =
 hymn in sequence. Griffith commentary/preface/indexes omitted; hymns
 Griffith omitted (e.g. 2.20-23, 4.2, 7.3, 19.8) absent; Latin
 Kuntapa hymns (20.127-136) kept as printed. Deep links shift.
+
+## Atharvaveda en español — Dec 22, 2026 (app.js v198)
+In-house Spanish, row-parallel to rebuilt Griffith English: 6,382
+rows / ~158k words, 24 translator chunks, prefixes exact. Latin rows
+translated from Griffith's Latin and marked [en latín en Griffith:].
+All four Vedas now in Spanish on the shelf. Meaning-search index
+stale for Atharvaveda EN+ES until next rebuild.
