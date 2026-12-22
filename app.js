@@ -280,12 +280,13 @@ const WORKS = {
   egyptian:{
     title:"Egyptian Book of the Dead", tradition:"Egyptian", glyph:"𓂀",
     blurb:"The spells for coming forth by day — hymns, passwords, and the weighing of the heart before Osiris, buried with the dead for three thousand years.",
-    meta:"150 chapters · English",
+    meta:"186 chapters · English + Español",
     defaultBook:"DEAD",
     versions:{
       renouf:{label:"English — Renouf & Naville",short:"Renouf",lang:"English",
         files:["data/egyptian-book-of-the-dead-renouf.txt"],
-        source:"The Egyptian Book of the Dead, translated by P. Le Page Renouf, completed by E. Naville (1904), Project Gutenberg eBook #69566, public domain in the USA."}
+        source:"The Egyptian Book of the Dead, translated by P. Le Page Renouf, completed by E. Naville (1904), Project Gutenberg eBook #69566, public domain in the USA."},
+      spanish:{label:"Libro de los muertos — Español (nuestro)",short:"Muertos ES",lang:"Spanish",files:["data/egyptian-book-of-the-dead-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de Renouf y Naville (1904), asistida por IA."}
     }
   },
   mesopotamian:{
@@ -583,10 +584,11 @@ const WORKS = {
       source:"The Four Books, trans. James Legge (1861-1895), public domain. Primary text only; Legge's commentary omitted. Analects portion duplicates the separately shelved Analects (PG #3330). Ch. 1-20 Analects, 21 Great Learning, 22 Doctrine of the Mean, 23-36 Mencius."}}},
   odes:{title:"Book of Odes",tradition:"Confucian",glyph:"詩",
     blurb:"305 ancient Chinese songs — love, war, harvest, and kings — collected by Confucius' tradition as the oldest poetry in China.",
-    meta:"305 odes · Legge · English",defaultBook:"ODES",
+    meta:"305 odes · Legge · English + Español",defaultBook:"ODES",
     versions:{english:{label:"English (Legge)",short:"Legge",lang:"English",
       files:["data/confucian-book-of-odes-1.txt","data/confucian-book-of-odes-2.txt"],
-      source:"The Book of Odes (Shih King), trans. James Legge, Chinese Classics vol. IV, public domain. All 305 odes, primary text only; Legge's prolegomena, commentary, and indexes omitted. Transcription with modernized (pinyin) romanization of names."}}},
+      source:"The Book of Odes (Shih King), trans. James Legge, Chinese Classics vol. IV, public domain. All 305 odes, primary text only; Legge's prolegomena, commentary, and indexes omitted. Transcription with modernized (pinyin) romanization of names."},
+      spanish:{label:"Libro de las Odas — Español (nuestro)",short:"Odas ES",lang:"Spanish",files:["data/confucian-book-of-odes-spanish.txt"],source:"Traducción del Estante Sagrado desde el inglés de James Legge, asistida por IA."}}},
   adventist:{title:"Steps to Christ",tradition:"Seventh-day Adventist",glyph:"🌅",
     blurb:"Ellen G. White's best-loved book — the Adventist path to Jesus, Sabbath-keepers who expect His soon return.",
     meta:"13 chapters · English + Español",defaultBook:"STEPS",

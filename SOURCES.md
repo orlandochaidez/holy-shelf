@@ -577,3 +577,9 @@ of in-house Spanish translation.
 In-house Spanish, row-parallel to rebuilt Charles English: 1,293 rows,
 ~49.3k words, Prologue + 50 chapters. Clean Mexican Spanish, Spanish
 biblical name forms, Mastema kept, A.M. dates/brackets/daggers kept.
+
+## Libro egipcio de los muertos en español (2026-12-22, app.js v186)
+In-house Spanish, row-parallel to Renouf & Naville English: 2,355 rows,
+~59.3k words, 186 chapters (meta corrected from 150). Deceased's name
+kept as N; god names hispanized (Tot, Neftis, Amon), Egyptian terms
+(Amenta, Sebau, Tuat) kept. Clean Mexican Spanish.
