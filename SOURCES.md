@@ -589,3 +589,12 @@ In-house Spanish, row-parallel to Legge prose English: 1,444 rows,
 ~52.1k words, all 305 odes, title rows translated, pinyin names kept,
 Cielo for Heaven. Clean Mexican Spanish. Also corrects Egyptian meta
 back to 150 chapters (numbered to 186) from v186.
+
+## Chuang Tzu English rebuilt (2026-12-22, app.js v188)
+Shelved Giles text had translator footnotes interleaved as verses
+(3,580 rows, ~107k words). Rebuilt from Project Gutenberg #59709:
+33 chapters, 2,175 rows, ~85.3k words, primary text only; 1,005
+footnote paragraphs, 28 chapter arguments, and the index omitted;
+paragraphs broken by footnotes rejoined. Deep links shift. Rebuilt
+ahead of in-house Spanish translation (no clean public-domain
+Spanish edition found).

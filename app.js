@@ -137,7 +137,7 @@ const WORKS = {
         source:"Tao Te Ching (The Tao Teh King), translated by James Legge (Sacred Books of the East vol. XXXIX, 1891). Public domain in the USA, via Project Gutenberg eBook #216."},
       spanish:{label:"Tao Te Ching — Español",short:"Tao ES",files:["data/taoist-spanish.txt"],lang:"Spanish · 1916",source:"Tao Te Ching, trad. Edmundo Montagne (1916). Dominio público en EE. UU."},
       chuang:{label:"Chuang Tzu — Giles",short:"Chuang Tzu",files:["data/taoist-chuang-tzu-giles.txt"],lang:"English · 1889",
-        source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Translator arguments and footnote markers omitted; paragraphs are numbered as verses."}
+        source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Rebuilt Dec 22, 2026: translator arguments, footnotes, and index omitted; paragraphs broken by footnotes rejoined and numbered as verses."}
     }
   },
   mishnah:{
