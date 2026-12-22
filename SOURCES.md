@@ -572,3 +572,8 @@ Prologue (1:0) + 50 chapters, 1,293 verse rows, ~51.7k words, primary
 text only. Marginal A.M. dates kept inline; source verse-number typos
 corrected by sequence (3:23, 13:13). Deep links shift. Rebuilt ahead
 of in-house Spanish translation.
+
+## Libro de los Jubileos en español (2026-12-22, app.js v185)
+In-house Spanish, row-parallel to rebuilt Charles English: 1,293 rows,
+~49.3k words, Prologue + 50 chapters. Clean Mexican Spanish, Spanish
+biblical name forms, Mastema kept, A.M. dates/brackets/daggers kept.
