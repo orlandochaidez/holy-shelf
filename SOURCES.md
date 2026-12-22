@@ -545,3 +545,21 @@ rows + 127 index rows removed, 1,713 rows / ~175.5k words kept, word
 audit confirms only boilerplate/index removed; renumbered 25/chapter.
 No Spanish Paradise, no desync. Meaning-search index stale for both
 until next rebuild.
+
+## Meaning-search index rebuild (2026-12-22, app.js v183)
+Full rebuild via tools/build_meaning_index.py (script fixed: WORKS cut
+now finds the COMING array instead of a hardcoded line 710). Same
+parameters: ~200-word passages, Xenova/all-MiniLM-L6-v2 quantized,
+per-language centering, PCA 384->96 (71.4% variance), int8,
+gzip+base64 fragments in data/meaning/. One version per work per
+language; Talmud/Yerushalmi excluded; Hebrew/Arabic/German not
+indexed. 90,177 passages / 111 versions / ~20.86M words (was 89,911 /
+109 on 2026-12-18); index download 12.47MB b64 text (UI "~13 MB"
+unchanged). Now includes Dec 20-22 texts: Mullan Exercises English,
+Sutta Nipata clean EN + new ES, Confesiones XI-XIII, Prose Edda clean
+EN + new ES, Rigveda verse-split, Buddhist Legends vv.1-32, Book of
+Odes Legge prose, Paradise Vol I restored + Vol II cleaned. Test
+queries verified hits in Rigveda (Agni), Legends (Cakkhupala),
+Paradise Vol I (Anthony), Odes 1:1 (Guan-guan), Exercises,
+Confessions XI (time). Spanish remains weaker (English-trained model),
+disclosed in UI.

@@ -34,7 +34,8 @@ def load_works():
     import subprocess
     js = r'''
 const fs=require("fs");const src=fs.readFileSync(process.argv[1],"utf8").split("\n");
-eval(src.slice(0,710).join("\n")+";globalThis.__W=WORKS;");
+const cut=src.findIndex(l=>l.startsWith("const COMING"));
+eval(src.slice(0,cut).join("\n")+";globalThis.__W=WORKS;");
 const out={};for(const[id,w]of Object.entries(__W)){out[id]={title:w.title,tradition:w.tradition,versions:{}};
 for(const[vid,v]of Object.entries(w.versions)){out[id].versions[vid]={label:v.label,short:v.short,lang:v.lang,files:v.files||null,bookFiles:v.bookFiles?Object.values(v.bookFiles):null};
 if(v.spanish)out[id].versions["spanish"]={label:v.spanish.label,short:v.spanish.short,lang:v.spanish.lang,files:v.spanish.files,nestedIn:vid};}}
@@ -231,7 +232,7 @@ def main():
     vec_parts, vec_enc = write_parts("vec", q.tobytes())
     manifest = {"dim": DIM, "count": len(chunks), "meta": meta_parts,
                 "pca": "data/meaning/pca.b64.txt", "parts": vec_parts,
-                "model": "Xenova/all-MiniLM-L6-v2", "built": "2026-12-18"}
+                "model": "Xenova/all-MiniLM-L6-v2", "built": "2026-12-22"}
     with open(os.path.join(OUT, "manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
     total = meta_enc + pca_enc + vec_enc
