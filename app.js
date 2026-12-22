@@ -130,14 +130,15 @@ const WORKS = {
   taoist:{
     title:"Taoist Shelf", tradition:"Taoism", glyph:"☯",
     blurb:"The Tao Te Ching — 81 short chapters on the Way — and Chuang Tzu, the wild, funny, profound stories of the other great Taoist sage.",
-    meta:"Tao Te Ching 81 chapters · Chuang Tzu 33 chapters",
+    meta:"Tao Te Ching 81 chapters · Chuang Tzu 33 chapters · English + Español",
     defaultBook:"TAO",
     versions:{
       tao:{label:"Tao Te Ching — Legge",short:"Tao Te Ching",files:["data/taoist-tao-te-ching-legge.txt"],lang:"English · 1891",
         source:"Tao Te Ching (The Tao Teh King), translated by James Legge (Sacred Books of the East vol. XXXIX, 1891). Public domain in the USA, via Project Gutenberg eBook #216."},
       spanish:{label:"Tao Te Ching — Español",short:"Tao ES",files:["data/taoist-spanish.txt"],lang:"Spanish · 1916",source:"Tao Te Ching, trad. Edmundo Montagne (1916). Dominio público en EE. UU."},
       chuang:{label:"Chuang Tzu — Giles",short:"Chuang Tzu",files:["data/taoist-chuang-tzu-giles.txt"],lang:"English · 1889",
-        source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Rebuilt Dec 22, 2026: translator arguments, footnotes, and index omitted; paragraphs broken by footnotes rejoined and numbered as verses."}
+        source:"Chuang Tzu (Zhuangzi), translated by Herbert A. Giles (1889). Public domain in the USA, via Project Gutenberg eBook #59709. Rebuilt Dec 22, 2026: translator arguments, footnotes, and index omitted; paragraphs broken by footnotes rejoined and numbered as verses."},
+      chuangSpanish:{label:"Chuang Tzu — Español (nuestro)",short:"Chuang Tzu ES",lang:"Spanish",files:["data/taoist-chuang-tzu-spanish-1.txt","data/taoist-chuang-tzu-spanish-2.txt"],source:"Traducción del Estante Sagrado desde el inglés de Herbert A. Giles, asistida por IA. Nombres en la romanización Wade-Giles de Giles; TAO se conserva como en el inglés."}
     }
   },
   mishnah:{

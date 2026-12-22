@@ -598,3 +598,11 @@ footnote paragraphs, 28 chapter arguments, and the index omitted;
 paragraphs broken by footnotes rejoined. Deep links shift. Rebuilt
 ahead of in-house Spanish translation (no clean public-domain
 Spanish edition found).
+
+## Chuang Tzu en español (2026-12-22, app.js v189)
+In-house Spanish, row-parallel to rebuilt Giles English: 2,175 rows,
+~86.1k words, 33 chapters, split in two files. Clean Mexican Spanish;
+Giles Wade-Giles names kept with diacritics, Confucio/Mencio, TAO kept
+as in the English (never Dao, consistent with shelf Tao), Dios/Cielo/
+Sabio, li kept. No clean public-domain Spanish edition found (modern
+editions are in copyright or CC BY-NC-SA AI-assisted).
