@@ -637,3 +637,12 @@ source verse numbers are misprinted/merged, so row numbers may differ
 from standard numbering in places. Deep links shift. Rebuilt ahead of
 in-house Spanish translation (no clean public-domain Spanish edition
 found; modern ones in copyright or AI-assisted).
+
+## Yajurveda en español (2026-12-22, app.js v193)
+In-house Spanish, row-parallel to rebuilt Griffith English: 1,960
+rows, ~67.8k words, 40 books, single file (424KB). Clean Mexican
+Spanish; Griffith name forms kept (Agni, Indra, Soma, Savitar, Pûshan,
+Sûrya, Vâyu, Asvins, Prajâpati), Dios/los dioses, Cielo, el
+Sacrificante, oblación, ¡Salve!. No clean public-domain Spanish edition
+found. Second Veda in Spanish on the shelf. Meaning-search index stale
+for Yajurveda ES + rebuilt English until next rebuild.
