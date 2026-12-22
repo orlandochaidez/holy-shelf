@@ -680,3 +680,14 @@ rows / ~158k words, 24 translator chunks, prefixes exact. Latin rows
 translated from Griffith's Latin and marked [en latín en Griffith:].
 All four Vedas now in Spanish on the shelf. Meaning-search index
 stale for Atharvaveda EN+ES until next rebuild.
+
+## Confucian Four Books en español — Dec 22, 2026 (app.js v199)
+In-house Spanish, row-parallel to shelved Legge English (verified
+clean primary text, rebuilt Dec 17): 2,023 rows / ~105k words, 17
+translator chunks, prefixes exact. Scope: ch. 1-20 Analects (duplicates
+separately shelved Analects/Analectas), 21 Great Learning, 22 Doctrine
+of the Mean, 23-36 Mencius. No clean PD Spanish edition (Pérez Arroyo
+1981 and Bergua in copyright). Glossary: Confucio, Mencio, el Maestro,
+hombre superior (junzi), Cielo (Tian), benevolencia, rectitud, reglas
+de la propiedad, piedad filial; Legge Wade-Giles names kept. Meaning-
+search index stale for Four Books ES until next rebuild.
