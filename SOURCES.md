@@ -524,3 +524,24 @@ above. No Spanish Rigveda on shelf, so no desync. Meaning-search index
 still holds pre-split passages until next rebuild.
 
 - Buddhist Legends vv.1–32 restored 2026-12-21: Burlingame Part 1 (Harvard Oriental Series 28, Books 1–2 Yamaka/Appamada vaggas), IA buddhistlegends01budd djvu OCR; running heads/page numbers stripped, 1,000 rows / ~80k words prepended, 6 title-page OCR-garble rows at old head removed, all 4,776 rows renumbered 40/chapter (deep links shift; v.33 now at LEGENDS 26:1). Now complete Dhammapada vv.1–423.
+
+## Book of Odes + Paradise of the Fathers cleanup (2026-12-22, app.js v182)
+Odes rebuilt: shelved files were Legge's 1876 metrical version IA OCR —
+3,395 rows / ~133k words with ~16% prolegomena, interleaved commentary,
+OCR garble, and index tails (ODES ch. 110-136). Replaced with Legge's
+Chinese Classics vol. IV prose translation, all 305 odes primary text
+only (transcription via wengu.tartarie.com, modernized pinyin names):
+1,444 rows (305 ode chapters, title row + 1,139 stanza rows) / ~56.7k
+words. No Spanish Odes on shelf, no desync. Deep links shift (chapters
+are now ode numbers).
+Paradise: audit found index tails (~244 rows); deeper check found the
+shelved "Volume I" was a duplicate scan of Volume II (both were the
+Counsels, sayings 1-706 + index) and real Volume I was missing.
+Volume I restored from IA ParadiseOfTheHolyFathersV1 (Budge 1907):
+Life of St. Anthony + Histories of the Holy Men, 1,936 rows / ~192k
+words, preface/introduction/contents omitted, running heads and Google
+boilerplate stripped. Volume II cleaned in place: 15 boilerplate/title
+rows + 127 index rows removed, 1,713 rows / ~175.5k words kept, word
+audit confirms only boilerplate/index removed; renumbered 25/chapter.
+No Spanish Paradise, no desync. Meaning-search index stale for both
+until next rebuild.
