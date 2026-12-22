@@ -616,3 +616,12 @@ verses, primary text only; decade/hymn headings kept as rows. A few
 source numbering quirks kept as printed. Deep links shift. Rebuilt
 ahead of in-house Spanish translation (no clean public-domain
 Spanish edition found).
+
+## Samaveda en español (2026-12-22, app.js v191)
+In-house Spanish, row-parallel to rebuilt Griffith English: 2,292
+rows, ~44.3k words, 34 chapters, 1,799 verses, single file. Clean
+Mexican Spanish; Griffith name forms kept (Agni, Indra, Soma,
+Pavamana, Indu, Asvins), Dios/dioses, Cielo, Aurora, vacas. No clean
+public-domain Spanish edition found. First Veda in Spanish on the
+shelf. Meaning-search index stale for Samaveda ES + rebuilt English
+until next rebuild.
