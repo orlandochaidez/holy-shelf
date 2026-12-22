@@ -424,7 +424,7 @@ const WORKS = {
     meta:"40 books · English",defaultBook:"YAJUR",
     versions:{griffith:{label:"English — R. T. H. Griffith (1899)",short:"Griffith",lang:"English",
       files:["data/hindu-yajurveda-griffith.txt"],
-      source:"The Texts of the White Yajurveda, translated by Ralph T. H. Griffith (1899), public domain. OCR via Internet Archive; cleaned Dec 14, 2026: IA HTML block, index and errata removed, rows renumbered."}}},
+      source:"The Texts of the White Yajurveda, translated by Ralph T. H. Griffith (1899), public domain. Rebuilt Dec 22, 2026 from the sacred-texts transcription, primary text only (preface, contents and commentary omitted): 40 books, 1,960 rows. Chapter = book; Griffith passed over some verses (e.g. Book 23 vv.20-31) and a few source verse numbers are misprinted, so row numbers may differ from standard numbering in places."}}},
   samaveda:{title:"Samaveda",tradition:"Hinduism",glyph:"🕉",
     blurb:"The Veda of Holy Songs — hymns chanted at the Soma sacrifice, mostly from the Rigveda rearranged for singing.",
     meta:"English + Español",defaultBook:"SAMA",

@@ -625,3 +625,15 @@ Pavamana, Indu, Asvins), Dios/dioses, Cielo, Aurora, vacas. No clean
 public-domain Spanish edition found. First Veda in Spanish on the
 shelf. Meaning-search index stale for Samaveda ES + rebuilt English
 until next rebuild.
+
+## Yajurveda English rebuilt (2026-12-22, app.js v192)
+Shelved Griffith text was IA OCR with contents, preface, introduction
+and commentary interleaved as verses (3,914 rows, ~119.7k words, 98
+synthetic chapters). Rebuilt from the sacred-texts transcription (via
+Good Works Library mirror), primary text only: 40 books, 1,960 rows,
+~62.7k words. Chapter = book, verse = row in sequence; Griffith passed
+over some verses (e.g. Book 23 vv.20-31, dotted in source) and a few
+source verse numbers are misprinted/merged, so row numbers may differ
+from standard numbering in places. Deep links shift. Rebuilt ahead of
+in-house Spanish translation (no clean public-domain Spanish edition
+found; modern ones in copyright or AI-assisted).
