@@ -648,3 +648,5 @@ found. Second Veda in Spanish on the shelf. Meaning-search index stale
 for Yajurveda ES + rebuilt English until next rebuild.
 
 - Pistis Sophia English split Dec 22, 2026: 207 mega-rows (avg 472 words, synthetic 40-row chapters) rebuilt from PG #76266 Horner primary text — five documents as chapters, 1,426 paragraph/sentence-group rows, max 110 words, ~97.7k words conserved; introduction, indexes, footnote 114 omitted; manuscript page markers kept. Deep links shift.
+
+- Pistis Sophia en español Dec 22, 2026: in-house translation from Horner 1924 (no clean public-domain Spanish edition; García Bazán 2007 in copyright), 1,426 rows / ~87.4k words row-parallel across the five documents, split in two files. Glossary: Pistis Sophia kept, eones, Tesoro de la Luz, Primer Misterio, Gobernantes, Caos, Jesús, María Magdalena; manuscript markers kept.
