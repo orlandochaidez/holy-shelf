@@ -606,3 +606,13 @@ Giles Wade-Giles names kept with diacritics, Confucio/Mencio, TAO kept
 as in the English (never Dao, consistent with shelf Tao), Dios/Cielo/
 Sabio, li kept. No clean public-domain Spanish edition found (modern
 editions are in copyright or CC BY-NC-SA AI-assisted).
+
+## Samaveda English rebuilt (2026-12-22, app.js v190)
+Shelved Griffith text was IA OCR with preface and footnotes
+interleaved as verses (2,876 rows, ~72.7k words, verses truncated).
+Rebuilt from the sacred-texts transcription: 34 chapters (Part I
+Books I-VI, Part II Books I-IX), 2,292 rows, ~42.5k words, 1,799
+verses, primary text only; decade/hymn headings kept as rows. A few
+source numbering quirks kept as printed. Deep links shift. Rebuilt
+ahead of in-house Spanish translation (no clean public-domain
+Spanish edition found).

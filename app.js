@@ -430,7 +430,7 @@ const WORKS = {
     meta:"English",defaultBook:"SAMA",
     versions:{griffith:{label:"English — R. T. H. Griffith (1893)",short:"Griffith",lang:"English",
       files:["data/hindu-samaveda-griffith.txt"],
-      source:"The Hymns of the Samaveda, translated by Ralph T. H. Griffith (1893), public domain. OCR via Internet Archive; cleaned Dec 14, 2026: IA HTML block, index and errata removed, rows renumbered."}}},
+      source:"The Hymns of the Samaveda, translated by Ralph T. H. Griffith (1893), public domain. Rebuilt Dec 22, 2026 from the sacred-texts transcription, primary text only (preface and commentary omitted): 34 chapters, 1,799 verses; decade/hymn headings kept as rows."}}},
   legends:{title:"Buddhist Legends",tradition:"Buddhism",glyph:"📿",
     blurb:"The stories behind every Dhammapada verse — the Buddha, Mara, mustard seeds and murdered monks.",
     meta:"Dhammapada vv. 1–423 complete · English",defaultBook:"LEGENDS",
