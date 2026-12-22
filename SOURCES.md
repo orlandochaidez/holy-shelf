@@ -580,6 +580,12 @@ biblical name forms, Mastema kept, A.M. dates/brackets/daggers kept.
 
 ## Libro egipcio de los muertos en español (2026-12-22, app.js v186)
 In-house Spanish, row-parallel to Renouf & Naville English: 2,355 rows,
-~59.3k words, 186 chapters (meta corrected from 150). Deceased's name
+~59.3k words, 150 chapters (numbered to 186). Deceased's name
 kept as N; god names hispanized (Tot, Neftis, Amon), Egyptian terms
 (Amenta, Sebau, Tuat) kept. Clean Mexican Spanish.
+
+## Libro de las Odas en español (2026-12-22, app.js v187)
+In-house Spanish, row-parallel to Legge prose English: 1,444 rows,
+~52.1k words, all 305 odes, title rows translated, pinyin names kept,
+Cielo for Heaven. Clean Mexican Spanish. Also corrects Egyptian meta
+back to 150 chapters (numbered to 186) from v186.

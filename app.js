@@ -280,7 +280,7 @@ const WORKS = {
   egyptian:{
     title:"Egyptian Book of the Dead", tradition:"Egyptian", glyph:"𓂀",
     blurb:"The spells for coming forth by day — hymns, passwords, and the weighing of the heart before Osiris, buried with the dead for three thousand years.",
-    meta:"186 chapters · English + Español",
+    meta:"150 chapters · English + Español",
     defaultBook:"DEAD",
     versions:{
       renouf:{label:"English — Renouf & Naville",short:"Renouf",lang:"English",
