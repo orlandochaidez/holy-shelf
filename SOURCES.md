@@ -646,3 +646,5 @@ Sûrya, Vâyu, Asvins, Prajâpati), Dios/los dioses, Cielo, el
 Sacrificante, oblación, ¡Salve!. No clean public-domain Spanish edition
 found. Second Veda in Spanish on the shelf. Meaning-search index stale
 for Yajurveda ES + rebuilt English until next rebuild.
+
+- Pistis Sophia English split Dec 22, 2026: 207 mega-rows (avg 472 words, synthetic 40-row chapters) rebuilt from PG #76266 Horner primary text — five documents as chapters, 1,426 paragraph/sentence-group rows, max 110 words, ~97.7k words conserved; introduction, indexes, footnote 114 omitted; manuscript page markers kept. Deep links shift.
