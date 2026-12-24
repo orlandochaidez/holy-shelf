@@ -849,3 +849,16 @@ files data/occult-picatrix-1/2.txt. Modern scholarly English translations
 (Attrell & Porreca 2019; Greer & Warnock 2011) are in copyright, not used.
 Agrippa Three Books was not shelved in this batch.
 Spanish stubs only for all four. Meaning-search index stale until rebuild.
+
+## Testament of Solomon (Dec 24, 2026, app.js v214)
+The Testament of Solomon, translated by F. C. Conybeare, Jewish Quarterly
+Review 11 (October 1898), pp. 15-45, from the Greek text of the Paris
+codex as printed by Fleck (Wissenschaftliche Reise, 1837). Public domain
+(Conybeare d. 1924); proofread transcription via Wikisource
+(The Testament of Solomon, djvu pages 15-45). Primary text only:
+Conybeare's introductory remarks (pp. 1-14) and footnotes omitted.
+Complete: 130 numbered sections = shelf chapters, 133 rows, ~12.5k words,
+file data/jewish-testament-of-solomon-conybeare.txt. Pseudepigraphon:
+not by Solomon; present form usually dated to the early centuries CE,
+with Christian touches over older Jewish Solomon traditions. Spanish
+stub only. Meaning-search index stale for these rows until next rebuild.
