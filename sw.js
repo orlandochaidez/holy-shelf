@@ -64,7 +64,8 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE).then((cache) => cache.put(req, copy));
         }
         return res;
-      }).catch(() => caches.match(req).then((hit) => hit || caches.match("./")))
+      }).catch(() => caches.match(req, { ignoreSearch: true })
+        .then((hit) => hit || caches.match("./")))
     );
   }
   // everything else: default network handling
