@@ -465,7 +465,7 @@ const WORKS = {
     meta:"7 suttas · English",defaultBook:"SUTTAS",
     versions:{rhysdavids:{label:"English — T. W. Rhys Davids (1881)",short:"Rhys Davids",lang:"English",
       files:["data/buddhist-suttas-rhysdavids.txt"],
-      source:"Buddhist Suttas, translated by T. W. Rhys Davids (1881), Sacred Books of the East XI, public domain. OCR via Internet Archive; cleaned Dec 14, 2026: IA HTML, index and publisher catalogue removed, rows renumbered."}}},
+      source:"Buddhist Suttas, translated by T. W. Rhys Davids (1881), Sacred Books of the East XI, public domain. Rebuilt Dec 23, 2026 from the sacred-texts.com transcription; translator introductions, footnotes and addenda omitted, primary text only. Seven suttas in fifteen chapters."}}},
   jataka:{title:"Jataka Tales",tradition:"Buddhism",glyph:"🐘",
     blurb:"Stories of the Buddha's former births — as a monkey king, a golden deer, a selfless hare.",
     meta:"Vols. 1–2 · English",defaultBook:"JATAKA",
