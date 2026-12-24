@@ -731,3 +731,8 @@ Shelved Rhys Davids (1881, SBE XI) was IA OCR with translator introductions, foo
 
 ## Suttas en español (Dec 23, 2026, app.js v206)
 In-house Spanish translation from Rhys Davids (1881), AI-assisted, row-parallel to rebuilt English: 1,336 rows / ~53.1k words, single file. No clean public-domain Spanish edition (Bosque Theravada © 2008–2010, Trotta 2022 in copyright).
+
+## Sefer Yetzirah + Sefer ha-Bahir (Dec 24, 2026, app.js v207)
+Kabbalah roots, Judaism tradition beside the Zohar.
+- **Sefer Yetzirah** — English: Sefaria Community Translation (CC0) via Sefaria, complete 6 chapters / 48 mishnayot / ~2.9k words, translator footnotes stripped (primary text only). Kalisch 1877 on Sefaria is chapter 1 only; Westcott 1887 is paraphrastic. Hebrew: Warsaw 1884 edition, public domain, via Sefaria, aligned.
+- **Sefer ha-Bahir** — No complete lawful English: Kaplan 1979 in copyright; Sefaria Community Translation (CC0) partial and offset (ends ~siman 88, variant notes shelved as simanim). English is our own translation from the Hebrew (Torat Emet text via Sefaria, public domain), AI-assisted, complete 200 simanim / ~27.2k words, shelf chapter = siman. Hebrew shelved aligned.
