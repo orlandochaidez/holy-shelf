@@ -1003,3 +1003,25 @@ New tradition "Greek" (ES "Griego"). Spanish stubs (ES_WORKS) for all seven.
 Remaining Greek candidates: more Plato (Laws, Phaedrus, Gorgias,
 Parmenides), Aristotle Politics/Poetics, Proclus, Epictetus Discourses,
 Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
+
+## Roman pack (Dec 24, 2026, v219)
+- Boethius — Consolation of Philosophy: H. R. James (1897), PD,
+  PG #14328. 5 books, 39 prose + 39 songs, 1,520 rows/~39.2k words.
+  File data/roman-boethius-consolation.txt.
+- Cicero — On the Nature of the Gods: Yonge (1853), PD, PG #14988.
+  Books I-III complete, 446 rows/~53k words.
+  File data/roman-cicero-nature-of-gods.txt.
+- Cicero — On Divination: Yonge (1853), PD, IA scan
+  treatisescicero00ciceuoft via cleaned transcription, spot-checked.
+  Books I-II complete, 451 rows/~48.1k words.
+  File data/roman-cicero-divination.txt.
+- Virgil — Aeneid: Dryden (1697), PD, PG #228. 12 books,
+  13,702 verse lines, 897 rows/~106.3k words.
+  Files data/roman-virgil-aeneid-1..2.txt.
+- Apuleius — Golden Ass: Adlington (1566/1639), PD, PG #1666.
+  11 books complete incl. Cupid & Psyche + Isis initiation,
+  244 rows/~78.9k words, Tudor spelling kept.
+  File data/roman-apuleius-golden-ass.txt.
+- Ovid — Metamorphoses: Riley prose (1851/1893), PD,
+  PG #21765 + #26073. 15 books complete, 801 rows/~152.1k words.
+  Files data/roman-ovid-metamorphoses-1..2.txt.
