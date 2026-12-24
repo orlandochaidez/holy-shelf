@@ -728,3 +728,6 @@ Addenda Volumes I–III complete — 80 simanim with source text (Vol. I siman 2
 
 ## Buddhist Suttas English rebuilt (Dec 23, 2026, app.js v205)
 Shelved Rhys Davids (1881, SBE XI) was IA OCR with translator introductions, footnotes and addenda shelved as verses. Rebuilt primary text only from the sacred-texts.com transcription (BuddhaDust mirror): seven suttas in fifteen chapters, 1,336 rows / ~54.9k words. Deep links shift.
+
+## Suttas en español (Dec 23, 2026, app.js v206)
+In-house Spanish translation from Rhys Davids (1881), AI-assisted, row-parallel to rebuilt English: 1,336 rows / ~53.1k words, single file. No clean public-domain Spanish edition (Bosque Theravada © 2008–2010, Trotta 2022 in copyright).
