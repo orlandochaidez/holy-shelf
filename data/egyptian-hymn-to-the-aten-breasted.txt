@@ -1,0 +1,155 @@
+# The Great Hymn to the Aten (Aton), translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (Charles Scribner's Sons, New York, 1912), pp. 324-328. Public domain in the United States (published 1912). Source scan: archive.org/details/developmentofrel00breauoft. Breasted's earlier rendering in his History of Egypt (1905) and Ancient Records of Egypt, vol. II (1906) differs in places; this is his revised 1912 text, based on Norman de Garis Davies, The Rock Tombs of El Amarna, vol. VI (1908), pl. xxix — the long hymn inscribed in the tomb of Ay at Amarna (reign of Akhenaten, 14th century BCE). Later translations (e.g. Lichtheim 1976) are in copyright and were not used.
+# Completeness: the complete hymn as Breasted prints it, in his eleven strophes. The strophe divisions and their titles are Breasted's editorial additions, not in the original (his own note, p. 324), kept here as chapter headings. The tomb text is damaged — Breasted notes about a third had perished, the lost portion known from an inaccurate 1883 copy — so his bracketed restorations, parentheses and ellipses are kept as printed. His footnotes are omitted. Spellings Aton, Ikhnaton, Nofretete are Breasted's.
+# Scheme: ATEN C:V; C=1-11 Breasted's strophes in order, V=1 bracketed strophe title, V>=2 one printed verse line per row.
+ATEN 1:1 [Universal Splendor and Power of Aton]
+ATEN 1:2 Thy dawning is beautiful in the horizon of the sky,
+ATEN 1:3 O living Aton, Beginning of life!
+ATEN 1:4 When thou risest in the eastern horizon,
+ATEN 1:5 Thou fillest every land with thy beauty.
+ATEN 1:6 Thou art beautiful, great, glittering, high above every land,
+ATEN 1:7 Thy rays, they encompass the lands, even all that thou hast made.
+ATEN 1:8 Thou art Re, and thou carriest them all away captive;
+ATEN 1:9 Thou bindest them by thy love.
+ATEN 1:10 Though thou art far away, thy rays are upon earth;
+ATEN 1:11 Though thou art on high, thy footprints are the day.
+ATEN 2:1 [Night]
+ATEN 2:2 When thou settest in the western horizon of the sky,
+ATEN 2:3 The earth is in darkness like the dead;
+ATEN 2:4 They sleep in their chambers,
+ATEN 2:5 Their heads are wrapped up,
+ATEN 2:6 Their nostrils are stopped,
+ATEN 2:7 And none seeth the other,
+ATEN 2:8 While all their things are stolen
+ATEN 2:9 Which are under their heads,
+ATEN 2:10 And they know it not.
+ATEN 2:11 Every lion cometh forth from his den,
+ATEN 2:12 All serpents, they sting.
+ATEN 2:13 Darkness . . .
+ATEN 2:14 The world is in silence,
+ATEN 2:15 He that made them resteth in his horizon.
+ATEN 3:1 [Day and Man]
+ATEN 3:2 Bright is the earth when thou risest in the horizon.
+ATEN 3:3 When thou shinest as Aton by day
+ATEN 3:4 Thou drivest away the darkness.
+ATEN 3:5 When thou sendest forth thy rays,
+ATEN 3:6 The Two Lands (Egypt) are in daily festivity,
+ATEN 3:7 Awake and standing upon their feet
+ATEN 3:8 When thou hast raised them up.
+ATEN 3:9 Their limbs bathed, they take their clothing,
+ATEN 3:10 Their arms uplifted in adoration to thy dawning.
+ATEN 3:11 (Then) in all the world they do their work.
+ATEN 4:1 [Day and the Animals and Plants]
+ATEN 4:2 All cattle rest upon their pasturage,
+ATEN 4:3 The trees and the plants flourish,
+ATEN 4:4 The birds flutter in their marshes,
+ATEN 4:5 Their wings uplifted in adoration to thee.
+ATEN 4:6 All the sheep dance upon their feet,
+ATEN 4:7 All winged things fly,
+ATEN 4:8 They live when thou hast shone upon them.
+ATEN 5:1 [Day and the Waters]
+ATEN 5:2 The barques sail up-stream and down-stream alike.
+ATEN 5:3 Every highway is open because thou dawnest.
+ATEN 5:4 The fish in the river leap up before thee.
+ATEN 5:5 Thy rays are in the midst of the great green sea.
+ATEN 6:1 [Creation of Man]
+ATEN 6:2 Creator of the germ in woman,
+ATEN 6:3 Maker of seed in man,
+ATEN 6:4 Giving life to the son in the body of his mother,
+ATEN 6:5 Soothing him that he may not weep,
+ATEN 6:6 Nurse (even) in the womb,
+ATEN 6:7 Giver of breath to animate every one that he maketh!
+ATEN 6:8 When he cometh forth from the body . . . on the day of his birth,
+ATEN 6:9 Thou openest his mouth in speech,
+ATEN 6:10 Thou suppliest his necessities.
+ATEN 7:1 [Creation of Animals]
+ATEN 7:2 When the fledgling in the egg chirps in the shell,
+ATEN 7:3 Thou givest him breath therein to preserve him alive.
+ATEN 7:4 When thou hast [brought him together],
+ATEN 7:5 To (the point of) bursting it in the egg,
+ATEN 7:6 He cometh forth from the egg
+ATEN 7:7 To chirp [with all his might].
+ATEN 7:8 He goeth about upon his two feet
+ATEN 7:9 When he hath come forth therefrom.
+ATEN 8:1 [The Whole Creation]
+ATEN 8:2 How manifold are thy works!
+ATEN 8:3 They are hidden from before (us),
+ATEN 8:4 O sole God, whose powers no other possesseth.
+ATEN 8:5 Thou didst create the earth according to thy heart
+ATEN 8:6 While thou wast alone:
+ATEN 8:7 Men, all cattle large and small,
+ATEN 8:8 All that are upon the earth,
+ATEN 8:9 That go about upon their feet;
+ATEN 8:10 [All] that are on high,
+ATEN 8:11 That fly with their wings.
+ATEN 8:12 The foreign countries, Syria and Kush,
+ATEN 8:13 The land of Egypt;
+ATEN 8:14 Thou settest every man into his place,
+ATEN 8:15 Thou suppliest their necessities.
+ATEN 8:16 Every one has his possessions,
+ATEN 8:17 And his days are reckoned.
+ATEN 8:18 The tongues are divers in speech,
+ATEN 8:19 Their forms likewise and their skins are distinguished.
+ATEN 8:20 (For) thou makest different the strangers.
+ATEN 9:1 [Watering the Earth in Egypt and Abroad]
+ATEN 9:2 Thou makest the Nile in the Nether World,
+ATEN 9:3 Thou bringest it as thou desirest,
+ATEN 9:4 To preserve alive the people.
+ATEN 9:5 For thou hast made them for thyself,
+ATEN 9:6 The lord of them all, resting among them;
+ATEN 9:7 Thou lord of every land, who risest for them,
+ATEN 9:8 Thou Sun of day, great in majesty.
+ATEN 9:9 All the distant countries,
+ATEN 9:10 Thou makest (also) their life,
+ATEN 9:11 Thou hast set a Nile in the sky;
+ATEN 9:12 When it falleth for them,
+ATEN 9:13 It maketh waves upon the mountains,
+ATEN 9:14 Like the great green sea,
+ATEN 9:15 Watering their fields in their towns.
+ATEN 9:16 How excellent are thy designs, O lord of eternity!
+ATEN 9:17 There is a Nile in the sky for the strangers
+ATEN 9:18 And for the cattle of every country that go upon their feet.
+ATEN 9:19 (But) the Nile, it cometh from the Nether World for Egypt.
+ATEN 10:1 [The Seasons]
+ATEN 10:2 Thy rays nourish every garden;
+ATEN 10:3 When thou risest they live,
+ATEN 10:4 They grow by thee.
+ATEN 10:5 Thou makest the seasons
+ATEN 10:6 In order to create all thy work:
+ATEN 10:7 Winter to bring them coolness,
+ATEN 10:8 And heat [that they may taste] thee.
+ATEN 10:9 Thou didst make the distant sky to rise therein,
+ATEN 10:10 In order to behold all that thou hast made,
+ATEN 10:11 Thou alone, shining in thy form as living Aton,
+ATEN 10:12 Dawning, glittering, going afar and returning.
+ATEN 10:13 Thou makest millions of forms
+ATEN 10:14 Through thyself alone;
+ATEN 10:15 Cities, towns, and tribes, highways and rivers.
+ATEN 10:16 All eyes see thee before them,
+ATEN 10:17 For thou art Aton of the day over the earth.
+ATEN 11:1 [Revelation to the King]
+ATEN 11:2 Thou art in my heart,
+ATEN 11:3 There is no other that knoweth thee
+ATEN 11:4 Save thy son Ikhnaton.
+ATEN 11:5 Thou hast made him wise
+ATEN 11:6 In thy designs and in thy might.
+ATEN 11:7 The world is in thy hand,
+ATEN 11:8 Even as thou hast made them.
+ATEN 11:9 When thou hast risen they live,
+ATEN 11:10 When thou settest they die;
+ATEN 11:11 For thou art length of life of thyself,
+ATEN 11:12 Men live through thee,
+ATEN 11:13 While (their) eyes are upon thy beauty
+ATEN 11:14 Until thou settest.
+ATEN 11:15 All labor is put away
+ATEN 11:16 When thou settest in the west.
+ATEN 11:17 Thou didst establish the world,
+ATEN 11:18 And raise them up for thy son,
+ATEN 11:19 Who came forth from thy limbs,
+ATEN 11:20 The king of Upper and Lower Egypt,
+ATEN 11:21 Living in Truth, Lord of the Two Lands,
+ATEN 11:22 Nefer-khepru-Re, Wan-Re (Ikhnaton),
+ATEN 11:23 Son of Re, living in Truth, lord of diadems,
+ATEN 11:24 Ikhnaton, whose life is long;
+ATEN 11:25 (And for) the chief royal wife, his beloved,
+ATEN 11:26 Mistress of the Two Lands, Nefer-nefru-Aton, Nofretete,
+ATEN 11:27 Living and flourishing for ever and ever.

@@ -1,0 +1,564 @@
+# The Instruction of Amenemope (Amen-em-apt), translated by E. A. Wallis Budge, The Teaching of Amen-em-apt, Son of Kanekht (Martin Hopkinson, London, 1924), pp. 140-179. Public domain in the United States (published 1924, before 1930; Budge died 1934). This is Budge's fuller second rendering: his first, pioneer translation appeared in the British Museum facsimile of Papyrus 10474 in 1923, and H. O. Lange's Danish/German edition followed in 1925. Source scan: archive.org/details/teachingofamenem0000eawa, OCR corrected against the printed pages. Budge's introduction, hieroglyphic transcript, roman-numeral subsection markers and footnotes are omitted; his bracketed restorations, parenthetical glosses and "(?)" doubtful readings are kept.
+# Completeness and caveats: complete as Budge prints it — prologue with the author's titles (his lines 1-45), the thirty chapters (lines 46-550), and the scribal colophon (line 551). Budge was the text's first translator and is now outdated: many renderings have been superseded (Griffith 1926; Lichtheim 1976, in copyright and not used), and his spellings (Amen-em-apt, Ka-nekht, Utchat, Aakhu) are kept as printed. Budge's line numbering occasionally counts a chapter or section heading, so a few numbers (e.g. 63, 81) have no text row; the text itself is continuous.
+# Scheme: AMENEMOPE C:V; C=0 prologue, C=1-30 the thirty chapters; V=1 bracketed chapter heading, V>=2 row per Budge line, his line number retained at the start of each row. Bracketed rows without a number are Budge's editorial headings.
+AMENEMOPE 0:1 [Prologue — title, object, and the titles of Amen-em-apt]
+AMENEMOPE 0:2 [The title of the work and its object]
+AMENEMOPE 0:3 1. (Col. I). THE BEGINNING OF THE TEACHING CONCERNING LIFE (i.e., of how to live),
+AMENEMOPE 0:4 2. [and of] the testimonies (or, admonitions) of (i.e., which lead to) safe conduct,
+AMENEMOPE 0:5 3. [and of] the directions for behaviour set forth by the Agaotu (i.e., the high officials who had the privilege of entering the council chambers of kings and governors),
+AMENEMOPE 0:6 4. [and of] the commandments of the SMERU (i.e., the friends [of the king], or high officers of state). [This Teaching and the precepts contained therein will enable a man]
+AMENEMOPE 0:7 5. to know how to return a suitable answer to him that has spoken to him,
+AMENEMOPE 0:8 6. [and] to carry back a [satisfactory] report to the man who has despatched him on a mission,
+AMENEMOPE 0:9 7. [and] will make him to follow a straight course on the roads of life,
+AMENEMOPE 0:10 8. [and] will enable him to maintain his position of safety upon the earth,
+AMENEMOPE 0:11 9. [and] will cause his heart to descend (or, enter) its case,
+AMENEMOPE 0:12 10. [and] make him steer his course away from evil (or, the evil one),
+AMENEMOPE 0:13 11. [and] make him to deliver himself from the mouth of the common folk (?)
+AMENEMOPE 0:14 12. [and] to be applauded by the mouth of men of understanding.
+AMENEMOPE 0:15 [AMEN-EM-APT AND HIS TITLES.]
+AMENEMOPE 0:16 [This Teaching was]
+AMENEMOPE 0:17 13. made (i.e., written) by the Director of the Crops, who was highly skilled and experienced in his profession,
+AMENEMOPE 0:18 14. Scribe of the grain? of Upper and Lower Egypt,
+AMENEMOPE 0:19 15. Overseer of the barley crops, heaping up the grain to overflowing in the divine granary (or, granary of the god),
+AMENEMOPE 0:20 16. Officer in chief in charge of the harvests of his lord,
+AMENEMOPE 0:21 17. Registrary of the arable lands [and] of the coming in of the gifts (or, offerings) as ordered by the Law
+AMENEMOPE 0:22 18. in (?) the Great Name of His Majesty,
+AMENEMOPE 0:23 19. Custodian (?) of the funerary memorials on the boundaries of the Aakhut (i.e., of the ancestral spirits whose bodies were buried in a special quarter of the necropolis, or merely the blessed dead in general).
+AMENEMOPE 0:24 20. (Col. II). Defender of the King in his edicts of government,
+AMENEMOPE 0:25 21. Performer of the office of deputy (Wazir?) of Kam (Egypt),
+AMENEMOPE 0:26 22. Scribe of the various grains [that formed] the divine offerings of all the gods,
+AMENEMOPE 0:27 23. Allotter of farms to the peasants [who wished to become tenants on the royal estates],
+AMENEMOPE 0:28 24. Overseer of the barley crops, Purveyor of supplies of grain,
+AMENEMOPE 0:29 25. Supplier of the Ahat (palace or tomb?) with stores of barley,
+AMENEMOPE 0:30 26. GER MAA? of the town of Teni and of the town of Nifu-ur,
+AMENEMOPE 0:31 27. Reporter of the town of Apu (Panopolis),
+AMENEMOPE 0:32 28. Master of the Necropolis by the town Amentt [and] of the town of Sen,’
+AMENEMOPE 0:33 29. Master of the sanctuary (?) of Abydos,
+AMENEMOPE 0:34 30. AMEN-EM-APT, THE SON OF Ka-NEKHT,
+AMENEMOPE 0:35 31. whose word is truth, of Nifu-ur.
+AMENEMOPE 0:36 32. His son is the little one? (youngest?) of his children.
+AMENEMOPE 0:37 33. Overseer of the mysteries of the god Menti (?)? in the character of Ka-mut-f (i.e., the “‘ Bull or husband of his mother ’’).
+AMENEMOPE 0:38 34. He is the man of least account among his relatives [and acquaintances],
+AMENEMOPE 0:39 35. Inductor of Un-Nefer,
+AMENEMOPE 0:40 36. Inductor of Horus upon the throne of his father,
+AMENEMOPE 0:41 37. Watcher (?)’ who is in his holy shrine.
+AMENEMOPE 0:42 38. [Text mutilated. ]
+AMENEMOPE 0:43 39. (Col.II1). Surveyor of the Mother of the God.
+AMENEMOPE 0:44 40. Inspector of the Black Bulls of the stable (?) of Menti (?),
+AMENEMOPE 0:45 41. Defender of the god Menti (?) in his sanctuary.
+AMENEMOPE 0:46 42. Horus as the Truth-speaker, his name of Maat (his real name?)},
+AMENEMOPE 0:47 43. Boy begotten by a nobleman (or, magistrate) of Ap (Panopolis),
+AMENEMOPE 0:48 44. Son of the sistrum-bearer and directress of the singing of the god Shu? and the goddess Tefnut, Powerful of word (i.e., Mistress) in the College of Horus, [called] Ta-Usrir.
+AMENEMOPE 0:49 [With the name of the mother of Amen-em-apt the Introduction to the 'Teaching,' which contains the title and object of the work, and the genealogy and list of offices held by its author, comes to an end. The 'Teaching' itself begins with the words:—]
+AMENEMOPE 1:1 [Chapter 1]
+AMENEMOPE 1:2 46. He speaks:
+AMENEMOPE 1:3 47. I pray thee to lend me thine ears, hearken to the things that will be said [by me].
+AMENEMOPE 1:4 48. I pray thee to give thy mind (or, pay attention) to the difficult matters which will be unravelled [by me].
+AMENEMOPE 1:5 49. The setting of them in thy heart will be advantageous [to thee],
+AMENEMOPE 1:6 50. And the rejection of them will be a calamity [for thee].
+AMENEMOPE 1:7 51. I beseech thee to deposit them in the treasurehouse of thy belly.
+AMENEMOPE 1:8 52. They will enable thy heart (or, mind) to right itself
+AMENEMOPE 1:9 53. When a gale of words is beating hard upon it, [and]
+AMENEMOPE 1:10 54. They will form a guiding support in thy tongue.
+AMENEMOPE 1:11 55. If thou wilt live thy life day by day these things being in thy heart
+AMENEMOPE 1:12 56. Thou wilt find them [beneficial] in the season of adversity’s trial.
+AMENEMOPE 1:13 57. (Col. IV). Thou wilt find my words to be like a treasure-house of life,
+AMENEMOPE 1:14 58. And a source of strength and safety [as long as thou art] upon the earth.
+AMENEMOPE 2:1 [Chapter 2]
+AMENEMOPE 2:2 59. Guard thyself against plundering the poor man
+AMENEMOPE 2:3 60. And from treating with harshness the destitute.
+AMENEMOPE 2:4 61. Make not thy hand to turn aside at the approach of an aged man,
+AMENEMOPE 2:5 62. Thou assuming the mouth (i.e., speech) of a great man.
+AMENEMOPE 2:6 64. Not ever (i.e., never) let a man be despatched by thee on a dangerous mission
+AMENEMOPE 2:7 65. When thou hast any affection for him who is to carry it out.
+AMENEMOPE 2:8 66. Thou shalt not inflict an injury on him that has attacked thee
+AMENEMOPE 2:9 67. When thou art able to return an answer to him on thine own behalf.
+AMENEMOPE 2:10 68. The worker of iniquity—abandon him to the dyke (or, river) bank,
+AMENEMOPE 2:11 69. His water-flood he will bring [upon] himself.
+AMENEMOPE 2:12 70. The north wind hurled upon him will bring to an end in misery his hour (or, period of life),
+AMENEMOPE 2:13 71. He will be seized by the raging waters,
+AMENEMOPE 2:14 72. The Storm fiend will mount on high [and] the evil crocodiles.
+AMENEMOPE 2:15 73. The fiery, hot-headed man—what is he like to thee?
+AMENEMOPE 2:16 74. He shrieks imprecations, his voice soars upwards into the heights of heaven,
+AMENEMOPE 2:17 75. The god Aahu (i.e., the Moon-god) stands still in his course, and holds him to be an abomination.
+AMENEMOPE 2:18 76. (Col. V). Work the steering oar, we must give a passage to the wicked man
+AMENEMOPE 2:19 77. May not we become ourselves like unto him?
+AMENEMOPE 2:20 78. Set him up on his feet, extend to him gladly thy hand,
+AMENEMOPE 2:21 79. Commit him to the hands of the God
+AMENEMOPE 2:22 80. Fill his belly with the bread-cakes of thy providing.
+AMENEMOPE 2:23 82. Another “occasion of beneficence is in the heart of the God,
+AMENEMOPE 2:24 83. Idleness of the mind is speech [in this case].
+AMENEMOPE 3:1 [Chapter 3]
+AMENEMOPE 3:2 85. Couple not together the chattering man with the devil Tar (?)
+AMENEMOPE 3:3 86. When thou canst pierce him in speech.
+AMENEMOPE 3:4 87. Idle in int [is] the crooked man (?), bow thyself to the attacker.
+AMENEMOPE 3:5 88. ME cr 3 ee [is] speech.
+AMENEMOPE 3:6 89. A raging wind he rushes forth like a destroying fire among the reeds.
+AMENEMOPE 3:7 90. go. The noisy, hot-headed man in his hour (i.e., when his rage is greatest),
+AMENEMOPE 3:8 91. gt. Turn thyself aside from before him, leave the matter of him
+AMENEMOPE 3:9 92. To the God [Who] knows how to requite him.
+AMENEMOPE 3:10 93. If thou wilt pass the days of thy life [keeping] these things in thy heart,
+AMENEMOPE 3:11 94. Thy children, behold them!
+AMENEMOPE 4:1 [Chapter 4]
+AMENEMOPE 4:2 95. (Col. VI). Now (or, as for) the noisy, hotheaded man of the house of the god (or, temple),
+AMENEMOPE 4:3 96. He is like a large, leafy tree planted in the courtyard [of a temple];
+AMENEMOPE 4:4 97. Its [leaves] come to an end (i.e., wither), his unripe fruit drops off,
+AMENEMOPE 4:5 98. Brought when its end has come to the water-course (?)
+AMENEMOPE 4:6 99. It is [cast] into the water, and carried away far from its place,
+AMENEMOPE 4:7 100. The flame of fire is its winding-sheet (or, shroud).
+AMENEMOPE 4:8 101. [But] the Ger Maa who sets himself by the side [of the road],
+AMENEMOPE 4:9 102. He is like a large leafy tree planted in shining (or, fertile) ground (?).
+AMENEMOPE 4:10 103. It blossoms, it doubles its yield of fruit in the summer.
+AMENEMOPE 4:11 104. It has its place before the face of its lord (or, Owner).
+AMENEMOPE 4:12 105. Its foliage (or, fruit) is sweet, the shadow thereof is pleasant,
+AMENEMOPE 4:13 106. And it is carried at its-end (i.e., finally) into the groves of the God.
+AMENEMOPE 5:1 [Chapter 5]
+AMENEMOPE 5:2 109. Make no encroachment on the dykes of the house of the god.
+AMENEMOPE 5:3 110. tro. Commit not an act of avariciousness so that thou mayest find (i.e., obtain) additional wealth.
+AMENEMOPE 5:4 111. Make not to turn aside from his duty a servant of God
+AMENEMOPE 5:5 112. To do what is profitable to another man.
+AMENEMOPE 5:6 113. Say not, “ To-day is even as to-morrow morning [will be].”
+AMENEMOPE 5:7 114. The end (or, result) of this [reasoning] will be like what?
+AMENEMOPE 5:8 115. 1z5. (Col. VII). To-morrow has yet to come, to-day has yet to pass away.
+AMENEMOPE 5:9 116. The water-flood (Inundation) is on the mouth (i.e., crest) of the surging waves.
+AMENEMOPE 5:10 117. The crocodiles make themselves visible (from the mud], the hippopotami appear in the light [from the water].
+AMENEMOPE 5:11 118. The fish leap (?) in the waters.
+AMENEMOPE 5:12 119. The wolves gorge themselves, the geese keep high festival.
+AMENEMOPE 5:13 120. The restraining cords are cast loose.
+AMENEMOPE 5:14 121. Now every GER of the house of God
+AMENEMOPE 5:15 122. Shall say, ‘‘Great is the graciousness of Ra.”’
+AMENEMOPE 5:16 123. O thou who art filled with silence, thou shalt find the life,
+AMENEMOPE 5:17 124. Thy body shall be preserved in safety upon the earth.
+AMENEMOPE 6:1 [Chapter 6]
+AMENEMOPE 6:2 125. Thrust not aside the funerary monument on the boundaries of the Aakhu (i.e., remove not a tombstone which is on the borders of the Necropolis)
+AMENEMOPE 6:3 126. When thou art marking out additional lands for crops (?).
+AMENEMOPE 6:4 127. Commit no robbery (i.e., filch not away land) by means of the cubit of the fields
+AMENEMOPE 6:5 128. When thou art assessing the bounds of the estate of the widow.
+AMENEMOPE 6:6 129. The land that has gone back from the plough is the waste of a man’s lifetime.
+AMENEMOPE 6:7 130. He who cheats thee, himself belonging to the fields (or, land),
+AMENEMOPE 6:8 131. Is snared in the counsels of iniquity,
+AMENEMOPE 6:9 132. He is fettered by the Divine Souls (i.e., Will) of Aahu (the Moon-god).
+AMENEMOPE 6:10 133. (Col. VIII). Make thyself to see what he does upon the earth.
+AMENEMOPE 6:11 134. He is a greedy robber of the helpless man.
+AMENEMOPE 6:12 135. He is the deadly enemy who would work the overthrow of thy body.
+AMENEMOPE 6:13 136. Life is snatched away by the mere sight of his aspect. “as
+AMENEMOPE 6:14 137. His house is the enemy of the town [in which he lives].
+AMENEMOPE 6:15 138. [But] his store-houses shall be swept away as by a flood,
+AMENEMOPE 6:16 140. His possessions shall be carried off from the hands of his sons and daughters,
+AMENEMOPE 6:17 141. His goods (or, wealth) shall be given to another (i.e., stranger).
+AMENEMOPE 6:18 142. Take good heed concerning the treading down of the boundaries of the fields,
+AMENEMOPE 6:19 143. Lest horrible calamity be brought upon thee.
+AMENEMOPE 6:20 144. Likewise make propitiatory offerings to God by the Divine Souls (i.e., Will) of Aahu (the Moon-god).
+AMENEMOPE 6:21 145. Occupy thyself with the affairs of the boundaries of the Aakhu (i.e., the Ancestral Spirits, or the blessed dead).
+AMENEMOPE 6:22 146. Be kind to thyself, make thy body strong and happy,
+AMENEMOPE 6:23 147. [But] take good heed to thyself in respect of Nebertcher.t
+AMENEMOPE 6:24 148. Drive not thy furrows through the lands? of another.
+AMENEMOPE 6:25 149. Profitable to thee is the strength (or, wellbeing) which comes by their mouth (?).
+AMENEMOPE 6:26 150. Plough thou in the fields which thou findest to be thy own property,
+AMENEMOPE 6:27 151. Take thou the bread-cakes from the storehouse of thy body.
+AMENEMOPE 6:28 152. Better is one aft of land (about six feet) which the God has given thee
+AMENEMOPE 6:29 153. Than five thousand ats which thou hast gotten by fraud (or, violence).
+AMENEMOPE 6:30 154. (Col. IX). Do not acquire the habit of passing the day in eating-houses and places where roasted meat [is sold].
+AMENEMOPE 6:31 155. Do not acquire the habit [of passing the day] in tasting one pot of beer after another.
+AMENEMOPE 6:32 156. Those who pass their whole time at the food-store?
+AMENEMOPE 6:33 157. Become to-morrow [merely] victuals.
+AMENEMOPE 6:34 158. Better is the beggar who is in the hand of the God
+AMENEMOPE 6:35 159. Than the rich who are safely housed in a comfortable dwelling.
+AMENEMOPE 6:36 160. Better are bread-cakes of flour and water with a loving heart (or, mind)
+AMENEMOPE 6:37 161. Than rich meats that carry with them bickering and quarrelling.
+AMENEMOPE 7:1 [Chapter 7]
+AMENEMOPE 7:2 162. Fashion not thy heart in such wise that it hankers after things of wealth (i.e., luxurious foods and apparel),
+AMENEMOPE 7:3 163. Not unknowing are the god Shai (Luck) and the goddess Renenit (Destiny).
+AMENEMOPE 7:4 164. Let not thyself abandon thy heart (or, mind) to the things that are extraneous.
+AMENEMOPE 7:5 165. Let every man have his hour (?.e., let every man choose his own time for his own affairs).
+AMENEMOPE 7:6 166. Form not the habit of ordering thyself to seek for more than thou hast
+AMENEMOPE 7:7 167. [When] thy own goods and possessions are in thy safe keeping.
+AMENEMOPE 7:8 168. If valuable goods which have been obtained by robbery have been brought together by thee
+AMENEMOPE 7:9 169. They will not pass the night in thy hands,
+AMENEMOPE 7:10 170. At daybreak certainly they will not be in thy house.
+AMENEMOPE 7:11 171. They will look at the place where they were, and most assuredly they will not be [there]; they have swallowed themselves.
+AMENEMOPE 7:12 172. Either the ground has opened its mouth, and swallowed them up straightway,
+AMENEMOPE 7:13 173. (Col. X). And they have sunk down deep in the abyss [thereof];
+AMENEMOPE 7:14 174. [Or] they have become a great broken heap through rust (or, decay);
+AMENEMOPE 7:15 175. [Or] they have become submerged in the room [for waste];
+AMENEMOPE 7:16 176. [Or] they have made for themselves wings like the geese,
+AMENEMOPE 7:17 177. [And] have spread their wings and flown up into the sky.
+AMENEMOPE 7:18 178. Make not thyself to take pleasure in rich treasures that have been obtained by robbery,
+AMENEMOPE 7:19 179. Whilst sighing (i.e., pretending to grieve) for the man who has been plundered (or, the beggar). oe XXIX.
+AMENEMOPE 7:20 180. When the chieftain of the Stiu (Asiatics, or bowmen?) departs from a man
+AMENEMOPE 7:21 181. His servants destroy him.
+AMENEMOPE 7:22 182. [If] thou sailest with a robber thou wilt be left in the stream,
+AMENEMOPE 7:23 183. [But] the boat of the Ger has a fair wind [behind it].
+AMENEMOPE 7:24 184. Accustom thyself to direct thy sincere prayer to the Aten (i.e., the God of the Solar Disk or the Disk itself) when he is rolling up into the sky,
+AMENEMOPE 7:25 185. Saying, ‘‘Grant to me, I beseech thee, strength and health.”
+AMENEMOPE 7:26 186. He will give to thee the things that are necessary for the life.
+AMENEMOPE 7:27 187. Thou shalt be safe from anxious care.
+AMENEMOPE 8:1 [Chapter 8]
+AMENEMOPE 8:2 188. Bestow thou thy beneficence (or, bounty?)
+AMENEMOPE 8:3 189. on the bodies of the people,
+AMENEMOPE 8:4 190. [And] thou shalt be applauded by all faces (1.¢., everybody).
+AMENEMOPE 8:5 191. Praise and exult in the Serpent (i.e., Goddess),
+AMENEMOPE 8:6 192. Spit upon Apep.:
+AMENEMOPE 8:7 193. Keep thy tongue from speech of lying (or,
+AMENEMOPE 8:8 194. slander).
+AMENEMOPE 8:9 195. (Col. XI). Show thou kindness (or, affec_tion) to people of humble condition.
+AMENEMOPE 8:10 196. Find thou thy seat in the sanctuary of the
+AMENEMOPE 8:11 197. The gifts made by thee shall be the cakeofferings of thy Lord.
+AMENEMOPE 8:12 198. Make thyself to be [as if] thou wast one of the blessed dead, [and as if] thou wast a swathed [mummy] in thy coffin.
+AMENEMOPE 8:13 199. Be thou strong for the Divine Souls (i.e., Will) of God (to do His Will?).
+AMENEMOPE 8:14 200. Make not an invocation to bring a detestable thing upon people.
+AMENEMOPE 8:15 201. Hide [thou] the affairs (or, plans) of the fugitive (slave?)
+AMENEMOPE 8:16 202. Whether thou hearest the thing that is good or the thing that is evil,
+AMENEMOPE 8:17 203. Treat it as a matter that is outside thy interest; hearken not to it.
+AMENEMOPE 8:18 204. I beseech thee to spread with thy tongue only the report of that which is good upon the earth, hide them in thy belly.
+AMENEMOPE 9:1 [Chapter 9]
+AMENEMOPE 9:2 205. Make not to be a friend of thine the hasty, hot-headed man,
+AMENEMOPE 9:3 206. Even though thou hast to go to his house frequently to have speech with him.
+AMENEMOPE 9:4 207. Keep well thy tongue in making an answer to him that is thy chief,
+AMENEMOPE 9:5 208. At the same time guarding thyself against reviling him.
+AMENEMOPE 9:6 209. Never permit his speech to fall on thee like
+AMENEMOPE 9:7 210. ‘a lasso
+AMENEMOPE 9:8 211. So that thou must uncoil it by means of thy answer.
+AMENEMOPE 9:9 212. Put questions to him (or, consult with him), answering like a subordinate in thy agitation.
+AMENEMOPE 9:10 213. At the same time taking good heed not to oppose (?) him.
+AMENEMOPE 9:11 214. (Col. XII). The word that is uttered by a man with malicious (?) intent is swifter to hurt
+AMENEMOPE 9:12 215. Than the wind that precedes the storm (?).
+AMENEMOPE 9:13 216. This man casts to the ground, this man builds up with his tongue,
+AMENEMOPE 9:14 217. He gives utterance to strings of words that carry destruction in them.
+AMENEMOPE 9:15 218. This man makes an answer that merits a beating (?).
+AMENEMOPE 9:16 219. [For] the burden (i.e., object) thereof is to do harm. aS
+AMENEMOPE 9:17 220. He trafficks by means of a boat after the manner of other folk.
+AMENEMOPE 9:18 221. He loads the boat with the discourse of iniquity,
+AMENEMOPE 9:19 223. He makes himself the ferryman of him that catches [men] in a net of words.
+AMENEMOPE 9:20 224. [Whether] he is going away [or whether] he is coming back, he continues to chatter (or, gossip).
+AMENEMOPE 9:21 225. Whether he is eating or whether he is drinking, even in his own house, }
+AMENEMOPE 9:22 226. His conversation returns to matters that ar outside (or, that have-nothing to do with him).?
+AMENEMOPE 9:23 227. The Day itself stands up and makes an accusation against his abominable deeds,
+AMENEMOPE 9:24 228. His sons and daughter cry out ‘‘ Woe” to themselves.
+AMENEMOPE 9:25 229. The god Khnem-Ra? makes a process (or, brings a case) against him.
+AMENEMOPE 9:26 230. He is of the potter’s wheel of (i.e., worked by) the devil Tar}
+AMENEMOPE 9:27 231. He mixes together and kneads [material] to destroy the hearts (or, minds of men) therewith.
+AMENEMOPE 9:28 232. He is like a whelp of [one of] the dogs (literally, wolves) of the stable (or, farmyard)
+AMENEMOPE 9:29 233. With his eye fixed jealously on [the movements of] his companions.
+AMENEMOPE 9:30 234. (Col. XIII). He causes men and women to become enemies by his scandal-mongering.
+AMENEMOPE 9:31 235. He goes before every wind like the blast that goes before the habiéb (i.e., the sandstorm or whirlwind of the desert)..
+AMENEMOPE 9:32 236. He destroys the hair (or, skin) of Shu?
+AMENEMOPE 9:33 237. He gathers his tail (i.e., bends it round) about him like the young crocodile,
+AMENEMOPE 9:34 238. Bringing it close to him ready for the deadly sweep.
+AMENEMOPE 9:35 239. His lips are date-syrup, his tongue is a deadly dagger.
+AMENEMOPE 9:36 240. A consuming fire blazes within his belly.
+AMENEMOPE 9:37 241. Make no flights (i.e., attempts) to fill (i.e., please) that fellow,
+AMENEMOPE 9:38 242. Lest thou bring calamity upon thyself.
+AMENEMOPE 10:1 [Chapter 10]
+AMENEMOPE 10:2 244. Allow not thyself to be greeted as a friend among thy [neighbours] by the hasty, hot-headed man who is thy opponent;
+AMENEMOPE 10:3 245. [If thou dost] thou wilt thyself damage thy heart (or, mind).
+AMENEMOPE 10:4 246. Make not thyself to say to him, “ Thou art praised,’’ with evil intent,
+AMENEMOPE 10:5 247. There being terror in thy body.
+AMENEMOPE 10:6 248. Hold not converse in the company of men of iniquity, me
+AMENEMOPE 10:7 249. For that is an abominable thing [to do] before the God.
+AMENEMOPE 10:8 250. Make not thy mind to be divided for the sake of thy tongue.
+AMENEMOPE 10:9 251. Let all thy plans and behaviour have a sound foundation.
+AMENEMOPE 10:10 252. Be weighty (i.e., dignified) in the presence of people of lowly condition.
+AMENEMOPE 10:11 253. (Col. XIV). Put thou thyself for safe keeping in the hand of the God.
+AMENEMOPE 10:12 254. God hates the man who utters frivolous, lying speech.
+AMENEMOPE 10:13 255. The greatest abomination to Him is the man who [nourishes] enmity [in his] belly.
+AMENEMOPE 11:1 [Chapter 11]
+AMENEMOPE 11:2 257. Hanker not greedily after the things of the man whose food is dainty and spiced,}
+AMENEMOPE 11:3 258. Though thou art hungry for his bread.
+AMENEMOPE 11:4 259. Now the food that is dainty and spiced is as a storm in the gullet (or, turns the stomach),
+AMENEMOPE 11:5 260. [And] it makes the bowels to eject it.
+AMENEMOPE 11:6 261. It turns the man who is a counsellor into a man of iniquity,
+AMENEMOPE 11:7 262. Inasmuch as the evil nature (or, base appetite) corrupts [his] disposition for welldoing,
+AMENEMOPE 11:8 263. The evil [in him] destroys what is good.
+AMENEMOPE 11:9 264. Be thou a creature of nought in the presence of thy chief (i.e., superior officer).
+AMENEMOPE 11:10 265. Thou shalt acclaim him humbly in thy speech (i.e., conversation).
+AMENEMOPE 11:11 266. Thy adulatory remarks, they shall meet and turn aside his cursings.
+AMENEMOPE 11:12 267. Thy homage when smelling the earth [shall disarm his] violence.
+AMENEMOPE 11:13 268. When thou hast swallowed the mouthful of bread of a great man thou shalt vomit it,
+AMENEMOPE 11:14 269. [And] thou shalt be empty of thy good thing (or, dainty?).
+AMENEMOPE 11:15 270. Make thyself to understand (or, see) the foresight (?) of the glutton.
+AMENEMOPE 11:16 271. (Col. XV). He himself gathers together staves [for the hunting nets?].
+AMENEMOPE 11:17 272. Every one of his servants is a beater for the hunting traps,
+AMENEMOPE 11:18 273. [And] a strong man smites (i.e., kills) in the slaughter-house.
+AMENEMOPE 11:19 275. [If] thou art undone (or, vanquished) in the presence of thy chief
+AMENEMOPE 11:20 276. It will be a disgrace for thy subordinates (or, servants).
+AMENEMOPE 11:21 277. Steer thou thy course away from the glutton; forthwith;
+AMENEMOPE 11:22 278. Observe him, at the same time avoiding the things [which he offers thee].
+AMENEMOPE 12:1 [Chapter 12]
+AMENEMOPE 12:2 280. Behave not greedily in respect of the things (i.e., food) of the nobleman,
+AMENEMOPE 12:3 281. Since the filling of the mouth with the bread of a great man is unstinted (i.e., is free to every comer).
+AMENEMOPE 12:4 282. If he gives to thee for the growth (2.e., increase) of his possessions
+AMENEMOPE 12:5 283. Hate (i.e., reject) what is his [and] keep safe what is thine.
+AMENEMOPE 12:6 284. Make no undertaking (?) in company with the noisy, hot-headed man,
+AMENEMOPE 12:7 285. [Or] thou wilt be making thyself a friend of a man of moral obliquity.
+AMENEMOPE 12:8 286. If thou art sent on a mission to transport straw
+AMENEMOPE 12:9 287. Hate (t.¢c., cast away, or reject) the weeds (?) that are [in] it.
+AMENEMOPE 12:10 288. If thine eye lights upon a person who is engaged on a mission of danger (?)
+AMENEMOPE 12:11 289. Report it not, but dispatch him on his errand [and] let him return for another occasion,
+AMENEMOPE 13:1 [Chapter 13]
+AMENEMOPE 13:2 290. roll (register?).
+AMENEMOPE 13:3 291. This is an abominable thing to the God.
+AMENEMOPE 13:4 292. (Col. XVI). Make not the word of one
+AMENEMOPE 13:5 293. man of iniquity [to appear] to be the truth by any act of thine,
+AMENEMOPE 13:6 294. Whilst at the same time thou art supporting another man of iniquity with thy tongue.
+AMENEMOPE 13:7 295. Reckon not as nothing things [that have
+AMENEMOPE 13:8 296. [By so doing] thou wilt falsify thy rolls (or,: value], registers).
+AMENEMOPE 13:9 297. If thou findest a great mass of hidden treasure in the possession of a poor man,
+AMENEMOPE 13:10 298. Make (z.¢., divide) it into three portions.
+AMENEMOPE 13:11 299. Release two portions [and] let one remain [with thee],
+AMENEMOPE 13:12 300. Thou shalt find it like the ways of life.
+AMENEMOPE 13:13 301. Thou shalt lie down and sleep and pass thy whole night [as safely] as if it were to-day;
+AMENEMOPE 13:14 302. Thou shalt find it like the report (or, news) of a good thing.
+AMENEMOPE 13:15 303. Better is the praise (i.e., approval) with the love of men
+AMENEMOPE 13:16 304. Than the riches (or, wealth) laid up in a treasure house.:
+AMENEMOPE 13:17 305. Better are the cakes of flour and water [eaten] with a loving mind (or, disposition)
+AMENEMOPE 13:18 306. Than strong meats [eaten] with strife and enmity.
+AMENEMOPE 14:1 [Chapter 14]
+AMENEMOPE 14:2 308. Remember not [too exactly] the antecedents of a man
+AMENEMOPE 14:3 309. When thou art striving (?) to seek for his hand (help?),
+AMENEMOPE 14:4 310. If he says to thee, ‘‘ Accept the things [which I have] brought.”
+AMENEMOPE 14:5 311. yi... die%1s not one’who has no......
+AMENEMOPE 14:6 312. Cast not malign looks at him whilst bending down thy face,
+AMENEMOPE 14:7 313. Whilst turning away thy glance elsewhere.
+AMENEMOPE 14:8 314. Greet him with kind words in thy mouth, speak and salute (?) him cordially.
+AMENEMOPE 14:9 315. (Col. XVII). [If] he approaches thee (?) thy end comes.
+AMENEMOPE 14:10 316. Make him not to go down to his former [state],
+AMENEMOPE 14:11 317. On another occasion he can be brought (?).
+AMENEMOPE 15:1 [Chapter 15]
+AMENEMOPE 15:2 319. Do the thing that is right [and] thou wilt attain to a [true] state of being.
+AMENEMOPE 15:3 320. Make no erasure (?) in the registers on behalf of an encroacher.
+AMENEMOPE 15:4 321. Since the beak of the Ibis-god (i.e., Thoth) is the finger of the scribe,
+AMENEMOPE 15:5 322. Take good heed not to thrust it aside.
+AMENEMOPE 15:6 323. The Ape [of Thoth] sits directing PerKhemenu (Hermopolis),
+AMENEMOPE 15:7 324. His eye travels round about through the Two Lands (i.e., Upper and Lower Egypt).
+AMENEMOPE 15:8 325. Since he observes the man who makes a slip (or, mistake) with his finger,
+AMENEMOPE 15:9 326. He will withdraw his benefactions (or, endowments) according to what is right (?).
+AMENEMOPE 15:10 327. If the scribe continues to make slips (or, mistakes) with his finger.
+AMENEMOPE 15:11 328. His son will not be decreed [for employment. ]
+AMENEMOPE 15:12 329. If thou wilt pass the days of thy life these things being in thy heart,
+AMENEMOPE 15:13 330. Thy children—behold them!:: The transcription \} | em doubtful,
+AMENEMOPE 16:1 [Chapter 16]
+AMENEMOPE 16:2 331. Make not the balance to swerve [either] through thy falsification of the get weights,
+AMENEMOPE 16:3 332. [Or] through thy obliteration of the mouths of the measures (i.e., the characters or stamps on the weights and measures).
+AMENEMOPE 16:4 333. Make not a practice of preferring the measures of the fields,
+AMENEMOPE 16:5 334. Thou abandoning those in use in the house of silver (or, White House).
+AMENEMOPE 16:6 335. The Ape [of Thoth] sits by the side of the Scales,
+AMENEMOPE 16:7 336. (Col. XVIII). [And] his heart facts] as the tongue (or, pointer) thereof.
+AMENEMOPE 16:8 337. God removes, even as does the Great One Thoth,
+AMENEMOPE 16:9 338. Him that is in the habit of finding these devices to do them.
+AMENEMOPE 16:10 339. Accustom not thyself to cheat by means of the get weights.
+AMENEMOPE 16:11 340. It is they (i.e., the cheaters) who multiply the tears of the Divine Souls (i.e., Will) of God.
+AMENEMOPE 16:12 341. If thou seest another man stumbling from time to time,
+AMENEMOPE 16:13 342. Go with him and enable him to continue on his way.
+AMENEMOPE 16:14 343. Covet not (or, be not greedy for) the precious
+AMENEMOPE 16:15 344. metals.
+AMENEMOPE 16:16 345. singing woman (?).
+AMENEMOPE 16:17 346. It makes [a man] to stumble (or, go astray)
+AMENEMOPE 16:18 347. in the presence of the God.
+AMENEMOPE 16:19 348. If a paddle (?) of gold be scraped off from
+AMENEMOPE 16:20 349. an object of the finest gold
+AMENEMOPE 16:21 350. At daybreak to-morrow morning it will be
+AMENEMOPE 16:22 351. lead.
+AMENEMOPE 17:1 [Chapter 17]
+AMENEMOPE 17:2 352. Take heed neither to defraud the divine Utchat (i.e., the Eye of Ra)
+AMENEMOPE 17:3 353. Nor to falsify the mouths (or, commands?) thereof.
+AMENEMOPE 17:4 354. Make no robbery of [the things of] Uben, the mighty god,
+AMENEMOPE 17:5 355. For he (i.e., Uben) is never wanting in (or, absent from) its (the Utchat’s) body.
+AMENEMOPE 17:6 356. Thou shalt give its measure, as to a great man [when] he is coming in.
+AMENEMOPE 17:7 357. Thy hand shall set it down (?) justly (or, correctly).
+AMENEMOPE 17:8 358. Make not a measuring rod, At, for thy use, whereby thou canst measure with two (different results}.
+AMENEMOPE 17:9 359. Do always the thing that is right (i.e., measure correctly)
+AMENEMOPE 17:10 360. Since the Ap? measure is the Eye of Ra.
+AMENEMOPE 17:11 361. (Col. XIX). It (i.e., the Utchat, or Eye of Ra) holds in abomination the man who robs and steals
+AMENEMOPE 17:12 362. And who when measuring makes many mistakes,:
+AMENEMOPE 17:13 363. Since the seal of his eyé is upon the Apt measure.
+AMENEMOPE 17:14 364. Receive not the summer grain of the peasant farmer,
+AMENEMOPE 17:15 365. Thou binding [him] by what is registered against him to ruin him.
+AMENEMOPE 17:16 366. Make not thyself one (?) with the measurer(?)
+AMENEMOPE 17:17 367. Thou meanwhile playing (?) the master of the house.
+AMENEMOPE 17:18 368. The Divine Souls (or, Will of God) increase the store-house grain
+AMENEMOPE 17:19 369. More than the Director of the Great Place.
+AMENEMOPE 18:1 [Chapter 18]
+AMENEMOPE 18:2 370. Accustom not thyself to lie in bed (or, sleep) whilst the dawn is rising in an awesome manner in the sky.
+AMENEMOPE 18:3 371. The break of the day and the dawn [are] like what? (i.e., to what can they be compared for beauty?)
+AMENEMOPE 18:4 372. The man who has no knowledge of the dawn [is] like what? (i.e., to what can he be compared for ignorance?)
+AMENEMOPE 18:5 373. Whilst the God is [occupied] with His works of beneficence
+AMENEMOPE 18:6 374. The man is [indulging in] his slothfulness.
+AMENEMOPE 18:7 375. On the one side are the words (or, gossip) that men utter,
+AMENEMOPE 18:8 376. On the other are the works that the God is doing.
+AMENEMOPE 18:9 377. Say not, ‘‘ By no manner of means is what is abominable (or, evil) to be permitted [to exist],”
+AMENEMOPE 18:10 378. Whilst thou thyself art doing thy utmost to seek after strife.
+AMENEMOPE 18:11 379. If the thing that is abominable (i.e., evil) belongs to the God, "
+AMENEMOPE 18:12 380. He Himself will stamp it with the seal of His finger.
+AMENEMOPE 18:13 381. There is no goodness in the hand of the God
+AMENEMOPE 18:14 382. Because there is no badness before Him.
+AMENEMOPE 18:15 383. (Col. XX). If He could bring Himself to seek after goodness
+AMENEMOPE 18:16 384. The occasion ended (i.e., the opportunity served) He would destroy it.
+AMENEMOPE 18:17 385. Be weighty in thy mind, consolidate thy heart,
+AMENEMOPE 18:18 386. Accustom not thyself to shape thy course by thy tongue [only].
+AMENEMOPE 18:19 387. Even if the tongue of a man be the steersman of the boat,
+AMENEMOPE 18:20 388. It is Nebertcher who is its watcher in the bows (i.e., captain).
+AMENEMOPE 19:1 [Chapter 19]
+AMENEMOPE 19:2 389. Go not among the members of the Town Council in the presence of the President,
+AMENEMOPE 19:3 390. Or thou mayest be obliged to contradict (or, show to be inaccurate) thine own words.
+AMENEMOPE 19:4 391. Be not continually rising up and sitting down whilst thou art making thy answer;
+AMENEMOPE 19:5 392. Thy testimonies must support themselves.
+AMENEMOPE 19:6 393. Make no altercation with (or, make no attempt to coerce) the supporters of a lord (i.e., any owner of property),
+AMENEMOPE 19:7 394. A word [spoken] in theCouncil Chamber may lead to a vexatious inquiry.
+AMENEMOPE 19:8 395. Speak the truth in the presence of the President,
+AMENEMOPE 19:9 397. Lest he seize and take possession of thy person.
+AMENEMOPE 19:10 398. If thou wilt appear before him in the early hours of the day
+AMENEMOPE 19:11 399. He will consider graciously every word of thine.
+AMENEMOPE 19:12 400. Speak thy mouth (i.e., say thy say) in the Court before the headmen,
+AMENEMOPE 19:13 401. Watch carefully, so that thou mayest come back on a second occasion.
+AMENEMOPE 20:1 [Chapter 20]
+AMENEMOPE 20:2 403. Make not a member of the Courts of Law to trip up (i.e., to arrive at a wrong conclusion or verdict)
+AMENEMOPE 20:3 404. Through thy setting aside (or, hiding) the truth,
+AMENEMOPE 20:4 405. (Col. XXI). For whilst thy face is cloaked with a garment (?)
+AMENEMOPE 20:5 406. And thou art sheltered (or, content) he is under constraint (?).
+AMENEMOPE 20:6 407. Accept not a present (i.e., bribe) from a man of power and authority
+AMENEMOPE 20:7 408. [If] thou art to treat wrongfully for him the poor man in distress.
+AMENEMOPE 20:8 409. Now Truth is the great bearer of God,
+AMENEMOPE 20:9 410. He gives it to the man who loves Him.
+AMENEMOPE 20:10 411. Since the mighty power is with him who is like unto Him
+AMENEMOPE 20:11 412. He carries off (or, slays) the impotent one in his violence.
+AMENEMOPE 20:12 413. 413..¢.Make not-for thyselt ac... - eee 1 of iniquity.
+AMENEMOPE 20:13 414. They are the great auxiliaries of Death,
+AMENEMOPE 20:14 415. They are the great incentives to sloth [in respect of] honourable actions,
+AMENEMOPE 20:15 416. They are the guides who report for the herald [of judgement].
+AMENEMOPE 20:16 417. Falsify not the things that make thee to wonder [written] on the roll,
+AMENEMOPE 20:17 418. For thus thou wilt be injuring (or, disarranging) the plans of God.
+AMENEMOPE 20:18 419. Make no [attempt] to find for thyself the Divine Souls (i.e., Will) of God,
+AMENEMOPE 20:19 420. Do not the god Shai (Luck) [and] the goddess Renenit (Destiny) exist?
+AMENEMOPE 20:20 421. Study to make to increase (or, flourish) the possessions of the lords of wealth,
+AMENEMOPE 20:21 422. Thou at the same time seeking for thyself the means of subsistence.
+AMENEMOPE 20:22 423. Never build thy heart in their houses (i.e., set not thy affections upon the houses they live in),
+AMENEMOPE 20:23 424. Thy carcase [being] in the house of slaughter.
+AMENEMOPE 21:1 [Chapter 21]
+AMENEMOPE 21:2 426. (Col. XXII). Saynot,.‘' I have found a very chief of robbers,”’
+AMENEMOPE 21:3 427. When the offender happens to be a man in thine own town.
+AMENEMOPE 21:4 428. Say not, “I have found a sedition-monger ” (or, rebel)
+AMENEMOPE 21:5 429. When the offender happens to be a hater (i.e., enemy of thine).
+AMENEMOPE 21:6 430. For most assuredly thou knowest not the plans of Godt
+AMENEMOPE 21:7 431. Bring not to an end (i.e., waste not) in slumber the early hours of the day (or, the dawn).
+AMENEMOPE 21:8 432. Seat thou thyself on the two arms of the God.
+AMENEMOPE 21:9 433. To thy silence (silent meditation?) [add] prostrations on the ground.
+AMENEMOPE 21:10 434. If the crocodile is going to lash out with his tail, cry out (i.e., give warning),
+AMENEMOPE 21:11 435. For even the papyrus plants hold him in awe.
+AMENEMOPE 21:12 436. Do not empty thy belly when the people are round about thee,
+AMENEMOPE 21:13 437. For if thou dost thou wilt destroy their respect for thy dignity.
+AMENEMOPE 21:14 438. Make not thy words to circulate among the common folk (or, peasants),
+AMENEMOPE 21:15 439. If thou dost thou wilt become a companion of the man of violence.
+AMENEMOPE 21:16 440. Better is it for a man to keep his information (or, news) in his belly on
+AMENEMOPE 21:17 441. Than to publish it abroad with the addition of lies.
+AMENEMOPE 21:18 442. Never run with swift steps to attain that which will be advantageous [to thee],
+AMENEMOPE 21:19 443. [On the other hand] never create the circumstances that will destroy it.
+AMENEMOPE 22:1 [Chapter 22]
+AMENEMOPE 22:2 444. Make no attempt to shut the mouth of (or, to make dumb) the man who is holding converse with thee;
+AMENEMOPE 22:3 445. Do thou tell him that he must declare [what is in his] heart.
+AMENEMOPE 22:4 446. Make no flight (¢.e., attempt) to enter [into the conversation] against him (i.e., to anticipate his remarks)
+AMENEMOPE 22:5 447. (Col. XXIII). [When] thou dost not see what he is doing (i.e., the point which he is making).
+AMENEMOPE 22:6 448. Make thyself to understand beforehand what the answer to him must be.
+AMENEMOPE 22:7 449. [If] thou art heated (i.e., losest thy temper) thy end comes.
+AMENEMOPE 22:8 450. Let the matter rest upon him, he wil’empty his belly. )
+AMENEMOPE 22:9 451. Knowing jhis character (or, view) he can be found out, my
+AMENEMOPE 22:10 452. His feet (or, legs) being removed he cannot work his iniquity,
+AMENEMOPE 22:11 453. Being afraid he will not act underhandedly,
+AMENEMOPE 22:12 455. For, most assuredly, thou knowest not the plans of God.
+AMENEMOPE 22:13 456. Bring not to an end (i.e., waste not) in slumber the early hours of the day (or, the dawn).t
+AMENEMOPE 22:14 457. Seat thou thyself on the two arms of the God.
+AMENEMOPE 22:15 458. To thy silence (silent meditation?) [add] prostrations on the ground.
+AMENEMOPE 23:1 [Chapter 23]
+AMENEMOPE 23:2 460. Eat not thou bread in the presence of the Governor,
+AMENEMOPE 23:3 461. Thus setting thy mouth forward into prominence (?).
+AMENEMOPE 23:4 462. If thou fillest thyself full of the rich meats of iniquity
+AMENEMOPE 23:5 463. They will pass back again in thy vomit.
+AMENEMOPE 23:6 464. Keep thy gaze fixed upon the vessel (platter?) which is before thee,
+AMENEMOPE 23:7 465. Thou must make it to serve all thy needs.
+AMENEMOPE 23:8 466. Though the Governor may resemble a nobleman in his official position,
+AMENEMOPE 23:9 467. He may also resemble the sacred crocodiles in the water [in] rapacity and cruelty.
+AMENEMOPE 24:1 [Chapter 24]
+AMENEMOPE 24:2 469. Listen not to the answers (i.e., conversation) of the Governor in his own house,
+AMENEMOPE 24:3 470. (Col. XXIV). Thou then repeating what he said to thee outside in the town.
+AMENEMOPE 24:4 471. Even when thou hast brought thy mouth outside [his house],
+AMENEMOPE 24:5 472. Do not empty out into the street what is in thy breast.
+AMENEMOPE 24:6 473. Since the heart (or, mind) of a man is the nose of God
+AMENEMOPE 24:7 474. Take good heed that thou dost not cause it sorrow.
+AMENEMOPE 24:8 475. The man [to whom thou speakest] may bea powerful official,
+AMENEMOPE 24:9 476. [He may also be] a private person whose name is quite unknown.
+AMENEMOPE 25:1 [Chapter 25]
+AMENEMOPE 25:2 478. Make not a laughing-stock of the blind man. Vex! (or, browbeat) not the dwarf,
+AMENEMOPE 25:3 479. [And] frustrate not the plans of the afflicted (or, lame) man.
+AMENEMOPE 25:4 480. Vex" (or, irritate) not a man who is in the hand of the God (i.e. the man who is suffering through some dispensation of God)
+AMENEMOPE 25:5 481. By singing to him the praises of him who has wronged him.
+AMENEMOPE 25:6 482. Even if a man mixes the mud [and] the straw
+AMENEMOPE 25:7 483. It is the God Who is his builder.
+AMENEMOPE 25:8 484. It is He Who throws down [a house], it is He Who builds [it] up daily.
+AMENEMOPE 25:9 485. It is He Who can turn a thousand [men] into corruption at His pleasure,
+AMENEMOPE 25:10 486. It is He Who can make one man to have the overseership of a thousand.
+AMENEMOPE 25:11 487. Aman lives his [allotted] hour of life:
+AMENEMOPE 25:12 488. Rejoice, be glad. It is He Who makes [a man] to arrive in Amentt;
+AMENEMOPE 25:13 489. He is safe in the hand of the God.
+AMENEMOPE 26:1 [Chapter 26]
+AMENEMOPE 26:2 491. Accustom not thyself to sit in the beerhouse.
+AMENEMOPE 26:3 492. (Col. XXV). Give not commands to one who is greater than thyself,
+AMENEMOPE 26:4 493. Whether he be [thy] junior in his official position,
+AMENEMOPE 26:5 494. Or whether he be [thy] senior by birth.
+AMENEMOPE 26:6 495. Show thyself friendly to the man for whom thou hast antipathy.
+AMENEMOPE 26:7 496. The strength of Ra is to him that is on the road.
+AMENEMOPE 26:8 497. If thou seest a man who is greater than thyself outside [his house],
+AMENEMOPE 26:9 498. Follow after him and greet him with words of respect.
+AMENEMOPE 26:10 499. Stretch out the hand to the aged man when he is filled full of beer,
+AMENEMOPE 26:11 500. Treat him reverently when he is in the company of his sons and daughters.
+AMENEMOPE 26:12 501. Is not thy arm (or, strength) made weak by robbery? ee
+AMENEMOPE 26:13 502. 502, Is not the back bowed by affliction?
+AMENEMOPE 26:14 503. Reduce not to beggary the [poor] man who has uttered something which is pleasant
+AMENEMOPE 26:15 504. Rather than the rich man whose strings of words are straw.
+AMENEMOPE 26:16 505. The man who is in the bows of the boat (i.e., the captain) watches the going thereof,
+AMENEMOPE 26:17 506. He does not allow his bark to capsize (or, be submerged).
+AMENEMOPE 27:1 [Chapter 27]
+AMENEMOPE 27:2 507. Curse (i.e., abuse) not the man who is greater than thyself,
+AMENEMOPE 27:3 508. He will look at the god Ra in front of thee.
+AMENEMOPE 27:4 509. And moreover, he will report thee to the god Aten as he rolls up into the sky.
+AMENEMOPE 27:5 510. Say: For a man of no importance to heap curses upon a great man,
+AMENEMOPE 27:6 511. [Is] a crime (i.e., a thing worthy of death) unknown to the Ra.
+AMENEMOPE 27:7 512. (Col. XXVI). [If] a man of no importance wishes to curse a great man,
+AMENEMOPE 27:8 513. Come! Let him inflict a beating on thee, thou [keeping] thy hand in thy bosom.
+AMENEMOPE 27:9 514. Come! Let him heap curses upon thee, thou remaining silent.
+AMENEMOPE 27:10 515. If like the dawn (at ‘the time of dawn?) thou appearest before him,
+AMENEMOPE 27:11 516. He will give to thee the means of living in an open-handed manner.
+AMENEMOPE 27:12 518. If the means of which he is master [are] from the finger (or, seal) of his lord,
+AMENEMOPE 27:13 519. They consume (?) him to whom they are given (?)
+AMENEMOPE 28:1 [Chapter 28]
+AMENEMOPE 28:2 521. Do not make find (i.e., search out) the RO IW ee eS in the fields,
+AMENEMOPE 28:3 522. Do not permit thyself to return an answer to her.
+AMENEMOPE 28:4 523. Make no undue haste to sing the praises (or, to follow the cult) of the wine cup! (?),
+AMENEMOPE 28:5 524. It will increase (or, double) the heart (i.e., courage) of thine adversaries.
+AMENEMOPE 28:6 525. The love of God is more precious [and] estimable
+AMENEMOPE 28:7 526. Than the reverence of the nobleman (or, magistrate)..
+AMENEMOPE 29:1 [Chapter 29]
+AMENEMOPE 29:2 528. Turn not back the people who wish to cross over the river
+AMENEMOPE 29:3 529. Whilst thou art stretched out at thy ease in the cabin.
+AMENEMOPE 29:4 530. If a paddle (or, oar) be brought to thee when the ferry-boat is in mid-stream,
+AMENEMOPE 29:5 531. Grasp it with both thy hands, take it [and use it],.
+AMENEMOPE 29:6 532. There is nothing which is an abomination in the hand [to] the God.
+AMENEMOPE 29:7 533. (Col. XXVII). Is not happy (or, content) the toiler?
+AMENEMOPE 29:8 534. Set not to ply a ferry-boat on the river
+AMENEMOPE 29:9 535. If thou art strenuous in thy quest of the fares of those who cross the river on it.
+AMENEMOPE 29:10 536. Let the fares drop into the hand of the master of the craft (?)
+AMENEMOPE 29:11 537. Thou being happy (or, content) with no part of them.
+AMENEMOPE 30:1 [Chapter 30]
+AMENEMOPE 30:2 539. Behold the Thirty Chapters!
+AMENEMOPE 30:3 540. They will give [thee] pleasure, they will teach [thee],
+AMENEMOPE 30:4 541. They will [serve as] a leader (or, guide) to every book
+AMENEMOPE 30:5 542. They will give knowledge to (i.e., make to be wise) the ignorant man.
+AMENEMOPE 30:6 543. If they be read out in the presence of an ignorant man
+AMENEMOPE 30:7 544. Assuredly he will steer his course [through life] according to their mouth (i.e., direction).
+AMENEMOPE 30:8 545. Fill thyself full (or, steep thyself) in [the counsel of] what is in them, set them, I beseech thee, in thy heart;
+AMENEMOPE 30:9 546. Make thyself to be the man who has unravelled their contents,
+AMENEMOPE 30:10 547. Thinking out and understanding [their] teaching.
+AMENEMOPE 30:11 548. If [the bearer be] a scribe who would make himself to be pre-eminent in his profession,
+AMENEMOPE 30:12 549. He will find himself to be of equal importance with the SMERU (i.e., the “ friends ” of the King).
+AMENEMOPE 30:13 550. Here ends the Book (Explicit liber).
+AMENEMOPE 30:14 [Colophon]
+AMENEMOPE 30:15 551. (Col. XXVIII). [Done] into writing by Shennu, the son of the Divine Father Pamai (?).

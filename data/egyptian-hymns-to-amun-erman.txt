@@ -1,0 +1,151 @@
+# Hymns to Amun: the Great Hymn to Amun (Papyrus Boulaq 17) and the Leiden Hymns to Amun (Papyrus Leiden I 350), selections -- Adolf Erman, The Literature of the Ancient Egyptians, translated into English by Aylward M. Blackman (Methuen, London, 1927), pp. 283-288 and 293-302.
+# Rights: public domain in the United States (first published London, 1927). Erman (1854-1937) is out of copyright in life-plus-70 jurisdictions; Blackman (1883-1956) remains in copyright in some life-plus-70 jurisdictions until the end of 2026, so this file follows the U.S. status. Later translations (e.g. Lichtheim, 1976) are in copyright and were not used.
+# Source transcription: Internet Archive scan literatureofanci0000adol (The Literature of the Ancient Egyptians), checked against the printed page images for names the OCR misreads (Amun, not "Amin"). Introductions, footnotes and commentary omitted; only the translated hymn text is given. Macrons in Blackman's name spellings (Amun, Amunre, Re, Keb, Seth, Thoth) are dropped; Erman's dashes and dots for lacunae and unintelligible passages are retained, as are his (?) marks of uncertainty.
+# The Great Hymn is complete as Erman prints it (Title and Four Cantos), from a Cairo papyrus (Boulaq 17) written about the time of Amenophis II, built up in large part from older hymns to the sun and to Min. The Leiden Hymns are a numbered cycle (chapters counted by units, tens and hundreds toward a nominal thousand) on a papyrus of the time of Ramesses II, first published by Gardiner, Zeitschrift fuer aegyptische Sprache 42 (1905), pp. 12 ff.; Erman translates most surviving chapters but only summarises Chapters 7, 400, 700 and 800, Chapter 8 is destroyed, and the beginning and end of the papyrus are lost. Those gaps are marked in bracketed rows; Erman's summaries are not passed off as translation. This is therefore the complete Great Hymn plus Erman's Leiden selections, not a complete Leiden translation (Zandee 1947/48 and Lichtheim 1976 are in copyright and were not used).
+# Scheme: AMUNHYMNS C:V; C=1-4 Title/First, Second, Third and Fourth Cantos of the Great Hymn to Amun, C=5-23 the Leiden chapters in order (original chapter number in each heading); V=0 bracketed heading, V>=1 paragraph in sequence as printed. The Title paragraph is C=1 V=1.
+# Erman/Blackman is a century-old translation: some readings and name forms (Amunre, Matoi, Tenen, Userhet) have been superseded by modern Egyptology; read as a historic translation, not a current scholarly edition.
+AMUNHYMNS 1:0 [Great Hymn to Amun -- Title and First Canto]
+AMUNHYMNS 1:1 Adoration of Amunre, Bull of Heliopolis, chiefest of all gods, the good god, the beloved, who giveth life to all that is warm, and to every good herd.
+AMUNHYMNS 1:2 Praise to thee, Amunre, lord of Karnak, who presideth in Thebes! Bull of his Mother, the first on his field!
+AMUNHYMNS 1:3 Wide of stride, first in Upper Egypt, lord of the land of the Matoi, prince of Punt.
+AMUNHYMNS 1:4 Greatest of heaven, eldest of earth, lord of what existeth, who abideth in (?) all things.
+AMUNHYMNS 1:5 Unique in his nature . . . among the gods, goodly bull of the Nine Gods, chiefest of all gods.
+AMUNHYMNS 1:6 Lord of Truth, father of the gods, who made mankind, and created beasts.
+AMUNHYMNS 1:7 Lord of what existeth, who createth the fruit-tree, who made the green herb, and sustaineth the cattle.
+AMUNHYMNS 1:8 Beauteous form which Ptah fashioned, the beauteous, beloved boy, he whom the gods praise.
+AMUNHYMNS 1:9 He who made them that are below and them that are above, he who illumineth the Two Lands. He who traverseth the firmament in peace, King of Upper and Lower Egypt, Re, the justified.
+AMUNHYMNS 1:10 The chiefest of the Two Lands, great of strength, lord of might, the chiefest, who made the entire earth.
+AMUNHYMNS 1:11 More eminent of nature than any god, over whose beauty the gods rejoice. He to whom praise is given in the Great House, who is crowned in the House of Fire.
+AMUNHYMNS 1:12 He whose sweet savour the gods love, when he cometh from Punt. Richly perfumed, when he cometh down from the land of the Matoi. Fair of face, when he cometh from God's-land.
+AMUNHYMNS 1:13 The gods fawn at his feet, when they know his majesty to be their lord, the fearful, the terrible, great of will and mighty in appearance, who aboundeth in victuals and createth sustenance.
+AMUNHYMNS 1:14 Jubilation to thee who didst create the gods, raise up the sky, and spread out the ground.
+AMUNHYMNS 2:0 [Great Hymn to Amun -- Second Canto]
+AMUNHYMNS 2:1 He who is in health hath awakened! Min, Amun, the lord of Eternity, who created Everlastingness! Possessor of praise, who presideth in . . .!
+AMUNHYMNS 2:2 Firm of horns, fair of face. Lord of the crown and lofty of plumes, with beauteous diadem and tall white crown. The Mehent-serpent and the two Buto-serpents are above (?) his face, - - - - the double crown, the head-cloth, and the blue crown. Fair of face, when he taketh the atef-crown, beloved of the Upper Egyptian crown and the Lower Egyptian. Lord of the double crown, when he taketh the ames-sceptre, lord of the deeds-case, who holdeth the flail.
+AMUNHYMNS 2:3 The prince, beauteously crowned with the white crown. Lord of rays, who createth light. To whom the gods offer praise.
+AMUNHYMNS 2:4 He who giveth his hands to him whom he loveth, while he assigneth his foe to the fire. It is his eye that overthroweth the enemy; it thrusteth its spear into him that drinketh up the ocean, and causeth the dragon to vomit forth what he hath swallowed.
+AMUNHYMNS 2:5 Praise to thee, O Re, lord of Truth. Thou whose chapel is hidden, lord of gods. Khepre in his bark, who gave command and the gods came into being.
+AMUNHYMNS 2:6 Atum, who created mankind, who distinguished their nature and made their life; who made the colours different, one from the other.
+AMUNHYMNS 2:7 He who heareth the prayer of the prisoner; kindly of heart when one calleth to him.
+AMUNHYMNS 2:8 He who rescueth the fearful from the oppressor, who judgeth between the miserable and the strong.
+AMUNHYMNS 2:9 Lord of Perception, in whose mouth is Authority. For love of him cometh the Nile, the sweet, the greatly beloved, and when he hath come men live.
+AMUNHYMNS 2:10 He causeth all eyes to open - - - -, his beneficence createth the light. The gods rejoice in his beauty, and their hearts live when they behold him.
+AMUNHYMNS 3:0 [Great Hymn to Amun -- Third Canto]
+AMUNHYMNS 3:1 O Re, venerated in Karnak, who appeareth great in the house of the Benben, he of Heliopolis. Lord of the ninth day of the month, in whose honour men keep the sixth and seventh day.
+AMUNHYMNS 3:2 King, lord of all gods; hawk in the midst of the horizon. Master of mankind . . . His name is hidden from his children - in his name Amun.
+AMUNHYMNS 3:3 Praise to thee, fortunate . . ., lord of joy, mighty in (his) appearing. Lord of the crown, lofty of feathers; with beauteous diadem and tall white crown.
+AMUNHYMNS 3:4 The gods love to gaze at thee, when the double crown resteth on thy brow.
+AMUNHYMNS 3:5 Love of thee is diffused throughout the Two Lands, and thy rays shine in the eyes. (It is) the well-being (?) of mankind when thou arisest; the beasts wax languid when thou shinest.
+AMUNHYMNS 3:6 Thou art beloved in the southern sky, and art pleasant in the northern sky. Thy beauty captivateth the hearts, and the love of thee maketh languid the arms. Thy fair form maketh feeble the hands; the heart forgetteth when one looketh upon thee.
+AMUNHYMNS 3:7 Thou art the Sole One, who made all that is, The One and Only, who made what existeth. Men issued from his two eyes, and from his mouth the gods came into being.
+AMUNHYMNS 3:8 He who made herbage for the cattle and the fruit-tree for men. He who made that whereon live the fish in the river, and the birds which (inhabit?) the firmament. He who giveth breath to him that is in the egg, and sustaineth the son of the worm.
+AMUNHYMNS 3:9 He who made that whereon the gnats live, the worms, and the flies likewise. He who made that which the mice in their holes need, and sustaineth the birds (?) on every tree.
+AMUNHYMNS 3:10 Praise to thee, who didst make all this. Sole One and Only with the many hands. Who passeth the night wakeful, when all men sleep, seeking the best for his cattle.
+AMUNHYMNS 3:11 Amun, who abideth in (?) all things! Atum, Harakhti! Homage to thee in all that they say! Jubilation to thee, because thou weariest thyself with us! Reverence to thee, because thou didst create us!
+AMUNHYMNS 3:12 Praise to thee, saith (?) every beast, jubilation to thee, saith (?) every wilderness, as high as is the heaven, as broad as is the earth, and as deep as is the sea.
+AMUNHYMNS 3:13 The gods make obeisance unto thy majesty, and extol the might of their creator. They rejoice when he that begat them draweth nigh, and they say unto thee: "Welcome, in peace!
+AMUNHYMNS 3:14 "Father of the fathers of all gods, who didst raise up the sky, and lay low the ground, who madest that which is, and createdst what existeth!
+AMUNHYMNS 3:15 "O king, chiefest of the gods! We revere thy might, because thou createdst us. We shout for joy to thee, because thou fashionedst us. We offer thee praise, because thou weariedst thyself with us."
+AMUNHYMNS 3:16 Praise to thee, who madest all that is, lord of Truth, father of the gods, who madest men, and createdst beasts, lord of grain, who makest the sustenance of the wild beasts of the wilderness.
+AMUNHYMNS 3:17 Amun, bull of goodly countenance, darling in Karnak, great of appearing in the House of the Benben, crowned again in Heliopolis! Who didst judge between the Twain in the Great Hall, chief of the Great Ennead.
+AMUNHYMNS 3:18 Sole One and Only, without peer, who presideth in Thebes, the Heliopolitan, the first of his Ennead, who liveth daily on Truth.
+AMUNHYMNS 3:19 Dweller in the horizon, Horus of the East! The wilderness createth for him silver and gold and real lapis lazuli for love of him, myrrh and incense mixed from the land of the Matoi, and fresh myrrh for thy nose. Fair of face, when he cometh from the land of the Matoi.
+AMUNHYMNS 3:20 Amunre, lord of Karnak, who presideth in Thebes, Heliopolitan, presiding in his harim (?)!
+AMUNHYMNS 4:0 [Great Hymn to Amun -- Fourth Canto]
+AMUNHYMNS 4:1 Thou sole king . . . among the gods; with multitudinous names, whereof the number is not known. Who ariseth in the eastern horizon, and setteth in the western horizon. Who is born early (?) every day, who daily overthroweth his enemies.
+AMUNHYMNS 4:2 Thoth uplifteth his eyes, and delighteth him with his excellence. The gods rejoice over his beauty, and the hetet-apes extol him.
+AMUNHYMNS 4:3 Lord of the ship of evening and of the ship of morning; they traverse Nun for thee in peace.
+AMUNHYMNS 4:4 Thy crew rejoiceth, when they see how the foe is overthrown, and how his limbs are consumed by the knife. The fire hath devoured him, and his soul is punished yet more than his body.
+AMUNHYMNS 4:5 That dragon, an end is made of his going. The gods shout for joy and the crew of Re is content.
+AMUNHYMNS 4:6 Heliopolis exulteth, the foe of Atum is overthrown, Thebes is content, Heliopolis exulteth. The Mistress of Life is glad, the foe of her lord is overthrown. The gods of Babylon are in jubilation and they of Letopolis kiss the earth, when they see him.
+AMUNHYMNS 4:7 Strong in his might, the most mighty (?) of the gods. Just one (?), lord of Thebes, in this thy name of He who created Right.
+AMUNHYMNS 4:8 Lord of victuals, bull of provisions (?), in this thy name of Bull of his Mother.
+AMUNHYMNS 4:9 He who made all men that are, and created all that is, in this thy name of Atum-Khepre.
+AMUNHYMNS 4:10 Great hawk, who maketh festive the body! Fair of face, who maketh festive the breast. With pleasing form and tall plumes, - - - - the two serpents on his brow.
+AMUNHYMNS 4:11 He to whom men's hearts come nestling, who suffereth mankind to come out to him, who gladdeneth the Two Lands with his going forth.
+AMUNHYMNS 4:12 Praise to thee, Amunre, lord of Karnak, whose arising his city loveth.
+AMUNHYMNS 5:0 [Leiden Hymns -- Chapter Six]
+AMUNHYMNS 5:1 Every region is in terror of thee - - - - thy name is high and mighty and powerful. The Euphrates and the sea are in fear of thee. Thy might is heavy upon the earth (?), in the islands in the midst of the sea. - - - - The dwellers in Punt come to thee, and God's-Land is verdant for thee from love of thee. They bring thee perfumes, to make festive thy temple with festal fragrance. Incense-bearing trees drop myrrh for thee, and the perfume of thine aroma penetrateth into thy nose. - - - -. All costly oils come to thee. Cedar trees are grown for thee - - - -, in order to frame thine august barque Userhet.
+AMUNHYMNS 5:2 The mountains yield thee blocks of stone in order to make great the gateways (of thy temple). Ships are upon the sea and moor (?) beside the strand, load and voyage before thee; - - - - the river floweth down stream, and the north wind, it bloweth up stream, bringing offerings to thee of all that is - - - -
+AMUNHYMNS 6:0 [Leiden Hymns -- Chapters Seven and Eight]
+AMUNHYMNS 6:1 [Chapter Seven is given by Erman only in summary (the wicked cast off from Thebes, Mistress of Cities) and Chapter Eight is destroyed; no translated text is printed for either, and none is invented here.]
+AMUNHYMNS 7:0 [Leiden Hymns -- Chapter Nine]
+AMUNHYMNS 7:1 The Ennead which came forth from Nun, it assembleth itself, because it beholdeth thee, the great in glory, the lord of lords, who fashioned himself, the lord of the . . ., he is the Lord.
+AMUNHYMNS 7:2 Them that had slept (?), he shineth for them, in order to illumine their faces in another form. His eyes gleam and his ears are opened. All limbs are clad when his brightness hath come (?).
+AMUNHYMNS 7:3 Heaven is of gold, Nun of lapis lazuli, and the earth is o'erspread with malachite, when he ariseth therein.
+AMUNHYMNS 7:4 The gods behold and their temples stand open. Men can see and behold by him (?).
+AMUNHYMNS 7:5 All trees stir at his presence. They turn them towards his eye, and their leaves unfold.
+AMUNHYMNS 7:6 The scaly ones leap in the water - - - -. All cattle frolic before his countenance. All birds dance with their wings; they know him in his good season. They live because they see him every day. They are in his hand, sealed with his seal, and no god openeth them save his majesty. There is nought that was made without him, the great god, the life of the Ennead.
+AMUNHYMNS 8:0 [Leiden Hymns -- Chapter Ten]
+AMUNHYMNS 8:1 More orderly (?) is Thebes than any city: The water and the land were in her in the beginning of time, and the sand came to the tillage (?) to create her ground upon the highland, and the land came into being. - - - -
+AMUNHYMNS 8:2 All cities are founded in her real name, and they are named with the name of "City," and they are under the supervision of Thebes, the Eye of Re!
+AMUNHYMNS 8:3 [A series of puns on the names of Thebes and its divisions follows in the original; Erman does not translate it, and it is omitted here.]
+AMUNHYMNS 9:0 [Leiden Hymns -- Chapter Twenty]
+AMUNHYMNS 9:1 How thou voyagest, Harakhti, and doest daily after thy manner of yesterday! Thou who makest the years, and marshallest the months; days and nights are according to his march. Thou art newer to-day than yesterday - - - -.
+AMUNHYMNS 9:2 Alone watchful, whose abomination is slumber. All men sleep, but his eyes are wakeful. - - - - Who voyageth over the firmament, and passeth through the nether world. The sun on all roads, making his circuit before (men's) faces. All men turn their faces towards him, and men and gods say, "Welcome art thou."
+AMUNHYMNS 10:0 [Leiden Hymns -- Chapter Thirty]
+AMUNHYMNS 10:1 [The chapter describes the slaying of the Apophis-dragon, enemy of the boat of the sun; Erman translates from:] The spear sticketh in the foe, who hath fallen by its sharp edge. - - - - The ship of millions hath a fair course, the crew shouteth for joy, and their hearts are glad, for the foe of the Lord of All is overthrown. His enemies that were in heaven or on earth are no more. Heaven, Thebes, Heliopolis, and the nether world, - their inhabitants rejoice over their lord, when they see him powerful in his shining forth, furnished with valour and victory, and mighty in his form.
+AMUNHYMNS 10:2 Thou triumphest, O Amunre! The caitiffs are overthrown, repelled by the spear.
+AMUNHYMNS 11:0 [Leiden Hymns -- Chapter Forty]
+AMUNHYMNS 11:1 The god hath formed himself and his form is not known. - - - - He hath joined his seed with his body, so that his egg existed in his secret self. - - - -
+AMUNHYMNS 12:0 [Leiden Hymns -- Chapter Fifty]
+AMUNHYMNS 12:1 - - - -. The sun of heaven, whose rays belong (?) to thy countenance. The Nile floweth from his cavern for thy primordial godhead (?), and earth is established for thine image.
+AMUNHYMNS 12:2 To thee alone belongeth what Keb causeth to grow.
+AMUNHYMNS 12:3 Thy name is strong, thy will is heavy. Mountains of ore cannot withstand thy might. Hawk divine, with outspread wings. Speedy one, who carrieth away his assailant in the completion of an instant.
+AMUNHYMNS 12:4 Mysterious lion, loud roaring, he grippeth (?) firm them that come under his claws. A bull for his city, a lion for his people, he who lasheth with his tail him that encroacheth upon him. The earth is moved when he sendeth forth his voice, and all beings are afraid of his might. Great of strength, there is none other that is like unto him, - - - -.
+AMUNHYMNS 13:0 [Leiden Hymns -- Chapter Sixty]
+AMUNHYMNS 13:1 His is Upper Egypt and likewise Lower Egypt; he hath taken them alone in his might. His boundary is strong . . . upon the earth, as wide as is the whole earth and as high as is the heaven. The gods beg their sustenance from him, and he it is who giveth them bread from his possessions, he, the lord of fields, banks, and plots of ground. His is every land-register - - - -.
+AMUNHYMNS 13:2 His is the royal cubit, which measureth the blocks of stone.
+AMUNHYMNS 13:3 He who extendeth the cord - - - -; upon the . . . whereof the Two Lands are founded, the temples and sanctuaries.
+AMUNHYMNS 13:4 Every city is under his shadow, that (?) his heart may walk about where it will. Men sing to him in every chapel, and every place possesseth ever his love.
+AMUNHYMNS 13:5 Beer is brewed for him on the day of the festival, and the night is spent in wakefulness, and his name circulateth upon the roofs. His is the singing in the night, when it is dark.
+AMUNHYMNS 13:6 The gods receive bread through him, the rich god, who protecteth what is his (?).
+AMUNHYMNS 14:0 [Leiden Hymns -- Chapter Seventy]
+AMUNHYMNS 14:1 He who purgeth away evil and dispelleth sickness, the physician who healeth the eye without remedy, who openeth the eyes and banisheth the squint - - - -. Who rescueth whom he will, though he be in the nether world; who saveth from Fate to the full of his desire.
+AMUNHYMNS 14:2 He possesseth eyes and ears likewise, wherever he goeth, for him whom he loveth, that he may hear the petitions of him that calleth to him. Coming from afar in the completion of an instant to him that calleth upon him. He prolongeth life and he shorteneth it also. He giveth to him whom he loveth more than is decreed to him.
+AMUNHYMNS 14:3 A water-charm is the name of Amun upon the flood. No crocodile hath power when his name is pronounced. A wind that turneth back the adverse blast . . .
+AMUNHYMNS 14:4 With merry countenance, when he . . ., because he is called to mind. With beneficent mouth in the time of turmoil (?). A sweet breeze to him that calleth upon him. Preserving the weary.
+AMUNHYMNS 14:5 The bright (?) god, excellent of counsels. He belongeth to him that leaneth his back upon him, - - - -. He is better than millions to him that trusteth in him. One man is stronger by reason of his name than hundreds of thousands. Good protector in very truth. Perfect, seizing his opportunity, and none repelleth him.
+AMUNHYMNS 15:0 [Leiden Hymns -- Chapter Eighty]
+AMUNHYMNS 15:1 The Eight Gods were thy first form, until thou didst complete this, thou alone.
+AMUNHYMNS 15:2 Mysterious was thy body among the great ones, and thou didst conceal thyself as Amun at the head of the gods. Thou madest thy mode of being as Tenen, in order to fashion (?) the Primordial Gods in thy first origin.
+AMUNHYMNS 15:3 Thy beauty was extolled as Bull of his Mother, and thou withdrewest thyself as the dweller in heaven, abiding as Re - - -.
+AMUNHYMNS 15:4 Thou wast the first to be, when as yet there was nought. The land was not void of thee in the first beginning. All gods that came into existence after thee - - - -.
+AMUNHYMNS 16:0 [Leiden Hymns -- Chapter Ninety]
+AMUNHYMNS 16:1 The Ennead was joined in thy limbs, . . . every god was united with thy body. Thou didst emerge first that thou mightest begin the commencement, O Amun, whose name is hidden from the gods, great aged one, older than these, Tenen, who did shape himself as Ptah. He then created Shu and Tefnet by spitting, these being the first of the series of actual divinities, and he himself stood forth as ruler of the world, while he appeared upon his throne, according to the dictates of his heart. He ruled over all that was in his . . ., he set in order the kingdom of eternity unto eternity, abiding as sole lord.
+AMUNHYMNS 16:2 His form shone at the First Occasion, and all that existed was dumbfounded at his glory. He cackled as the Great Cackler - - - - and brake into speech in the midst of the silence. He opened all eyes and caused them to behold. He began to cry aloud, when the land was still dumbfounded. His roaring spread about, and there was none beside him.
+AMUNHYMNS 16:3 He fashioned that which is, and made them live. He caused all men to know the way, in order to go. Their hearts live when they see him - - - -.
+AMUNHYMNS 17:0 [Leiden Hymns -- Chapter One Hundred]
+AMUNHYMNS 17:1 Who came first into being at the First Occasion, Amun, that came into existence in the beginning, and none knoweth his mysterious nature. No god came into being before him, and no other god was with him, that he might have told him his shape. He had no mother, who might have given him his name, and no father, who might have begotten him and have said: "It is I."
+AMUNHYMNS 17:2 He who shaped his egg himself, the mighty one of mysterious birth, who (himself) created his beauty. The divine god, who came into being of himself; all gods came into being, after he began to be.
+AMUNHYMNS 18:0 [Leiden Hymns -- Chapter Two Hundred]
+AMUNHYMNS 18:1 Of mysterious form and gleaming shape, the wondrous god with many forms. All gods make their boast in him, in order to magnify themselves with his beauty, for he is so divine.
+AMUNHYMNS 18:2 Re himself is united with his body, and he is the great one who is in Heliopolis. Tenen is he named, Amun, who came forth from Nun - - - -. His other form was the Ogdoad.
+AMUNHYMNS 18:3 The begetter of the Primordial Gods, who fashioned Re; he completed himself as Atum, being one limb with him.
+AMUNHYMNS 18:4 He is the Lord of All, the first to exist, and it is his soul, men say, which is in heaven.
+AMUNHYMNS 18:5 He it is who is in the nether world and who presideth in the East. His soul is in heaven, his body in the West, and his image is in Hermonthis exalting his brightness (?).
+AMUNHYMNS 18:6 One is Amun, who concealed himself from them, who hid himself from the gods, and his nature is not known.
+AMUNHYMNS 18:7 He withdrew himself to heaven and raised (?) himself to the Tet, and no gods know his true shape.
+AMUNHYMNS 18:8 His image is not spread out in books - - - -. He is too mysterious that his glory should be revealed, too great that men should question concerning him, too powerful that he should be known.
+AMUNHYMNS 18:9 One falleth down dead on the spot for terror, if his mysterious, unknowable name is pronounced. No god can address him by it, him with the soul (?), whose name is hidden, for that he is a mystery.
+AMUNHYMNS 19:0 [Leiden Hymns -- Chapter Three Hundred]
+AMUNHYMNS 19:1 Three are all gods - Amun, Re, and Ptah - and there is none like them. Hidden is his name as Amun, Re belongeth to him as face (?), and Ptah is his body.
+AMUNHYMNS 19:2 Their cities abide eternally upon earth, Thebes, Heliopolis, and Memphis unto eternity.
+AMUNHYMNS 19:3 A message is sent from heaven, it is heard in Heliopolis, it is repeated in Memphis to the Fair of Face. A letter is composed in the writing of Thoth to the City of Amun - - - -. The matter is answered in Thebes, and a declaration cometh forth: "It belongeth to the Ennead" - - - -. (Yet another) message is sent: "It shall slay and it shall keep alive. Life and death are in it for all people."
+AMUNHYMNS 19:4 Only he is: Amun and Re and Ptah, together three.
+AMUNHYMNS 20:0 [Leiden Hymns -- Chapter Four Hundred]
+AMUNHYMNS 20:1 [Chapter Four Hundred, on Amun as god of generation, is given by Erman only in summary; no translated text is printed, and none is invented here.]
+AMUNHYMNS 21:0 [Leiden Hymns -- Chapter Five Hundred]
+AMUNHYMNS 21:1 He who throweth his foes upon their faces, and there is none that can assail him - - - - and his adversaries are not found before him.
+AMUNHYMNS 21:2 A glaring lion with raging claws, devouring the might of him that assaileth him in the completion of a moment.
+AMUNHYMNS 21:3 A bull firm of back and heavy of hoofs upon the neck of his foe, whose breast he rendeth.
+AMUNHYMNS 21:4 A bird of prey, flying and seizing on him that assaileth him, able to shatter his limbs and his bones. - - - -.
+AMUNHYMNS 21:5 The mountains are moved beneath him at the time of his raging. The earth tottereth when he belloweth (?). All that is trembleth for terror of him - - - -.
+AMUNHYMNS 22:0 [Leiden Hymns -- Chapter Six Hundred]
+AMUNHYMNS 22:1 Perception is his heart, and Command is his lips - - - -. When he entered the two caverns under his feet, the Nile came forth from the grotto beneath his sandals.
+AMUNHYMNS 22:2 His soul is Shu, and his heart is Tefnet.
+AMUNHYMNS 22:3 He is Harakhti, who is in the heaven. His right eye is the day, his left the night. He it is who leadeth mankind to every way.
+AMUNHYMNS 22:4 His belly is Nun, and he who is therein is the Nile, giving birth to all things that are, and making to live what existeth. He bloweth breath into every nose.
+AMUNHYMNS 22:5 Fate and the Harvest-goddess are with him for all people. His wife is the field, and he impregnateth her, and his seed is the fruit tree, his effluence is grain. - - - -
+AMUNHYMNS 23:0 [Leiden Hymns -- Chapters Seven Hundred and Eight Hundred]
+AMUNHYMNS 23:1 [Chapters Seven Hundred and Eight Hundred, on Thebes restored as capital and as the place of truth and silence, survive in fragments and are given by Erman only in summary; no translated text is printed, and none is invented here. The beginning and end of the papyrus are lost.]
