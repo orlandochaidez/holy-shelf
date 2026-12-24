@@ -938,3 +938,35 @@ Remaining candidates: Philokalia (English in copyright), Aquinas Summa.
   complete; Descent 65 rows/~4.3k words, Hymns 137 rows/~9k (incl.
   Enheduana's Exaltation). Files data/mesopotamian-inanna-*.txt.
 Spanish stubs (ES_WORKS) for all nine; tradition "Canaanite" added.
+
+## Pseudepigrapha pack (Dec 24, 2026, v217)
+- Testament of the Twelve Patriarchs: Charles, APOT II (1913), PD.
+  12 testaments, 944 rows/~26.7k words, complete.
+  File data/jewish-testament-twelve-patriarchs-charles.txt.
+- 2 Enoch: Morfill trans., Charles ed. (1896), PD, MS A-based longer
+  recension, 464 rows/~16.5k, chs 1-68 + Melchizedek fragment 69-73.
+  File data/jewish-2-enoch-morfill.txt.
+- Psalms of Solomon: Gray in Charles APOT II (1913), PD, 18 psalms,
+  346 rows/~6.6k. File data/jewish-psalms-of-solomon-gray.txt.
+- Sibylline Oracles: Lanchester in Charles APOT II (1913), PD.
+  Charles prints only Fragments + Books III-V (not I-II, VI-VIII,
+  XI-XIV); shelved complete as printed, 1,617 rows/~16.8k.
+  File data/jewish-sibylline-oracles-lanchester.txt.
+- Apocalypse of Abraham: Box (1918), PD, 32 chs, 216 rows/~8k,
+  sentence verses. File data/jewish-apocalypse-of-abraham-box.txt.
+- 3 Baruch: Hughes in Charles APOT II (1913), PD, Greek recension
+  complete, 119 rows/~4k. File data/jewish-3-baruch-charles.txt.
+- Joseph and Aseneth: Brooks (1918), PD, 29 chs, 299 rows/~13.3k,
+  sentence verses. File data/jewish-joseph-and-aseneth-brooks.txt.
+- Letter of Aristeas: Andrews in Charles APOT II (1913), PD via CCEL,
+  322 sections, ~19.4k words.
+  File data/jewish-letter-of-aristeas-andrews.txt.
+- Testament of Job: Kohler (1897), PD, 12 chs, 325 rows/~8.6k.
+  File data/jewish-testament-of-job.txt.
+- Testament of Abraham: Craigie trans. of James's Greek, ANF IX
+  (1896), PD via CCEL, both recensions, 430 rows/~11.4k.
+  File data/jewish-testament-of-abraham.txt.
+- Lives of the Prophets SKIPPED: Torrey 1946 rights conflicting
+  (SBL sells reprint, permission credits); Hall 1887 is an inferior
+  Syriac recension. Philo/Josephus = future mega-job.
+Spanish stubs (ES_WORKS) for all ten.
