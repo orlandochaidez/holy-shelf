@@ -767,3 +767,24 @@ V,3 column only of Zinner's public-domain synoptic translation (Codex
 Tchacos 2 and P.Oxy. 5533 columns not shelved), footnote markers stripped.
 Remaining: Batch 3, Codices VII–XIII. Meaning-search index stale for these
 rows until next rebuild.
+
+## Nag Hammadi Library — Batch 3, final (Dec 24, 2026, app.js v210)
+Codices VII–XIII added: Paraphrase of Shem (VII,1), Second Discourse of
+the Great Seth (VII,2), Apocalypse of Peter (VII,3), Teachings of Silvanus
+(VII,4), Three Steles of Seth (VII,5), Zostrianos (VIII,1), Letter of Peter
+to Philip (VIII,2), Melchizedek (IX,1), Thought of Norea (IX,2), Testimony
+of Truth (IX,3), Marsanes (X,1), Interpretation of Knowledge (XI,1),
+Valentinian Exposition with liturgical readings (XI,2), Allogenes (XI,3),
+Hypsiphrone (XI,4), Sentences of Sextus (XII,1), Trimorphic Protennoia
+(XIII,1): 17 tractates, 1,322 rows, ~66.5k words, file
+data/gnostic-nag-hammadi-4.txt. Same rights basis: Samuel Zinner
+translations committed to the public domain, edited by Mark M. Mattison
+(luminescence-llc.net), PD dedication verified on each page. Primary text
+only; introductions, symbols keys and translator notes omitted.
+Duplicate fragments not shelved: Gospel of Truth fragment (XII,2,
+duplicate of I,3), On the Origin of the World fragment (XIII,2, duplicate
+of II,5 opening). Allogenes from Codex XI; Codex Tchacos copy and the
+Lafayette College fragment (not Nag Hammadi) not shelved.
+LIBRARY COMPLETE: 45 distinct tractates across all 13 codices (duplicate
+witnesses shelved once), 3,746 rows, ~172k words. Meaning-search index
+stale for these rows until next rebuild.
