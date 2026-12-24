@@ -809,3 +809,16 @@ medieval Latin vulgate (Tabula Smaragdina), public domain, 14 rows / ~161
 words, file data/hermetic-emerald-tablet-latin.txt. Earliest witness
 Arabic, 8th–9th c.; Newton translated the Latin. Spanish stubs only.
 Meaning-search index stale for these rows until next rebuild.
+
+## Occult grimoires pack, Batch 1 (Dec 24, 2026, app.js v212)
+The Book of the Law (Liber AL vel Legis), Aleister Crowley, received Cairo
+8-10 April 1904; first published London 1909 in Thelema (the Holy Books)
+vol. III, then The Equinox I(10) 1913. Public domain in the USA
+(published before 1931; 95-year term from 1909/1913 long expired; any
+URAA-restored term ran only to 2004/2008). Crowley died 1947; life+70
+expired end of 2017 in UK/EU. Primary text only: Crowley's Comment and
+later editorial matter omitted; reading follows 1909/1913 editions
+(III:37 "fill me", not the 2013 O.T.O. correction). 3 chapters,
+220 verses (66/79/75), ~5.9k words, file data/occult-book-of-law.txt.
+New "Occult" tradition. Spanish stub only.
+Meaning-search index stale for these rows until next rebuild.
