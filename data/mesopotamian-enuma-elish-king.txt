@@ -1,0 +1,761 @@
+# Enuma Elish (the Babylonian Epic of Creation), translated by
+# L. W. King, The Seven Tablets of Creation (London: Luzac,
+# 1902), Vol. I. Public domain: published 1902; King died
+# 1919. Etext: Internet Sacred Text Archive (sacred-texts.com,
+# ane/stc), which omits the transliteration and most footnotes
+# and shortens ellipses; footnote markers stripped here.
+# Heidel, The Babylonian Genesis (1942; 2nd ed. 1951, Univ. of
+# Chicago Press) is still in copyright and was NOT used.
+# Chapters = the seven tablets; verses = King's line numbers.
+# Lacunae are King's: bracketed gap notes sit at the first
+# missing line number and the remaining missing numbers are
+# absent (e.g. Tablet I 68-82, Tablet VI 22-137 wanting).
+# Tablet VII verses 48-86 are unnumbered fragments King prints
+# between lines 47 and 105, numbered sequentially here for
+# shelving only; their exact position is uncertain (see 7:87).
+# Rows sorted by King's numbers (the etext transposes
+# Tablet I lines 25/26 and 57/58). King's other accounts (Dragon-Myth variant etc.)
+# are not included. Primary text only; no introduction.
+ENUMA 1:1 When in the height heaven was not named,
+ENUMA 1:2 And the earth beneath did not yet bear a name,
+ENUMA 1:3 And the primeval Apsû, who begat them,
+ENUMA 1:4 And chaos, Tiamat, the mother of them both,—
+ENUMA 1:5 Their waters were mingled together,
+ENUMA 1:6 And no field was formed, no marsh was to be seen;
+ENUMA 1:7 When of the gods none had been called into being,
+ENUMA 1:8 And none bore a name, and no destinies [were ordained];
+ENUMA 1:9 Then were created the gods in the midst of [heaven],
+ENUMA 1:10 Lahmu and Lahamu were called into being [...].
+ENUMA 1:11 Ages increased, [...],
+ENUMA 1:12 Then Anshar and Kishar were created, and over them [...].
+ENUMA 1:13 Long were the days, then there came forth [...]
+ENUMA 1:14 Anu, their son, [...]
+ENUMA 1:15 Anshar and Anu [...]
+ENUMA 1:16 And the god Anu [...]
+ENUMA 1:17 Nudimmud, whom his fathers [his] begetters [...]
+ENUMA 1:18 Abounding in all wisdom, [...]
+ENUMA 1:19 He was exceeding strong [...]
+ENUMA 1:20 He had no rival [...]
+ENUMA 1:21 (Thus) were established and [were ... the great gods (?)].
+ENUMA 1:22 But T[iamat and Âpsû] were (still) in confusion [...],
+ENUMA 1:23 They were troubled and [...]
+ENUMA 1:24 In disorder(?) ... [...]
+ENUMA 1:25 Apsû was not diminished in might [...]
+ENUMA 1:26 And Tiamat roared [...]
+ENUMA 1:27 She smote, and their deeds [...]
+ENUMA 1:28 Their way was evil ... [...] ...
+ENUMA 1:29 Then Apsû, the begetter of the great gods,
+ENUMA 1:30 Cried unto Mummu, his minister, and said unto him:
+ENUMA 1:31 "O Mummu, thou minister that rejoicest my spirit,
+ENUMA 1:32 "Come, unto Tiamat let us [go]!"
+ENUMA 1:33 So they went and before Tiamat they lay down,
+ENUMA 1:34 They consulted on a plan with regard to the gods [their sons].
+ENUMA 1:35 Apsû opened his mouth [and spake],
+ENUMA 1:36 And unto Tiamat, the glistening one, he addressed [the word]:
+ENUMA 1:37 "[...] their way [...],
+ENUMA 1:38 "By day I cannot rest, by night [I cannot lie down (in peace)].
+ENUMA 1:39 "But I will destroy their way, I will [...],
+ENUMA 1:40 "Let there be lamentation, and let us lie down (again in peace)."
+ENUMA 1:41 When Tiamat [heard] these words,
+ENUMA 1:42 She raged and cried aloud [...].
+ENUMA 1:43 [She ...] grievously [...],
+ENUMA 1:44 She uttered a curse, and unto [Apsû she spake]:
+ENUMA 1:45 "What then shall we [do]?
+ENUMA 1:46 "Let their way be made difficult, and let us [lie down (again) in peace]."
+ENUMA 1:47 Mummu answered, and gave counsel unto Apsû,
+ENUMA 1:48 [...] and hostile (to the gods) was the counsel Mu[mmu gave]:
+ENUMA 1:49 "Come, their way is strong, but thou shalt destroy [it];
+ENUMA 1:50 "Then by day shalt thou have rest, by night shalt thou lie down (in peace)."
+ENUMA 1:51 Apsû [hearkened unto] him and his countenance grew bright,
+ENUMA 1:52 [Since] he (i.e. Mummu) planned evil against the gods his sons.
+ENUMA 1:53 [...] he was afraid [...],
+ENUMA 1:54 His knees [became weak(?)], they gave way beneath him,
+ENUMA 1:55 [Because of the evil] which their first-born had planned.
+ENUMA 1:56 [...] their [...] they altered(?).
+ENUMA 1:57 [...] they [...],
+ENUMA 1:58 Lamentation [...] they sat in [sorrow] '
+ENUMA 1:59 [...]
+ENUMA 1:60 Then Ea, who knoweth all that [is], went up and he beheld their muttering.
+ENUMA 1:61 [...]
+ENUMA 1:62 [...] ... his pure incantation
+ENUMA 1:63 [...] ... [...]
+ENUMA 1:64 [...]
+ENUMA 1:65 [...] misery
+ENUMA 1:66 [...]
+ENUMA 1:67 [...]
+ENUMA 1:68 [Lines 68-82 are wanting.]
+ENUMA 1:83 [...]
+ENUMA 1:84 [...] ...
+ENUMA 1:85 [...] the god Anu,
+ENUMA 1:86 [... an aven]ger.
+ENUMA 1:87 [...]
+ENUMA 1:88 [...] and he shall confound Tiamat.
+ENUMA 1:89 [...] he ...
+ENUMA 1:90 [...] for ever.
+ENUMA 1:91 [...] the evil,
+ENUMA 1:92 [...] ... he spake:
+ENUMA 1:93 "[...] thy [...] he hath conquered and
+ENUMA 1:94 " [...] he [weepeth] and sitteth in tribulation(?).
+ENUMA 1:95 "[...] of fear,
+ENUMA 1:96 "[...] we shall not lie down (in peace).
+ENUMA 1:97 "[...] Apsû is laid waste(?),
+ENUMA 1:98 "[...] and Mummu, who were taken captive, in [...]
+ENUMA 1:99 "[...] thou didst, ...
+ENUMA 1:100 "[...] let us lie down (in peace).
+ENUMA 1:101 "[...] ... they will smite (?) [...].
+ENUMA 1:102 " [...] let us lie down (in peace).
+ENUMA 1:103 "[...] thou shalt take vengeance for them,
+ENUMA 1:104 "[...]unto the tempest shalt thou [...]!"
+ENUMA 1:105 [And Tiamat hearkened unto] the word of the bright god, (and said):
+ENUMA 1:106 "[...] shalt thou entrust! let us wage [war]!"
+ENUMA 1:107 [...] the gods in the midst of [...]
+ENUMA 1:108 [...] for the gods did she create.'
+ENUMA 1:109 [They banded themselves together and] at the side of Tiamat [they] advanced;
+ENUMA 1:110 [They were furious, they devised mischief without resting] night and [day].
+ENUMA 1:111 [They prepared for battle], fuming and raging;
+ENUMA 1:112 [They joined their forces] and made war.
+ENUMA 1:113 [Ummu-Hubu]r, who formed all things,
+ENUMA 1:114 [Made in addition] weapons invincible, she spawned monster-serpents,
+ENUMA 1:115 [Sharp of] tooth, and merciless of fang;
+ENUMA 1:116 [With poison instead of] blood she filled [their] bodies.
+ENUMA 1:117 Fierce [monster-vipers] she clothed with terror,
+ENUMA 1:118 [With splendour] she decked them, [she made them] of lofty stature.
+ENUMA 1:119 [Whoever beheld] them, terror overcame him,
+ENUMA 1:120 Their bodies reared up and none could withstand [their attack].
+ENUMA 1:121 [She set] up vipers, and dragons, and the (monster) [Lahamu],
+ENUMA 1:122 [And hurricanes], and raging hounds, and scorpion-men,
+ENUMA 1:123 And mighty [tempests], and fish-men, and[rams];
+ENUMA 1:124 [They bore] cruel weapons, without fear of [the fight].
+ENUMA 1:125 Her commands [were mighty], [none] could resist them;
+ENUMA 1:126 After this fashion, huge of stature, [she made] eleven (monsters).
+ENUMA 1:127 Among the gods who were her sons, inasmuch as he had given [her support],
+ENUMA 1:128 She exalted Kingu; in their midst [she raised] him [to power].
+ENUMA 1:129 To march before the forces, to lead [the host],
+ENUMA 1:130 To give the battle-signal, to advance to the attack,
+ENUMA 1:131 To direct the battle, to control the fight,
+ENUMA 1:132 Unto him she entrusted; in [costly raiment] she made him sit, (saying):
+ENUMA 1:133 "I have uttered thy spell, in the assembly of the gods I have raised thee to power.
+ENUMA 1:134 "The dominion over all the gods [have I entrusted unto him].
+ENUMA 1:135 "Be thou exalted, thou my chosen spouse,
+ENUMA 1:136 "May they magnify thy name over all [of them ... the Anunnaki]."
+ENUMA 1:137 She gave him the Tablets of Destiny, on [his] breast she laid them, (saying):
+ENUMA 1:138 "Thy command shall not be without avail, and [the word of thy mouth shall be established]."
+ENUMA 1:139 Now Kingu, (thus) exalted, having received [the power of Anu],
+ENUMA 1:140 [Decreed] the fate among the gods his sons, (saying):
+ENUMA 1:141 "Let the opening of your mouth [quench] the Fire-god;
+ENUMA 1:142 "Whoso is exalted in the battle, let him [display (his) might]!"
+ENUMA 2:1 Tiamat made weighty her handiwork,
+ENUMA 2:2 [Evil] she wrought against the gods her children.
+ENUMA 2:3 [To avenge] Apsû, Tiamat planned evil,
+ENUMA 2:4 But how she had collected her [forces, the god ...] unto Ea divulged.
+ENUMA 2:5 Ea [hearkened to] this thing, and
+ENUMA 2:6 He was [grievous]ly afflicted and he sat in sorrow.
+ENUMA 2:7 [The days] went by, and his anger was appeased,
+ENUMA 2:8 And to [the place of] Anshar his father he took[his way].
+ENUMA 2:9 [He went] and standing before Anshar, the father who begat him,
+ENUMA 2:10 [All that] Tiamat had plotted he repeated unto him,
+ENUMA 2:11 [Saying, "Ti]amat our mother hath conceived a hatred for us,
+ENUMA 2:12 "With all her force she rageth, full of wrath.
+ENUMA 2:13 "All the gods have turned to her,
+ENUMA 2:14 "[With] those, whom ye created, they go at her side.
+ENUMA 2:15 "They are banded together and at the side of Tiamat they advance;
+ENUMA 2:16 "They are furious, they devise mischief without resting night and day.
+ENUMA 2:17 "They prepare for battle, fuming and raging;
+ENUMA 2:18 "They have joined their forces and are making war.
+ENUMA 2:19 "Ummu-Hubur, who formed all things,
+ENUMA 2:20 "Hath made in addition weapons invincible, she hath spawned monster-serpents,
+ENUMA 2:21 "Sharp of tooth, and merciless of fang.
+ENUMA 2:22 "With poison instead of blood she hath filled their bodies.
+ENUMA 2:23 "Fierce monster-vipers she hath clothed with terror,
+ENUMA 2:24 "With splendour she hath decked them, she hath made them of lofty stature.
+ENUMA 2:25 "Whoever beholdeth them is overcome by terror,"
+ENUMA 2:26 "Their bodies rear up and none can withstand their attack.
+ENUMA 2:27 "She hath set up vipers, and dragons, and the
+ENUMA 2:28 "And hurricanes and raging hounds, and scorpion-men,
+ENUMA 2:29 "And mighty tempests, and fish-men and rams;
+ENUMA 2:30 "They bear cruel weapons, without fear of the fight.
+ENUMA 2:31 "Her commands are mighty, none can resist them;
+ENUMA 2:32 "After this fashion, huge of stature, hath she made eleven (monsters).
+ENUMA 2:33 "Among the gods who are her sons, inasmuch as he hath given her support,
+ENUMA 2:34 She hath exalted Kingu; in their midst she hath raised him to power.
+ENUMA 2:35 "To march before the forces, to lead the host,
+ENUMA 2:36 "To give the battle-signal, to advance to the attack,
+ENUMA 2:37 "[To direct] the battle, to control the fight,
+ENUMA 2:38 "Unto him [hath she entrusted]; in costly raiment she hath made him sit, (saying):
+ENUMA 2:39 "'[I have uttered] thy [spell], in the assembly of the gods I have raised thee to power,
+ENUMA 2:40 "'[The dominion over all] the gods have I entrusted [unto thee].
+ENUMA 2:41 "'[Be thou exalted], thou [my chosen spouse],
+ENUMA 2:42 "'[May they magnify thy name over all of them ...] ...'
+ENUMA 2:43 "[She hath given him the Tablets of Destiny, on his breast she] laid them, (saying):
+ENUMA 2:44 "'[Thy command shall not be without avail], and the [word] of thy mouth shall be established.'
+ENUMA 2:45 "[Now Kingu, (thus) exalted], having received the power of Anu,
+ENUMA 2:46 "Decreed the fate [for the gods, her sons], (saying):
+ENUMA 2:47 "'Let [the opening of your mouth] quench the Fire-god;
+ENUMA 2:48 "'[Whoso is exalted in the battle], let him display (his) might!'"
+ENUMA 2:49 [When Anshar heard how Tiamat] was mightily in revolt,
+ENUMA 2:50 [...], he bit his lips,
+ENUMA 2:51 [...], his mind was not at peace,
+ENUMA 2:52 His [...], he made a bitter lamentation:
+ENUMA 2:53 [...] battle,
+ENUMA 2:54 "[...] thou ....
+ENUMA 2:55 "[Mummu and] Apsû thou hast smitten,
+ENUMA 2:56 "[But Tiamat hath exalted Kin]gu, and where is one who can oppose her?"
+ENUMA 2:57 [...] deliberation
+ENUMA 2:58 [ ... the ... of] the gods, N[u]di[mmud]
+ENUMA 2:59 [A gap of about ten lines occurs here.]
+ENUMA 2:69 [...]
+ENUMA 2:70 [...]
+ENUMA 2:71 [...]
+ENUMA 2:72 [Anshar unto] his son addressed [the word]:
+ENUMA 2:73 "[...] ... my mighty hero,
+ENUMA 2:74 "[Whose] strength [is great] and whose onslaught cannot be withstood,
+ENUMA 2:75 "[Go] and stand before Tiamat,
+ENUMA 2:76 "[That] her spirit [may be appeased], that her heart may be merciful.
+ENUMA 2:77 "[But if] she will not hearken unto thy word,
+ENUMA 2:78 "Our [word] shalt thou speak unto her, that she may be pacified."
+ENUMA 2:79 [He heard the] word of his father Anshar
+ENUMA 2:80 And [he directed] his path to her, towards her he took the way.
+ENUMA 2:81 Anu [drew nigh], he beheld the muttering of Tiamat,
+ENUMA 2:82 [But he could not withstand her], and he turned back.
+ENUMA 2:83 [...] Anshar
+ENUMA 2:84 [...] he spake unto him:
+ENUMA 2:85 "[...] upon me
+ENUMA 2:86 [A gap of about twenty lines occurs here.]
+ENUMA 2:104 [...]
+ENUMA 2:105 [...] an avenger [...]
+ENUMA 2:106 [...] va[liant]
+ENUMA 2:107 [...] in the place of his decision
+ENUMA 2:108 [...] he spake unto him:
+ENUMA 2:109 "[...] thy father
+ENUMA 2:110 "Thou art my son, who maketh merciful his heart.
+ENUMA 2:111 " [...] to the battle shalt thou draw nigh,
+ENUMA 2:112 "[...] he that shall behold thee shall have peace."
+ENUMA 2:113 And the lord rejoiced at the word of his father,
+ENUMA 2:114 And he drew nigh and stood before Anshar.
+ENUMA 2:115 Anshar beheld him and his heart was filled with joy,
+ENUMA 2:116 He kissed him on the lips and his fear departed from him.
+ENUMA 2:117 "[O my father], let not the word of thy lips be overcome,
+ENUMA 2:118 "Let me go, that I may accomplish all that is in thy heart.
+ENUMA 2:119 "[O Anshar], let not the word of thy lips be overcome,
+ENUMA 2:120 ". [Let me] go, that I may accomplish all that is in thy heart."
+ENUMA 2:121 "What man is it, who hath brought thee forth to battle?
+ENUMA 2:122 "[...] Tiamat, who is a woman, is armed and attacketh thee."
+ENUMA 2:123 "[...] ... rejoice and be glad;
+ENUMA 2:124 "The neck of Tiamat shalt thou swiftly trample under foot.
+ENUMA 2:125 "[...] ... rejoice and be glad;
+ENUMA 2:126 "[The neck] of Tiamat shalt thou swiftly trample under foot.
+ENUMA 2:127 "O my [son], who knoweth all wisdom,
+ENUMA 2:128 "Pacify [Tiama]t with thy pure incantation.
+ENUMA 2:129 "Speedily set out upon thy way,
+ENUMA 2:130 "For [thy blood (?)] shall not be poured out, thou shalt return again."
+ENUMA 2:131 The lord rejoiced at the word of his father,
+ENUMA 2:132 His heart exulted, and unto his father he spake:
+ENUMA 2:133 "O Lord of the gods, Destiny of the great gods,
+ENUMA 2:134 "If I, your avenger,
+ENUMA 2:135 "Conquer Tiamat and give you life,
+ENUMA 2:136 "Appoint an assembly, make my fate preeminent and proclaim it.
+ENUMA 2:137 "In Upshukkinaku seat yourselves joyfully together,
+ENUMA 2:138 "With my word in place of you will I decree fate.
+ENUMA 2:139 "May whatsoever I do remain unaltered,
+ENUMA 2:140 "May the word of my lips never be changed nor made of no avail."
+ENUMA 3:1 Anshar opened his mouth, and
+ENUMA 3:2 [Unto Gaga], his [minister], spake the word:
+ENUMA 3:3 "[O Gaga, thou minis]ter that rejoicest my spirit,
+ENUMA 3:4 ''[Unto Lahmu and Lah]amu will I send thee.
+ENUMA 3:5 "[...] thou canst attain,
+ENUMA 3:6 ''[...] thou shalt cause to be brought before thee.
+ENUMA 3:7 [... let] the gods, all of them,
+ENUMA 3:8 "[Make ready for a feast], at a banquet let them sit,
+ENUMA 3:9 "[Let them eat bread], let them mix wine,
+ENUMA 3:10 ''[That for Marduk], their avenger, they may decree the fate.
+ENUMA 3:11 "[Go,] Gaga, stand before them,
+ENUMA 3:12 ''[And all that] I, tell thee, repeat unto them, (and say):
+ENUMA 3:13 "[Anshar], your son, hath sent me,
+ENUMA 3:14 "[The purpose] of his heart he hath made known unto me.
+ENUMA 3:15 "[He saith that Tia]mat our mother hath conceived a hatred for us,
+ENUMA 3:16 "[With all] her force she rageth, full of wrath.
+ENUMA 3:17 "All the gods have turned to her,
+ENUMA 3:18 "With those, whom ye created, they go at her side.
+ENUMA 3:19 ''They are banded together, and at the side of Tiamat they advance;
+ENUMA 3:20 "They are furious, they devise mischief without resting night and day.
+ENUMA 3:21 ''They prepare for battle, fuming and raging;
+ENUMA 3:22 "They have joined their forces and are making war.
+ENUMA 3:23 "Ummu-Hubur, who formed all things,
+ENUMA 3:24 "Hath made in addition weapons invincible, she hath spawned monster-serpents,
+ENUMA 3:25 "Sharp of tooth and merciless of fang.
+ENUMA 3:26 "With poison instead of blood she hath filled heir bodies.
+ENUMA 3:27 "Fierce monster-vipers she hath clothed with terror,
+ENUMA 3:28 "With splendour she hath decked them, she hath made them of lofty stature.
+ENUMA 3:29 "Whoever beholdeth them, terror overcometh him,
+ENUMA 3:30 "Their bodies rear up and none can withstand their attack.
+ENUMA 3:31 "She hath set up vipers, and dragons, and the (monster) Lahamu,
+ENUMA 3:32 "And hurricanes, and raging hounds, and scorpion-men,
+ENUMA 3:33 "And mighty tempests, and fish-men, and rams;
+ENUMA 3:34 They bear merciless weapons, without fear of the fight.
+ENUMA 3:35 "Her commands are mighty, none can resist them;
+ENUMA 3:36 "After this fashion, huge of stature, hath she made eleven (monsters).
+ENUMA 3:37 "Among the gods who are her sons, inasmuch as he hath given her [support],
+ENUMA 3:38 "She hath exalted Kingu; in their midst she hath raised [him] to power.
+ENUMA 3:39 ''To march before the forces, [to lead the host],
+ENUMA 3:40 "[To] give the battle-signal, to advance [to the attack],
+ENUMA 3:41 "[To direct] the battle, to control the [fight],
+ENUMA 3:42 "Unto him [hath she entrusted; in costly raiment] she hath made him sit, (saying):
+ENUMA 3:43 "'[I have] uttered thy spell, in the assembly of the gods [I have raised thee to power],
+ENUMA 3:44 "'[The] dominion over all the gods [have I entrusted unto thee].
+ENUMA 3:45 "'[Be] thou exalted, [thou] my chosen spouse,
+ENUMA 3:46 "' May they magnify thy name over all of [them ... the Anunnaki].'
+ENUMA 3:47 "She hath given him the Tablets of Destiny, on his breast she laid them, (saying):
+ENUMA 3:48 "'Thy command shall not be without avail, and the word of [thy] mouth shall be established.'
+ENUMA 3:49 "Now Kingu, (thus) exalted, having received [the power of Anu],
+ENUMA 3:50 "Decreed the fate for the gods, her sons, (saying):
+ENUMA 3:51 "'Let the opening of your mouth quench the Fire-god;
+ENUMA 3:52 "'Whoso is exalted in the battle, let him display (his) might! '
+ENUMA 3:53 ''I sent Anu, but he could not withstand her;
+ENUMA 3:54 "Nudimmud was afraid and turned back.
+ENUMA 3:55 "But Marduk hath set out, the director of the gods, your son;
+ENUMA 3:56 ''To set out against Tiamat his heart hath prompted (him).
+ENUMA 3:57 "He opened his mouth and spake unto me, (saying):
+ENUMA 3:58 "'If I, your avenger,
+ENUMA 3:59 "'Conquer Tiamat and give you life,
+ENUMA 3:60 "'Appoint an assembly, make my fate preeminent and proclaim it.
+ENUMA 3:61 "'In Upshukkinaku seat yourselves joyfully together;
+ENUMA 3:62 "'With my word in place of you will I decree fate.
+ENUMA 3:63 "'May whatsoever I do remain unaltered,
+ENUMA 3:64 "'May the word of my lips never be changed nor made of no avail.'
+ENUMA 3:65 "Hasten, therefore, and swiftly decree for him the fate which you bestow,
+ENUMA 3:66 "That he may go and fight your strong enemy!"
+ENUMA 3:67 Gaga went, he took his way and
+ENUMA 3:68 Humbly before Lahmu and Lahamu, the gods, his fathers,
+ENUMA 3:69 He made obeisance, and he kissed the ground at their feet.
+ENUMA 3:70 He humbled himself; then he stood up and spake unto them, (saying):
+ENUMA 3:71 "Anshar, your son, hath sent me,
+ENUMA 3:72 ''The purpose of his heart he hath made known unto me.
+ENUMA 3:73 "He saith that Tiamat our mother hath conceived a hatred for us,
+ENUMA 3:74 "With all her force she rageth, full of wrath.
+ENUMA 3:75 "All the gods have turned to her,
+ENUMA 3:76 "With those, whom ye created, they go at her side.
+ENUMA 3:77 "They are banded together and at the side of Tiamat they advance;
+ENUMA 3:78 ''They are furious, they devise mischief without resting night and day.
+ENUMA 3:79 "They prepare for battle, fuming and raging;
+ENUMA 3:80 ''They have joined their forces and are making war.
+ENUMA 3:81 ''Ummu-Hubur, who formed all things,
+ENUMA 3:82 "Hath made in addition weapons invincible, she hath spawned monster-serpents,
+ENUMA 3:83 "Sharp of tooth and merciless of fang.
+ENUMA 3:84 "With poison instead of blood she hath filled their bodies.
+ENUMA 3:85 ''Fierce monster-vipers she hath clothed with terror,
+ENUMA 3:86 "With splendour she hath decked them, she hath made them of lofty stature.
+ENUMA 3:87 ''Whoever beholdeth them, terror overcometh him,
+ENUMA 3:88 "Their bodies rear up and none can withstand their attack.
+ENUMA 3:89 ''She hath set up vipers, and dragons, and the (monster) Lahamu,
+ENUMA 3:90 "And hurricanes, and raging hounds, and scorpion-men,
+ENUMA 3:91 ''And mighty tempests, and fish-men, and [rams];
+ENUMA 3:92 "They bear merciless weapons, without fear of the fight.
+ENUMA 3:93 "Her commands are mighty, none can resist them;
+ENUMA 3:94 ''After this fashion, huge of stature, hath she made eleven (monsters).
+ENUMA 3:95 ''Among the gods who are her sons, inasmuch as he hath given her support,
+ENUMA 3:96 "She hath exalted Kingu; in their midst she hath raised him to power.
+ENUMA 3:97 "To march before the forces, to lead the host,
+ENUMA 3:98 ''To give the battle-signal, to advance to the attack,
+ENUMA 3:99 "To direct the battle, to control the fight,
+ENUMA 3:100 ''Unto him hath she entrusted; in costly raiment she hath made him sit, (saying):
+ENUMA 3:101 "'I have uttered thy spell, in the assembly of the gods I have raised thee to power,
+ENUMA 3:102 "'The dominion over all the gods have I entrusted unto thee.
+ENUMA 3:103 "'Be thou exalted, thou my chosen spouse,
+ENUMA 3:104 "'May they magnify thy name over all of them ... the Anunna[ki].'
+ENUMA 3:105 "She hath given him the Tablets of Destiny, on [his] breast [she laid them], (saying):
+ENUMA 3:106 "'Thy command shall not be without avail, [and the word of thy mouth shall be established].
+ENUMA 3:107 "Now Kingu, (thus) exalted, [having received the power of Anu],
+ENUMA 3:108 "[Decreed the fate] for the gods, her sons, (saying):
+ENUMA 3:109 "'Let the opening of your mouth [quench] the Fire-god;
+ENUMA 3:110 "'Whoso is exalted in the battle, [let him display] (his) might!'
+ENUMA 3:111 "I sent Anu, but he could not [withstand her];
+ENUMA 3:112 "Nudimmud was afraid and [turned back].
+ENUMA 3:113 "But Marduk hath set out, the director of the[gods, your son];
+ENUMA 3:114 "T o set out against Tiamat [his heart hath prompted (him)].
+ENUMA 3:115 "He opened his mouth [and spake unto me], (saying):
+ENUMA 3:116 "'If I, [your avenger],
+ENUMA 3:117 "'Conquer Tiamat and [give you life],
+ENUMA 3:118 "'Appoint an assembly, [make my fate preeminent and proclaim it].
+ENUMA 3:119 "'In Upshukkinaku [seat yourselves joyfully together];
+ENUMA 3:120 "'With my word in place of [you will I decree fate].
+ENUMA 3:121 "'May whatsoever [I] do remain unaltered,
+ENUMA 3:122 "'May the word of [my lips] never be changed nor made of no avail.'
+ENUMA 3:123 ''Hasten, therefore, and swiftly [decree for him] the fate which you bestow,
+ENUMA 3:124 "That he may go and fight your strong enemy!"
+ENUMA 3:125 Lahmu and Lahamu heard and cried aloud,
+ENUMA 3:126 All of the Igigi wailed bitterly, (saying):
+ENUMA 3:127 ''What has been altered so that they should ... [...]
+ENUMA 3:128 ''We do not understand the d[eed] of Tiamat!"
+ENUMA 3:129 Then did they collect and go,
+ENUMA 3:130 The great gods, all of them, who decree [fate].
+ENUMA 3:131 They entered in before Anshar, they filled [...];
+ENUMA 3:132 They kissed one another, in the assembly [...].
+ENUMA 3:133 They made ready for the feast, at the banquet [they sat];
+ENUMA 3:134 They ate bread, they mixed [sesame-wine].
+ENUMA 3:135 The sweet drink, the mead, confused their [...],
+ENUMA 3:136 They were drunk with drinking, their bodies were filled.
+ENUMA 3:137 They were wholly at ease, their spirit was exalted;
+ENUMA 3:138 Then for Marduk, their avenger, did they decree the fate.
+ENUMA 4:1 They prepared for him a lordly chamber,
+ENUMA 4:2 Before his fathers as prince he took his place.
+ENUMA 4:3 "Thou art chiefest among the great gods,
+ENUMA 4:4 "Thy fate is unequalled, thy word is Anu!
+ENUMA 4:5 "O Marduk, thou art chiefest among the great gods,
+ENUMA 4:6 "Thy fate is unequalled, thy word is Anu!
+ENUMA 4:7 "Henceforth not without avail shall be thy command,
+ENUMA 4:8 "In thy power shall it be to exalt and to abase.
+ENUMA 4:9 "Established shall be the word of thy mouth, irresistible shall be thy command;
+ENUMA 4:10 "None among the gods shall transgress thy boundary.
+ENUMA 4:11 "Abundance, the desire of the shrines of the gods,
+ENUMA 4:12 "Shall be established in thy sanctuary, even though they lack (offerings).
+ENUMA 4:13 "O Marduk, thou art our avenger!
+ENUMA 4:14 "We give thee sovereignty over the whole world.
+ENUMA 4:15 "Sit thou down in night, be exalted in thy command.
+ENUMA 4:16 "Thy weapon shall never lose its power, it shall crush thy foe.
+ENUMA 4:17 "O lord, spare the life of him that putteth his trust in thee,
+ENUMA 4:18 "But as for the god who began the rebellion, pour out his life."
+ENUMA 4:19 Then set they in their midst a garment,
+ENUMA 4:20 And unto Marduk their first-born they spake:
+ENUMA 4:21 "May thy fate, O lord, be supreme among the gods,
+ENUMA 4:22 "To destroy and to create; speak thou the word, and (thy command) shall be fulfilled.
+ENUMA 4:23 "Command now and let the garment vanish;
+ENUMA 4:24 "And speak the word again and let the garment reappear!"
+ENUMA 4:25 Then he spake with his mouth, and the garment vanished;
+ENUMA 4:26 Again he commanded it, and the garment reappeared.
+ENUMA 4:27 When the gods, his fathers, beheld (the fulfilment of) his word,
+ENUMA 4:28 They rejoiced, and they did homage (unto him, saying), " Marduk is king! "
+ENUMA 4:29 They bestowed upon him the sceptre, and the throne, and the ring,
+ENUMA 4:30 They give him an invincible weapon, which overwhelmeth the foe.
+ENUMA 4:31 "Go, and cut off the life of Tiamat,
+ENUMA 4:32 "And let the wind carry her blood into secret places."
+ENUMA 4:33 After the gods his fathers had decreed for the lord his fate,
+ENUMA 4:34 They caused him to set out on a path of prosperity and success.
+ENUMA 4:35 He made ready the bow, he chose his weapon,
+ENUMA 4:36 He slung a spear upon him and fastened it . . .
+ENUMA 4:37 He raised the club, in his right hand he grasped (it),
+ENUMA 4:38 The bow and the quiver he hung at his side.
+ENUMA 4:39 He set the lightning in front of him,
+ENUMA 4:40 With burning flame he filled his body.
+ENUMA 4:41 He made a net to enclose the inward parts of Tiamat,
+ENUMA 4:42 The four winds he stationed so that nothing of her might escape;
+ENUMA 4:43 The South wind and the North wind and the East wind and the West wind
+ENUMA 4:44 He brought near to the net, the gift of his father Anu.
+ENUMA 4:45 He created the evil wind, and the tempest, and the hurricane,
+ENUMA 4:46 And the fourfold wind, and the sevenfold wind, and the whirlwind, and the wind which had no equal;
+ENUMA 4:47 He sent forth the winds which he had created, the seven of them;
+ENUMA 4:48 T o disturb the inward parts of Tiamat, they followed after him.
+ENUMA 4:49 Then the lord raised the thunderbolt, his mighty weapon,
+ENUMA 4:50 He mounted the chariot, the storm unequalled for terror,
+ENUMA 4:51 He harnessed and yoked unto it four horses,
+ENUMA 4:52 Destructive, ferocious, overwhelming, and swift of pace;
+ENUMA 4:53 [...] were their teeth, they were flecked with foam;
+ENUMA 4:54 They were skilled in [...], they had been trained to trample underfoot.
+ENUMA 4:55 [...], mighty in battle,
+ENUMA 4:56 Left and [right ...
+ENUMA 4:57 His garment was [...], he was clothed with terror,
+ENUMA 4:58 With overpowering brightness his head was crowned.
+ENUMA 4:59 Then he set out, he took his way,
+ENUMA 4:60 And towards the [rag]ing Tiamat he set his face.
+ENUMA 4:61 On his lips he held [...],
+ENUMA 4:62 ... [...] he grasped in his hand.
+ENUMA 4:63 Then they beheld him, the gods beheld him,
+ENUMA 4:64 The gods his fathers beheld him, the gods beheld him.
+ENUMA 4:65 And the lord drew nigh, he gazed upon the inward parts of Tiamat,
+ENUMA 4:66 He perceived the muttering of Kingu, her spouse.
+ENUMA 4:67 As (Marduk) gazed, (Kingu) was troubled in his gait,
+ENUMA 4:68 His will was destroyed and his motions ceased.
+ENUMA 4:69 And the gods, his helpers, who marched by his side,
+ENUMA 4:70 Beheld their leader's [...], and their sight was troubled.
+ENUMA 4:71 But Tiamat [...], she turned not her neck,
+ENUMA 4:72 With lips that failed not she uttered rebellious words:
+ENUMA 4:73 "[...] thy coming as lord of the gods,
+ENUMA 4:74 "From their places have they gathered, in thy place are they!"
+ENUMA 4:75 Then the lord [raised] the thunderbolt, his mighty weapon,
+ENUMA 4:76 [And against] Tiamat, who was raging, thus he sent (the word):
+ENUMA 4:77 "[Thou] art become great, thou hast exalted thyself on high,
+ENUMA 4:78 "And thy [heart hath prompted] thee to call to battle.
+ENUMA 4:79 "[...] their fathers [...],
+ENUMA 4:80 "[...] their [...] thou hatest [...].
+ENUMA 4:81 "[Thou hast exalted King]u to be [thy] spouse,
+ENUMA 4:82 "[Thou hast . . . ] him, that, even as Anu, he should issue decrees.
+ENUMA 4:83 "[...] thou hast followed after evil,
+ENUMA 4:84 "And [against] the .gods my fathers thou hast contrived thy wicked plan.
+ENUMA 4:85 "Let then thy host be equipped, let thy weapons be girded on!
+ENUMA 4:86 "Stand! I and thou, let us join battle!"
+ENUMA 4:87 When Tiamat heard these words,
+ENUMA 4:88 She was like one possessed, she lost her reason.
+ENUMA 4:89 Tiamat uttered wild, piercing cries,
+ENUMA 4:90 She trembled and shook to her very foundations.
+ENUMA 4:91 She recited an incantation, she pronounced her spell,
+ENUMA 4:92 And the gods of the battle cried out for their weapons.
+ENUMA 4:93 Then advanced Tiamat and Marduk, the counsellor of the gods;
+ENUMA 4:94 To the fight they came on, to the battle they drew nigh.
+ENUMA 4:95 The lord spread out his net and caught her,
+ENUMA 4:96 And the evil wind that was behind (him) he let loose in her face.
+ENUMA 4:97 As Tiamat opened her mouth to its full extent,
+ENUMA 4:98 He drove in the evil wind, while as yet she had not shut her lips.
+ENUMA 4:99 The terrible winds filled her belly,
+ENUMA 4:100 And her courage was taken from her, and her mouth she opened wide.
+ENUMA 4:101 He seized the spear and burst her belly,
+ENUMA 4:102 He severed her inward parts, he pierced (her) heart.
+ENUMA 4:103 He overcame her and cut off her life;
+ENUMA 4:104 He cast down her body and stood upon it.
+ENUMA 4:105 When he had slain Tiamat, the leader,
+ENUMA 4:106 Her might was broken, her host was scattered.
+ENUMA 4:107 And the gods her helpers, who marched by her side,
+ENUMA 4:108 Trembled, and were afraid, and turned back.
+ENUMA 4:109 They took to flight to save their lives;
+ENUMA 4:110 But they were surrounded, so that they could not escape.
+ENUMA 4:111 He took them captive, he broke their weapons;
+ENUMA 4:112 In the net they were caught and in the snare they sat down.
+ENUMA 4:113 The [...] ... of the world they filled with cries of grief.
+ENUMA 4:114 They received punishment from him, they were held in bondage.
+ENUMA 4:115 And on the eleven creatures which she had filled with the power of striking terror,
+ENUMA 4:116 Upon the troop of devils, who marched at her [...],
+ENUMA 4:117 He brought affliction, their strength [he ...];
+ENUMA 4:118 Them and their opposition he trampled under his feet.
+ENUMA 4:119 Moreover, Kingu, who had been exalted over them,
+ENUMA 4:120 He conquered, and with the god Dug-ga he counted him.
+ENUMA 4:121 He took from him the Tablets of Destiny that were not rightly his,
+ENUMA 4:122 He sealed them with a seal and in his own breast he laid them.
+ENUMA 4:123 Now after the hero Marduk had conquered and cast down his enemies,
+ENUMA 4:124 And had made the arrogant foe even like ...,
+ENUMA 4:125 And had fully established Anshar's triumph over the enemy,
+ENUMA 4:126 And had attained the purpose of Nudimmud,
+ENUMA 4:127 Over the captive gods he strengthened his durance,
+ENUMA 4:128 And unto Tiamat, whom he had conquered, he returned.
+ENUMA 4:129 And the lord stood upon Tiamat's hinder parts,
+ENUMA 4:130 And with his merciless club he smashed her skull.
+ENUMA 4:131 He cut through the channels of her blood,
+ENUMA 4:132 And he made the North wind bear it away into secret places.
+ENUMA 4:133 His fathers beheld, and they rejoiced and were glad;
+ENUMA 4:134 Presents and gifts they brought unto him.
+ENUMA 4:135 Then the lord rested, gazing upon her dead body,
+ENUMA 4:136 While he divided the flesh of the ..., and devised a cunning plan.
+ENUMA 4:137 He split her up like a flat fish into two halves;
+ENUMA 4:138 One half of her he stablished as a covering for heaven.
+ENUMA 4:139 He fixed a bolt, he stationed a watchman,
+ENUMA 4:140 And bade them not to let her waters come forth.
+ENUMA 4:141 He passed through the heavens, he surveyed the regions (thereof),
+ENUMA 4:142 And over against the Deep he set the dwelling of Nudimmud.
+ENUMA 4:143 And the lord measured the structure of the Deep,
+ENUMA 4:144 And he founded E-shara, a mansion like unto it.
+ENUMA 4:145 The mansion E-shara which he created as heaven,
+ENUMA 4:146 He caused Anu, Bêl, and Ea in their districts to inhabit.
+ENUMA 5:1 He.(i.e. Marduk) made the stations for the great gods;
+ENUMA 5:2 The stars, their images, as the stars of the Zodiac, he fixed.
+ENUMA 5:3 He ordained the year and into sections he divided it;
+ENUMA 5:4 For the twelve months he fixed three stars.
+ENUMA 5:5 After he had [...] the days of the year [...] images,
+ENUMA 5:6 He founded the station of Nibir 1to determine their bounds;
+ENUMA 5:7 That none might err or go astray,
+ENUMA 5:8 He set the station of Bêl and Ea along with him.
+ENUMA 5:9 He opened great gates on both sides,
+ENUMA 5:10 He made strong the bolt on the left and on the right.
+ENUMA 5:11 In the midst thereof he fixed the zenith;
+ENUMA 5:12 The Moon-god he caused to shine forth, the night he entrusted to him.
+ENUMA 5:13 He appointed him, a being of the night, to determine the days;
+ENUMA 5:14 Every month without ceasing with the crown he covered(?) him, (saying):
+ENUMA 5:15 "At the beginning of the month, when thou shinest upon the land,
+ENUMA 5:16 "Thou commandest the horns to determine six days,
+ENUMA 5:17 "And on the seventh day to [divide] the crown.
+ENUMA 5:18 "On the fourteenth day thou shalt stand opposite, the half [...].
+ENUMA 5:19 "When the Sun-god on the foundation of heaven [...] thee,
+ENUMA 5:20 "The [...] thou shalt cause to ..., and thou shalt make his [...].
+ENUMA 5:21 "[...] ... unto the path of the Sun-god shalt thou cause to draw nigh,
+ENUMA 5:22 "[And on the ... day] thou shalt stand opposite, and the Sun-god shall ... [...]
+ENUMA 5:23 "[...] to traverse her way.
+ENUMA 5:24 "[...] thou shalt cause to draw nigh, and thou shalt judge the right.
+ENUMA 5:25 "[...] to destroy
+ENUMA 5:26 "[...] me.
+ENUMA 5:27 [...]
+ENUMA 5:66 [The following twenty-two lines are taken from K. 3,449a, and probably form part of the Fifth Tablet.] . [...]
+ENUMA 5:67 [...]
+ENUMA 5:68 From [...]
+ENUMA 5:69 In E-sagil [...]
+ENUMA 5:70 To establish [...]
+ENUMA 5:71 The station of [...]
+ENUMA 5:72 The great gods [...]
+ENUMA 5:73 The gods [...]
+ENUMA 5:74 He took and [...]
+ENUMA 5:75 The gods [his fathers] beheld the net which he had made,
+ENUMA 5:76 They beheld the bow and how [its work] was accomplished.
+ENUMA 5:77 They praised the work which he had done [...]
+ENUMA 5:78 Then Anu raised [the ...] in the assembly of the gods.
+ENUMA 5:79 He kissed the bow, (saying), "It is [...]!"
+ENUMA 5:80 And thus he named the names of the bow, (saying),
+ENUMA 5:81 "'Long-wood' shall be one name, and the second name [shall be ...]
+ENUMA 5:82 "And its third name shall be the Bow-star, in heaven [shall it ...]"
+ENUMA 5:83 Then he fixed a station for it [...]
+ENUMA 5:84 Now after the fate of [...]
+ENUMA 5:85 [He set] a throne [...]
+ENUMA 5:86 [...] in heaven [...]
+ENUMA 5:87 [...] ... [...]
+ENUMA 5:128 [The following traces of the last thirteen lines of the Fifth Tablet are taken from the reverse of K. 11,641 and from the reverse of K. 8,526.] "[...] him [...]"
+ENUMA 5:129 "[...] them [...]"
+ENUMA 5:130 "[...] him [...]"
+ENUMA 5:131 "[...] them [...]"
+ENUMA 5:132 "[...] their [...] may [...]"
+ENUMA 5:133 [...] the gods spake,
+ENUMA 5:134 [...] the heavens [...]:
+ENUMA 5:135 "[... your] son [...]"
+ENUMA 5:136 "[...] our [...] hath he [...]"
+ENUMA 5:137 "[...] he hath caused to live [...]"
+ENUMA 5:138 "[...] splendour [...]"
+ENUMA 5:139 "[...] not [...]!"
+ENUMA 5:140 "[...] we [...]!"
+ENUMA 6:1 When Marduk heard the word of the gods,
+ENUMA 6:2 His heart prompted him and he devised [a cunning plan].
+ENUMA 6:3 He opened his mouth and unto Ea [he spake],
+ENUMA 6:4 [That which] he had conceived in his heart he imparted [unto him]:
+ENUMA 6:5 "My blood will I take and bone will I [fashion],
+ENUMA 6:6 "I will make man, that man may ... [...].
+ENUMA 6:7 "I will create man who shall inhabit [the earth],"
+ENUMA 6:8 "That the service of the gods may be established, and that [their] shrines [may be built].
+ENUMA 6:9 "But I will alter the ways of the gods, and I will change [their paths];
+ENUMA 6:10 "Together shall they be oppressed, and unto evil shall [they ...]."
+ENUMA 6:11 And Ea answered him and spake the word:
+ENUMA 6:12 "[...] the [...] of the gods I have [changed]
+ENUMA 6:13 [...] ... and one ... [...]
+ENUMA 6:14 [...shall be de]stroyed and men will I [...]
+ENUMA 6:15 [...] and the gods [...]
+ENUMA 6:16 [...] ... and they [...]
+ENUMA 6:17 [...] ... and the gods [...]
+ENUMA 6:18 [...] .... [...]
+ENUMA 6:19 [...] the gods [...]
+ENUMA 6:20 [...] the Anunnaki [...]
+ENUMA 6:21 [...] ... [...]
+ENUMA 6:22 [The rest of the text is wanting with the exception of the last few lines of the tablet, which read as follows.]
+ENUMA 6:138 [...] ... [...]
+ENUMA 6:139 [...] ... [...]
+ENUMA 6:140 When [...] ... [...]
+ENUMA 6:141 They rejoiced [...] ... [...]
+ENUMA 6:142 In Upshukkinnaku they set [their dwelling].
+ENUMA 6:143 Of the heroic son, their avenger, [they cried]:
+ENUMA 6:144 "We, whom he succoured, ... [...]!"
+ENUMA 6:145 They seated themselves and in the assembly they named [him ...],
+ENUMA 6:146 They all [cried aloud (?), they exalted [him ...].
+ENUMA 7:1 O Asari, "Bestower of planting," "[Founder of sowing],"
+ENUMA 7:2 "Creator of grain and plants," "who caused [the green herb to spring up]!"
+ENUMA 7:3 O Asaru-alim, "who is revered in the house of counsel," "[who aboundeth in counsel],"
+ENUMA 7:4 The gods paid homage, fear [took hold upon them]!
+ENUMA 7:5 O Asaru-alim-nuna, "the mighty one," "the Light of [the father who begat him],"
+ENUMA 7:6 Who directeth the decrees of Anu, Bel, [and Ea]!"
+ENUMA 7:7 He was their patron, he ordained [their . . . . ];
+ENUMA 7:8 He, whose provision is abundance, goeth forth [...]!
+ENUMA 7:9 Tutu [is] "He who created them anew;"
+ENUMA 7:10 Should their wants be pure, then are they [satisfied];
+ENUMA 7:11 Should he make an incantation, then are the gods [appeased];
+ENUMA 7:12 Should they attack him in anger, he withstandeth [their onslaught]!
+ENUMA 7:13 Let him therefore be exalted, and in the assembly of the gods [let him ...];
+ENUMA 7:14 None among the gods can [rival him]!
+ENUMA 7:15 Tutu is Zi-ukkina, "the Life of the host [of the gods],"
+ENUMA 7:16 Who established for the gods the bright heavens.
+ENUMA 7:17 He set them on their way, and ordained [their path (?)]
+ENUMA 7:18 Never shall his [...] deeds be forgotten among men.
+ENUMA 7:19 Tutu as Zi-azag thirdly they named, "the Bringer of Purification,"
+ENUMA 7:20 "The God of the Favouring Breeze," "the Lord of Hearing and Mercy,"
+ENUMA 7:21 "The Creator of Fulness and Abundance," "the Founder of Plenteousness,"
+ENUMA 7:22 "Who increaseth all that is small."
+ENUMA 7:23 "In sore distress we felt his favouring breeze,"
+ENUMA 7:24 Let them say, let them pay reverence, let them bow in humility before him!
+ENUMA 7:25 Tutu as Aga-azag may mankind fourthly magnify!
+ENUMA 7:26 "The Lord of the Pure Incantation," "the Quickener of the Dead,"
+ENUMA 7:27 "Who had mercy upon the captive gods,"
+ENUMA 7:28 "Who removed the yoke from upon the gods his enemies,"
+ENUMA 7:29 "For their forgiveness did he create mankind,"
+ENUMA 7:30 "The Merciful One, with whom it is to bestow life!"
+ENUMA 7:31 May his deeds endure, may they never be forgotten
+ENUMA 7:32 In the mouth of mankind whom his hands have made!
+ENUMA 7:33 Tutu as Mu-azag, fifthly, his "Pure Incantation" may their mouth proclaim,
+ENUMA 7:34 "Who through his Pure Incantation hath destroyed all the evil ones!"
+ENUMA 7:35 Shag-zu, "who knoweth the heart of the gods," "who seeth through the innermost part!"
+ENUMA 7:36 "The evil-doer he hath not caused to go forth with him!"
+ENUMA 7:37 "Founder of the assembly of the gods," "[who ...] their heart! "
+ENUMA 7:38 "Subduer of the disobedient," "[...]!"
+ENUMA 7:39 "Who rebellion and [...]!"
+ENUMA 7:41 Tutu as Zi-si, "the [...],
+ENUMA 7:42 "Who put an end to anger," "[who ...]!"
+ENUMA 7:43 Tutu as Suh-kur, thirdly, "the [Destroyer of the foe],"
+ENUMA 7:44 "Who put their plans to confusion," "[...],"
+ENUMA 7:45 "Who destroyed all the wicked," "[...],"
+ENUMA 7:46 [...] let them [...]!
+ENUMA 7:47 [...] ... [...]
+ENUMA 7:48 [The following lines are taken from the fragment K. 12,830, but their position in the text is uncertain.] [He named the four quarters (of the world)], mankind [he created],
+ENUMA 7:49 [And upon] him understanding [...]
+ENUMA 7:50 [...] ... [...]
+ENUMA 7:51 [...] Tiamat [...]
+ENUMA 7:52 [...] ... [...]
+ENUMA 7:53 [...] distant [...]
+ENUMA 7:54 [...] may [...].
+ENUMA 7:55 [The following lines are taken from the fragment K. 13,761.] [...]
+ENUMA 7:56 [...]
+ENUMA 7:57 "The mighty one [...]!"
+ENUMA 7:58 ... Agi[l ...],
+ENUMA 7:59 "The Creator of [the earth ...]!"
+ENUMA 7:60 Zulummu ... [...],
+ENUMA 7:61 "The Giver of counsel and of whatsoever [...]!"
+ENUMA 7:62 Mummu, "the Creator [of ...]!"
+ENUMA 7:63 Mulil, the heavens [...], "Who for ... [...]!"
+ENUMA 7:64 Gishkul, let [...],
+ENUMA 7:65 "Who brought the gods to naught[...]!"
+ENUMA 7:66 Lugal-ab-[...],
+ENUMA 7:67 "Who in [ ............ ]!"
+ENUMA 7:68 Pap-[...],
+ENUMA 7:69 "Who in [...]!"
+ENUMA 7:70 [...]
+ENUMA 7:71 [The following lines are taken from the fragment K. 8,519 and its duplicate K. 13,337; this portion of the text was not separated by much from that preserved by K. 13,761.] [...].
+ENUMA 7:72 [...] ...
+ENUMA 7:73 [... the Chief (?) of] all lords,"
+ENUMA 7:74 [... supreme] is his might!
+ENUMA 7:75 [Lugal-durmah, "the King] of the band of the gods," "the Lord of rulers,"
+ENUMA 7:76 "Who is exalted in a royal habitation,"
+ENUMA 7:77 "[Who] among the gods is gloriously supreme!"
+ENUMA 7:78 [Adu-nuna], "the Counsellor of Ea," who created the gods his fathers,
+ENUMA 7:79 Unto the path of whose majesty
+ENUMA 7:80 [No] god can ever attain!
+ENUMA 7:81 [... in] Dul-azag he made it known,
+ENUMA 7:82 [...] pure is his dwelling!
+ENUMA 7:83 [... the ...] of those without understanding is Lugal-dul-azaga!
+ENUMA 7:84 [...] supreme is his might!
+ENUMA 7:85 [...] their [...] in the midst of Tiamat,
+ENUMA 7:86 [...] ... of the battle!
+ENUMA 7:87 [King gives no numbered lines 87-104; the unnumbered fragments above (verses 48-86 here) are placed editorially in sequence and their exact position is uncertain.]
+ENUMA 7:105 [The numbering of the following lines is based on the marginal numbers upon No. 91,139. + 93,073.] [...] ... [...] him,
+ENUMA 7:106 [...] ... the star, which [shineth in the heavens].
+ENUMA 7:107 May he hold the Beginning and the Future, may they pay homage unto him,
+ENUMA 7:108 Saying, "He who forced his way through the midst of Tiamat [without resting],
+ENUMA 7:109 "Let his name be Nibiru, 'the Seizer of the Midst'!
+ENUMA 7:110 "For the stars of heaven he upheld the paths,
+ENUMA 7:111 "He shepherded all the gods like sheep!
+ENUMA 7:112 "He conquered Tiamat, he troubled and ended her life,"
+ENUMA 7:113 In the future of mankind, when the days grow old,
+ENUMA 7:114 May this be heard without ceasing, may it hold sway for ever!
+ENUMA 7:115 Since he created the realm (of heaven) and fashioned the firm earth,
+ENUMA 7:116 "The Lord of the World," the father Bêl hath called his name.
+ENUMA 7:117 (This) title, which all the Spirits of Heaven proclaimed,
+ENUMA 7:118 Did Ea hear, and his spirit was rejoiced, (and he said):
+ENUMA 7:119 "He whose name his fathers have made glorious,
+ENUMA 7:120 "Shall be even as I, his name shall be Ea!
+ENUMA 7:121 "The binding of all my decrees shall he control,
+ENUMA 7:122 "All my commands shall he make known! "
+ENUMA 7:123 By the name of "Fifty" did the great gods
+ENUMA 7:124 Proclaim his fifty names, they made his path pre-eminent."
+ENUMA 7:125 [Epilogue] Let them be held in remembrance, and let the first man proclaim them;
+ENUMA 7:126 Let the wise and the understanding consider them together!
+ENUMA 7:127 Let the father repeat them and teach them to his son;
+ENUMA 7:128 Let them be in the ears of the pastor and the shepherd!
+ENUMA 7:129 Let a man rejoice in Marduk, the Lord of the gods,
+ENUMA 7:130 That he may cause his land to be fruitful, and that he himself may have prosperity!
+ENUMA 7:131 His word standeth fast, his command is unaltered;
+ENUMA 7:132 The utterance of his mouth hath no god ever annulled.
+ENUMA 7:133 He gazed in his anger, he turned not his neck;
+ENUMA 7:134 When he is wroth, no god can withstand his indignation.
+ENUMA 7:135 Wide is his heart, broad is his compassion;
+ENUMA 7:136 The sinner and evil-doer in his presence [...].
+ENUMA 7:137 They received instruction, they spake before him,
+ENUMA 7:138 [...] unto [...].
+ENUMA 7:139 [...] of Marduk may the gods [...].
+ENUMA 7:140 [May] they [... his ] name [...]!
+ENUMA 7:141 [...] they took and [...];
+ENUMA 7:142 [...]!

@@ -1,0 +1,298 @@
+# Atrahasis (Atra-hasis) — PUBLIC-DOMAIN FRAGMENTS ONLY, not
+# the complete epic. No lawful complete English translation
+# was found: Lambert & Millard, Atra-hasis: The Babylonian
+# Story of the Flood (Oxford, 1969) and Dalley, Myths from
+# Mesopotamia (Oxford World's Classics) are in copyright and
+# were NOT used. What is shelved here is the largest
+# public-domain portion: Albert T. Clay, A Hebrew Deluge
+# Story in Cuneiform and Other Epic Fragments in the Pierpont
+# Morgan Library (Yale Oriental Series, Researches V.3, 1922),
+# Appendix A (Early Version), B (Late Redaction) and C
+# (Assyrian Fragment); plus D. D. Luckenbill, "An Early
+# Version of the Atra-Hasis Epic," AJSL 39.3 (1923) 153-160,
+# a corrected retranslation of Appendix A. Both PD in the USA
+# (1922/1923). Transcription via Jason Colavito's Atrahasis
+# page, spot-checked against the archive.org scan of Clay.
+# Chapters are these four fragment sections, NOT the epic's
+# three tablets; verses are sequential shelving numbers
+# (Clay's/Luckenbill's line markers stripped). Column
+# headings kept as bracketed rows. Lacunae marked with
+# ellipses/brackets as in the sources. Clay's theory that
+# the text was a Hebrew story in cuneiform is discredited
+# and his renderings were criticised by Luckenbill (ch. 2);
+# read Clay with that caution. The Sumerian Eridu Genesis
+# (Clay Appendix D) and the Gilgamesh/Berossus flood
+# versions are related texts, not Atrahasis, and are excluded.
+# Missing here, among much else: most of Tablet I (the gods'
+# strike and creation of humankind in full) and most of the
+# flood itself. Primary text only; introductions omitted.
+ATRAHASIS 1:1 [Clay 1922, Appendix A: An Early Version of the Atra-Hasis Epic — Old Babylonian Tablet II fragments (Morgan tablet), columns I, II, VII, VIII only; the colophon calls it the second tablet of the series, 439 lines in full.]
+ATRAHASIS 1:2 [Column I]
+ATRAHASIS 1:3 I will bring (?) their clamor (?) …………
+ATRAHASIS 1:4 The land had become great; the people had multiplied.
+ATRAHASIS 1:5 The land like a bull had become satiated.
+ATRAHASIS 1:6 (In) their assemblage God was absent.
+ATRAHASIS 1:7 ……... heard their clamor.
+ATRAHASIS 1:8 He said to the great gods (?)
+ATRAHASIS 1:9 Those observing the clamor of men in their assemblage he spoke of desolation.
+ATRAHASIS 1:10 Let the fig tree for the people be (cut off).
+ATRAHASIS 1:11 (In) their (fields) let the plant become a weed (?)
+ATRAHASIS 1:12 ………. the sheep let Adad destroy.
+ATRAHASIS 1:13 (The fountains of the deep) let not flow.
+ATRAHASIS 1:14 (That the flood rise at the source.)
+ATRAHASIS 1:15 Let the wind blow.
+ATRAHASIS 1:16 Let it drive mightily.
+ATRAHASIS 1:17 Let the clouds be held back that (rain from the heavens) pour not forth.
+ATRAHASIS 1:18 Let the field withhold its fertility.
+ATRAHASIS 1:19 (Let a change come over) the bosom of Nisaba.
+ATRAHASIS 1:20 [Column II]
+ATRAHASIS 1:21 Let …………….
+ATRAHASIS 1:22 Let …………….
+ATRAHASIS 1:23 Let him destroy …………….
+ATRAHASIS 1:24 On the morrow let him cause it to rain mightily
+ATRAHASIS 1:25 Let him give in the night …………….
+ATRAHASIS 1:26 Let him cause it to rain a tempest ………
+ATRAHASIS 1:27 Let it come upon the field like a thief.
+ATRAHASIS 1:28 Let …………….
+ATRAHASIS 1:29 Which Adad had created in the city ……
+ATRAHASIS 1:30 They cried out and became furious ………
+ATRAHASIS 1:31 They sent up a clamor …………………..
+ATRAHASIS 1:32 They feared not …………………
+ATRAHASIS 1:33 [Column VII]
+ATRAHASIS 1:34 ………………………………..
+ATRAHASIS 1:35 Ea …………
+ATRAHASIS 1:36 Ea his mouth [opened and]
+ATRAHASIS 1:37 Spake to ……………….
+ATRAHASIS 1:38 Why hast thou commanded ………….
+ATRAHASIS 1:39 I will stretch out my hand to the pe[ople] ……….
+ATRAHASIS 1:40 The flood, which thou has ordered …………
+ATRAHASIS 1:41 Who is he? I …………….
+ATRAHASIS 1:42 I truly will bear …………….
+ATRAHASIS 1:43 His work he shall suppress …………….
+ATRAHASIS 1:44 Let be restrained; …………….
+ATRAHASIS 1:45 His god will bear, and his goddess (?) ………
+ATRAHASIS 1:46 Let them go into the [ship]
+ATRAHASIS 1:47 The ship-mast …………….
+ATRAHASIS 1:48 Let them go …………….
+ATRAHASIS 1:49 …………….
+ATRAHASIS 1:50 …………….
+ATRAHASIS 1:51 [Column VIII]
+ATRAHASIS 1:52 …………….
+ATRAHASIS 1:53 …………….
+ATRAHASIS 1:54 ……………. for the people he made
+ATRAHASIS 1:55 Atram-hasis opened his mouth, and
+ATRAHASIS 1:56 Spoke to his lord.
+ATRAHASIS 1:57 37 (lines)
+ATRAHASIS 1:58 The second tablet (of the series) “When God, man.”
+ATRAHASIS 1:59 Its total is 439 (lines)
+ATRAHASIS 1:60 By the hand of the scribe Azag-d^Aya, the junior scribe.
+ATRAHASIS 1:61 Month Shebet, day 28th
+ATRAHASIS 1:62 of the year when Ammi-zaduga, the king,
+ATRAHASIS 1:63 built the city Dûr-Ammi-zaduga
+ATRAHASIS 1:64 at the mouth
+ATRAHASIS 1:65 of the Euphrates (11th year).
+ATRAHASIS 2:1 [Luckenbill 1923, "An Early Version of the Atra-Hasis Epic" — a corrected retranslation of the same Old Babylonian Tablet II fragments as chapter 1, offered because Clay's rendering was criticised; primary text only, his critical introduction omitted.]
+ATRAHASIS 2:2 [Column I]
+ATRAHASIS 2:3 There came no [destroyer] of seed(?).
+ATRAHASIS 2:4 The land prospered, the people multiplied,
+ATRAHASIS 2:5 the land becoming sated (waxing fat) like cattle.
+ATRAHASIS 2:6 The god became disturbed by their (the people’s) numbers (size),
+ATRAHASIS 2:7 the god heard their clamor,
+ATRAHASIS 2:8 (and) said to the great gods:
+ATRAHASIS 2:9 “Great has become the clamor of men:
+ATRAHASIS 2:10 because of their numbers, I(?) will proclaim a dispersion(?).
+ATRAHASIS 2:11 Let the fig-tree be cut off for the people;
+ATRAHASIS 2:12 from their fields let them carry off the plants (let vegetation be
+ATRAHASIS 2:13 cut off).
+ATRAHASIS 2:14 Above let Adad withhold his rains.
+ATRAHASIS 2:15 Below, let not the waters (springs) flow;
+ATRAHASIS 2:16 let not the floods rise from the depth(s).
+ATRAHASIS 2:17 Let the wind come,
+ATRAHASIS 2:18 let it burst through the underworld.
+ATRAHASIS 2:19 Let the ________ and
+ATRAHASIS 2:20 ______ not gush forth.
+ATRAHASIS 2:21 Let the field diminish its products;
+ATRAHASIS 2:22 Let Nisaba (_____ vegetation) be restrained.
+ATRAHASIS 2:23 [Column II]
+ATRAHASIS 2:24 . . . . . . . .
+ATRAHASIS 2:25 In the morning let him rain down pestilence,
+ATRAHASIS 2:26 at night let him make gifts of . . .
+ATRAHASIS 2:27 Let him rain . . .
+ATRAHASIS 2:28 The field, like a thief . . .
+ATRAHASIS 2:29 Of Adad, in the city they made his . . . .
+ATRAHASIS 2:30 They spoke and cried out (?) . . . .
+ATRAHASIS 2:31 They sent up a cry . . . .
+ATRAHASIS 2:32 They feared not . . . .
+ATRAHASIS 2:33 [Column III]
+ATRAHASIS 2:34 Ea . . . .
+ATRAHASIS 2:35 Ea . . . .
+ATRAHASIS 2:36 Ea (opened) his mouth
+ATRAHASIS 2:37 (and) spoke to Enlil:
+ATRAHASIS 2:38 “Why hast thou commanded . . . . ?
+ATRAHASIS 2:39 I will stretch forth my hand to . . . .
+ATRAHASIS 2:40 The flood which thou art ordering . . . .
+ATRAHASIS 2:41 Whoever (whatever) it is, I will . . . .
+ATRAHASIS 2:42 yea, I will bring forth (beget) [a new race of men(?)]
+ATRAHASIS 2:43 His work he (it) . . . . .
+ATRAHASIS 2:44 Let them see(?) . . . . .
+ATRAHASIS 2:45 Shullat and . . . . .
+ATRAHASIS 2:46 Let them go in . . . . .
+ATRAHASIS 2:47 the masts(?) . . . . .
+ATRAHASIS 2:48 Let them go . . . . .
+ATRAHASIS 2:49 let them . . . . .
+ATRAHASIS 2:50 [Column IV]
+ATRAHASIS 2:51 . . . .
+ATRAHASIS 2:52 . . . . for the people he made.
+ATRAHASIS 2:53 Atrahasis opened his mouth
+ATRAHASIS 2:54 and spoke to his lord.
+ATRAHASIS 3:1 [Clay 1922, Appendix B: A Late Redaction of the Atra-Hasis Epic — fragmentary columns I-IV, including the famine years, the plague, and Mami forming humankind.]
+ATRAHASIS 3:2 [Column I]
+ATRAHASIS 3:3 [When] the second year [arrives] ……
+ATRAHASIS 3:4 [When] the third year [arrives] ……
+ATRAHASIS 3:5 The people in their ... become changed.
+ATRAHASIS 3:6 When the fourth year arrives, their position was miserable.
+ATRAHASIS 3:7 The wide ... their ... became oppressed.
+ATRAHASIS 3:8 The people [wan]der in the streets with the head [bowed].
+ATRAHASIS 3:9 When the fifth year arrives, the daughter looks for the entering of the mother.
+ATRAHASIS 3:10 The mother opens not [her] door to the daughter.
+ATRAHASIS 3:11 The daughter [looks] upon the treasures of the mother.
+ATRAHASIS 3:12 [The mother] looks upon the treasures of the daughter.
+ATRAHASIS 3:13 When the sixth year arrives, they prepare the [daughter] for a meal.
+ATRAHASIS 3:14 For morsels they prepare the child .... were full(?)
+ATRAHASIS 3:15 One house [devours] another.
+ATRAHASIS 3:16 [Like ghosts their faces] they cover.
+ATRAHASIS 3:17 [The people] live [in violence].
+ATRAHASIS 3:18 They took a messenger …..
+ATRAHASIS 3:19 They entered, and ……..
+ATRAHASIS 3:20 An oracle ……….
+ATRAHASIS 3:21 And the lord of the land .... the return ……
+ATRAHASIS 3:22 [Column II]
+ATRAHASIS 3:23 ……….. bird …………
+ATRAHASIS 3:24 Above [Adad made scarce his rain].
+ATRAHASIS 3:25 Be[low] (the fountain of the deep) was stopped, [that the flood rose not at the source].
+ATRAHASIS 3:26 The field diminished [its fertility]. [A change came over the bosom of]
+ATRAHASIS 3:27 Nisaba. [By night the fields became white].
+ATRAHASIS 3:28 [The wide plain] bore weeds (?).
+ATRAHASIS 3:29 [The plant came not] forth; the sheep [did not become pregnant].
+ATRAHASIS 3:30 [Calamity was put upon the people]. [The womb was closed, and the child came not forth].
+ATRAHASIS 3:31 [………………….]
+ATRAHASIS 3:32 [When the second year arrives]....
+ATRAHASIS 3:33 [When the third year] arrives,
+ATRAHASIS 3:34 [The people in their].. .became changed.
+ATRAHASIS 3:35 [When the fourth year arrives their position] is miserable.
+ATRAHASIS 3:36 [The wide .... their ....] became oppressed.
+ATRAHASIS 3:37 [The people wander] in the street [with head bowed down].
+ATRAHASIS 3:38 [When the fifth year arrives], the daughter looks for [the entering] of the mother.
+ATRAHASIS 3:39 [The mother op]ens not her door [to the daughter].
+ATRAHASIS 3:40 [The daughter] looks upon [the treasures of the mother.]
+ATRAHASIS 3:41 The mother looks upon [the treasures of the daughter.]
+ATRAHASIS 3:42 [When the sixth year arrives, they prepare] the daughter for a meal.
+ATRAHASIS 3:43 [For morsels] they prepare [the child].
+ATRAHASIS 3:44 [Full was ……… ] one house devours another.
+ATRAHASIS 3:45 [Like ghosts their faces] they cover.
+ATRAHASIS 3:46 [The people] live [in violence].
+ATRAHASIS 3:47 [The wise] Atra-hasis, the man,
+ATRAHASIS 3:48 To E[a his lord], his thought turns.
+ATRAHASIS 3:49 [He speaks] with his god.
+ATRAHASIS 3:50 [His lord Ea] speaks with him.
+ATRAHASIS 3:51 ……….. the door of his god.
+ATRAHASIS 3:52 By the river he places his bed.
+ATRAHASIS 3:53 ………….. seek his rains.
+ATRAHASIS 3:54 [Column III]
+ATRAHASIS 3:55 ………………………..
+ATRAHASIS 3:56 [Concerning] their cry he became troubled.
+ATRAHASIS 3:57 [He spoke in] their assemblage to those untouched [by the desolations].
+ATRAHASIS 3:58 [Enl]il held [his] assembly.
+ATRAHASIS 3:59 [He sa]id to the gods his children,
+ATRAHASIS 3:60 Those observing the clamor of men:
+ATRAHASIS 3:61 [Concerning] their clamor I am troubled.
+ATRAHASIS 3:62 [He said in] their assemblage to those untouched by the desolations.
+ATRAHASIS 3:63 ………… let there be malaria.
+ATRAHASIS 3:64 [Hast]ily let fate make an end to their clamor.
+ATRAHASIS 3:65 [Li]ke a storm, let it overwhelm them.
+ATRAHASIS 3:66 [Sic]kness, headache, malaria, calamity.
+ATRAHASIS 3:67 ……. and they had malaria.
+ATRAHASIS 3:68 [Hast]ily fate made an end to their cry.
+ATRAHASIS 3:69 [Like] a storm it overwhelmed them,
+ATRAHASIS 3:70 [Sick]ness, headache, malaria, calamity.
+ATRAHASIS 3:71 The wi[se lord] Atra-hasis, the man,
+ATRAHASIS 3:72 To Ea, his [lord], his thought turns.
+ATRAHASIS 3:73 [He sp]eaks with his god.
+ATRAHASIS 3:74 His [lord] Ea speaks with him.
+ATRAHASIS 3:75 Atra-hasis opened his mouth, and speaks
+ATRAHASIS 3:76 To Ea, his lord.
+ATRAHASIS 3:77 O lord, mankind is in misery.
+ATRAHASIS 3:78 Your power consumes the land.
+ATRAHASIS 3:79 [E]a, O lord, mankind is in misery.
+ATRAHASIS 3:80 [The anger] of the gods consumes the land.
+ATRAHASIS 3:81 …….. thou who hast created us
+ATRAHASIS 3:82 Let sickness, headache, malaria, calamity ce[ase].
+ATRAHASIS 3:83 [Ea opened his mouth], he speaks to Atar-hasis, and tells him:
+ATRAHASIS 3:84 ……… in the land.
+ATRAHASIS 3:85 ……….. pray to your goddess.
+ATRAHASIS 3:86 ……….. god, his command.
+ATRAHASIS 3:87 [34-36 too fragmentary to translate]
+ATRAHASIS 3:88 [Enlil] held his assembly; he speaks to the gods his children.
+ATRAHASIS 3:89 ……….. I will put them to death.
+ATRAHASIS 3:90 [The people] have not become less; they are more numerous than before.
+ATRAHASIS 3:91 [Concerning] their cry I am troubled.
+ATRAHASIS 3:92 [He said in] their assemblage to those untouched by the desolations.
+ATRAHASIS 3:93 Let the fig tree for the people be [cut off].
+ATRAHASIS 3:94 [I]n their bellies let the plant be wanting.
+ATRAHASIS 3:95 Above, let Adad make his rain scarce.
+ATRAHASIS 3:96 Below let (the fountain of the deep) be stopped, that the flood rise not at the source.
+ATRAHASIS 3:97 Let the field withhold its fertility.
+ATRAHASIS 3:98 Let a change come over the bosom of Nisaba; by night let the fields become white.
+ATRAHASIS 3:99 Let the wide field bear weeds (?).
+ATRAHASIS 3:100 Let her bosom revolt, that the plant come not forth, that the sheep become not pregnant.
+ATRAHASIS 3:101 Let calamity be placed upon the people.
+ATRAHASIS 3:102 Let the [womb] be closed, that it bring forth no infant.
+ATRAHASIS 3:103 The fig tree was cut [off] for the people.
+ATRAHASIS 3:104 In their bellies, the plant was wanting.
+ATRAHASIS 3:105 Above, Adad made scarce his rain.
+ATRAHASIS 3:106 Below (the fountains of the deep) was stopped, that the flood rose not at the source.
+ATRAHASIS 3:107 The field withheld its fertility.
+ATRAHASIS 3:108 A change came over the bosom of Nisaba; the fields by night became white,
+ATRAHASIS 3:109 The wide field bore weeds (?); her womb revolted.
+ATRAHASIS 3:110 The plant came not forth; the sheep did not become pregnant.
+ATRAHASIS 3:111 Calamity was placed upon the people.
+ATRAHASIS 3:112 The womb was closed, and brought forth no baby.
+ATRAHASIS 3:113 [Column IV]
+ATRAHASIS 3:114 ………. Ea said.
+ATRAHASIS 3:115 .... he shall cause her to recite.
+ATRAHASIS 3:116 .... [reci]ted an incantation. After she recited the incantation;
+ATRAHASIS 3:117 [She sp]at upon her clay.
+ATRAHASIS 3:118 [Fourteen pieces] she pinched off; seven pieces she laid on the right.
+ATRAHASIS 3:119 [Seven] pieces she laid on the left; between them she placed a brick.
+ATRAHASIS 3:120 Offspring is delivered, the birth-stool (?).
+ATRAHASIS 3:121 She then called the wise ....
+ATRAHASIS 3:122 Seven and seven mothers, seven formed boys.
+ATRAHASIS 3:123 Seven formed girls
+ATRAHASIS 3:124 The mother, the creator of destiny.
+ATRAHASIS 3:125 Them(?), they finished them.
+ATRAHASIS 3:126 Them( ?), they finished before her.
+ATRAHASIS 3:127 The figures of people, Mami formed.
+ATRAHASIS 3:128 In the house of the bearing one the midwife, shall let the brick for seven days lie.
+ATRAHASIS 3:129 Divinity (?) from the temple of Mah, the wise Mami,
+ATRAHASIS 3:130 They that are angry in the house of the midwife, let be happy.
+ATRAHASIS 3:131 When the bearing one is about to give birth,
+ATRAHASIS 3:132 Let the mother of the child conceive it like into herself.
+ATRAHASIS 3:133 Male ………..
+ATRAHASIS 4:1 [Clay 1922, Appendix C: An Assyrian Fragment of the Atra-Hasis Epic — Ea warns Atra-hasis and the ship is planned.]
+ATRAHASIS 4:2 ………………..
+ATRAHASIS 4:3 …. like the ends of heaven,
+ATRAHASIS 4:4 …. let it be strong above and below,
+ATRAHASIS 4:5 ……… close ……….
+ATRAHASIS 4:6 .... the time I will send thee.
+ATRAHASIS 4:7 ….. enter and close the door of the ship.
+ATRAHASIS 4:8 ….. in it thy grain, thy possessions, and thy property,
+ATRAHASIS 4:9 …… Thy [wife], thy family, thy relatives and the craftsmen,
+ATRAHASIS 4:10 The cattle of the field, the beasts of the field, as many as dev[our] grass,
+ATRAHASIS 4:11 I will send thee, and they will guard thy door.
+ATRAHASIS 4:12 Atra-hasis opened his mouth, and spoke.
+ATRAHASIS 4:13 He said to Ea, his lord:
+ATRAHASIS 4:14 How long! I have not built a ship.
+ATRAHASIS 4:15 Upon the earth draw a plan!
+ATRAHASIS 4:16 The plan let me see, and I will build the ship.
+ATRAHASIS 4:17 ……. upon the ground he drew.
+ATRAHASIS 4:18 ……. which thou hast commanded.

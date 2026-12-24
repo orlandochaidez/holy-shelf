@@ -1,0 +1,102 @@
+# The Coffin Texts — selections translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (Charles Scribner's Sons, New York, 1912), public domain in the United States (published 1912). Source scan: archive.org/details/developmentofrel00breauoft. Breasted coined the name 'Coffin Texts' in this book (p. 273).
+# COMPLETENESS — SELECTIONS ONLY, honestly labeled: this is NOT the complete Coffin Texts (1,185 spells in de Buck's numbering). No complete public-domain English translation exists: R. O. Faulkner's complete translation (1973-1978) and all later complete translations are in copyright and were not used; Adriaan de Buck's The Egyptian Coffin Texts (1935-1961) is a hieroglyphic edition without translation; Pierre Lacau's Textes religieux egyptiens (1910) is likewise a hieroglyphic edition of 84 chapters, the source Breasted quoted from. What follows is every substantial Coffin Texts passage Breasted translated in 1912 (pp. 23, 144, 253-256, 272-284), plus a final chapter listing spell titles he gives (titles only, no spell text). Ellipses are Breasted's own omissions; excerpts are not whole spells unless Breasted prints them whole.
+# Excluded on purpose: Charles F. Horne, The Sacred Books and Early Literature of the East, vol. II: Egypt (1917), reprints two of these Breasted passages ('The Opening Cry', 'The Gods Promise Joy') and then prints the Harper's Songs and the Misanthrope poems under a 'Coffin Texts' heading — those poems are not Coffin Texts spells, so they are not included or mislabeled here. Breasted's The Dawn of Conscience (1933) was not used (in copyright).
+# Format: COFFIN C:V, C = sequential selection number in this file (NOT de Buck spell numbers, which postdate Breasted), V = row. First row of each selection is a bracketed title row giving Breasted's page and, where he cites it, Lacau's chapter number (Lacau I-LXXXVI, Recueil de travaux vols. 26-33).
+COFFIN 1:1 [Selection 1 — Becoming Grain (Breasted p. 23; Lacau, Recueil de travaux; cf. Lacau XIX, Chapter of Becoming the Nile)]
+COFFIN 1:2 Osiris, I have come forth as thou (that is, being thou), I have entered as thou . . . the gods live as I, I live as the gods, I live as Grain, I grow as Grain, . . . I am barley.
+COFFIN 2:1 [Selection 2 — In the barque of Re in lower Dewat (Breasted p. 144; Lacau, Rec. 27, 218)]
+COFFIN 2:2 My place is in the barque of Re in the middle of lower Dewat.
+COFFIN 3:1 [Selection 3 — The balances of Re (Breasted p. 253)]
+COFFIN 3:2 The doors of the sky are opened to thy beauty; thou ascendest, thou seest Hathor. Thy evil is expelled, thy iniquity is wiped away, by those who weigh with the balances on the day of reckoning.
+COFFIN 3:3 Lo, this (name of the deceased) is the balances of Re, wherewith he weighs truth (or righteousness).
+COFFIN 4:1 [Selection 4 — Righteousness (Breasted pp. 253-254)]
+COFFIN 4:2 I have led the way before him and behind him. He loves righteousness and hates evil, upon his favorite ways of righteousness whereon the gods lead.
+COFFIN 4:3 My sin is expelled, my iniquity is removed. I have cleansed myself in those two great pools which are in Heracleopolis.
+COFFIN 4:4 I go upon the way where I wash my head in the Lake of Righteousness.
+COFFIN 4:5 I am one who loved righteousness, my abomination was evil.
+COFFIN 4:6 I sit down justified, I rise up justified.
+COFFIN 4:7 I have established righteousness, I have expelled evil.
+COFFIN 4:8 I am a lord of offering, my abomination is evil.
+COFFIN 5:1 [Selection 5 — Horus justifies the dead (Breasted p. 254)]
+COFFIN 5:2 I am thy son Horus, I have caused that thou be justified in the council.
+COFFIN 5:3 O Osiris X! I have given to thee justification against thy enemies on this good day.
+COFFIN 5:4 I put righteousness before him (the deceased) like Atum (the Sun-god).
+COFFIN 6:1 [Selection 6 — Entering as truth (Breasted p. 255; Lacau XXIX, Chapter of Justification before Thoth)]
+COFFIN 6:2 I perish not, I enter as truth, I support truth, I am lord of truth, I go forth as truth, . . . I enter in as truth.
+COFFIN 6:3 I am Osiris, the god who does righteousness, I live in it.
+COFFIN 7:1 [Selection 7 — The Great Council of Osiris (Breasted p. 255)]
+COFFIN 7:2 I have commanded those who are in the Great Council in the cavern of Osiris; I have repeated it in the presence of Mat (Goddess of Truth), to cause that I prevail over that foe.
+COFFIN 7:3 Thou art justified on the day when judgment is rendered in the council of the Lord of Gemwet.
+COFFIN 8:1 [Selection 8 — Becoming Re-Atum (Breasted p. 274; Lacau LII)]
+COFFIN 8:2 I am the soul of the god, self-generator. . . . I have become he. I am he before whom the sky is silent, I am he before whom the earth is r . . . . . . I have become the limbs of the god, self-generator. He has made me into his heart (understanding), he has fashioned me into his soul. I am one who has breathed the form of him who fashioned me, the august god, self-generator, whose name the gods know not. . . . He has made me into his heart, he has fashioned me into his soul, I was not born with a birth.
+COFFIN 9:1 [Selection 9 — I am Atum, I who was alone (Breasted p. 275; the Coffin Texts form of the later Book of the Dead chapter 17, titled in this age Chapter of Ascending by Day from the Nether World)]
+COFFIN 9:2 I am Atum, I who was alone;
+COFFIN 9:3 I am Re at his first appearance.
+COFFIN 9:4 I am the Great God, self-generator,
+COFFIN 9:5 Who fashioned his names, lord of gods,
+COFFIN 9:6 Whom none approaches among the gods.
+COFFIN 9:7 I was yesterday, I know to-morrow.
+COFFIN 9:8 The battle-field of the gods was made when I spake.
+COFFIN 9:9 I know the name of that Great God who is therein.
+COFFIN 9:10 'Praise-of-Re' is his name.
+COFFIN 9:11 I am that great Phoenix which is in Heliopolis.
+COFFIN 10:1 [Selection 10 — Being the Scribe of Re (Breasted p. 277; Lacau LIII)]
+COFFIN 10:2 I am Kerkeru, scribe of Osiris.
+COFFIN 11:1 [Selection 11 — Horus opens thy mouth (Breasted pp. 278-279; Lacau XXII)]
+COFFIN 11:2 I come, I am Horus who opens thy mouth, together with Ptah who glorifies thee, together with Thoth who gives to thee thy heart (understanding); . . . that thou mayest remember what thou hadst forgotten. I cause that thou eat bread at the desire of thy body. I cause that thou remember what thou hast forgotten. I cause that thou eat bread . . . more than thou didst on earth.
+COFFIN 11:3 I give to thee thy two feet that thou mayest make the going and coming of thy two soles (or sandals). I cause that thou shouldst carry out commissions with the south wind and shouldst run with the north wind. . . . I cause that thou shouldst ferry over Peterui and ferry over the lake of thy wandering and the sea of (thy) sandal as thou didst on earth. Thou rulest the streams and the Phoenix. . . . Thou leviest on the royal domains. Thou repulsest the violent who comes in the night, the robber of early morning. . . .
+COFFIN 11:4 Thou goest around the countries with Re; he lets thee see the pleasant places, thou findest the valleys filled with water for washing thee and for cooling thee, thou pluckest marsh-flowers and heni-blossoms, lilies, and lotus-flowers. The bird-pools come to thee by thousands, lying in thy path; when thou hast hurled thy boomerang against them, it is a thousand that fall at the sound of the wind thereof. They are ro-geese, green-fronts, quails, and kunuset.
+COFFIN 11:5 I cause that there be brought to thee the young gazelles, bullocks of white bulls; I cause that there be brought to thee males of goats and grain-fed males of sheep. There is fastened for thee a ladder to the sky. Nut gives to thee her two arms. Thou sailest in the Lily-lake. Thou bearest the wind in an eight-ship. These two fathers (Re and Atum) of the Imperishable Stars and of the Unweariable Stars sail thee. They command thee, they tow thee through the district with their imperishable ropes.
+COFFIN 12:1 [Selection 12 — Hathor makes the rudders of thy ship (Breasted p. 279; Lacau XX)]
+COFFIN 12:2 Brought to thee are blocks of silver and masses of malachite. Hathor, mistress of Byblos, she makes the rudders of thy ship. . . . It is said to thee, 'Come into the broad-hall,' by the Great who are in the temple. Bared to thee are the Four Pillars of the Sky, thou seest the secrets that are therein, thou stretchest out thy two legs upon the Pillars of the Sky and the wind is sweet to thy nose.
+COFFIN 13:1 [Selection 13 — Sealing of a Decree concerning the Household (Breasted pp. 280-281; Lacau LXXII)]
+COFFIN 13:2 Geb, hereditary prince of the gods, has decreed that there be given to me my household, my children, my brothers, my father, my mother, my slaves, and all my establishment.
+COFFIN 13:3 Geb, hereditary prince of the gods, has said to release for me my household, my children, my brothers and sisters, my father, my mother, all my slaves, all my establishment at once, rescued from every god, from every goddess, from every death (or dead person).
+COFFIN 14:1 [Selection 14 — Eating bread in the Nether World (Breasted p. 281; Lacau IV)]
+COFFIN 14:2 The sitter sits to eat bread when Re sits to eat bread. . . . Give to me bread when I am hungry. Give to me beer when I am thirsty.
+COFFIN 15:1 [Selection 15 — Becoming a Magician, conclusion (Breasted p. 282; Lacau LXXVIII)]
+COFFIN 15:2 I am a magician.
+COFFIN 16:1 [Selection 16 — Not walking head downward (Breasted p. 284; Lacau LXXXV)]
+COFFIN 16:2 Life comes to thee, but death comes not to thee. . . . They (Orion, Sothis, and the Morning Star) save thee from the wrath of the dead who go head downward. Thou art not among them. . . . Rise up for life, thou diest not; lift thee up for life, thou diest not.
+COFFIN 17:1 [Selection 17 — Power over enemies (Breasted p. 284; Lacau LXXXIV)]
+COFFIN 17:2 He causes that I gain the power over my enemies. I have expelled them from their tombs. I have overthrown them in their (tomb-) chapels. I have expelled those who were in their places. I have opened their mummies, destroyed their kas. I have suppressed their souls. . . . An edict of the Self-Generator has been issued against my enemies among the dead, among the living, dwelling in sky and earth.
+COFFIN 18:1 [Selection 18 — Spell titles named by Breasted (titles only, no spell text; Breasted pp. 255, 274-283)]
+COFFIN 18:2 Chapter of Justification before Thoth, Hereditary Prince of the Gods (Lacau XXIX).
+COFFIN 18:3 Chapter of Becoming Re-Atum (Lacau LII).
+COFFIN 18:4 Chapter of Becoming a Falcon (Lacau XVI, XXXVIII, XVII).
+COFFIN 18:5 Chapter of Ascending to the Sky to the Place where Re is (Lacau VI).
+COFFIN 18:6 Chapter of Embarking in the Ship of Re when he has Gone to his Ka (Lacau XXXII).
+COFFIN 18:7 Chapter of Entering Into the West among the Followers of Re Every Day (Lacau XLI).
+COFFIN 18:8 Chapter of Being the Scribe of Re (Lacau LIII).
+COFFIN 18:9 Chapter of Becoming One Revered by the King (Lacau XV).
+COFFIN 18:10 Chapter of Becoming One of the Great of Heliopolis (Lacau XL).
+COFFIN 18:11 Chapter for the Advancement of a Man in the Nether World (Lacau XIII).
+COFFIN 18:12 Chapter of Reaching Orion (Lacau XI).
+COFFIN 18:13 Chapter of Burial in the West (Lacau LXII).
+COFFIN 18:14 Chapter of That the Beautiful West Rejoice at the Approach of a Man (Lacau XLIII).
+COFFIN 18:15 Chapter of Becoming the Nile (Lacau XIX).
+COFFIN 18:16 Chapter of Becoming the Harvest-god (Neper) (Lacau LVIII).
+COFFIN 18:17 Chapter of becoming the blazing Eye of Horus (Lacau LXXX).
+COFFIN 18:18 Chapter of transformation into an ekhet-bird (Lacau XXX).
+COFFIN 18:19 Chapter of transformation into the servant at the table of Hathor (Lacau XXXI).
+COFFIN 18:20 Chapter of Building a house for a man in the Nether World, digging a pool and planting fruit-trees (Lacau LXVII).
+COFFIN 18:21 Chapter of a man's being in his house (Lacau XXXIV).
+COFFIN 18:22 Chapter of Sealing of a Decree concerning the Household, to give the Household to a man in the Nether World (Lacau LXXII).
+COFFIN 18:23 Chapter of Uniting of the Household of a Man with Him in the Nether World (Lacau II).
+COFFIN 18:24 Chapter of Causing that X Raise Himself Upon his Right Side (Lacau XXXIX).
+COFFIN 18:25 Chapter of Eating Bread in the Nether World (Lacau XLV).
+COFFIN 18:26 Chapter of Eating of Bread on the Table of Re, Giving of Plenty in Heliopolis (Lacau III).
+COFFIN 18:27 Chapter of Becoming a Magician (Lacau LXXVIII).
+COFFIN 18:28 Chapter of the attachment of a charm so that the magical power of man may not be taken away from him in the Nether World (Lacau VII).
+COFFIN 18:29 Chapter of preventing that the head of a man be taken from him (Lacau VIII).
+COFFIN 18:30 Chapters that a man may not decay in the Nether World (Lacau XXV, XXVI).
+COFFIN 18:31 Charms against the scribe Gebga, to break his pens and smash his writing outfit (Lacau IX, X).
+COFFIN 18:32 Chapter of Repulsing Apophis from the Barque of Re (Lacau XXXV, XXXVI).
+COFFIN 18:33 Chapter of Repulsing the Serpent which Afflicts the Kas (Lacau XXXV, XXXVI).
+COFFIN 18:34 Chapter of Repulsing Serpents and Repulsing Crocodiles (Lacau LXXIII).
+COFFIN 18:35 Chapter of Going Forth from the Fire (Lacau XXXVII).
+COFFIN 18:36 Chapter of Going Forth from the Fire Behind the Great God (Lacau XLIX).
+COFFIN 18:37 Chapter of Entering Into the Fire and of Coming Forth from the Fire Behind the Sky (Lacau XLVIII).
+COFFIN 18:38 The Book of the Two Ways — the chart of the journey, by land and by water, with a lake of fire between them (Berlin coffin; Breasted p. 283).
+COFFIN 18:39 Chapter of Not Entering Into the Place of Execution of the Gods (Lacau LXIII).
+COFFIN 18:40 Chapter of Not Walking Head Downward (Lacau XLIV).
