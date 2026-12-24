@@ -717,3 +717,7 @@ index stale for Zohar until next rebuild.
 ## Zohar missing chapters — Batch 1 (2026-12-23)
 
 Inventory vs Sefaria structure: 474 wholly-missing chapters in portions/Idrot (~191k Aramaic/Hebrew words) + 76 Addenda simanim (~36k words); plan in scratch zohar-missing/PLAN.md (3 batches). Batch 1: Matot, Eikev, missing Vaetchanan/Shoftim/Ki Teitzei/Vayeilech/Ha'Azinu chapters, then missing chapters Bereshit through Behar — 2,013 rows, ~181k English words, translated for The Holy Shelf from the Aramaic/Hebrew (AI-assisted, Soncino-readable style, shared glossary), source text via Sefaria Vocalized Zohar. Files data/jewish-zohar-holyshelf-1..3.txt wired into the Soncino version; new books ZMATOT/ZEIKEV. Remaining: batch 2 (Nasso through Idra Zuta, incl. Pinchas Ra'aya Meheimna), batch 3 (Addenda). Meaning-search index stale for these rows until next rebuild.
+
+## Zohar missing chapters — Batch 2 (2026-12-23)
+
+Missing chapters Nasso, Idra Rabba, Beha'alotcha, Sh'lach, Korach, Chukat, Balak, Pinchas (incl. Ra'aya Meheimna) and Idra Zuta — 246 chapters, 1,466 rows, ~150k English words, translated for The Holy Shelf from the Aramaic/Hebrew (AI-assisted, Soncino-readable style, Batch 1 glossary), source text via Sefaria Vocalized Zohar. Files data/jewish-zohar-holyshelf-4..5.txt wired into the Soncino version. Remaining: batch 3 (Addenda Vols I–III, 76 simanim). Meaning-search index stale for these rows until next rebuild.
