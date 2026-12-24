@@ -1,0 +1,928 @@
+# The Orphic Hymns, translated by Thomas Taylor (The Hymns of Orpheus, London, 1792). Public domain.
+# Source: sacred-texts.com transcription (https://sacred-texts.com/cla/hoo/index.htm), via mirror https://sa.supermind.org/sri-aurobindo.in/sourses/pub/hymns_of_orpheus.txt ; bracketed Greek-name insertions of the transcription removed, Taylor introduction and notes omitted, fumigation rubrics kept in the verse-0 title.
+# Chapter 0 = proem To Musaeus (which in Taylor ends with the Hecate invocation that modern editions number as Hymn 1); chapters 1-86 = Taylor hymns I-LXXXVI. Verse = transcription line (Taylor heroic couplets are joined on one line in the transcription).
+ORPHIC 0:0 [To Musæus — proem]
+ORPHIC 0:1 Attend Musæus to my sacred song, and learn what rites to sacrifice belong.
+ORPHIC 0:2 Jove I invoke, the Earth, and Solar Light,
+ORPHIC 0:3 the Moon's pure splendor, and the Stars of night;
+ORPHIC 0:4 Thee Neptune, ruler of the sea profound, dark-hair'd, whose waves begirt the solid ground;
+ORPHIC 0:5 Ceres abundant, and of lovely mien,
+ORPHIC 0:6 and Proserpine infernal Pluto's queen
+ORPHIC 0:7 The huntress Dian, and bright Phœbus rays, far-darting God, the theme of Delphic praise;
+ORPHIC 0:8 And Bacchus, honour'd by the heav'nly choir,
+ORPHIC 0:9 and raging Mars, and Vulcan god of fire;
+ORPHIC 0:10 The mighty pow'r who rose from foam to light, and Pluto potent in the realms of night;
+ORPHIC 0:11 With Hebe young, and Hercules the strong, and you to whom the cares of births belong:
+ORPHIC 0:12 Justice and Piety august I call, and much-fam'd nymphs, and Pan the god of all.
+ORPHIC 0:13 To Juno sacred, and to Mem'ry fair, and the chaste Muses I address my pray'r;
+ORPHIC 0:14 The various year, the Graces, and the Hours,
+ORPHIC 0:15 fair-hair'd Latona, and Dione's pow'rs;
+ORPHIC 0:16 Armed Curetes, household Gods I call,
+ORPHIC 0:17 with those who spring from Jove the king of all:
+ORPHIC 0:18 Th' Idæan Gods, the angel of the skies, and righteous Themis, with sagacious eyes;
+ORPHIC 0:19 With ancient Night, and Day-light I implore,
+ORPHIC 0:20 and Faith, and Justice dealing right adore;
+ORPHIC 0:21 Saturn and Rhea, and great Thetis too, hid in a veil of bright celestial blue:
+ORPHIC 0:22 I call great Ocean, and the beauteous train of nymphs, who dwell in chambers of the main;
+ORPHIC 0:23 Atlas the strong, and ever in its prime, vig'rous Eternity, and endless Time;
+ORPHIC 0:24 The Stygian pool, and placid Gods beside,
+ORPHIC 0:25 and various Genii, that o'er men preside;
+ORPHIC 0:26 Illustrious Providence, the noble train of dæmon forms, who fill th' ætherial plain;
+ORPHIC 0:27 Or live in air, in water, earth, or fire, or deep beneath the solid ground retire.
+ORPHIC 0:28 Bacchus and Semele the friends of all, and white Leucothea of the sea I call;
+ORPHIC 0:29 Palæmon bounteous, and Adrastria great, and sweet-tongu'd Victory, with success elate;
+ORPHIC 0:30 Great Esculapius, skill'd to cure disease,
+ORPHIC 0:31 and dread Minerva, whom fierce battles please;
+ORPHIC 0:32 Thunders and Winds in mighty columns pent,
+ORPHIC 0:33 with dreadful roaring struggling hard for vent;
+ORPHIC 0:34 Attis, the mother of the pow'rs on high, and fair Adonis, never doom'd to die,
+ORPHIC 0:35 End and beginning he is all to all, these with propitious aid I gently call;
+ORPHIC 0:36 And to my holy sacrifice invite, the pow'r who reigns in deepest hell and night;
+ORPHIC 0:37 I call Einodian Hecate, lovely dame, of earthly, wat'ry, and celestial frame,
+ORPHIC 0:38 Sepulchral, in a saffron veil array'd, pleas'd with dark ghosts that wander thro' the shade;
+ORPHIC 0:39 Persian, unconquerable huntress hail! The world's key-bearer never doom'd to fail
+ORPHIC 0:40 On the rough rock to wander thee delights, leader and nurse be present to our rites
+ORPHIC 0:41 Propitious grant our just desires success, accept our homage, and the incense bless.
+ORPHIC 1:0 [I. To The Goddess Prothyræa — The Fumigation from Storax.]
+ORPHIC 1:1 O venerable goddess, hear my pray'r, for labour pains are thy peculiar care;
+ORPHIC 1:2 In thee, when stretch'd upon the bed of grief, the sex as in a mirror view relief.
+ORPHIC 1:3 Guard of the race, endued with gentle mind, to helpless youth, benevolent and kind;
+ORPHIC 1:4 Benignant nourisher; great Nature's key belongs to no divinity but thee.
+ORPHIC 1:5 Thou dwell'st with all immanifest to sight, and solemn festivals are thy delight.
+ORPHIC 1:6 Thine is the talk to loose the virgin's zone, and thou in ev'ry work art seen and known.
+ORPHIC 1:7 With births you sympathize, tho' pleas'd to see the numerous offspring of fertility;
+ORPHIC 1:8 When rack'd with nature's pangs and sore distress'd, the sex invoke thee, as the soul's sure rest;
+ORPHIC 1:9 For thou alone can'st give relief to pain, which art attempts to ease, but tries in vain;
+ORPHIC 1:10 Assisting goddess, venerable pow'r, who bring'st relief in labour's dreadful hour;
+ORPHIC 1:11 Hear, blessed Dian, and accept my pray'r, and make the infant race thy constant care.
+ORPHIC 2:0 [II. To Night — The Fumigation with Torches.]
+ORPHIC 2:1 Night, parent goddess, source of sweet repose, from whom at first both Gods and men arose,
+ORPHIC 2:2 Hear, blessed Venus, deck'd with starry light, in sleep's deep silence dwelling Ebon night!
+ORPHIC 2:3 Dreams and soft ease attend thy dusky train, pleas'd with the length'ned gloom and feastful strain.
+ORPHIC 2:4 Dissolving anxious care, the friend of Mirth, with darkling coursers riding round the earth.
+ORPHIC 2:5 Goddess of phantoms and of shadowy play, whose drowsy pow'r divides the nat'ral day:
+ORPHIC 2:6 By Fate's decree you constant send the light to deepest hell, remote from mortal sight
+ORPHIC 2:7 For dire Necessity which nought withstands, invests the world with adamantine bands.
+ORPHIC 2:8 Be present, Goddess, to thy suppliant's pray'r, desir'd by all, whom all alike revere,
+ORPHIC 2:9 Blessed, benevolent, with friendly aid dispell the fears of Twilight's dreadful shade.
+ORPHIC 3:0 [III. To Heaven — The Fumigation from Frankincense.]
+ORPHIC 3:1 Great Heav'n, whose mighty frame no respite knows, father of all, from whom the world arose:
+ORPHIC 3:2 Hear, bounteous parent, source and end of all, forever whirling round this earthly ball;
+ORPHIC 3:3 Abode of Gods, whose guardian pow'r surrounds th' eternal World with ever during bounds;
+ORPHIC 3:4 Whose ample bosom and encircling folds the dire necessity of nature holds.
+ORPHIC 3:5 Ætherial, earthly, whose all-various frame azure and full of forms, no power can tame.
+ORPHIC 3:6 All-seeing Heav'n, progenitor of Time, forever blessed, deity sublime,
+ORPHIC 3:7 Propitious on a novel mystic shine, and crown his wishes with a life divine.
+ORPHIC 4:0 [IV. To Fire — The Fumigation from Saffron.]
+ORPHIC 4:1 O Ever untam'd Fire, who reign'st on high in Jove's dominions ruler of the sky;
+ORPHIC 4:2 The glorious sun with dazzling lustre bright, and moon and stars from thee derive their light;
+ORPHIC 4:3 All taming pow'r, ætherial shining fire, whose vivid blasts the heat of life inspire:
+ORPHIC 4:4 The world's best element, light-bearing pow'r, with starry radiance shining, splendid flow'r,
+ORPHIC 4:5 O hear my suppliant pray'r, and may thy frame be ever innocent, serene, and tame.
+ORPHIC 5:0 [V. To Protogonus, Or The First-Born — The Fumigation from Myrrh.]
+ORPHIC 5:1 O Mighty first-begotten, hear my pray'r, two-fold, egg-born, and wand'ring thro' the air,
+ORPHIC 5:2 Bull-roarer, glorying in thy golden wings, from whom the race of Gods and mortals springs.
+ORPHIC 5:3 Ericapæus, celebrated pow'r, ineffable, occult, all shining flow'r.
+ORPHIC 5:4 From eyes obscure thou wip'st the gloom of night, all-spreading splendour, pure and holy light
+ORPHIC 5:5 Hence Phanes call'd, the glory of the sky, on waving pinions thro' the world you fly.
+ORPHIC 5:6 Priapus, dark-ey'd splendour, thee I sing, genial, all-prudent, ever-blessed king,
+ORPHIC 5:7 With joyful aspect on our rights divine and holy sacrifice propitious shine.
+ORPHIC 6:0 [VI. To The Stars — The Fumigation from Aromatics.]
+ORPHIC 6:1 With holy voice I call the stars on high, pure sacred lights and genii of the sky.
+ORPHIC 6:2 Celestial stars, the progeny of Night, in whirling circles beaming far your light,
+ORPHIC 6:3 Refulgent rays around the heav'ns ye throw, eternal fires, the source of all below.
+ORPHIC 6:4 With flames significant of Fate ye shine, and aptly rule for men a path divine.
+ORPHIC 6:5 In seven bright zones ye run with wand'ring flames, and heaven and earth compose your lucid frames:
+ORPHIC 6:6 With course unwearied, pure and fiery bright forever shining thro' the veil of Night.
+ORPHIC 6:7 Hail twinkling, joyful, ever wakeful fires! Propitious shine on all my just desires;
+ORPHIC 6:8 These sacred rites regard with conscious rays, and end our works devoted to your praise.
+ORPHIC 7:0 [VII. To The Sun — The Fumigation from Frankinsence and Manna.]
+ORPHIC 7:1 Hear golden Titan, whose eternal eye with broad survey, illumines all the sky.
+ORPHIC 7:2 Self-born, unwearied in diffusing light, and to all eyes the mirrour of delight:
+ORPHIC 7:3 Lord of the seasons, with thy fiery car and leaping coursers, beaming light from far:
+ORPHIC 7:4 With thy right hand the source of morning light, and with thy left the father of the night.
+ORPHIC 7:5 Agile and vig'rous, venerable Sun, fiery and bright around the heav'ns you run.
+ORPHIC 7:6 Foe to the wicked, but the good man's guide, o'er all his steps propitious you preside:
+ORPHIC 7:7 With various founding, golden lyre, 'tis mine to fill the world with harmony divine.
+ORPHIC 7:8 Father of ages, guide of prosp'rous deeds, the world's commander, borne by lucid steeds,
+ORPHIC 7:9 Immortal Jove, all-searching, bearing light, source of existence, pure and fiery bright
+ORPHIC 7:10 Bearer of fruit, almighty lord of years, agil and warm, whom ev'ry pow'r reveres.
+ORPHIC 7:11 Great eye of Nature and the starry skies, doom'd with immortal flames to set and rise
+ORPHIC 7:12 Dispensing justice, lover of the stream, the world's great despot, and o'er all supreme.
+ORPHIC 7:13 Faithful defender, and the eye of right, of steeds the ruler, and of life the light:
+ORPHIC 7:14 With founding whip four fiery steeds you guide, when in the car of day you glorious ride.
+ORPHIC 7:15 Propitious on these mystic labours shine, and bless thy suppliants with a life divine.
+ORPHIC 8:0 [VIII. To The Moon — The Fumigation from Aromatics.]
+ORPHIC 8:1 Hear, Goddess queen, diffusing silver light, bull-horn'd and wand'ring thro' the gloom of Night.
+ORPHIC 8:2 With stars surrounded, and with circuit wide Night's torch extending, thro' the heav'ns you ride:
+ORPHIC 8:3 Female and Male with borrow'd rays you shine, and now full-orb'd, now tending to decline.
+ORPHIC 8:4 Mother of ages, fruit-producing Moon, whose amber orb makes Night's reflected noon:
+ORPHIC 8:5 Lover of horses, splendid, queen of Night, all-seeing pow'r bedeck'd with starry light.
+ORPHIC 8:6 Lover of vigilance, the foe of strife, in peace rejoicing, and a prudent life:
+ORPHIC 8:7 Fair lamp of Night, its ornament and friend, who giv'st to Nature's works their destin'd end.
+ORPHIC 8:8 Queen of the stars, all-wife Diana hail! Deck'd with a graceful robe and shining veil;
+ORPHIC 8:9 Come, blessed Goddess, prudent, starry, bright, come moony-lamp with chaste and splendid light,
+ORPHIC 8:10 Shine on these sacred rites with prosp'rous rays, and pleas'd accept thy suppliant's mystic praise.
+ORPHIC 9:0 [IX. To Nature — The Fumigation from Aromatics.]
+ORPHIC 9:1 Nature, all parent, ancient, and divine, O Much-mechanic mother, art is thine;
+ORPHIC 9:2 Heav'nly, abundant, venerable queen, in ev'ry part of thy dominions seen.
+ORPHIC 9:3 Untam'd, all-taming, ever splendid light, all ruling, honor'd, and supremly bright.
+ORPHIC 9:4 Immortal, first-born, ever still the same, nocturnal, starry, shining, glorious dame.
+ORPHIC 9:5 Thy feet's still traces in a circling course, by thee are turn'd, with unremitting force.
+ORPHIC 9:6 Pure ornament of all the pow'rs divine, finite and infinite alike you shine;
+ORPHIC 9:7 To all things common and in all things known, yet incommunicable and alone.
+ORPHIC 9:8 Without a father of thy wond'rous frame, thyself the father whence thy essence came.
+ORPHIC 9:9 All-flourishing, connecting, mingling soul, leader and ruler of this mighty whole.
+ORPHIC 9:10 Life-bearer, all-sustaining, various nam'd, and for commanding grace and beauty fam'd.
+ORPHIC 9:11 Justice, supreme in might, whose general sway the waters of the restless deep obey.
+ORPHIC 9:12 Ætherial, earthly, for the pious glad, sweet to the good, but bitter to the bad.
+ORPHIC 9:13 All-wife, all bounteous, provident, divine, a rich increase of nutriment is thine;
+ORPHIC 9:14 Father of all, great nurse, and mother kind, abundant, blessed, all-spermatic mind:
+ORPHIC 9:15 Mature, impetuous, from whose fertile seeds and plastic hand, this changing scene proceeds.
+ORPHIC 9:16 All-parent pow'r, to mortal eyes unseen, eternal, moving, all-sagacious queen.
+ORPHIC 9:17 By thee the world, whose parts in rapid flow, like swift descending streams, no respite know,
+ORPHIC 9:18 On an eternal hinge, with steady course is whirl'd, with matchless, unremitting force.
+ORPHIC 9:19 Thron'd on a circling car, thy mighty hand holds and directs, the reins of wide command.
+ORPHIC 9:20 Various thy essence, honor'd, and the best, of judgement too, the general end and test.
+ORPHIC 9:21 Intrepid, fatal, all-subduing dame, life-everlasting, Parca, breathing flame.
+ORPHIC 9:22 Immortal, Providence, the world is thine, and thou art all things, architect divine.
+ORPHIC 9:23 O blessed Goddess, hear thy suppliant's pray'r, and make my future life, thy constant care;
+ORPHIC 9:24 Give plenteous seasons, and sufficient wealth, and crown my days with lasting, peace and health.
+ORPHIC 10:0 [X. To Pan — The Fumigation from Various Odors.]
+ORPHIC 10:1 I Call strong Pan, the substance of the whole, etherial, marine, earthly, general soul,
+ORPHIC 10:2 Immortal fire; for all the world is thine, and all are parts of thee, O pow'r divine.
+ORPHIC 10:3 Come, blessed Pan, whom rural haunts delight, come, leaping, agile, wand'ring, starry light;
+ORPHIC 10:4 The Hours and Seasons, wait thy high command, and round thy throne in graceful order stand.
+ORPHIC 10:5 Goat-footed, horned, Bacchanalian Pan, fanatic pow'r, from whom the world began,
+ORPHIC 10:6 Whose various parts by thee inspir'd, combine in endless dance and melody divine.
+ORPHIC 10:7 In thee a refuge from our fears we find, those fears peculiar to the human kind.
+ORPHIC 10:8 Thee shepherds, streams of water, goats rejoice, thou lov'st the chace, and Echo's secret voice:
+ORPHIC 10:9 The sportive nymphs, thy ev'ry step attend, and all thy works fulfill their destin'd end.
+ORPHIC 10:10 O all-producing pow'r, much-fam'd, divine, the world's great ruler, rich increase is thine.
+ORPHIC 10:11 All-fertile Pæan, heav'nly splendor pure, in fruits rejoicing, and in caves obscure.
+ORPHIC 10:12 True serpent-horned Jove, whose dreadful rage when rous'd, 'tis hard for mortals to asswage.
+ORPHIC 10:13 By thee the earth wide-bosom'd deep and long, stands on a basis permanent and strong.
+ORPHIC 10:14 Th' unwearied waters of the rolling sea, profoundly spreading, yield to thy decree.
+ORPHIC 10:15 Old Ocean too reveres thy high command, whose liquid arms begirt the solid land.
+ORPHIC 10:16 The spacious air, whose nutrimental fire, and vivid blasts, the heat of life inspire
+ORPHIC 10:17 The lighter frame of fire, whose sparkling eye shines on the summit of the azure sky,
+ORPHIC 10:18 Submit alike to thee, whole general sway all parts of matter, various form'd obey.
+ORPHIC 10:19 All nature's change thro' thy protecting care, and all mankind thy lib'ral bounties share:
+ORPHIC 10:20 For these where'er dispers'd thro' boundless space, still find thy providence support their race.
+ORPHIC 10:21 Come, Bacchanalian, blessed power draw near, fanatic Pan, thy humble suppliant hear,
+ORPHIC 10:22 Propitious to these holy rites attend, and grant my life may meet a prosp'rous end;
+ORPHIC 10:23 Drive panic Fury too, wherever found, from human kind, to earth's remotest bound.
+ORPHIC 11:0 [XI. To Hercules — The Fumigation from Frankincense.]
+ORPHIC 11:1 Hear, pow'rful, Hercules untam'd and strong, to whom vast hands, and mighty works belong,
+ORPHIC 11:2 Almighty Titan, prudent and benign, of various forms, eternal and divine,
+ORPHIC 11:3 Father of Time, the theme of gen'ral praise, ineffable, ador'd in various ways.
+ORPHIC 11:4 Magnanimous, in divination skill'd and in the athletic labours of the field.
+ORPHIC 11:5 'Tis thine strong archer, all things to devour, supreme, all-helping, all-producing pow'r;
+ORPHIC 11:6 To thee mankind as their deliv'rer pray, whose arm can chase the savage tribes away:
+ORPHIC 11:7 Uweary'd, earth's best blossom, offspring fair, to whom calm peace, and peaceful works are dear.
+ORPHIC 11:8 Self-born, with primogenial fires you shine, and various names and strength of heart are thine.
+ORPHIC 11:9 Thy mighty head supports the morning light, and bears untam'd, the silent gloomy night;
+ORPHIC 11:10 From east to west endu'd with strength divine, twelve glorious labours to absolve is thine;
+ORPHIC 11:11 Supremely skill'd, thou reign'st in heav'n's abodes, thyself a God amid'st th' immortal Gods.
+ORPHIC 11:12 With arms unshaken, infinite, divine, come, blessed pow'r, and to our rites incline;
+ORPHIC 11:13 The mitigations of disease convey, and drive disasterous maladies away.
+ORPHIC 11:14 Come, shake the branch with thy almighty arm, dismiss thy darts and noxious fate disarm.
+ORPHIC 12:0 [XII. To Saturn — The Fumigation from Storax.]
+ORPHIC 12:1 Etherial father, mighty Titan, hear, great fire of Gods and men, whom all revere:
+ORPHIC 12:2 Endu'd with various council, pure and strong, to whom perfection and decrease belong.
+ORPHIC 12:3 Consum'd by thee all forms that hourly die, by thee restor'd, their former place supply;
+ORPHIC 12:4 The world immense in everlasting chains, strong and ineffable thy pow'r contains
+ORPHIC 12:5 Father of vast eternity, divine, O mighty Saturn, various speech is thine:
+ORPHIC 12:6 Blossom of earth and of the starry skies, husband of Rhea, and Prometheus wife.
+ORPHIC 12:7 Obstetric Nature, venerable root, from which the various forms of being shoot;
+ORPHIC 12:8 No parts peculiar can thy pow'r enclose, diffus'd thro' all, from which the world arose,
+ORPHIC 12:9 O, best of beings, of a subtle mind, propitious hear to holy pray'rs inclin'd;
+ORPHIC 12:10 The sacred rites benevolent attend, and grant a blameless life, a blessed end.
+ORPHIC 13:0 [XIII. To Rhea — The Fumigation from Aromatics.]
+ORPHIC 13:1 Daughter of great Protogonus, divine, illustrious Rhea, to my pray'r incline,
+ORPHIC 13:2 Who driv'st thy holy car with speed along, drawn by fierce lions, terrible and strong.
+ORPHIC 13:3 Mother of Jove, whose mighty arm can wield th' avenging bolt, and shake the dreadful shield.
+ORPHIC 13:4 Drum-beating, frantic, of a splendid mien, brass-sounding, honor'd, Saturn's blessed queen.
+ORPHIC 13:5 Thou joy'st in mountains and tumultuous fight, and mankind's horrid howlings, thee delight.
+ORPHIC 13:6 War's parent, mighty, of majestic frame, deceitful saviour, liberating dame.
+ORPHIC 13:7 Mother of Gods and men, from whom the earth and lofty heav'ns derive their glorious birth;
+ORPHIC 13:8 Th' ætherial gales, the deeply spreading sea goddess ærial form'd, proceed from thee.
+ORPHIC 13:9 Come, pleas'd with wand'rings, blessed and divine, with peace attended on our labours shine;
+ORPHIC 13:10 Bring rich abundance, and wherever found drive dire disease, to earth's remotest bound.
+ORPHIC 14:0 [XIV. To Jupiter — The Fumigation from Storax.]
+ORPHIC 14:1 O Jove much-honor'd, Jove supremely great, to thee our holy rites we consecrate,
+ORPHIC 14:2 Our pray'rs and expiations, king divine, for all things round thy head exalted shine.
+ORPHIC 14:3 The earth is thine, and mountains swelling high, the sea profound, and all within the sky.
+ORPHIC 14:4 Saturnian king, descending from above, magnanimous, commanding, sceptred Jove;
+ORPHIC 14:5 All-parent, principle and end of all, whose pow'r almighty, shakes this earthly ball;
+ORPHIC 14:6 Ev'n Nature trembles at thy mighty nod, loud-sounding, arm'd with light'ning, thund'ring God.
+ORPHIC 14:7 Source of abundance, purifying king, O various-form'd from whom all natures spring;
+ORPHIC 14:8 Propitious hear my pray'r, give blameless health, with peace divine, and necessary wealth.
+ORPHIC 15:0 [XV. To Juno — The Fumigation from Aromatics.]
+ORPHIC 15:1 O Royal Juno of majestic mien, aerial-form'd, divine, Jove's blessed queen,
+ORPHIC 15:2 Thron'd in the bosom of cærulean air, the race of mortals is thy constant care.
+ORPHIC 15:3 The cooling gales thy pow'r alone inspires, which nourish life, which ev'ry life desires.
+ORPHIC 15:4 Mother of clouds and winds, from thee alone producing all things, mortal life is known:
+ORPHIC 15:5 All natures share thy temp'rament divine, and universal sway alone is thine.
+ORPHIC 15:6 With founding blasts of wind, the swelling sea and rolling rivers roar, when shook by thee.
+ORPHIC 15:7 Come, blessed Goddess, fam'd almighty queen, with aspect kind, rejoicing and serene.
+ORPHIC 16:0 [XVI. To Neptune — The Fumigation from Myrrh.]
+ORPHIC 16:1 Hear, Neptune, ruler of the sea profound, whose liquid grasp begirts the solid ground;
+ORPHIC 16:2 Who, at the bottom of the stormy main, dark and deep-bosom'd, hold'st thy wat'ry reign;
+ORPHIC 16:3 Thy awful hand the brazen trident bears, and ocean's utmost bound, thy will reveres:
+ORPHIC 16:4 Thee I invoke, whose steeds the foam divide, from whose dark locks the briny waters glide;
+ORPHIC 16:5 Whose voice loud founding thro' the roaring deep, drives all its billows, in a raging heap;
+ORPHIC 16:6 When fiercely riding thro' the boiling sea, thy hoarse command the trembling waves obey.
+ORPHIC 16:7 Earth shaking, dark-hair'd God, the liquid plains (the third division) Fate to thee ordains,
+ORPHIC 16:8 'Tis thine, cærulian dæmon, to survey well pleas'd the monsters of the ocean play,
+ORPHIC 16:9 Confirm earth's basis, and with prosp'rous gales waft ships along, and swell the spacious sails;
+ORPHIC 16:10 Add gentle Peace, and fair-hair'd Health beside, and pour abundance in a blameless tide.
+ORPHIC 17:0 [XVII. To Pluto]
+ORPHIC 17:1 Pluto, magnanimous, whose realms profound are fix'd beneath the firm and solid ground,
+ORPHIC 17:2 In the Tartarian plains remote from sight, and wrapt forever in the depths of night;
+ORPHIC 17:3 Terrestrial Jove, thy sacred ear incline, and, pleas'd, accept thy mystic's hymn divine.
+ORPHIC 17:4 Earth's keys to thee, illustrious king belong, its secret gates unlocking, deep and strong.
+ORPHIC 17:5 'Tis thine, abundant annual fruits to bear, for needy mortals are thy constant care.
+ORPHIC 17:6 To thee, great king, Avernus is assign'd, the seat of Gods, and basis of mankind.
+ORPHIC 17:7 Thy throne is fix'd in Hade's dismal plains, distant, unknown to rest, where darkness reigns;
+ORPHIC 17:8 Where, destitute of breath, pale spectres dwell, in endless, dire, inexorable hell;
+ORPHIC 17:9 And in dread Acheron, whose depths obscure, earth's stable roots eternally secure.
+ORPHIC 17:10 O mighty dæmon, whose decision dread, the future fate determines of the dead,
+ORPHIC 17:11 With captive Proserpine, thro' grassy plains, drawn in a four-yok'd car with loosen'd reins,
+ORPHIC 17:12 Rapt o'er the deep, impell'd by love, you flew 'till Eleusina's city rose to view;
+ORPHIC 17:13 There, in a wond'rous cave obscure and deep, the sacred maid secure from search you keep,
+ORPHIC 17:14 The cave of Atthis, whose wide gates display an entrance to the kingdoms void of day.
+ORPHIC 17:15 Of unapparent works, thou art alone the dispensator, visible and known.
+ORPHIC 17:16 O pow'r all-ruling, holy, honor'd light, thee sacred poets and their hymns delight:
+ORPHIC 17:17 Propitious to thy mystic's works incline, rejoicing come, for holy rites are thine.
+ORPHIC 18:0 [XVIII. To Thundring Jove — The Fumigation from Storax.]
+ORPHIC 18:1 O Father Jove, who shak'st with fiery light the world deep-sounding from thy lofty height:
+ORPHIC 18:2 From thee, proceeds th' ætherial lightning's blaze, flashing around intolerable rays.
+ORPHIC 18:3 Thy sacred thunders shake the blest abodes, the shining regions of th' immortal Gods:
+ORPHIC 18:4 Thy pow'r divine, the flaming lightning shrouds, with dark investiture, in fluid clouds.
+ORPHIC 18:5 'Tis thine to brandish thunders strong and dire, to scatter storms, and dreadful darts of fire;
+ORPHIC 18:6 With roaring flames involving all around, and bolts of thunder of tremendous sound.
+ORPHIC 18:7 Thy rapid dart can raise the hair upright, and shake the heart of man with wild afright.
+ORPHIC 18:8 Sudden, unconquer'd, holy, thund'ring God, 'with noise unbounded, flying all abroad;
+ORPHIC 18:9 With all-devouring force, entire and strong, horrid, untam'd, thou roll'st the flames along.
+ORPHIC 18:10 Rapid, ætherial bolt, descending fire, the earth all-parent, trembles at thy ire;
+ORPHIC 18:11 The sea all-shining; and each beast that hears the sound terrific, with dread horror fears:
+ORPHIC 18:12 When Nature's face is bright with flashing fire, and in the heavens resound thy thunders dire.
+ORPHIC 18:13 Thy thunders white, the azure garments tear, and burst the veil of all surrounding air.
+ORPHIC 18:14 O Jove, all-blessed, may thy wrath severe, hurl'd in the bosom of the deep appear,
+ORPHIC 18:15 And on the tops of mountains be reveal'd, for thy strong arm is not from us conceal'd.
+ORPHIC 18:16 Propitious to these sacred rites incline, and crown my wishes with a life divine:
+ORPHIC 18:17 Add royal health, and gentle peace beside, with equal reason, for my constant guide.
+ORPHIC 19:0 [XIX. To Jove, As The Author Of Lightning — The Fumigation from Frankincense and Manna.]
+ORPHIC 19:1 I Call the mighty, holy, splendid light, aerial, dreadful-sounding, fiery-bright;
+ORPHIC 19:2 Flaming, aerial-light, with angry voice, lightning thro' lucid clouds with horrid noise.
+ORPHIC 19:3 Untam'd, to whom resentments dire belong, pure, holy pow'r, all-parent, great and strong:
+ORPHIC 19:4 Come, and benevolent these rites attend, and grant my days a peaceful, blessed end.
+ORPHIC 20:0 [XX. To The Clouds — The Fumigation from Myrrh.]
+ORPHIC 20:1 Ærial clouds, thro' heav'n's resplendent plains who wander, parents of prolific rains;
+ORPHIC 20:2 Who nourish fruits, whose water'y frames are hurl'd, by winds impetuous, round the mighty world;
+ORPHIC 20:3 All-thund'ring, lion-roaring, flashing fire, in Air's wide bosom, bearing thunders dire
+ORPHIC 20:4 Impell'd by ev'ry stormy, sounding gale, with rapid course, along the skies ye fail.
+ORPHIC 20:5 With blowing winds your wat'ry frames I call, on mother Earth with fruitful show'rs to fall.
+ORPHIC 21:0 [XXI. To The Sea, Or Tethys — The Fumigation from Frankincense and Manna.]
+ORPHIC 21:1 Tethys I call, with eyes cærulean bright, hid in a veil obscure from human sight;
+ORPHIC 21:2 Great Ocean's empress, wand'ring thro' the deep, and pleas'd with gentle gales, the earth to sweep;
+ORPHIC 21:3 Whose blessed waves in swift succession go, and lash the rocky shore with endless flow:
+ORPHIC 21:4 Delighting in the Sea serene to play, in ships exulting and the wat'ry way.
+ORPHIC 21:5 Mother of Venus, and of clouds obscure, great nurse of beasts, and source of fountains pure.
+ORPHIC 21:6 O venerable Goddess, hear my pray'r, and make benevolent my life thy care;
+ORPHIC 21:7 Send, blessed queen, to ships a prosp'rous breeze, and waft them safely o'er the stormy seas.
+ORPHIC 22:0 [XXII. To Nereus — The Fumigation from Myrrh.]
+ORPHIC 22:1 O Thou, who doff the roots of Ocean keep in seats cærulean, dæmon of the deep,
+ORPHIC 22:2 With fifty nymphs (attending in thy train, fair virgin artists) glorying thro' the main:
+ORPHIC 22:3 The dark foundation of the rolling sea and Earth's wide bounds, belong much-fam'd to thee;
+ORPHIC 22:4 Great dæmon, source of all, whose pow'r can make the Earth's unmeasur'd, holy basis shake,
+ORPHIC 22:5 When blust'ring winds in secret caverns pent, by thee excited, struggle hard for vent:
+ORPHIC 22:6 Come, blessed Nereus, listen to my pray'r, and cease to shake the earth with wrath severe;
+ORPHIC 22:7 Send on our sacred rites abundant health, with peace divine and necessary wealth.
+ORPHIC 23:0 [XXIII. To The Nereids — The Fumigation from Aromatics.]
+ORPHIC 23:1 Daughters of Nereus, resident in caves merg'd deep in Ocean, sporting thro' the waves;
+ORPHIC 23:2 Fanatic fifty nymphs, who thro' the main delight to follow in the Triton's train,
+ORPHIC 23:3 Rejoicing close behind their cars to keep; whose forms half wild, are nourish'd by the deep,
+ORPHIC 23:4 With other nymphs of different degree leaping and wand'ring thro' the liquid sea:
+ORPHIC 23:5 Bright, wat'ry dolphins, sonorous and gay, well pleas'd to sport with bachanalian play;
+ORPHIC 23:6 Nymphs beauteous-ey'd, whom sacrifice delights, send rich abundance on our mystic rites;
+ORPHIC 23:7 For you at first disclos'd the rites divine, of holy Bacchus and of Proserpine,
+ORPHIC 23:8 Of fair Calliope from whom I spring, and of Apollo bright, the Muse's king.
+ORPHIC 24:0 [XXIV. To Proteus — The Fumigation from Storax.]
+ORPHIC 24:1 Proteus I call, whom Fate decrees, to keep the keys which lock the chambers of the deep;
+ORPHIC 24:2 First-born, by whose illustrious pow'r alone all Nature's principles are clearly shewn:
+ORPHIC 24:3 Matter to change with various forms is thine, matter unform'd, capacious, and divine.
+ORPHIC 24:4 All-honor'd, prudent, whose sagacious mind knows all that was, and is, of ev'ry kind,
+ORPHIC 24:5 With all that shall be in succeeding time; so vast thy wisdom, wond'rous, and sublime:
+ORPHIC 24:6 For all things Nature first to thee consign'd, and in thy essence omniform confin'd.
+ORPHIC 24:7 Come, blessed father, to our rites attend, and grant our happy lives a prosp'rous end.
+ORPHIC 25:0 [XXV. To The Earth — The Fumigation from every kind of Seed, except Beans and Aromatics.]
+ORPHIC 25:1 O Goddess, Earth, of Gods and men the source, endu'd with fertile, all destroying force;
+ORPHIC 25:2 All-parent, bounding, whose prolific pow'rs, produce a store of beauteous fruits and flow'rs,
+ORPHIC 25:3 All-various maid, th' eternal world's strong base immortal, blessed, crown'd with ev'ry grace;
+ORPHIC 25:4 From whose wide womb, as from an endless root, fruits, many-form'd, mature and grateful shoot.
+ORPHIC 25:5 Deep bosom'd, blessed, pleas'd with grassy plains, sweet to the smell, and with prolific rains.
+ORPHIC 25:6 All flow'ry dæmon, centre of the world, around thy orb, the beauteous stars are hurl'd
+ORPHIC 25:7 With rapid whirl, eternal and divine, whose frames with matchless skill and wisdom shine.
+ORPHIC 25:8 Come, blessed Goddess, listen to my pray'r, and make increase of fruits thy constant care;
+ORPHIC 25:9 With fertile Seasons in thy train, draw near, and with propitious mind thy suppliant hear.
+ORPHIC 26:0 [XXVI. To The Mother Of The Gods — The Fumigation from a Variety of Odoriferous Substances.]
+ORPHIC 26:1 Mother of Gods, great nurse of all, draw near, divinely honor'd, and regard my pray'r:
+ORPHIC 26:2 Thron'd on a car, by lions drawn along, by bull-destroying lions, swift and strong,
+ORPHIC 26:3 Thou sway'st the sceptre of the pole divine, and the world's middle seat, much-fam'd, is thine.
+ORPHIC 26:4 Hence earth is thine, and needy mortals share their constant food, from thy protecting care:
+ORPHIC 26:5 From thee at first both Gods and men arose; from thee, the sea and ev'ry river flows.
+ORPHIC 26:6 Vesta, and source of good, thy name we find to mortal men rejoicing to be kind;
+ORPHIC 26:7 For ev'ry good to give, thy soul delights; come, mighty pow'r, propitious to our rites,
+ORPHIC 26:8 All-taming, blessed, Phrygian saviour, come, Saturn's great queen, rejoicing in the drum.
+ORPHIC 26:9 Celestial, ancient, life-supporting maid, fanatic Goddess, give thy suppliant aid;
+ORPHIC 26:10 With joyful aspect on our incense shine, and, pleas'd, accept the sacrifice divine.
+ORPHIC 27:0 [XXVII. To Mercury — The Fumigation from Frankincense.]
+ORPHIC 27:1 Hermes, draw near, and to my pray'r incline, angel of Jove, and Maia's son divine;
+ORPHIC 27:2 Studious of contests, ruler of mankind, with heart almighty, and a prudent mind.
+ORPHIC 27:3 Celestial messenger, of various skill, whose pow'rful arts could watchful Argus kill:
+ORPHIC 27:4 With winged feet, 'tis thine thro' air to course, O friend of man, and prophet of discourse:
+ORPHIC 27:5 Great life-supporter, to rejoice is thine, in arts gymnastic, and in fraud divine:
+ORPHIC 27:6 With pow'r endu'd all language to explain, of care the loos'ner, and the source of gain.
+ORPHIC 27:7 Whose hand contains of blameless peace the rod, Corucian, blessed, profitable God;
+ORPHIC 27:8 Of various speech, whose aid in works we find, and in necessities to mortals kind:
+ORPHIC 27:9 Dire weapon of the tongue, which men revere, be present, Hermes, and thy suppliant hear;
+ORPHIC 27:10 Assist my works, conclude my life with peace, give graceful speech, and me memory's increase.
+ORPHIC 28:0 [XXVIII. To Proserpine]
+ORPHIC 28:1 A Hymn.
+ORPHIC 28:2 Daughter of Jove, almighty and divine, come, blessed queen, and to these rites incline:
+ORPHIC 28:3 Only-begotten, Pluto's honor'd wife, O venerable Goddess, source of life:
+ORPHIC 28:4 'Tis thine in earth's profundities to dwell, fast by the wide and dismal gates of hell:
+ORPHIC 28:5 Jove's holy offspring, of a beauteous mien, fatal, with lovely locks, infernal queen:
+ORPHIC 28:6 Source of the furies, whose blest frame proceeds from Jove's ineffable and secret seeds:
+ORPHIC 28:7 Mother of Bacchus, Sonorous, divine, and many-form'd, the parent of the vine:
+ORPHIC 28:8 The dancing Hours attend thee, essence bright, all-ruling virgin, bearing heav'nly light:
+ORPHIC 28:9 Illustrious, horned, of a bounteous mind, alone desir'd by those of mortal kind.
+ORPHIC 28:10 O, vernal queen, whom grassy plains delight, sweet to the smell, and pleasing to the sight:
+ORPHIC 28:11 Whose holy form in budding fruits we view, Earth's vig'rous offspring of a various hue:
+ORPHIC 28:12 Espous'd in Autumn: life and death alone to wretched mortals from thy power is known:
+ORPHIC 28:13 For thine the task according to thy will, life to produce, and all that lives to kill.
+ORPHIC 28:14 Hear, blessed Goddess, send a rich increase of various fruits from earth, with lovely Peace;
+ORPHIC 28:15 Send Health with gentle hand, and crown my life with blest abundance, free from noisy strife;
+ORPHIC 28:16 Last in extreme old age the prey of Death, dismiss we willing to the realms beneath,
+ORPHIC 28:17 To thy fair palace, and the blissful plains where happy spirits dwell, and Pluto reigns.
+ORPHIC 29:0 [XXIX. To Bacchus — The Fumigation from Storax.]
+ORPHIC 29:1 Bacchus I call, loud-sounding and divine, fanatic God, a two-fold shape is thine:
+ORPHIC 29:2 Thy various names and attributes I sing, O, first-born, thrice begotten, Bacchic king:
+ORPHIC 29:3 Rural, ineffable, two-form'd, obscure, two-horn'd, with ivy crown'd, euion, pure.
+ORPHIC 29:4 Bull-fac'd, and martial, bearer of the vine, endu'd with counsel prudent and divine:
+ORPHIC 29:5 Triennial, whom the leaves of vines adorn, of Jove and Proserpine, occultly born.
+ORPHIC 29:6 Immortal dæmon, hear my suppliant voice, give me in blameless plenty to rejoice;
+ORPHIC 29:7 And listen gracious to my mystic pray'r, surrounded with thy choir of nurses fair.
+ORPHIC 30:0 [XXX. To The Curetes]
+ORPHIC 30:1 A Hymn.
+ORPHIC 30:2 Leaping Curetes, who with dancing feet and circling measures, armed footsteps beat:
+ORPHIC 30:3 Whose bosom's mad, fanatic transports fire, who move in rythm to the founding lyre:
+ORPHIC 30:4 Who traces deaf when lightly leaping tread, arm bearers, strong defenders, rulers dread:
+ORPHIC 30:5 Propitious omens, guards of Proserpine preserving rites, mysterious and divine
+ORPHIC 30:6 Come, and benevolent my words attend, (in herds rejoicing), and my life defend.
+ORPHIC 31:0 [XXXI. To Pallas]
+ORPHIC 31:1 A Hymn.
+ORPHIC 31:2 Only-Begotten, noble race of Jove, blessed and fierce, who joy'st in caves to rove:
+ORPHIC 31:3 O, warlike Pallas, whose illustrious kind, ineffable and effable we find:
+ORPHIC 31:4 Magnanimous and fam'd, the rocky height, and groves, and shady mountains thee delight:
+ORPHIC 31:5 In arms rejoicing, who with Furies dire and wild, the souls of mortals dost inspire.
+ORPHIC 31:6 Gymnastic virgin of terrific mind, dire Gorgons bane, unmarried, blessed, kind:
+ORPHIC 31:7 Mother of arts, imperious; understood, rage to the wicked., wisdom to the good:
+ORPHIC 31:8 Female and male, the arts of war are thine, fanatic, much-form'd dragoness, divine:
+ORPHIC 31:9 O'er the Phlegrean giants rous'd to ire, thy coursers driving, with destruction dire.
+ORPHIC 31:10 Sprung from the head of Jove, of splendid mien, purger of evils, all-victorious queen.
+ORPHIC 31:11 Hear me, O Goddess, when to thee I pray, with supplicating voice both night and day,
+ORPHIC 31:12 And in my latest hour, peace and health, propitious times, and necessary wealth,
+ORPHIC 31:13 And, ever present, be thy vot'ries aid, O, much implor'd, art's parent, blue eyed maid.
+ORPHIC 32:0 [XXXII. To Victory — The Fumigation from Manna.]
+ORPHIC 32:1 O Powerful Victory, by men desir'd, with adverse breasts to dreadful fury fir'd,
+ORPHIC 32:2 Thee I invoke, whose might alone can quell contending rage, and molestation fell:
+ORPHIC 32:3 'Tis thine in battle to confer the crown, the victor's prize, the mark of sweet renown;
+ORPHIC 32:4 For thou rul'st all things, Victory divine! And glorious strife, and joyful shouts are thine.
+ORPHIC 32:5 Come, mighty Goddess, and thy suppliant bless, with sparkling eye, elated with success;
+ORPHIC 32:6 May deeds illustrious thy protection claim, and find, led on by thee immortal Fame.
+ORPHIC 33:0 [XXXIII. To Apollo — The Fumigation from Manna.]
+ORPHIC 33:1 Blest Pæan, come, propitious to my pray'r, illustrious pow'r, whom Memphian tribes revere,
+ORPHIC 33:2 Slayer of Tityus, and the God of health, Lycorian Phœbus, fruitful source of wealth.
+ORPHIC 33:3 Spermatic, golden-lyr'd, the field from thee receives it's constant, rich fertility.
+ORPHIC 33:4 Titanic, Grunian, Smynthian, thee I sing, Python-destroying, hallow'd, Delphian king:
+ORPHIC 33:5 Rural, light-bearer, and the Muse's head, noble and lovely, arm'd with arrows dread:
+ORPHIC 33:6 Far-darting, Bacchian, two-fold, and divine, pow'r far diffused, and course oblique is thine.
+ORPHIC 33:7 O, Delian king, whose light-producing eye views all within, and all beneath the sky:
+ORPHIC 33:8 Whose locks are gold, whose oracles are sure, who, omens good reveal'st, and precepts pure:
+ORPHIC 33:9 Hear me entreating for the human kind, hear, and be present with benignant mind;
+ORPHIC 33:10 For thou survey'st this boundless æther all, and ev'ry part of this terrestrial ball
+ORPHIC 33:11 Abundant, blessed; and thy piercing sight, extends beneath the gloomy, silent night;
+ORPHIC 33:12 Beyond the darkness, starry-ey'd, profound, the stable roots, deep fix'd by thee are found.
+ORPHIC 33:13 The world's wide bounds, all-flourishing are thine, thyself all the source and end divine:
+ORPHIC 33:14 'Tis thine all Nature's music to inspire, with various-sounding, harmonising lyre;
+ORPHIC 33:15 Now the last string thou tun'ft to sweet accord, divinely warbling now the highest chord;
+ORPHIC 33:16 Th' immortal golden lyre, now touch'd by thee, responsive yields a Dorian melody.
+ORPHIC 33:17 All Nature's tribes to thee their diff'rence owe, and changing seasons from thy music flow
+ORPHIC 33:18 Hence, mix'd by thee in equal parts, advance Summer and Winter in alternate dance;
+ORPHIC 33:19 This claims the highest, that the lowest string, the Dorian measure tunes the lovely spring.
+ORPHIC 33:20 Hence by mankind, Pan-royal, two-horn'd nam'd, emitting whistling winds thro' Syrinx fam'd;
+ORPHIC 33:21 Since to thy care, the figur'd seal's consign'd, which stamps the world with forms of ev'ry kind.
+ORPHIC 33:22 Hear me, blest pow'r, and in these rites rejoice, and save thy mystics with a suppliant voice.
+ORPHIC 34:0 [XXXIV. To Latona — The Fumigation from Myrrh.]
+ORPHIC 34:1 Dark veil'd Latona, much invoked queen, twin-bearing Goddess, of a noble mien;
+ORPHIC 34:2 Cæantis great, a mighty mind is thine, offspring prolific, blest of Jove divine:
+ORPHIC 34:3 Phœbus proceeds from thee, the God of light, and Dian fair, whom winged darts delight;
+ORPHIC 34:4 She in Ortygia's honor'd regions born, in Delos he, which mountains high adorn.
+ORPHIC 34:5 Hear me, O Goddess, with propitious mind, and end these holy rites, with aspect kind.
+ORPHIC 35:0 [XXXV. To Diana — The Fumigation from Manna.]
+ORPHIC 35:1 Hear me, Jove's daughter, celebrated queen, Bacchian and Titan, of a noble mien:
+ORPHIC 35:2 In darts rejoicing and on all to shine, torch-bearing Goddess, Dictynna divine;
+ORPHIC 35:3 O'er births presiding, and thyself a maid, to labour-pangs imparting ready aid:
+ORPHIC 35:4 Dissolver of the zone and wrinkl'd care, fierce huntress, glorying in the Sylvan war:
+ORPHIC 35:5 Swift in the course, in dreadful arrows skill'd, wandering by night, rejoicing in the field:
+ORPHIC 35:6 Of manly form, erect, of bounteous mind, illustrious dæmon, nurse of human kind:
+ORPHIC 35:7 Immortal, earthly, bane of monsters fell, 'tis thine; blest maid, on woody hills to dwell:
+ORPHIC 35:8 Foe of the stag, whom woods and dogs delight, in endless youth who flourish fair and bright.
+ORPHIC 35:9 O, universal queen, august, divine, a various form, Cydonian pow'r, is thine:
+ORPHIC 35:10 Dread guardian Goddess, with benignant mind auspicious, come to mystic rites inclin'd
+ORPHIC 35:11 Give earth a store of beauteous fruits to bear, send gentle Peace, and Health with lovely hair,
+ORPHIC 35:12 And to the mountains drive Disease and Care.
+ORPHIC 36:0 [XXXVI. To The Titans — The Fumigation from Frankincense.]
+ORPHIC 36:1 O Mighty Titans, who from heav'n and earth derive your noble and illustrious birth,
+ORPHIC 36:2 Our fathers fires, in Tartarus profound who dwell, deep merg'd beneath the solid ground:
+ORPHIC 36:3 Fountains and principles, from whom began th' afflicted, miserable, race of man:
+ORPHIC 36:4 Who not alone in earth's retreats abide, but in the ocean and the air reside;
+ORPHIC 36:5 Since ev'ry species from your nature flows, which all prolific, nothing barren knows:
+ORPHIC 36:6 Avert your rage, if from th' infernal seats one of your tribe should visit our retreats.
+ORPHIC 37:0 [XXXVII. To The Curetes — The Fumigation from Frankincense.]
+ORPHIC 37:1 Brass-beating Salians, ministers of Mars, who guard his arms the instruments of wars
+ORPHIC 37:2 Whose blessed frames, heav'n, earth, and sea compose, and from whose breath all animals arose:
+ORPHIC 37:3 Who dwell in Samothracia's sacred ground, defending mortals thro' the sea profound.
+ORPHIC 37:4 Deathless Curetes, by your pow'r alone, initial rites to men at first were shewn:
+ORPHIC 37:5 Who shake old Ocean thund'ring to the sky, and stubborn oaks with branches waving high.
+ORPHIC 37:6 'Tis your's in glittering arms the earth to beat, with lightly-leaping, rapid, sounding feet;
+ORPHIC 37:7 Then every beast the noise terrific flies, and the loud tumult wanders thro' the skies:
+ORPHIC 37:8 The dust your feet excites with matchless force, flies to the clouds amidst their whirling course;
+ORPHIC 37:9 And ev'ry flower of variegated hue, grows in the dancing motion form'd by you.
+ORPHIC 37:10 Immortal dæmons, to your pow'rs consign'd the talk to nourish, and destroy mankind.
+ORPHIC 37:11 When rushing furious with loud tumult dire, o'erwhelm'd, they perish in your dreadful ire;
+ORPHIC 37:12 And live replenish'd with the balmy air, the food of life, committed to your care.
+ORPHIC 37:13 When shook by you, the seas, with wild uproar, wide-spreading, and profoundly whirling, roar:
+ORPHIC 37:14 The concave heav'ns, with Echo's voice resound, when leaves with ruffling noise bestrew the ground.
+ORPHIC 37:15 Curetes, Corybantes, ruling kings, whose praise the land of Samothracia sings:
+ORPHIC 37:16 From Jove descended; whose immortal breath sustains the soul, and wafts her back from death;
+ORPHIC 37:17 Aerial-form'd, much-fam'd, in heav'n ye shine two-fold, in heav'n all-lucid and divine:
+ORPHIC 37:18 Blowing, serene, from whom abundance springs, nurses of seasons, fruit-producing kings.
+ORPHIC 38:0 [XXXVIII. To Corybas — The Fumigation from Frankincense.]
+ORPHIC 38:1 The mighty ruler of this earthly ball, for ever flowing, to these rites I call;
+ORPHIC 38:2 Martial and blest, unseen by mortal sight, preventing fears, and pleas'd with gloomy night:
+ORPHIC 38:3 Hence, fancy's terrors are by thee allay'd, all-various king, who lov'st the desart shade:
+ORPHIC 38:4 Each of thy brothers killing, blood is thine, two-fold Curete, many-form'd, divine.
+ORPHIC 38:5 By thee transmuted Ceres' body pure, became a dragon's savage and obscure:
+ORPHIC 38:6 Avert thy anger, hear me when I pray, and by fix'd fate, drive fancy's fears away.
+ORPHIC 39:0 [XXXIX. To Ceres — The Fumigation from Storax.]
+ORPHIC 39:1 O Universal mother, Ceres fam'd august, the source of wealth, and various nam'd:
+ORPHIC 39:2 Great nurse, all-bounteous, blessed and divine, who joy'st in peace, to nourish corn is thine:
+ORPHIC 39:3 Goddess of seed, of fruits abundant, fair, harvest and threshing, are thy constant care;
+ORPHIC 39:4 Who dwell'st in Eleusina's seats retir'd, lovely, delightful queen, by all desir'd.
+ORPHIC 39:5 Nurse of all mortals, whose benignant mind, first ploughing oxen to the yoke confin'd;
+ORPHIC 39:6 And gave to men, what nature's wants require, with plenteous means of bliss which all desire.
+ORPHIC 39:7 In verdure flourishing in honor bright, assessor of great Bacchus, bearing light:
+ORPHIC 39:8 Rejoicing in the reapers sickles, kind, whose nature lucid, earthly, pure, we find.
+ORPHIC 39:9 Prolific, venerable, Nurse divine, thy daughter loving, holy Proserpine:
+ORPHIC 39:10 A car with dragons yok'd, 'tis thine to guide, and orgies singing round thy throne to ride:
+ORPHIC 39:11 Only-begotten, much-producing queen, all flowers are thine and fruits of lovely green.
+ORPHIC 39:12 Bright Goddess, come, with Summer's rich increase swelling and pregnant, leading smiling Peace;
+ORPHIC 39:13 Come, with fair Concord and imperial Health, and join with these a needful store of wealth.
+ORPHIC 40:0 [XL. To The Ceralian Mother — The Fumigation from Aromatics.]
+ORPHIC 40:1 Ceralian queen, of celebrated name, from whom both men, and Gods immortal came;
+ORPHIC 40:2 Who widely wand'ring once, oppress'd with grief, in Eleusina's valley found'st relief,
+ORPHIC 40:3 Discovering Proserpine thy daughter pure in dread Avernus, dismal and obscure;
+ORPHIC 40:4 A sacred youth while thro' the world you stray Bacchus, attending leader of the way;
+ORPHIC 40:5 The holy marriage of terrestrial Jove relating, while oppress'd with grief you rove;
+ORPHIC 40:6 Come, much invok'd, and to these rites inclin'd, thy mystic suppliant bless, with fav'ring mind.
+ORPHIC 41:0 [XLI. To Mises — The Fumigation from Storax.]
+ORPHIC 41:1 Call Thesmophorus, spermatic God, of various names, who bears the leafy rod:
+ORPHIC 41:2 Mises, ineffable, pure, sacred queen, two-fold Iacchus, male and female seen:
+ORPHIC 41:3 Illustr'ous, whether to rejoice is thine in incense offer'd, in the fane divine;
+ORPHIC 41:4 Or if in Phrygia most thy soul delights, performing with thy mother sacred rites;
+ORPHIC 41:5 Or if the land of Cyprus is thy care, well pleas'd to dwell with Cytherea fair;
+ORPHIC 41:6 Or if exulting in the fertile plains with thy dark mother Isis, where she reigns,
+ORPHIC 41:7 With nurses pure attended, near the flood of sacred Egypt, thy divine abode:
+ORPHIC 41:8 Wherever resident, blest pow'r attend, and with benignant mind these labours end.
+ORPHIC 42:0 [XLII. To The Seasons — The Fumigation from Aromatics.]
+ORPHIC 42:1 Daughters of Jove and Themis, seasons bright,
+ORPHIC 42:2 Justice, and blessed Peace, and lawful Right,
+ORPHIC 42:3 Vernal and grassy, vivid, holy pow'rs, whose balmy breath exhales in lovely flow'rs
+ORPHIC 42:4 All-colour'd seasons, rich increase your care, circling, for ever flourishing and fair:
+ORPHIC 42:5 Invested with a veil of shining dew, a flow'ry veil delightful to the view:
+ORPHIC 42:6 Attending Proserpine, when back from night,
+ORPHIC 42:7 the Fates and Graces lead her up to light;
+ORPHIC 42:8 When in a band-harmonious they advance, and joyful round her, form the solemn dance:
+ORPHIC 42:9 With Ceres triumphing, and Jove divine; propitious come, and on our incense shine;
+ORPHIC 42:10 Give earth a blameless store of fruits to bear, and make a novel mystic's life your care.
+ORPHIC 43:0 [XLIII. To Semele — The Fumigation from Storax.]
+ORPHIC 43:1 Cadmean Goddess, universal queen, thee, Semele I call, of beauteous mien;
+ORPHIC 43:2 Deep-bosom'd, lovely flowing locks are thine, mother of Bacchus, joyful and divine,
+ORPHIC 43:3 The mighty offspring, whom love's thunder bright, forc'd immature, and fright'ned into light:
+ORPHIC 43:4 Born from the deathless counsels, secret, high, of Jove Saturnian, regent of the sky
+ORPHIC 43:5 Whom Proserpine permits to view the light, and visit mortals from the realms of night:
+ORPHIC 43:6 Constant attending on the sacred rites, and feast triennial, which thy soul delights;
+ORPHIC 43:7 When thy son's wond'rous birth mankind relate, and secrets deep, and holy celebrate.
+ORPHIC 43:8 Now I invoke thee, great Cadmean queen, to bless these rites with countenance serene.
+ORPHIC 44:0 [XLIV. To Dionysius Bassareus Triennalis]
+ORPHIC 44:1 A Hymn
+ORPHIC 44:2 Come, blessed Dionysius, various nam'd, bull-fac'd,
+ORPHIC 44:3 begot from Thunder, Bacchus fam'd.
+ORPHIC 44:4 Bassarian God, of universal might, whom swords, and blood, and sacred rage delight:
+ORPHIC 44:5 In heav'n rejoicing, mad, loud-sounding God, furious inspirer, bearer of the rod:
+ORPHIC 44:6 By Gods rever'd, who dwell'st with human kind, propitious come, with much-rejoicing mind.
+ORPHIC 45:0 [XLV. To Liknitus Bacchus — The Fumigation from Manna.]
+ORPHIC 45:1 Liknitan Bacchus, bearer of the vine, thee I invoke to bless these rites divine:
+ORPHIC 45:2 Florid and gay, of nymphs the blossom bright, and of fair Venus, Goddess of delight,
+ORPHIC 45:3 'Tis thine mad footsteps with mad nymphs to beat, dancing thro' groves with lightly leaping feet:
+ORPHIC 45:4 From Jove's high counsels nurst by Proserpine,
+ORPHIC 45:5 and born the dread of all the pow'rs divine:
+ORPHIC 45:6 Come, blessed pow'r, regard thy suppliant's voice, propitious come, and in these rites rejoice.
+ORPHIC 46:0 [XLVI. To Bacchus Pericionius — The Fumigation from Aromatics.]
+ORPHIC 46:1 Bacchus Pericionius, hear my pray'r,
+ORPHIC 46:2 who mad'st the house of Cadmus once thy care,
+ORPHIC 46:3 With matchless force, his pillars twining round, (when burning thunders shook the solid ground,
+ORPHIC 46:4 In flaming, founding torrents borne along), propt by thy grasp indissolubly strong.
+ORPHIC 46:5 Come mighty Bacchus to these rites inclin'd, and bless thy suppliants with rejoicing mind.
+ORPHIC 47:0 [XLVII. To Sabasius — The Fumigation from Aromatics.]
+ORPHIC 47:1 Hear me, illustrious father, dæmon fam'd.
+ORPHIC 47:2 Great Saturn's offspring, and Sabasius nam'd;
+ORPHIC 47:3 Inserting Bacchus, bearer of the vine, and founding God, within thy thigh divine,
+ORPHIC 47:4 That when mature, the Dionysian God might burst the bands of his conceal'd abode,
+ORPHIC 47:5 And come to sacred Tmolus, his delight, where Ippa dwells, all beautiful and bright.
+ORPHIC 47:6 Come blessed Phrygian God, the king of all, and aid thy mystics, when on thee they call.
+ORPHIC 48:0 [XLVIII. To Ippa — The Fumigation from Storax.]
+ORPHIC 48:1 Great nurse of Bacchus, to my pray'r incline, for holy Sabus' secret rites are thine,
+ORPHIC 48:2 The mystic rites of Bacchus' nightly choirs, compos'd of sacred, loud-resounding fires:
+ORPHIC 48:3 Hear me, terrestrial mother, mighty queen, whether on Phyrgia's holy mountain seen,
+ORPHIC 48:4 Or if to dwell in Tmolus thee delights, with holy aspect come, and bless these rites.
+ORPHIC 49:0 [XLIX. To Lysius Lenæus]
+ORPHIC 49:1 A Hymn.
+ORPHIC 49:2 Hear me, Jove's son, blest Bacchus, God of wine, born of two mothers, honor'd and divine;
+ORPHIC 49:3 Lysian, Euion Bacchus, various-nam'd, of Gods the offspring secret, holy, fam'd:
+ORPHIC 49:4 Fertile and nourishing whose liberal care earth's fruits increases, flourishing and fair;
+ORPHIC 49:5 Sounding, magnanimous, Lenæan pow'r, O various form'd, medic'nal, holy flow'r:
+ORPHIC 49:6 Mortals in thee, repose from labour find, delightful charm, desir'd by all mankind:
+ORPHIC 49:7 Fair-hair'd Euion, Bromian, joyful God, Lysian, invested with the leafy rod.
+ORPHIC 49:8 To these our rites, benignant pow'r incline, when fav'ring men, or when on Gods you shine;
+ORPHIC 49:9 Be present to thy mystic's suppliant pray'r, rejoicing come, and fruits abundant bear.
+ORPHIC 50:0 [L. To The Nymphs — The Fumigation from Aromatics.]
+ORPHIC 50:1 Nymphs, who from Ocean's stream derive your birth, who dwell in liquid caverns of the earth
+ORPHIC 50:2 Nurses of Bacchus secret-coursing pow'r, who fruits sustain, and nourish ev'ry flow'r:
+ORPHIC 50:3 Earthly, rejoicing, who in meadows dwell, and caves and dens, whose depths extend to hell:
+ORPHIC 50:4 Holy, oblique, who swiftly soar thro' air, fountains and dews, and mazy streams your care:
+ORPHIC 50:5 Seen and unseen, who joy with wand'rings wide and gentle course, thro' flow'ry vales to glide;
+ORPHIC 50:6 With Pan exulting on the mountains height, loud-founding, mad, whom rocks and woods delight:
+ORPHIC 50:7 Nymphs od'rous, rob'd in white, whose streams exhale the breeze refreshing, and the balmy gale;
+ORPHIC 50:8 With goats and pastures pleas'd, and beasts of prey, nurses of fruits, unconscious of decay:
+ORPHIC 50:9 In cold rejoicing, and to cattle kind, sportive thro' ocean wand'ring unconfin'd:
+ORPHIC 50:10 Nysian, fanatic Nymphs, whom oaks delight, lovers of Spring, Pæonian virgins bright.
+ORPHIC 50:11 With Bacchus, and with Ceres, hear my pray'r. And to mankind abundant favour bear;
+ORPHIC 50:12 Propitious listen to your suppliants voice, come, and benignant in these rites rejoice;
+ORPHIC 50:13 Give plenteous Seasons, and sufficient wealth, and pour; in lasting streams, continued Health.
+ORPHIC 51:0 [LI. To Trietericus — The Fumigation from Aromatics.]
+ORPHIC 51:1 Bacchus fanatic, much-nam'd, blest, divine, bull-fac'd Lenæan, bearer of the vine;
+ORPHIC 51:2 From fire descended, raging, Nysian king, from whom initial ceremonies spring:
+ORPHIC 51:3 Liknitan Bacchus, pure and fiery bright, prudent, crown-bearer, wandering in the night;
+ORPHIC 51:4 Pupil of Proserpine, mysterious pow'r, triple, ineffable, Jove's secret flow'r:
+ORPHIC 51:5 Ericapæus, first-begotten nam'd, of Gods the father, and the offspring fam'd:
+ORPHIC 51:6 Bearing a sceptre, leader of the choir, whose dancing feet, fanatic Furies fire,
+ORPHIC 51:7 When the triennial band thou dost inspire.
+ORPHIC 51:8 Loud-sounding, Tages, of a fiery light, born of two mothers, Amphietus bright:
+ORPHIC 51:9 Wand'ring on mountains, cloth'd with skins of deer, Apollo, golden-ray'd, whom all revere.
+ORPHIC 51:10 God of the grape with leaves of ivy crown'd, Bassarian, lovely, virgin-like, renown'd
+ORPHIC 51:11 Come blessed pow'r, regard thy mystics voice, propitious come, and in these rites rejoice.
+ORPHIC 52:0 [LII. To Amphietus Bacchus — The Fumigation from every Aromatic except Frankincense.]
+ORPHIC 52:1 Terrestrial Dionysius, hear my pray'r, awak'ned rise with nymphs of lovely hair:
+ORPHIC 52:2 Great Amphietus Bacchus, annual God, who laid asleep in Proserpine's abode,
+ORPHIC 52:3 Did'st lull to drowsy and oblivious rest, the rites triennial, and the sacred feast;
+ORPHIC 52:4 Which rous'd again by thee, in graceful ring, thy nurses round thee mystic anthems sing;
+ORPHIC 52:5 When briskly dancing with rejoicing pow'rs, thou mov'st in concert with the circling hours.
+ORPHIC 52:6 Come, blessed, fruitful, horned, and divine, and on these rites with joyful aspect shine;
+ORPHIC 52:7 Accept the general incense and the pray'r, and make prolific holy fruits thy care.
+ORPHIC 53:0 [LIII. To Silenus, Satyrus, And The Priestesses Of Bacchus — The Fumigation from Manna.]
+ORPHIC 53:1 Great nurse of Bacchus, to my pray'r incline, Silenus, honor'd by the pow'rs divine
+ORPHIC 53:2 And by mankind at the triennial feast illustrious dæmon, reverenc'd as the best:
+ORPHIC 53:3 Holy, august, the source of lawful rites, rejoicing pow'r, whom vigilance delights
+ORPHIC 53:4 With Sylvans dancing ever young and fair,
+ORPHIC 53:5 head of the Bacchic Nymphs, who ivy bear.
+ORPHIC 53:6 With all thy Satyrs on our incense shine, Dæmons wild form'd, and bless the rites divine;
+ORPHIC 53:7 Come, rouse to sacred Joy thy pupil kin, and Brumal Nymphs with rites Lenæan bring;
+ORPHIC 53:8 Our orgies shining thro' the night inspire, and bless triumphant pow'r the sacred choir.
+ORPHIC 54:0 [LIV. To Venus]
+ORPHIC 54:1 A Hymn.
+ORPHIC 54:2 Heav'nly, illustrious, laughter-loving queen, sea-born, night-loving, of an awful mien;
+ORPHIC 54:3 Crafty, from whom necessity first came, producing, nightly, all-connecting dame:
+ORPHIC 54:4 'Tis thine the world with harmony to join, for all things spring from thee, O pow'r divine.
+ORPHIC 54:5 The triple Fates are rul'd by thy decree, and all productions yield alike to thee:
+ORPHIC 54:6 Whate'er the heav'ns, encircling all contain, earth fruit-producing, and the stormy main,
+ORPHIC 54:7 Thy sway confesses, and obeys thy nod, awful attendant of the brumal God:
+ORPHIC 54:8 Goddess of marriage, charming to the sight, mother of Loves, whom banquetings delight;
+ORPHIC 54:9 Source of persuasion, secret, fav'ring queen, illustrious born, apparent and unseen:
+ORPHIC 54:10 Spousal, lupercal, and to men inclin'd, prolific, most-desir'd, life-giving., kind:
+ORPHIC 54:11 Great sceptre-bearer of the Gods, 'tis thine, mortals in necessary bands to join;
+ORPHIC 54:12 And ev'ry tribe of savage monsters dire in magic chains to bind, thro' mad desire.
+ORPHIC 54:13 Come, Cyprus-born, and to my pray'r incline, whether exalted in the heav'ns you shine,
+ORPHIC 54:14 Or pleas'd in Syria's temple to preside, or o'er th' Egyptian plains thy car to guide,
+ORPHIC 54:15 Fashion'd of gold; and near its sacred flood, fertile and fam'd to fix thy blest abode;
+ORPHIC 54:16 Or if rejoicing in the azure shores, near where the sea with foaming billows roars,
+ORPHIC 54:17 The circling choirs of mortals, thy delight, or beauteous nymphs, with eyes cerulean bright,
+ORPHIC 54:18 Pleas'd by the dusty banks renown'd of old, to drive thy rapid, two-yok'd car of gold;
+ORPHIC 54:19 Or if in Cyprus with thy mother fair, where married females praise thee ev'ry year,
+ORPHIC 54:20 And beauteous virgins in the chorus join, Adonis pure to sing and thee divine;
+ORPHIC 54:21 Come, all-attractive to my pray'r inclin'd, for thee, I call, with holy, reverent mind.
+ORPHIC 55:0 [LV. To Adonis — The Fumigation from Aromatics.]
+ORPHIC 55:1 Much-nam'd, and best of dæmons, hear my pray'r, the desart-loving, deck'd with tender hair;
+ORPHIC 55:2 Joy to diffuse, by all desir'd is thine, much form'd, Eubulus; aliment divine
+ORPHIC 55:3 Female and Male, all charming to the sight, Adonis ever flourishing and bright;
+ORPHIC 55:4 At stated periods doom'd to set and rise, with splendid lamp, the glory of the skies.
+ORPHIC 55:5 Two-horn'd and lovely, reverenc'd with tears, of beauteous form, adorn'd with copious hairs.
+ORPHIC 55:6 Rejoicing in the chace, all-graceful pow'r, sweet plant of Venus, Love's delightful flow'r:
+ORPHIC 55:7 Descended from the secret bed divine, of lovely-hair'd, infernal Proserpine.
+ORPHIC 55:8 'Tis thine to fink in Tartarus profound, and shine again thro' heav'ns illustrious round,
+ORPHIC 55:9 With beauteous temp'ral orb restor'd to sight; come, with earth's fruits, and in these flames delight.
+ORPHIC 56:0 [LVI. To The Terrestrial Hermes — The Fumigation from Storax.]
+ORPHIC 56:1 Hermes I call, whom Fate decrees to dwell in the dire path which leads to deepest hell
+ORPHIC 56:2 O Bacchic Hermes, progeny divine of Dionysius, parent of the vine,
+ORPHIC 56:3 And of celestial Venus Paphian queen, dark eye-lash'd Goddess of a lovely mien:
+ORPHIC 56:4 Who constant wand'rest thro' the sacred feats
+ORPHIC 56:5 where hell's dread empress, Proserpine, retreats;
+ORPHIC 56:6 To wretched souls the leader of thc way when Fate decrees, to regions void of day:
+ORPHIC 56:7 Thine is the wand which causes sleep to fly, or lulls to slumb'rous rest the weary eye;
+ORPHIC 56:8 For Proserpine thro' Tart'rus dark and wide gave thee forever flowing souls to guide.
+ORPHIC 56:9 Come, blessed pow'r the sacrifice attend, and grant our mystic works a happy end.
+ORPHIC 57:0 [LVII. To Cupid, Or Love — The Fumigation from Aromatics.]
+ORPHIC 57:1 I Call great Cupid, source of sweet delight, holy and pure, and lovely to the sight;
+ORPHIC 57:2 Darting, and wing'd, impetuous fierce desire, with Gods and mortals playing, wand'ring fire:
+ORPHIC 57:3 Cautious, and two-fold, keeper of the keys of heav'n and earth, the air, and spreading seas;
+ORPHIC 57:4 Of all that Ceres' fertile realms contains, by which th' all-parent Goddess life sustains,
+ORPHIC 57:5 Or dismal Tartarus is doom'd to keep, widely extended, or the sounding, deep;
+ORPHIC 57:6 For thee, all Nature's various realms obey, who rul'st alone, with universal sway.
+ORPHIC 57:7 Come, blessed pow'r, regard these mystic fires, and far avert, unlawful mad desires.
+ORPHIC 58:0 [LVIII. To The Fates — The Fumigation from Aromatics.]
+ORPHIC 58:1 Daughters of darkling Night, much-nam'd, draw near infinite Fates, and listen to my pray'r;
+ORPHIC 58:2 Who in the heav'nly lake (where waters white burst from a fountain hid in depths of night,
+ORPHIC 58:3 And thro' a dark and stony cavern glide, a cave profound, invisible) abide;
+ORPHIC 58:4 From whence, wide coursing round the boundless earth, your pow'r extends to those of mortal birth
+ORPHIC 58:5 To men with hope elated, trifling, gay, a race presumptuous, born but to decay;
+ORPHIC 58:6 Whose life 'tis your's in darkness to conceal to sense impervious, in a purple veil,
+ORPHIC 58:7 When thro' the fatal plain they joyful ride in one great car, Opinion for their guide;
+ORPHIC 58:8 'Till each completes his heav'n-appointed round at Justice, Hope, and Care's concluding bound,
+ORPHIC 58:9 The terms absolv'd, prescrib'd by ancient law of pow'r immense, and just without a flaw;
+ORPHIC 58:10 For Fate alone with vision unconfin'd, surveys the conduct of the mortal kind.
+ORPHIC 58:11 Fate is Jove's perfect and eternal eye, for Jove and Fate our ev'ry deed descry.
+ORPHIC 58:12 Come, gentle pow'rs, well born, benignant, fam'd, Atropos, Lachesis, and Clotho nam'd:
+ORPHIC 58:13 Unchang'd, aerial, wand'ring in the night, restless, invisible to mortal sight;
+ORPHIC 58:14 Fates all-producing all-destroying hear, regard the incense and the holy pray'r;
+ORPHIC 58:15 Propitious listen to these rites inclin'd, and far avert distress with placid mind.
+ORPHIC 59:0 [LIX. To The Graces — The Fumigation from Storax.]
+ORPHIC 59:1 Hear me, illustrious Graces, mighty nam'd, from Jove descended and Eunomia fam'd;
+ORPHIC 59:2 Thalia, and Aglaia fair and bright, and blest Euphrosyne whom joys delight:
+ORPHIC 59:3 Mothers of mirth, all lovely to the view, pleasure abundant pure belongs to you:
+ORPHIC 59:4 Various, forever flourishing and fair, desir'd by mortals, much invok'd in pray'r:
+ORPHIC 59:5 Circling, dark-ey'd, delightful to mankind, come, and your mystics bless with bounteous mind.
+ORPHIC 60:0 [LX. To Nemesis]
+ORPHIC 60:1 A Hymn.
+ORPHIC 60:2 Thee, Nemesis I call, almighty queen, by whom the deeds of mortal life are seen:
+ORPHIC 60:3 Eternal, much rever'd, of boundless sight, alone rejoicing in the just and right:
+ORPHIC 60:4 Changing the counsels of the human breast for ever various, rolling without rest.
+ORPHIC 60:5 To every mortal is thy influence known, and men beneath thy righteous bondage groan;
+ORPHIC 60:6 For ev'ry thought within the mind conceal'd is to thy sight perspicuously reveal'd.
+ORPHIC 60:7 The soul unwilling reason to obey by lawless passion rul'd, thy eyes survey.
+ORPHIC 60:8 All to see, hear, and rule, O pow'r divine whose nature Equity contains, is thine.
+ORPHIC 60:9 Come, blessed, holy Goddess, hear my pray'r, and make thy mystic's life, thy constant care:
+ORPHIC 60:10 Give aid benignant in the needful hour, and strength abundant to the reas'ning pow'r;
+ORPHIC 60:11 And far avert the dire, unfriendly race of counsels impious, arrogant, and base.
+ORPHIC 61:0 [LXI. To Justice — The Fumigation from Frankincense.]
+ORPHIC 61:1 The piercing eye of Justice bright, I sing, plac'd by the throne of heav'n's almighty king,
+ORPHIC 61:2 Perceiving thence, with vision unconfin'd, the life and conduct of the human kind
+ORPHIC 61:3 To thee, revenge and punishment belong, chastising ev'ry deed, unjust and wrong;
+ORPHIC 61:4 Whose pow'r alone, dissimilars can join, and from th' equality of truth combine:
+ORPHIC 61:5 For all the ill, persuasion can inspire, when urging bad designs, with counsel dire,
+ORPHIC 61:6 'Tis thine alone to punish; with the race of lawless passions, and incentives base;
+ORPHIC 61:7 For thou art ever to the good inclin'd, and hostile to the men of evil mind.
+ORPHIC 61:8 Come, all-propitious, and thy suppliant hear, when Fate's predestin'd, final hour draws near.
+ORPHIC 62:0 [LXII. To Equity — The Fumigation from Frankincense.]
+ORPHIC 62:1 O Blessed Equity, mankind's delight, th' eternal friend of conduct just and right:
+ORPHIC 62:2 Abundant, venerable, honor'd maid, to judgments pure, dispensing constant aid,
+ORPHIC 62:3 A stable conscience, and an upright mind; for men unjust, by thee are undermin'd,
+ORPHIC 62:4 Whose souls perverse thy bondage ne'er desire, but more untam'd decline thy scourges dire:
+ORPHIC 62:5 Harmonious, friendly power, averse to strife, in peace rejoicing, and a stable life;
+ORPHIC 62:6 Lovely, loquacious, of a gentle mind, hating excess, to equal deeds inclin'd:
+ORPHIC 62:7 Wisdom, and virtue of whate'er degree, receive their proper bound alone in thee.
+ORPHIC 62:8 Hear, Goddess Equity, the deeds destroy of evil men, which human life annoy;
+ORPHIC 62:9 That all may yield to thee of mortal birth, whether supported by the fruits of earth,
+ORPHIC 62:10 Or in her kindly fertile bosom found, or in the depths of Marine Jove profound.
+ORPHIC 63:0 [LXIII. To Law]
+ORPHIC 63:1 A Hymn.
+ORPHIC 63:2 The holy king of Gods and men I call, celestial Law, the righteous seal of all;
+ORPHIC 63:3 The seal which stamps whate'er the earth contains, Nature's firm basis, and the liquid plains:
+ORPHIC 63:4 Stable, and starry, of harmonious frame, preserving laws eternally the same:
+ORPHIC 63:5 Thy all-composing pow'r in heaven appears, connects its frame, and props the starry spheres;
+ORPHIC 63:6 And shakes weak Envy with tremendous sound, toss'd by thy arm in giddy whirls around.
+ORPHIC 63:7 'Tis thine, the life of mortals to defend, and crown existence with a blessed end;
+ORPHIC 63:8 For thy command and alone, of all that lives order and rule to ev'ry dwelling gives:
+ORPHIC 63:9 Ever observant of the upright mind, and of just actions the companion kind;
+ORPHIC 63:10 Foe to the lawless, with avenging ire, their steps involving in destruction dire.
+ORPHIC 63:11 Come, bless, abundant pow'r, whom all revere, by all desir'd, with favr'ing mind draw near;
+ORPHIC 63:12 Give me thro' life, on thee to fix my fight, and ne'er forsake the equal paths of right.
+ORPHIC 64:0 [LXIV. To Mars — The Fumigation from Frankincense.]
+ORPHIC 64:1 Magnanimous, unconquer'd, boistrous Mars, in darts rejoicing, and in bloody wars
+ORPHIC 64:2 Fierce and untam'd, whose mighty pow'r can make the strongest walls from their foundations shake:
+ORPHIC 64:3 Mortal destroying king, defil'd with gore, pleas'd with war's dreadful and tumultuous roar:
+ORPHIC 64:4 Thee, human blood, and swords, and spears delight, and the dire ruin of mad savage fight.
+ORPHIC 64:5 Stay, furious contests, and avenging strife, whose works with woe, embitter human life;
+ORPHIC 64:6 To lovely Venus, and to Bacchus yield, to Ceres give the weapons of the field;
+ORPHIC 64:7 Encourage peace, to gentle works inclin'd, and give abundance, with benignant mind.
+ORPHIC 65:0 [LXV. To Vulcan — The Fumigation from Frankincense and Manna.]
+ORPHIC 65:1 Strong, mighty Vulcan, bearing splendid light, unweary'd fire, with flaming torrents bright:
+ORPHIC 65:2 Strong-handed, deathless, and of art divine, pure element, a portion of the world is thine:
+ORPHIC 65:3 All-taming artist, all-diffusive pow'r, 'tis thine supreme, all substance to devour:
+ORPHIC 65:4 Æther, Sun, Moon, and Stars, light pure and clear, for these thy lucid parts to men appear.
+ORPHIC 65:5 To thee, all dwellings, cities, tribes belong, diffus'd thro' mortal bodies bright and strong.
+ORPHIC 65:6 Hear, blessed power, to holy rites incline, and all propitious on the incense shine:
+ORPHIC 65:7 Suppress the rage of fires unweary'd frame, and still preserve our nature's vital flame.
+ORPHIC 66:0 [LXVI. To Esculapius — The Fumigation from Manna.]
+ORPHIC 66:1 Great Esculapius, skill'd to heal mankind, all-ruling Pæan, and physician kind;
+ORPHIC 66:2 Whose arts medic'nal, can alone assuage diseases dire, and stop their dreadful rage:
+ORPHIC 66:3 Strong lenient God, regard my suppliant pray'r, bring gentle Health, adorn'd with lovely hair;
+ORPHIC 66:4 Convey the means of mitigating pain, and raging, deadly pestilence restrain.
+ORPHIC 66:5 O pow'r all-flourishing, abundant, bright, Apollo's honor'd offspring, God of light;
+ORPHIC 66:6 Husband of blameless Health, the constant foe of dread Disease the minister of woe:
+ORPHIC 66:7 Come, blessed saviour, and my health defend, and to my life afford a prosp'rous end.
+ORPHIC 67:0 [LXVII. To Health — The Fumigation from Manna.]
+ORPHIC 67:1 O Much-desir'd, prolific, gen'ral queen, hear me, life-bearing, Health, of beauteous mien,
+ORPHIC 67:2 Mother of all; by thee diseases dire, of bliss destructive, from our life retire;
+ORPHIC 67:3 And ev'ry house is flourishing and fair, if with rejoicing aspect thou art there:
+ORPHIC 67:4 Each dædal art, thy vig'rous force inspires, and all the world thy helping hand desires;
+ORPHIC 67:5 Pluto life's bane alone resists thy will, and ever hates thy all-preserving skill.
+ORPHIC 67:6 O fertile queen, from thee forever flows to mortal life from agony repose;
+ORPHIC 67:7 And men without thy all-sustaining ease, find nothing useful, nothing form'd to please;
+ORPHIC 67:8 Without thy aid, not Plutus' self can thrive, nor man to much afflicted age arrive;
+ORPHIC 67:9 For thou alone of countenance serene, dost govern all things, universal queen.
+ORPHIC 67:10 Assist thy mystics with propitious mind, and far avert disease of ev'ry kind.
+ORPHIC 68:0 [LXVIII. To The Furies — The Fumigation from Aromatics.]
+ORPHIC 68:1 Vociferous Bacchanalian Furies, hear! Ye, I invoke, dread pow'rs, whom all revere;
+ORPHIC 68:2 Nightly, profound, in secret who retire, Tisiphone, Alecto, and Megara dire:
+ORPHIC 68:3 Deep in a cavern merg'd, involv'd in night, near where Styx flows impervious to the sight;
+ORPHIC 68:4 Ever attendant on mysterious rites, furious and fierce, whom Fate's dread law delights;
+ORPHIC 68:5 Revenge and sorrows dire to you belong, hid in a savage veil, severe and strong,
+ORPHIC 68:6 Terrific virgins, who forever dwell endu'd with various forms, in deepest hell;
+ORPHIC 68:7 Aerial, and unseen by human kind, and swiftly coursing, rapid as the mind.
+ORPHIC 68:8 In vain the Sun with wing'd refulgence bright, in vain the Moon, far darting milder light,
+ORPHIC 68:9 Wisdom and Virtue may attempt in vain; and pleasing, Art, our transport to obtain
+ORPHIC 68:10 Unless with these you readily conspire, and far avert your all-destructive ire.
+ORPHIC 68:11 The boundless tribes of mortals you descry, and justly rule with Right's impartial eye.
+ORPHIC 68:12 Come, snaky-hair'd, Fates many-form'd, divine, suppress your rage, and to our rites incline.
+ORPHIC 69:0 [LXIX. To The Furies — The Fumigation from Aromatics.]
+ORPHIC 69:1 Hear me, illustrious Furies, mighty nam'd, terrific pow'rs, for prudent counsel fam'd;
+ORPHIC 69:2 Holy and pure, from Jove terrestrial born
+ORPHIC 69:3 and Proserpine, whom lovely locks adorn:
+ORPHIC 69:4 Whose piercing sight, with vision unconfin'd, surveys the deeds of all the impious kind:
+ORPHIC 69:5 On Fate attendant, punishing the race (with wrath severe) of deeds unjust and base.
+ORPHIC 69:6 Dark-colour'd queens, whose glittering eyes, are bright with dreadful, radiant, life-destroying, light:
+ORPHIC 69:7 Eternal rulers, terrible and strong, to whom revenge, and tortures dire belong;
+ORPHIC 69:8 Fatal and horrid to the human sight, with snaky tresses wand'ring in the night;
+ORPHIC 69:9 Either approach, and in these rites rejoice, for ye, I call, with holy, suppliant voice.
+ORPHIC 70:0 [LXX. To Melinoe — The Fumigation from Aromatics.]
+ORPHIC 70:1 Call Melinoe, saffron-veil'd, terrene, who from infernal Pluto's sacred queen,
+ORPHIC 70:2 Mixt with Saturnian Jupiter, arose, near where Cocytus' mournful river flows;
+ORPHIC 70:3 When under Pluto's semblance,
+ORPHIC 70:4 Jove divine deceiv'd with guileful arts dark Proserpine.
+ORPHIC 70:5 Hence, partly black thy limbs and partly white, from Pluto dark, from Jove etherial, bright
+ORPHIC 70:6 Thy colour'd members, men by night inspire when seen in specter'd forms with terrors dire;
+ORPHIC 70:7 Now darkly visible, involv'd in night, perspicuous now they meet the fearful sight.
+ORPHIC 70:8 Terrestrial queen expel wherever found the soul's mad fears to earth's remotest bound;
+ORPHIC 70:9 With holy aspect on our incense shrine, and bless thy mystics, and the rites divine.
+ORPHIC 71:0 [LXXI. To Fortune — The Fumigation from Frankincense.]
+ORPHIC 71:1 Approach strong Fortune, with propitious mind and rich abundance, to my pray'r inclin'd
+ORPHIC 71:2 Placid, and gentle Trivia, mighty nam'd, imperial Dian, born of Pluto fam'd;
+ORPHIC 71:3 Mankind's unconquer'd, endless praise is thine, sepulch'ral, widely-wand'ring pow'r divine!
+ORPHIC 71:4 In thee, our various mortal life is found, and some from thee hi copious wealth abound;
+ORPHIC 71:5 While others mourn thy hand averse to bless, in all the bitterness of deep distress.
+ORPHIC 71:6 Be present, Goddess, to thy vot'ry kind, and give abundance with benignant mind.
+ORPHIC 72:0 [LXXII. To The Dæmon, Or Genius — The Fumigation from Frankincense.]
+ORPHIC 72:1 Thee, mighty-ruling, Dæmon dread, I call, mild Jove, life-giving, and the source of all:
+ORPHIC 72:2 Great Jove, much-wand'ring, terrible and strong, to whom revenge and tortures dire belong.
+ORPHIC 72:3 Mankind from thee, in plenteous wealth abound, when in their dwellings joyful thou art found;
+ORPHIC 72:4 Or pass thro' life afflicted and distress'd, the needful means of bliss by thee supprest.
+ORPHIC 72:5 'Tis thine alone endu'd with boundless might, to keep the keys of sorrow and delight.
+ORPHIC 72:6 O holy, blessed father, hear my pray'r, disperse the seeds of life-consuming care;
+ORPHIC 72:7 With fav'ring mind the sacred rites attend, and grant my days a glorious, blessed end.
+ORPHIC 73:0 [LXXIII. To Leucothea — The Fumigation from Aromatics.]
+ORPHIC 73:1 I Call Leucothea, of great Cadmus born, and Bacchus' nurse, whom ivy leaves adorn.
+ORPHIC 73:2 Hear, pow'rful Goddess, in the mighty deep wide and profound, thy Ration doom'd to keep:
+ORPHIC 73:3 In waves rejoicing, guardian of mankind; for ships from thee alone deliv'rance find
+ORPHIC 73:4 Amidst the fury of th' unstable main, when art no more avail, and strength is vain;
+ORPHIC 73:5 When rushing billows with tempestuous ire o'erwhelm the mariner in ruin dire,
+ORPHIC 73:6 Thou hear'st, with pity touch'd, his suppliant pray'r, resolv'd his life to succour and to spare.
+ORPHIC 73:7 Be ever present, Goddess! in distress, waft ships along with prosperous success:
+ORPHIC 73:8 Thy mystics thro' the stormy sea defend, and safe conduct them to their destin'd end.
+ORPHIC 74:0 [LXXIV. To Palæmon — The Fumigation from Manna.]
+ORPHIC 74:1 O Nurs'd with Dionysius, doom'd to keep thy dwelling in the widely-spreading deep:
+ORPHIC 74:2 With joyful aspect to my pray'r incline, propitious come, and bless the rites divine:
+ORPHIC 74:3 Thro' earth and sea thy ministers attend, and from old Ocean's stormy waves defend:
+ORPHIC 74:4 For ships their safety ever owe to thee, who wand'rest with them thro' the raging sea.
+ORPHIC 74:5 Come, guardian pow'r, whom mortal tribes desire, and far avert the deep's destructive ire.
+ORPHIC 75:0 [LXXV. To The Muses — The Fumigation from Frankincense.]
+ORPHIC 75:1 Daughters of Jove, dire-sounding and divine,
+ORPHIC 75:2 renown'd Pierian, sweetly speaking Nine;
+ORPHIC 75:3 To those whose breasts your sacred furies fire much-form'd, the objects of supreme desire:
+ORPHIC 75:4 Sources of blameless virtue to mankind, who form to excellence the youthful mind;
+ORPHIC 75:5 Who nurse the soul, and give her to descry the paths of right with Reason's steady eye.
+ORPHIC 75:6 Commanding queens who lead to sacred light the intellect refin'd from Error's night;
+ORPHIC 75:7 And to mankind each holy rite disclose, for mystic knowledge from your nature flows.
+ORPHIC 75:8 Clio, and Erato, who charms the sight, with thee Euterpe minist'ring delight:
+ORPHIC 75:9 Thalia flourishing, Polymina fam'd, Melpomene from skill in music nam'd:
+ORPHIC 75:10 Terpischore, Urania heav'nly bright, with thee who gav'st me to behold the light.
+ORPHIC 75:11 Come, venerable, various, pow'rs divine, with fav'ring aspect on your mystics shine;
+ORPHIC 75:12 Bring glorious, ardent, lovely, fam'd desire, and warm my bosom with your sacred fire.
+ORPHIC 76:0 [LXXVI. To Mnemosyne, Or The Goddess Of Memory — The Fumigation from Frankincense.]
+ORPHIC 76:1 The consort I invoke of Jove divine, source of the holy, sweetly-speaking Nine;
+ORPHIC 76:2 Free from th' oblivion of the fallen mind, by whom the soul with intellect is join'd:
+ORPHIC 76:3 Reason's increase, and thought to thee belong, all-powerful, pleasant, vigilant, and strong:
+ORPHIC 76:4 'Tis thine, to waken from lethargic rest all thoughts deposited within the breast;
+ORPHIC 76:5 And nought neglecting, vigorous to excite the mental eye from dark oblivion's night.
+ORPHIC 76:6 Come, blessed power, thy mystic's mem'ry wake to holy rites, and Lethe's fetters break.
+ORPHIC 77:0 [LXXVII. To Aurora — The Fumigation from Manna.]
+ORPHIC 77:1 Hear me, O Goddess! whose emerging ray leads on the broad refulgence of the day;
+ORPHIC 77:2 Blushing Aurora, whose celestial light beams on the world with red'ning splendours bright:
+ORPHIC 77:3 Angel of Titan, whom with constant round, thy orient beams recall from night profound:
+ORPHIC 77:4 Labour of ev'ry kind to lead is thine, of mortal life the minister divine.
+ORPHIC 77:5 Mankind in thee eternally delight, and none presumes to shun thy beauteous sight.
+ORPHIC 77:6 Soon as thy splendours break the bands of rest, and eyes unclose with pleasing sleep oppress'd;
+ORPHIC 77:7 Men, reptiles, birds, and beasts, with gen'ral voice, and all the nations of the deep, rejoice;
+ORPHIC 77:8 For all the culture of our life is thine. Come, blessed pow'r! and to these rites incline:
+ORPHIC 77:9 Thy holy light increase, and unconfin'd diffuse its radiance on thy mystic's mind.
+ORPHIC 78:0 [LXXVIII. To Themis — The Fumigation from Frankincense.]
+ORPHIC 78:1 Illustrious Themis, of celestial birth, thee I invoke, young blossom of the earth;
+ORPHIC 78:2 Beauteous-eyed virgin; first from thee alone, prophetic oracles to men were known,
+ORPHIC 78:3 Giv'n from the deep recesses of the fane in sacred Pytho, where renown'd you reign;
+ORPHIC 78:4 From thee, Apollo's oracles arose, and from thy pow'r his inspiration flows.
+ORPHIC 78:5 Honour'd by all, of form divinely bright, majestic virgin, wand'ring in the night:
+ORPHIC 78:6 Mankind from thee first learnt initial rites, and Bacchus' nightly choirs thy soul delights;
+ORPHIC 78:7 For holy honours to disclose is thine, with all the culture of the pow'rs divine.
+ORPHIC 78:8 Be present, Goddess, to my pray'r inclin'd, and bless the mystic rites with fav'ring mind.
+ORPHIC 79:0 [LXXIX. To The North Wind — The Fumigation from Frankincense.]
+ORPHIC 79:1 Boreas, whose wint'ry blasts, terrific, tear the bosom of the deep surrounding air;
+ORPHIC 79:2 Cold icy pow'r, approach, and fav'ring blow, and Thrace a while desert expos'd to snow:
+ORPHIC 79:3 The misty station of the air dissolve, with pregnant clouds, whose frames in show'rs resolve:
+ORPHIC 79:4 Serenely temper all within the sky, and wipe from moisture, Æther's beauteous eye.
+ORPHIC 80:0 [LXXX. To The West Wind — The Fumigation from Frankincense.]
+ORPHIC 80:1 Sea-born, aerial, blowing from the west, sweet gales, who give to weary'd labour rest:
+ORPHIC 80:2 Vernal and grassy, and of gentle found, to ships delightful, thro' the sea profound;
+ORPHIC 80:3 For these, impell'd by you with gentle force, pursue with prosp'rous Fate their destin'd course.
+ORPHIC 80:4 With blameless gales regard my suppliant pray'r, Zephyrs unseen, light-wing'd, and form'd from air.
+ORPHIC 81:0 [LXXXI. To The South Wind — The Fumigation from Frankincense.]
+ORPHIC 81:1 Wide coursing gales, whose lightly leaping feet with rapid wings the air's wet bosom beat,
+ORPHIC 81:2 Approach benevolent, swift-whirling pow'rs, with humid clouds the principles of flow'rs:
+ORPHIC 81:3 For flow'ry clouds are portion'd to your care, to send on earth from all surrounding air.
+ORPHIC 81:4 Bear, blessed pow'rs, these holy rites attend, and fruitful rains on earth all-parent send.
+ORPHIC 82:0 [LXXXII. To Ocean — The Fumigation from Aromatics.]
+ORPHIC 82:1 Ocean I call, whose nature ever flows, from whom at first both Gods and men arose;
+ORPHIC 82:2 Sire incorruptible, whose waves surround, and earth's concluding mighty circle bound:
+ORPHIC 82:3 Hence every river, hence the spreading sea, and earth's pure bubbling fountains spring from thee:
+ORPHIC 82:4 Hear, mighty fire, for boundless bliss is thine, whose waters purify the pow'rs divine:
+ORPHIC 82:5 Earth's friendly limit, fountain of the pole, whose waves wide spreading and circumfluent roll.
+ORPHIC 82:6 Approach benevolent, with placid mind, and be for ever to thy mystics kind.
+ORPHIC 83:0 [LXXXIII. To Vesta — The Fumigation from Aromatics.]
+ORPHIC 83:1 Daughter of Saturn, venerable dame, the seat containing of unweary'd flame;
+ORPHIC 83:2 In sacred rites these ministers are thine, Mystics much-blessed, holy and divine
+ORPHIC 83:3 In thee, the Gods have fix'd place, strong, stable, basis of the mortal race:
+ORPHIC 83:4 Eternal, much-form'd ever-florid queen, laughing and blessed, and of lovely mien;
+ORPHIC 83:5 Accept these rites, accord each just desire, and gentle health, and needful good inspire.
+ORPHIC 84:0 [LXXXIV. To Sleep — The Fumigation from a Poppy.]
+ORPHIC 84:1 Sleep, king of Gods, and men of mortal birth, sov'reign of all sustain'd by mother Earth;
+ORPHIC 84:2 For thy dominion is supreme alone, o'er all extended, and by all things known.
+ORPHIC 84:3 'Tis thine all bodies with benignant mind in other bands than those of brass to bind:
+ORPHIC 84:4 Tamer of cares, to weary toil repose, from whom sweet solace in affliction flows.
+ORPHIC 84:5 Thy pleasing, gentle chains preserve the soul, and e'en the dreadful cares of death controul;
+ORPHIC 84:6 For Death and Lethe with oblivious stream, mankind thy genuine brothers justly deem.
+ORPHIC 84:7 With fav'ring aspect to my pray'r incline, and save thy mystics in their works divine.
+ORPHIC 85:0 [LXXXV. To The Divinity Of Dreams — The Fumigation from Aromatics.]
+ORPHIC 85:1 Thee I invoke, blest pow'r of dreams divine, angel of future fates, swift wings are thine:
+ORPHIC 85:2 Great source of oracles to human kind, when stealing soft, and whisp'ring to the mind,
+ORPHIC 85:3 Thro' sleep's sweet silence and the gloom of night, thy pow'r awakes th' intellectual sight;
+ORPHIC 85:4 To silent souls the will of heav'n relates, and silently reveals their future fates.
+ORPHIC 85:5 For ever friendly to the upright mind sacred and pure, to holy rites inclin'd;
+ORPHIC 85:6 For these with pleasing hope thy dreams inspire, bliss to anticipate, which all desire.
+ORPHIC 85:7 Thy visions manifest of fate disclose, what methods best may mitigate our woes;
+ORPHIC 85:8 Reveal what rites the Gods immortal please, and what the means their anger to appease:
+ORPHIC 85:9 For ever tranquil is the good man's end, whose life, thy dreams admonish and defend.
+ORPHIC 85:10 But from the wicked turn'd averse to bless, thy form unseen, the angel of distress;
+ORPHIC 85:11 No means to check approaching ill they find, pensive with fears, and to the future blind.
+ORPHIC 85:12 Come, blessed pow'r, the signatures reveal which heav'n's decrees mysteriously conceal,
+ORPHIC 85:13 Signs only present to the worthy mind, nor omens ill disclose of monst'rous kind.
+ORPHIC 86:0 [LXXXVI. To Death — The Fumigation from Manna.]
+ORPHIC 86:1 Hear me, O Death, whose empire unconfin'd, extends to mortal tribes of ev'ry kind.
+ORPHIC 86:2 On thee, the portion of our time depends, whose absence lengthens life, whose presence ends.
+ORPHIC 86:3 Thy sleep perpetual bursts the vivid folds, by which the soul, attracting body holds:
+ORPHIC 86:4 Common to all of ev'ry sex and age, for nought escapes thy all-destructive rage;
+ORPHIC 86:5 Not youth itself thy clemency can gain, vig'rous and strong, by thee untimely slain.
+ORPHIC 86:6 In thee, the end of nature's works is known, in thee, all judgment is absolv'd alone:
+ORPHIC 86:7 No suppliant arts thy dreadful rage controul, no vows revoke the purpose of thy soul;
+ORPHIC 86:8 O blessed pow'r regard my ardent pray'r, and human life to age abundant spare.
