@@ -741,3 +741,29 @@ Kabbalah roots, Judaism tradition beside the Zohar.
 New work `naghammadi` (Gnostic tradition, beside Pistis Sophia); the old "Nag Hammadi — the basics" summary card removed, summary page kept at #/nag-hammadi and updated (it previously said no free English existed).
 Rights: Robinson (1977/88) and Meyer (2007) translations in copyright; gnosis.org hosted with permission only. Shelved instead from English translations committed to the public domain by their translators (2024–25): Samuel Zinner, edited by Mark M. Mattison, Other Gospels Nag Hammadi Initiative (luminescence-llc.net; Secret Book of John via othergospels.com/john), and Mark M. Mattison's own public-domain translations (gospels.net) for the Gospels of Thomas, Philip and Truth. Zinner's Thomas drew scholarly criticism for interpretive additions, hence Mattison's Thomas.
 Batch 1 = Codices I–II complete (Prayer of Paul, Secret Book of James, Gospel of Truth, Treatise on the Resurrection, Tripartite Tractate, Secret Book of John, Gospel of Thomas, Gospel of Philip, Hypostasis of the Archons, On the Origin of the World, Exegesis on the Soul, Book of Thomas the Contender) + Apocalypse of Adam (V,5) + Thunder, Perfect Mind (VI,2): 14 tractates, 1,571 rows, ~72.4k words, files data/gnostic-nag-hammadi-1..2.txt. Primary text only: introductions, symbols keys and translator notes omitted; section headings as bracketed rows; lacunae/editorial brackets and codex page numbers as printed. Thomas chapter = saying number (prologue = chapter 0). John = long version, Codex II with IV readings (Berlin/III short versions not shelved). Remaining codices III–XIII in batches 2–3, plan in scratch nag-hammadi/PLAN.md. Meaning-search index stale for these rows until next rebuild.
+
+## Nag Hammadi Library — Batch 2 (Dec 24, 2026, app.js v209)
+Codices III, V and VI added: Gospel of the Egyptians (III,2), Eugnostos the
+Blessed (III,3), Sophia of Jesus Christ (III,4), Dialogue of the Savior
+(III,5), Apocalypse of Paul (V,2), First Apocalypse of James (V,3), Second
+Apocalypse of James (V,4), Acts of Peter and the Twelve Apostles (VI,1),
+Authentic Logos (VI,3), Idea of Our Great Power (VI,4), Plato Republic
+excerpt (VI,5), Discourse on the Eighth and Ninth (VI,6), Prayer of
+Thanksgiving (VI,7), Asclepius / Perfect Discourse excerpt (VI,8):
+14 tractates, 853 rows, ~33.1k words, file data/gnostic-nag-hammadi-3.txt.
+Shelf total now 28 tractates, 2,424 rows, ~105.5k words; bookOrder now in
+codex order (Apocalypse of Adam and Thunder moved to their codex places).
+Same rights basis as Batch 1: Samuel Zinner translations committed to the
+public domain, edited by Mark M. Mattison (luminescence-llc.net;
+Plato excerpt via othergospels.com/plato, Zinner translation of the Coptic
+Codex VI version rather than Jowett's Greek). Primary text only;
+introductions, symbols keys and translator notes omitted.
+Duplicates shelved once, noted: short Secret Book of John (III,1) and long
+fragmentary copy (IV,1) not shelved (II,1 long version shelved Batch 1);
+Egyptians from Codex III (IV,2 copy not shelved); Eugnostos from Codex III
+(V,1 copy not shelved); Sophia of Jesus Christ from Codex III (Berlin
+BG 8502 copy not shelved). First Apocalypse of James: Nag Hammadi Codex
+V,3 column only of Zinner's public-domain synoptic translation (Codex
+Tchacos 2 and P.Oxy. 5533 columns not shelved), footnote markers stripped.
+Remaining: Batch 3, Codices VII–XIII. Meaning-search index stale for these
+rows until next rebuild.
