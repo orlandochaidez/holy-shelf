@@ -691,3 +691,25 @@ of the Mean, 23-36 Mencius. No clean PD Spanish edition (Pérez Arroyo
 hombre superior (junzi), Cielo (Tian), benevolencia, rectitud, reglas
 de la propiedad, piedad filial; Legge Wade-Giles names kept. Meaning-
 search index stale for Four Books ES until next rebuild.
+
+## The Zohar — Dec 23, 2026 (app.js v201)
+New work, Judaism. English: Soncino translation by Harry Sperling,
+Maurice Simon and Paul P. Levertoff (London, 1931–34, 5 vols),
+digitized by Sefaria and marked public domain there (Sefaria
+announced it entered the public domain Jan 1, 2025); via Sefaria API.
+50 Torah portions, 10,851 paragraph rows / ~806k words, split in
+11 files. The Soncino edition is not complete: it omits sections
+(much of Ra'aya Meheimna and other later strata; ~397 of 1,703
+Sefaria chapters empty), Matot and Eikev have no English, and
+several Deuteronomy portions are absent from the source schema.
+Idra Rabba, Idra Zuta, Shoftim and Ki Teitzei come from the Sefaria
+Community Translation (CC0) and are partial. Footnotes stripped.
+Second version: Idra Zuta complete in S. L. MacGregor Mathers,
+The Kabbalah Unveiled (1887, from Knorr von Rosenroth's Latin),
+public domain via Project Gutenberg #28369: 21 chapters, 745 rows /
+~18.9k words. Mathers' Book of Concealed Mystery and Idra Rabba
+not shelved — no clean PD transcription found (IA OCR garbled,
+sacred-texts bot-walled). Rights note: some sources still list
+Soncino as in copyright outside the US (life+70); shelved on
+Sefaria's public-domain determination for a US site. Meaning-search
+index stale for Zohar until next rebuild.
