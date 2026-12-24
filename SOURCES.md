@@ -909,3 +909,32 @@ Seven works, Catholic tradition. Meaning-search index stale until rebuild.
 Spanish stubs (ES_WORKS) for Cloud, Julian, Catherine, Eckhart,
 Dionysius; Teresa and John shelved in Spanish original.
 Remaining candidates: Philokalia (English in copyright), Aquinas Summa.
+
+## Ancient Near East pack (Dec 24, 2026, app.js v216)
+- Pyramid Texts: Samuel A. B. Mercer, vol. I (1952), public domain in
+  the USA (no US registration/renewal found; Mercer d.1969, life+70
+  jurisdictions may differ). Complete translation volume, Utterances
+  1-714, 7,710 rows/~104k words. Faulkner/Allen in copyright, not used.
+  Files data/egyptian-pyramid-texts-mercer-1/2.txt.
+- Coffin Texts: James Henry Breasted selections (1912), PD USA.
+  SELECTIONS ONLY (98 rows/~2k words); Faulkner complete in copyright.
+  File data/egyptian-coffin-texts-breasted.txt.
+- Book of Gates + Amduat: E. A. Wallis Budge, Egyptian Heaven and Hell
+  vols. I-II (1905), PD USA, outdated and labeled. Gates 538 rows/~26k
+  words; Amduat long+short 984 rows/~31k. Piankoff in copyright.
+  Files data/egyptian-book-of-gates-budge.txt, egyptian-amduat-budge.txt.
+- Enuma Elish: L. W. King, Seven Tablets of Creation (1902), PD.
+  7 tablets, 743 rows/~6.4k words, lacunae marked. Heidel in copyright.
+  File data/mesopotamian-enuma-elish-king.txt.
+- Atrahasis: Clay (1922) + Luckenbill (1923) PD fragments only,
+  270 rows/~2k words; no lawful complete translation (Lambert & Millard,
+  Dalley in copyright). File data/mesopotamian-atrahasis-clay.txt.
+- Baal Cycle: Holy Shelf translation (2026, AI-assisted) from Copenhagen
+  Ugaritic Corpus transliteration (CC BY-NC 4.0), selections of KTU
+  1.1-1.6, 74 rows/~6.8k words, gaps summarized in sequence. Published
+  translations in copyright, not used.
+  File data/canaanite-baal-cycle-holyshelf.txt.
+- Descent of Inanna + Hymns to Inanna: ETCSL (Oxford), CC BY-NC-SA 3.0,
+  complete; Descent 65 rows/~4.3k words, Hymns 137 rows/~9k (incl.
+  Enheduana's Exaltation). Files data/mesopotamian-inanna-*.txt.
+Spanish stubs (ES_WORKS) for all nine; tradition "Canaanite" added.
