@@ -788,3 +788,24 @@ Lafayette College fragment (not Nag Hammadi) not shelved.
 LIBRARY COMPLETE: 45 distinct tractates across all 13 codices (duplicate
 witnesses shelved once), 3,746 rows, ~172k words. Meaning-search index
 stale for these rows until next rebuild.
+
+## Chaldean Oracles + Emerald Tablet (Dec 24, 2026, app.js v211)
+Chaldean Oracles: The Chaldæan Oracles of Zoroaster, ed. W. Wynn Westcott
+(Collectanea Hermetica VI, London, 1895), public domain; transcription via
+hermeticcloud.com, checked against the Internet Archive scan
+(w.-wynn-westcott-the-chaldaean-oracles-of-zoroaster-1895). Primary oracle
+text only: preface, commentary, footnotes and source citations omitted;
+Westcott's section headings kept as bracketed rows. 6 chapters (his
+sections), oracles 1–199 complete plus 2 Oracles from Porphyry: 207 rows,
+~4.9k words, file data/hermetic-chaldean-oracles.txt. Honest label: the
+Oracles are fragments of a lost 2nd-century Greek poem surviving in
+quotations by later Neoplatonists; the Zoroaster attribution is
+traditional, not historical. Majercik's standard edition (1989) is in
+copyright and was not used.
+Emerald Tablet: Isaac Newton's English translation (c. 1680, Keynes MS 28,
+King's College, Cambridge), public domain, original spelling kept, 13 rows
+/ ~239 words, file data/hermetic-emerald-tablet-newton.txt; plus the
+medieval Latin vulgate (Tabula Smaragdina), public domain, 14 rows / ~161
+words, file data/hermetic-emerald-tablet-latin.txt. Earliest witness
+Arabic, 8th–9th c.; Newton translated the Latin. Spanish stubs only.
+Meaning-search index stale for these rows until next rebuild.
