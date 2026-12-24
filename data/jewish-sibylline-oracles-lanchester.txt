@@ -1,0 +1,1624 @@
+# The Sibylline Oracles (Fragments and Books III-V)
+# Translator: H. C. O. Lanchester
+# Source edition: R. H. Charles (ed.), The Apocrypha and Pseudepigrapha of the Old Testament in English, vol. II: Pseudepigrapha (Oxford: Clarendon Press, 1913), pp. 368-406; translated text pp. 377-406
+# Rights: Public domain (published 1913; translator H. C. O. Lanchester, 1878-1953). Primary text only; introduction and footnotes stripped.
+# Source URL: https://en.wikisource.org/wiki/The_Apocrypha_and_Pseudepigrapha_of_the_Old_Testament/The_Sibylline_Oracles (proofread transcription of the 1913 edition; collated against the Internet Archive scan https://archive.org/details/apocryphapseudep02char_849 )
+# Completeness: COMPLETE as printed in Charles APOT vol. II. IMPORTANT: Charles/Lanchester print ONLY the three introductory Fragments (preserved in Theophilus) and Books III, IV and V. Books I-II, VI-VIII and XI-XIV are NOT in Charles and are NOT included here; no other translator has been substituted.
+# Encoding: chapter = book. Chapter 0 = the three Fragments in sequence (verses 1-35 = Fragment i lines 1-35; 36-38 = Fragment ii lines 1-3; 39-87 = Fragment iii lines 1-49). Chapters 3, 4, 5 = Books III, IV, V; verse = Lanchester's printed line number (printed numbers are sometimes abbreviated to the last two digits; full numbers restored). Line numbers missing in the printed edition (lacunae in the Greek) are left as gaps, not renumbered: Book III lines 261-262, 304, 454, 506, 579, 714; Book IV lines 3, 25, 188; Book V lines 49, 114, 136, 138-139, 151, 164, 239, 283, 288, 396, 496. Book V line 422 is printed with a duplicated (23) in the edition and is numbered 422 here. Book V lines 516-517 are transposed in print and are given here in numeric order. Daggers are Lanchester's marks of corrupt text, retained.
+SIBYLLINE 0:1 O ye mortal men of flesh who are nought,
+SIBYLLINE 0:2 why do ye so quickly exalt yourselves, having no eye unto life's end?
+SIBYLLINE 0:3 Do ye not tremble at nor fear God, who overlooks you?
+SIBYLLINE 0:4 the Most High who knows, who looks on all, who witnesses all,
+SIBYLLINE 0:5 who nourishes all? the Creator who has planted his sweet Spirit in all,
+SIBYLLINE 0:6 and made him a guide to all mortals?
+SIBYLLINE 0:7 There is one God, sole Sovereign, excellent in power, unbegotten,
+SIBYLLINE 0:8 almighty, invisible, yet seeing all himself.
+SIBYLLINE 0:9 Yet he himself is beheld by no mortal flesh.
+SIBYLLINE 0:10 For what flesh can see visibly the heavenly and true
+SIBYLLINE 0:11 God, the Immortal, whose abode is the heaven?
+SIBYLLINE 0:12 Nay not even face to face with the sun's rays
+SIBYLLINE 0:13 are men able to stand, being mortals,
+SIBYLLINE 0:14 mere veins and flesh wedded to bones.
+SIBYLLINE 0:15 Worship him, who is alone Prince of the World,
+SIBYLLINE 0:16 who alone exists from age to age,
+SIBYLLINE 0:17 self sprung, unbegotten, holding all in sway through all time,
+SIBYLLINE 0:18 giving to all men their testing time in the common light.
+SIBYLLINE 0:19 But of your evil counsel ye shall have the fitting reward,
+SIBYLLINE 0:20 for that forsaking the honouring of the true and eternal God,
+SIBYLLINE 0:21 and the offering to him of sacred hecatombs,
+SIBYLLINE 0:22 ye have made your sacrifices to the deities in Hades.
+SIBYLLINE 0:23 In insolence and madness ye walked, and, forsaking the straight high-road,
+SIBYLLINE 0:24 ye turned aside and were wandering through thorns
+SIBYLLINE 0:25 and stakes. Cease, vain mortals,
+SIBYLLINE 0:26 roaming in darkness and in black murky night,
+SIBYLLINE 0:27 and leave the darkness of night and take hold of the light.
+SIBYLLINE 0:28 Behold he is plain unto all and such as cannot be missed.
+SIBYLLINE 0:29 Come, pursue not ever darkness and murkiness!
+SIBYLLINE 0:30 Behold, the sweet-eyed light of the sun shines brightly forth.
+SIBYLLINE 0:31 Conceive wisdom in your hearts and have knowledge.
+SIBYLLINE 0:32 There is one God who sends rain and winds and earthquakes,
+SIBYLLINE 0:33 lightnings, famines, pestilence and sad cares,
+SIBYLLINE 0:34 and snow and hail: why should I detail them one by one?
+SIBYLLINE 0:35 He is Lord of heaven, Sovereign of earth, the one Existence.
+SIBYLLINE 0:36 But if the gods have offspring and yet remain immortal,
+SIBYLLINE 0:37 there would have been more gods born than men,
+SIBYLLINE 0:38 nor would room have been found for mortals to stand.
+SIBYLLINE 0:39 But if any thing brought into being wholly perishes, God could not have been fashioned
+SIBYLLINE 0:40 from the loins of a man and from the womb.
+SIBYLLINE 0:41 But God is one, most exalted of all, who has made
+SIBYLLINE 0:42 the heaven, the sun, the stars, and the moon,
+SIBYLLINE 0:43 the fertile earth too, and the swellings of the sea-water,
+SIBYLLINE 0:44 and the lofty mountains, and perennial founts of springs.
+SIBYLLINE 0:45 Again he brings into being the multitudes countless in number of the creatures of the water,
+SIBYLLINE 0:46 and He keeps alive the reptiles that move on the earth,
+SIBYLLINE 0:47 and the manifold species of winged things, twittering with clear voice,
+SIBYLLINE 0:48 brown birds with liquid trill, beating the air with outstretched wings;
+SIBYLLINE 0:49 and in the mountain glades he has set the wild race of beasts,
+SIBYLLINE 0:50 and to us mortals he has subjected all domestic creatures.
+SIBYLLINE 0:51 He has constituted man as the Divinely appointed ruler of all, and
+SIBYLLINE 0:52 to him he has subjected every variety of things, and things that cannot be understood.
+SIBYLLINE 0:53 For what mortal flesh can know all these things?
+SIBYLLINE 0:54 Nay, none knows them save He who from the beginning has made them,
+SIBYLLINE 0:55 the incorruptible Creator, the Eternal, dwelling in the sky
+SIBYLLINE 0:56 , putting before the good much greater reward of good
+SIBYLLINE 0:57 but for the evil and unjust raising up wrath and anger,
+SIBYLLINE 0:58 and war and pestilence and tearful woes.
+SIBYLLINE 0:59 Ye men, why do ye vainly exalt yourselves—to be rooted out?
+SIBYLLINE 0:60 Be ashamed of making gods of cats and beasts.
+SIBYLLINE 0:61 Does not madness and frenzy take away the sense of the mind,
+SIBYLLINE 0:62 if gods purloin dishes and carry off pots:
+SIBYLLINE 0:63 and in place of dwelling in the golden limitless sky
+SIBYLLINE 0:64 they look moth-eaten and are woven with thick spiders’ webs.
+SIBYLLINE 0:65 Ye witless folk, worshipping serpents, dogs and cats,
+SIBYLLINE 0:66 ye reverence winged creatures and animals that creep on the earth,
+SIBYLLINE 0:67 and images of stone and statues made with hands,
+SIBYLLINE 0:68 and stones piled together by the roads. These things ye reverence
+SIBYLLINE 0:69 and many other vain things which it is a shame even to mention.
+SIBYLLINE 0:70 These are gods who lead on weak-willed men by guile,
+SIBYLLINE 0:71 from whose very mouth deadly poison is poured.
+SIBYLLINE 0:72 But to Him Who is both life and deathless, endless light,
+SIBYLLINE 0:73 and who pours forth upon men gladness sweeter than (luscious) honey,
+SIBYLLINE 0:74 to Him alone bend thy neck,
+SIBYLLINE 0:75 and †incline† thy path among the blessed lives.
+SIBYLLINE 0:76 All these things ye left and quaffed the full goblet of justice,
+SIBYLLINE 0:77 unadulterated, strong, fortified, in no wise tempered,
+SIBYLLINE 0:78 yea all of you with spirit frenzied by folly.
+SIBYLLINE 0:79 And ye will not wake to soberness and come to a temperate mind,
+SIBYLLINE 0:80 and know the King, the God Who oversees all things.
+SIBYLLINE 0:81 Therefore the gleam of blazing fire is coming upon you.
+SIBYLLINE 0:82 Ye shall be burned with torches the livelong day throughout the age,
+SIBYLLINE 0:83 being ashamed of your lying futile idols.
+SIBYLLINE 0:84 But they who honour the true and everlasting God
+SIBYLLINE 0:85 inherit life, throughout the aeonian time
+SIBYLLINE 0:86 dwelling in the fertile garden of Paradise,
+SIBYLLINE 0:87 feasting on sweet bread from the starry heaven.
+SIBYLLINE 3:1 O thou who thunderest from on high, blessed heavenly one, who hast the Cherubim
+SIBYLLINE 3:2 as thy throne, I pray thee give me a short respite from mine unerring oracle,
+SIBYLLINE 3:3 for my soul within me is weary.
+SIBYLLINE 3:4 Nay, why did my heart again flutter, and why is my soul,
+SIBYLLINE 3:5 lashed with a spur from within, compelled to announce my message
+SIBYLLINE 3:6 to all? So again I will proclaim all
+SIBYLLINE 3:7 that God bids me proclaim unto men.
+SIBYLLINE 3:8 Ye men that bear the form that God did mould in his image,
+SIBYLLINE 3:9 why do ye wander at random and walk not in the straight path,
+SIBYLLINE 3:10 being ever mindful of the eternal Creator?
+SIBYLLINE 3:11 There is one sovereign God, ineffable, whose dwelling is in heaven,
+SIBYLLINE 3:12 self sprung, unseen yet seeing all himself alone.
+SIBYLLINE 3:13 No mason's hand did make him, nor does some model formed from gold
+SIBYLLINE 3:14 or ivory by the varied skill of man represent him.
+SIBYLLINE 3:15 But he, himself Eternal, hath revealed himself
+SIBYLLINE 3:16 as One who is and was before, yea and shall be hereafter.
+SIBYLLINE 3:17 For who, being mortal, can gaze on God with his eyes?
+SIBYLLINE 3:18 Or who could bear even to hear the mere name
+SIBYLLINE 3:19 of the mighty, heavenly God, the World-Ruler?
+SIBYLLINE 3:20 Who by his word created all, both heaven and sea
+SIBYLLINE 3:21 and tireless sun and moon at full
+SIBYLLINE 3:22 and twinkling stars, mighty mother Ocean,
+SIBYLLINE 3:23 springs and rivers, fire immortal, days and nights.
+SIBYLLINE 3:24 Yea it is God Himself who fashioned four-lettered Adam,
+SIBYLLINE 3:25 the first man fashioned, who completes in his name
+SIBYLLINE 3:26 morn and dusk, antarctic and arctic.
+SIBYLLINE 3:27 He too both established the fashion of the form of mortal men
+SIBYLLINE 3:28 and made the beasts and things that creep and fly.
+SIBYLLINE 3:29 Ye do not worship nor fear God, but wander at haphazard,
+SIBYLLINE 3:30 bowing down to serpents and doing sacrifice to cats,
+SIBYLLINE 3:31 and to dumb idols and stone statues of mortal wights,
+SIBYLLINE 3:32 and sitting down before the doors of godless temples
+SIBYLLINE 3:33 ye weary the God who ever is, who guards all
+SIBYLLINE 3:34 , taking your delight in miserable stones, forgetting the judgement
+SIBYLLINE 3:35 of the Eternal Saviour Who created heaven and earth.
+SIBYLLINE 3:36 O race that delights in blood, crafty, wicked race of godless men,
+SIBYLLINE 3:37 liars and double-tongued, immoral,
+SIBYLLINE 3:38 adulterous, idolatrous, of wily devices,
+SIBYLLINE 3:39 within whose heart is evil, a frenzied spur,
+SIBYLLINE 3:40 snatching for yourselves, having a shameless mind!
+SIBYLLINE 3:41 For no man of wealth endowed with goods will give any part to another,
+SIBYLLINE 3:42 but miserable meanness shall be among all mortals,
+SIBYLLINE 3:43 and faith they shall never keep at all,
+SIBYLLINE 3:44 but many widowed women shall have other secret lovers for lucre's sake,
+SIBYLLINE 3:45 and gaining husbands shall not keep hold of the rope of life.
+SIBYLLINE 3:46 But when Rome shall rule over Egypt as well,
+SIBYLLINE 3:47 †as she still hesitates to do, then the mightiest kingdom
+SIBYLLINE 3:48 of the immortal king over men shall appear.
+SIBYLLINE 3:49 And a holy prince shall come to wield the sceptre over all the world
+SIBYLLINE 3:50 unto all ages of hurrying time.
+SIBYLLINE 3:51 And then there shall be inexorable wrath on Latin men.
+SIBYLLINE 3:52 Three with piteous fate shall bring ruin on Rome,
+SIBYLLINE 3:53 and all its people shall perish in their own dwellings,
+SIBYLLINE 3:54 whensoever a cataract of fire shall flow from heaven.
+SIBYLLINE 3:55 O wretched me! when shall that day arrive,
+SIBYLLINE 3:56 even the judgement of the eternal God, the mighty King?
+SIBYLLINE 3:57 Yet for the present be ye founded, O ye cities, and adorned all of you
+SIBYLLINE 3:58 with temples and race-courses, with markets and statues
+SIBYLLINE 3:59 of gold and silver and stone, that ye may come to the day of bitterness.
+SIBYLLINE 3:60 For come it will, whenever the odour of brimstone pervades
+SIBYLLINE 3:61 all mankind. But I will tell out in particular
+SIBYLLINE 3:62 all those cities in which men are to suffer woe.
+SIBYLLINE 3:63 From the stock of Sebaste Beliar shall come in later time
+SIBYLLINE 3:64 and shall fraise the mountain heights and raise the sea,
+SIBYLLINE 3:65 the great fiery sun and the bright moon,
+SIBYLLINE 3:66 and he shall raise up the dead and shall perform many signs
+SIBYLLINE 3:67 for men: but they shall not be effective in him.
+SIBYLLINE 3:68 Nay, but he deceives mortals, and many shall he deceive,
+SIBYLLINE 3:69 Hebrews faithful and elect and lawless too, and other
+SIBYLLINE 3:70 men who have never yet listened to the word of God.
+SIBYLLINE 3:71 But at whatsoever time the threatened vengeance of the Almighty God draws near,
+SIBYLLINE 3:72 and fiery energy comes through the swelling surge to earth,
+SIBYLLINE 3:73 and burns up Beliar and the overweening men,
+SIBYLLINE 3:74 even all who have put their trust in him,
+SIBYLLINE 3:75 then the world shall be under the dominion of a woman's hands
+SIBYLLINE 3:76 obeying her every behest.
+SIBYLLINE 3:77 Then when a widow shall reign over the whole world
+SIBYLLINE 3:78 and cast both gold and silver into the godlike deep,
+SIBYLLINE 3:79 and the brass and iron of shortlived man
+SIBYLLINE 3:80 cast into the sea, then the elements of the world one and all
+SIBYLLINE 3:81 shall be widowed, what time God Whose dwelling is in the sky
+SIBYLLINE 3:82 shall roll up the heaven as a book is rolled.
+SIBYLLINE 3:83 And the whole firmament in its varied forms shall fall on the divine earth
+SIBYLLINE 3:84 and on the sea: and then shall flow a ceaseless cataract of raging fire,
+SIBYLLINE 3:85 and shall burn land and sea,
+SIBYLLINE 3:86 and the firmament of heaven and the stars and creation itself
+SIBYLLINE 3:87 it shall cast into one molten mass and clean dissolve.
+SIBYLLINE 3:88 Then no more shall there be the luminaries' twinkling orbs,
+SIBYLLINE 3:89 no night, no dawn, no constant days of care,
+SIBYLLINE 3:90 no spring, no summer, no winter nor autumn.
+SIBYLLINE 3:91 And then the judgement of the Mighty God shall come into the midst
+SIBYLLINE 3:92 of the mighty aeon, when all these things shall come to pass.
+SIBYLLINE 3:93 O for the watery tracks and all the dry land,
+SIBYLLINE 3:94 when the sun arises which never sets again.
+SIBYLLINE 3:95 All shall obey him as he ascends again upon the world,
+SIBYLLINE 3:96 for as much as he first fashioned them, and his might.
+SIBYLLINE 3:97 But whensoever the threatened vengeance of the Mighty God is brought to pass,
+SIBYLLINE 3:98 that vengeance with which once he threatened mortals when they made a tower
+SIBYLLINE 3:99 in the Assyrian land—Now all were of one tongue
+SIBYLLINE 3:100 and they desired to ascend into the starry heaven.
+SIBYLLINE 3:101 But straightway the Eternal laid great stress
+SIBYLLINE 3:102 upon the blasts: then the winds dashed down the great tower from on high,
+SIBYLLINE 3:103 and incited mortal men to mutual strife.
+SIBYLLINE 3:104 Therefore men named the city Babylon.
+SIBYLLINE 3:105 But when the tower was fallen and men's tongues
+SIBYLLINE 3:106 divided off with divers kinds of sounds, then the whole
+SIBYLLINE 3:107 earth began to be filled with separate kingdoms.
+SIBYLLINE 3:108 Then came the tenth generation of articulate men,
+SIBYLLINE 3:109 since the flood came upon the men of yore.
+SIBYLLINE 3:110 And Cronos, Titan, and Iapetus were kings,
+SIBYLLINE 3:111 the goodliest children of Gaia and Ouranos, whom men called
+SIBYLLINE 3:112 Earth and Heaven, dubbing them so
+SIBYLLINE 3:113 because they were the first of all articulate men.
+SIBYLLINE 3:114 Threefold were the divisions of earth in the portion of each,
+SIBYLLINE 3:115 and each was king in his own sphere, nor did they fight,
+SIBYLLINE 3:116 for oaths had been made to their father, and the shares were just.
+SIBYLLINE 3:117 Then their father's full time of age arrived
+SIBYLLINE 3:118 and so he died. And his sons in monstrous transgression of their oaths
+SIBYLLINE 3:119 stirred up strife against one another
+SIBYLLINE 3:120 as to who should reign over mortals in possession of royal honour.
+SIBYLLINE 3:121 And Cronos and Titan fought against each other.
+SIBYLLINE 3:122 But them Rhea and Gaia and garland-loving Aphrodite,
+SIBYLLINE 3:123 Demeter and Hestia and fair-tressed Dione
+SIBYLLINE 3:124 brought to friendship, reconciling the kings
+SIBYLLINE 3:125 all brethren as they were and of one kin, and the other
+SIBYLLINE 3:126 men who were of like blood and parentage.
+SIBYLLINE 3:127 And they resolved that Cronos should reign as king of all,
+SIBYLLINE 3:128 because he was eldest and fairest of form.
+SIBYLLINE 3:129 But Titan for his part imposed mighty oaths on Cronos
+SIBYLLINE 3:130 that he should not rear a family of male children, so that he himself might be king
+SIBYLLINE 3:131 when old age and death overtook Cronos.
+SIBYLLINE 3:132 So whensoever Rhea was in travail, the Titans would sit beside her
+SIBYLLINE 3:133 and tear in pieces every male child,
+SIBYLLINE 3:134 but the women children they would leave alive to be reared with their mother.
+SIBYLLINE 3:135 But our lady Rhea when she brought forth her third child
+SIBYLLINE 3:136 brought forth Hera first: and when they saw evidently
+SIBYLLINE 3:137 that the child was female they went away to their homes, those rough
+SIBYLLINE 3:138 Titans. And then Rhea brought forth a man child,
+SIBYLLINE 3:139 whom she quickly sent away, to be reared secretly and privily,
+SIBYLLINE 3:140 to Phrygia, taking three Cretan men under oath into her counsel.
+SIBYLLINE 3:141 Therefore they gave him the name of Zeus because he was sent away unsuspected.
+SIBYLLINE 3:142 In like manner too she sent away Poseidon stealthily.
+SIBYLLINE 3:143 Then at the third time Rhea, goddess among women, gave birth to Pluto
+SIBYLLINE 3:144 as she was passing Dodona, whence ran the watery courses
+SIBYLLINE 3:145 of the river Europus, and the water flowed to the sea
+SIBYLLINE 3:146 blended with the Peneius, and they call it the Stygian stream.
+SIBYLLINE 3:147 But when the Titans heard that there were sons
+SIBYLLINE 3:148 born privily to the union of Cronos and Rhea,
+SIBYLLINE 3:149 then Titan mustered his seventy sons,
+SIBYLLINE 3:150 and held in bonds Cronos and Rhea his consort.
+SIBYLLINE 3:151 And he hid them in the earth and kept them in fetters.
+SIBYLLINE 3:152 Then indeed the sons of mighty Cronos heard of it,
+SIBYLLINE 3:153 and they raised up for him a great war and battle din.
+SIBYLLINE 3:154 And this is the beginning of war to all mortals
+SIBYLLINE 3:155 [yea this is the first beginning of war to mortals].
+SIBYLLINE 3:156 And then God inflicted evil on the Titans.
+SIBYLLINE 3:157 And all the families of the Titans and of Cronos
+SIBYLLINE 3:158 died. Then in the circling course of time
+SIBYLLINE 3:159 the Egyptian empire arose, then that of the Persians,
+SIBYLLINE 3:160 of the Medes and Ethiopians and of Assyrian Babylon,
+SIBYLLINE 3:161 then that of the Macedonians, again that of Egypt and then of Rome.
+SIBYLLINE 3:162 And then the message of the Great God fluttered in my breast
+SIBYLLINE 3:163 and bade me prophesy severally about each
+SIBYLLINE 3:164 land and to their kings, and to put them in mind of things that are to be.
+SIBYLLINE 3:165 And this was the first thing that God vouchsafed to my understanding,
+SIBYLLINE 3:166 namely how many kingdoms of men are being mustered.
+SIBYLLINE 3:167 First of all the house of Solomon shall hold sway,
+SIBYLLINE 3:168 and the Phoenician invaders of Asia and of the islands as well
+SIBYLLINE 3:169 , and the race of the Pamphylians, Persians, and Phrygians,
+SIBYLLINE 3:170 and that too of the Carians and Mysians and Lydians rich in gold.
+SIBYLLINE 3:171 Then shall come the Greeks overweening and unholy:
+SIBYLLINE 3:172 then a very motley race of Macedonia shall hold sway,
+SIBYLLINE 3:173 who shall come as a dread war cloud upon mortals.
+SIBYLLINE 3:174 But the God of heaven shall smite them utterly.
+SIBYLLINE 3:175 Next there shall be the sway of another empire,
+SIBYLLINE 3:176 an empire of many hoary heads from the western sea,
+SIBYLLINE 3:177 which shall hold sway over much land, and shall convulse many men,
+SIBYLLINE 3:178 and shall cause fear to many kings in time to come;
+SIBYLLINE 3:179 much gold too and silver it shall ravish
+SIBYLLINE 3:180 from many cities: and again there shall be in the godlike earth
+SIBYLLINE 3:181 gold, yes, and silver, and raiment too.
+SIBYLLINE 3:182 And they shall afflict mortals. But those men shall have a great
+SIBYLLINE 3:183 fall, whensoever they enter on a course of unjust insolence.
+SIBYLLINE 3:184 And straightway a stress of ungodliness shall fall on them,
+SIBYLLINE 3:185 and male shall draw near to male, and they shall set their children
+SIBYLLINE 3:186 in ill-famed houses, and there shall be in those days
+SIBYLLINE 3:187 great tribulation among men, and it shall set all things wrong,
+SIBYLLINE 3:188 and cut everything short, and fill everything with evils,
+SIBYLLINE 3:189 through covetousness the corrupter of life, and ill-gotten wealth,
+SIBYLLINE 3:190 in many lands and especially in Macedonia.
+SIBYLLINE 3:191 And it shall stir up hatred, and they shall show all manner of guile,
+SIBYLLINE 3:192 until the seventh reign when there shall reign
+SIBYLLINE 3:193 over Egypt a king, who shall be of Greek origin.
+SIBYLLINE 3:194 And then the nation of the Mighty God shall be again powerful,
+SIBYLLINE 3:195 that nation which shall be to all mortals the guide of life.
+SIBYLLINE 3:196 But why has God put this too into my mind to say
+SIBYLLINE 3:197 what shall be the first evil and the next one and the last which is to fall
+SIBYLLINE 3:198 on all men, and what shall be the beginning of these?
+SIBYLLINE 3:199 First of all God shall inflict evil on the Titans,
+SIBYLLINE 3:200 for they shall suffer vengeance at the hands of the sons of the mighty Cronos,
+SIBYLLINE 3:201 because they bound Cronos and the honoured mother.
+SIBYLLINE 3:202 Then, secondly, the Greeks shall have tyrannies and haughty
+SIBYLLINE 3:203 kings, overweening and unchaste,
+SIBYLLINE 3:204 adulterous and evil in every way, and no longer shall mortals have
+SIBYLLINE 3:205 rest from war. And the terrible Phrygians shall perish,
+SIBYLLINE 3:206 all of them, and evil shall be upon Troy on that day.
+SIBYLLINE 3:207 Then to the Persians and Assyrians evil shall come,
+SIBYLLINE 3:208 and to the whole of Egypt, and to Libya and the Ethiopians,
+SIBYLLINE 3:209 and the Carians and Pamphylians an evil hard to remove,
+SIBYLLINE 3:210 and to all men. Why, then, do I detail each severally?
+SIBYLLINE 3:211 But when the first have reached their end, straightway then shall
+SIBYLLINE 3:212 be a second series upon men. But now I will proclaim this first of all.
+SIBYLLINE 3:213 Evil shall come to the godly men, who dwell around the great temple
+SIBYLLINE 3:214 of Solomon, and who are the descendants of righteous
+SIBYLLINE 3:215 men. Yet of these also I will proclaim
+SIBYLLINE 3:216 the family and kindred of their fathers and the people of all,
+SIBYLLINE 3:217 everything expressly will I proclaim, O mortal of cunning wiles and crafty mind.
+SIBYLLINE 3:218 There is a city (Camarina) down in the land of Ur of the Chaldees,
+SIBYLLINE 3:219 from which comes a race of most righteous men,
+SIBYLLINE 3:220 who ever give themselves up to sound counsel and fair deeds.
+SIBYLLINE 3:221 For they search not out the circling course of the sun or the moon,
+SIBYLLINE 3:222 nor monstrosities beneath the earth,
+SIBYLLINE 3:223 nor the depth of Ocean's shimmering sea,
+SIBYLLINE 3:224 nor portents of sneezes, and birds of augurers,
+SIBYLLINE 3:225 nor wizards, nor magicians, nor enchanters,
+SIBYLLINE 3:226 nor the deceits of ventriloquists' foolish words,
+SIBYLLINE 3:227 nor do they study the predictions of Chaldaean astrology,
+SIBYLLINE 3:228 nor do they astronomize: for all these things are in their nature prone to deceive,
+SIBYLLINE 3:229 such things as witless men are searching out day by day,
+SIBYLLINE 3:230 exercising their souls for a work of no profit.
+SIBYLLINE 3:231 Yes, and they have taught deceits to ill-starred men,
+SIBYLLINE 3:232 from which come many evils to mortals on the earth,
+SIBYLLINE 3:233 so that they are led astray from good paths and righteous acts.
+SIBYLLINE 3:234 But these diligently practise justice and virtue,
+SIBYLLINE 3:235 and not covetousness, which is the source of myriad ills
+SIBYLLINE 3:236 to mortal men, of war and desperate famine.
+SIBYLLINE 3:237 But they have just measures in country and city,
+SIBYLLINE 3:238 nor do they carry out night robberies one against another,
+SIBYLLINE 3:239 nor do they drive off herds of oxen and sheep and goats,
+SIBYLLINE 3:240 nor does a neighbour remove his neighbour's landmarks,
+SIBYLLINE 3:241 nor does a man of much wealth vex his lesser brother,
+SIBYLLINE 3:242 nor does anyone afflict widows but rather assists them,
+SIBYLLINE 3:243 ever ready to supply them with corn and wine and oil.
+SIBYLLINE 3:244 And always the wealthy man among the people sends a portion of his harvest to those who have nothing,
+SIBYLLINE 3:245 but are in want,
+SIBYLLINE 3:246 fulfilling the command of the Mighty God, the ever abiding strain:
+SIBYLLINE 3:247 for Heaven has wrought the earth for all alike.
+SIBYLLINE 3:248 But when the people of twelve tribes with their God-sent leaders
+SIBYLLINE 3:249 shall leave Egypt and pursue their road,
+SIBYLLINE 3:250 journeying with a fiery pillar in the night-time,
+SIBYLLINE 3:251 and in a pillar of cloud whensoever the dawn leads on day,
+SIBYLLINE 3:252 over them He shall set up as leader the mighty man
+SIBYLLINE 3:253 Moses, whom the princess found and took home from a marsh,
+SIBYLLINE 3:254 and bringing up called her son. But when he came,
+SIBYLLINE 3:255 leading the people whom God was bringing from Egypt
+SIBYLLINE 3:256 to Mount Sina, then God gave them the law forth from heaven,
+SIBYLLINE 3:257 writing all its ordinances on two tables,
+SIBYLLINE 3:258 and commanded to keep them and if so be any disobeyed,
+SIBYLLINE 3:259 he should pay the penalty, either according to law or by mortals' hands,
+SIBYLLINE 3:260 or if he escaped mortal men, he should perish by divine justice.
+SIBYLLINE 3:263 To them alone does the fruitful field yield its fruit
+SIBYLLINE 3:264 up to an hundred fold from one, and the measures of God are yielded.
+SIBYLLINE 3:265 But they too shall have evil, neither shall they escape
+SIBYLLINE 3:266 pestilence. Yea, and thou too shalt leave thy lovely shrine
+SIBYLLINE 3:267 and flee, since it is thy fate to leave thine holy soil.
+SIBYLLINE 3:268 And thou shalt be carried to the Assyrians, and shalt see thine infant children
+SIBYLLINE 3:269 enslaved to hostile men,
+SIBYLLINE 3:270 and thy wives: and all thy livelihood and wealth shall perish.
+SIBYLLINE 3:271 And every land shall be full of thee and every sea:
+SIBYLLINE 3:272 and every one shall be incensed at thy customs.
+SIBYLLINE 3:273 And the whole land shall be empty of thee: and the fenced altar,
+SIBYLLINE 3:274 and the temple of the Mighty God and the long walls
+SIBYLLINE 3:275 shall all fall to the ground, because thou didst not obey in thy mind
+SIBYLLINE 3:276 the holy law of the Immortal God, but wentest astray,
+SIBYLLINE 3:277 and didst serve miserable idols, and didst not fear
+SIBYLLINE 3:278 the Immortal Father of gods and of all men,
+SIBYLLINE 3:279 nor wouldst honour Him, but didst honour the idols of mortal men.
+SIBYLLINE 3:280 Therefore for seven decades of times thy fruitful land
+SIBYLLINE 3:281 shall all be empty of thee and (so shall) thy wondrous shrine.
+SIBYLLINE 3:282 But there awaits thee good at the end and exceeding great glory,
+SIBYLLINE 3:283 as the Immortal God has ordained for thee. But do thou tarry,
+SIBYLLINE 3:284 trusting in the holy laws of the Mighty God,
+SIBYLLINE 3:285 when bowing thy knee thou prayest toward the light of dawn.
+SIBYLLINE 3:286 And then the God of heaven shall send a king,
+SIBYLLINE 3:287 and shall judge each man with blood and flame of fire.
+SIBYLLINE 3:288 There is a royal tribe, whose family shall
+SIBYLLINE 3:289 never stumble: and this in the circuit of times
+SIBYLLINE 3:290 shall have dominion and shall begin to raise up a new shrine of God.
+SIBYLLINE 3:291 And all the kings of the Persians shall succour it
+SIBYLLINE 3:292 with gold and brass and well wrought iron.
+SIBYLLINE 3:293 For God Himself shall give a holy dream by night.
+SIBYLLINE 3:294 And then the Temple shall be again as it was before.
+SIBYLLINE 3:295 Then indeed my spirit ceased its God-sent strain,
+SIBYLLINE 3:296 and I besought the Great Father to ease me from my spell.
+SIBYLLINE 3:297 And again the word of the Great God fluttered in my breast,
+SIBYLLINE 3:298 and bade me prophesy of each several
+SIBYLLINE 3:299 land and to put in the minds of the kings that which is to be.
+SIBYLLINE 3:300 And this first God put it in my mind to say,
+SIBYLLINE 3:301 how many grievous woes the Eternal has devised for Babylon,
+SIBYLLINE 3:302 because it sacked His great temple.
+SIBYLLINE 3:303 Woe unto thee Babylon and race of Assyrian men, a rushing destruction is coming one day upon the whole land of the sinners,
+SIBYLLINE 3:305 and a crash shall destroy the whole country of men,
+SIBYLLINE 3:306 even the scourge of the Mighty God †the inspirer of my strains†.
+SIBYLLINE 3:307 For from the air from above there shall come to thee Babylon
+SIBYLLINE 3:308 (yea from heaven there shall come down to thee from the Holy Place)
+SIBYLLINE 3:309 and to the children of wrath eternal perdition.
+SIBYLLINE 3:310 And then thou shalt be as thou wast before as though thou hadst not been born.
+SIBYLLINE 3:311 And then thou shalt be surfeited with blood, as formerly thou thyself
+SIBYLLINE 3:312 didst spill the blood of good men and just,
+SIBYLLINE 3:313 whose blood even now cries unto the farthest heaven.
+SIBYLLINE 3:314 Then shall come home to thee, O Egypt, a mighty plague
+SIBYLLINE 3:315 and dread, which thou didst never expect to come to thee.
+SIBYLLINE 3:316 †For a sword shall go through the midst of thee†,
+SIBYLLINE 3:317 and confusion and death and famine shall last
+SIBYLLINE 3:318 to the seventh generation of kings, and then thou shalt cease.
+SIBYLLINE 3:319 Woe unto thee, land of Gog and Magog that art in the midst of
+SIBYLLINE 3:320 the rivers of Ethiopia; what an outpouring of blood shalt thou receive,
+SIBYLLINE 3:321 and thou shalt be called among men the habitation of judgement,
+SIBYLLINE 3:322 and the drenched earth shall drink thy life blood.
+SIBYLLINE 3:323 Woe unto thee, Libya: woe to the sea and land!
+SIBYLLINE 3:324 Ye daughters of the West to what a bitter day shall ye come:
+SIBYLLINE 3:325 yea come pursued by a grievous struggle,
+SIBYLLINE 3:326 dreadful and grievous: a dreadful judgement shall there be again.
+SIBYLLINE 3:327 And perforce ye shall all come to perdition
+SIBYLLINE 3:328 forasmuch as ye utterly destroyed the great House of the Eternal,
+SIBYLLINE 3:329 and ground it fearfully with iron teeth.
+SIBYLLINE 3:330 Therefore thou shalt see thy land full of dead bodies,
+SIBYLLINE 3:331 some from war and all assaults of the devil,
+SIBYLLINE 3:332 by famine and pestilence, and by savage-hearted foes.
+SIBYLLINE 3:333 And all thy land shall be empty of thee, and thy cities deserts.
+SIBYLLINE 3:334 In the west a star shall shine, which they shall call a comet,
+SIBYLLINE 3:335 a messenger to men of the sword, famine, and death,
+SIBYLLINE 3:336 and the †destruction† of ruling men and great notables.
+SIBYLLINE 3:337 Again there shall be very great signs among men:
+SIBYLLINE 3:338 for deep eddying Tanais shall leave the Maeotic sea,
+SIBYLLINE 3:339 and down the deep bed a fertile furrow shall be drawn,
+SIBYLLINE 3:340 and the vast stream shall bend its neck.
+SIBYLLINE 3:341 Chasms there shall be and yawning gulfs: and many cities
+SIBYLLINE 3:342 shall fall with all their people: in Asia's land lassus,
+SIBYLLINE 3:343 Cebren, Pandonia, Colophon, Ephesus, Nicaea,
+SIBYLLINE 3:344 Antioch, Cyagra, Sinope, Smyrna, Murine,
+SIBYLLINE 3:345 Gaza rich in wealth, Hierapolis, Astypalaea,
+SIBYLLINE 3:346 and of Europe famous Tanagra, royal Meropea,
+SIBYLLINE 3:347 Antigone, Magnesia, and divine Mycenae.
+SIBYLLINE 3:348 Know then that the baleful race of Egypt is nigh its doom,
+SIBYLLINE 3:349 and then to the Magnesians the year that is past shall be better.
+SIBYLLINE 3:350 For all the wealth that Rome received from tributary Asia,
+SIBYLLINE 3:351 threefold as much shall Asia receive back again
+SIBYLLINE 3:352 from Rome, and shall repay to her her hideous violence.
+SIBYLLINE 3:353 And for all those children of Asia who served Italian homes,
+SIBYLLINE 3:354 Italians to twenty-fold shall live in bondage and penury in Asia,
+SIBYLLINE 3:355 and shall pay back their debt ten thousand-fold.
+SIBYLLINE 3:356 O Rome, pampered golden offspring of Latium!
+SIBYLLINE 3:357 thou virgin oft intoxicated by thy many suitors in marriage,
+SIBYLLINE 3:358 as a slave-girl shalt thou be wedded without ceremony,
+SIBYLLINE 3:359 and ofttimes shall thy mistress shear thy luxuriant locks,
+SIBYLLINE 3:360 and passing sentence on thee shall cast thee from heaven to earth,
+SIBYLLINE 3:361 and shall lift thee up again from earth to heaven,
+SIBYLLINE 3:362 because men held to a bad and lawless life.
+SIBYLLINE 3:363 Samos too shall be sand, Delos shall vanish
+SIBYLLINE 3:364 and Rome become a street: and all the oracles are being fulfilled.
+SIBYLLINE 3:365 Of perishing Smyrna there shall be no account. Outlaw shall she be,
+SIBYLLINE 3:366 but with evil counsels and the villainy of her leaders.
+SIBYLLINE 3:367 But tranquil peace shall make its way to the land of Asia.
+SIBYLLINE 3:368 And Europe shall then be happy, the air salubrious,
+SIBYLLINE 3:369 year after year bracing and free from storms and free from hail,
+SIBYLLINE 3:370 producing everything, birds and creeping creatures of the earth.
+SIBYLLINE 3:371 Thrice happy who shall live unto that time, man
+SIBYLLINE 3:372 or woman: *happy he whose life is as among country folk*.
+SIBYLLINE 3:373 For good law shall come in its fullness from the starry heaven
+SIBYLLINE 3:374 upon men, and good justice, and with it
+SIBYLLINE 3:375 the best of all gifts to men, sober concord,
+SIBYLLINE 3:376 and affection, faithfulness, friendship from strangers and fellow-citizens too.
+SIBYLLINE 3:377 And lawlessness, murmuring, envy, wrath, and folly
+SIBYLLINE 3:378 shall flee from men: penury, too, shall flee, and distress,
+SIBYLLINE 3:379 and murder, and destructive strifes, and baleful feuds,
+SIBYLLINE 3:380 and thefts by night and every evil in those days.
+SIBYLLINE 3:381 But Macedonia shall bring forth a grievous calamity for Asia,
+SIBYLLINE 3:382 and for Europe there shall shoot up a desperate woe,
+SIBYLLINE 3:383 from the race of the son of Cronos, a family of bastards and slaves.
+SIBYLLINE 3:384 This shall subdue even the fortified city of Babylon,
+SIBYLLINE 3:385 and after being called mistress of every land on which the sun looks,
+SIBYLLINE 3:386 shall perish with miserable fate,
+SIBYLLINE 3:387 keeping but a name among its far-wandering sons of a later age.
+SIBYLLINE 3:388 One day there shall come unexpectedly to Asia's wealthy land
+SIBYLLINE 3:389 a man clad with a purple cloak upon his shoulders,
+SIBYLLINE 3:390 savage, a stranger from justice, fiery: for he hath exalted himself
+SIBYLLINE 3:391 even against the thunder, a mortal as he is. And all Asia shall have an evil yoke,
+SIBYLLINE 3:392 and the drenched earth shall drink large draughts of blood.
+SIBYLLINE 3:393 But even so Hades shall attend him utterly destroyed.
+SIBYLLINE 3:394 By the race of those whose family he wishes to destroy
+SIBYLLINE 3:395 by them shall his own family be destroyed.
+SIBYLLINE 3:396 Yet after leaving one root, which the Destroyer shall cut off,
+SIBYLLINE 3:397 he shall put forth a side-shoot of ten horns.
+SIBYLLINE 3:398 He shall cut down the warrior parent of the purple race,
+SIBYLLINE 3:399 †and he himself at the hand of his grandsons shall perish in a like fate of war†:
+SIBYLLINE 3:400 and then a parasite horn shall have dominion.
+SIBYLLINE 3:401 Then fertile Phrygia shall have a sign
+SIBYLLINE 3:402 when in the land of Rhea an accursed race, a perennial branch
+SIBYLLINE 3:403 vigorous with roots that feel no thirst,
+SIBYLLINE 3:404 disappears stock and all in one night,
+SIBYLLINE 3:405 with men and all in the city of the earth-shaking Thunderer,
+SIBYLLINE 3:406 which in time to come they shall call from that event Dorylaeum
+SIBYLLINE 3:407 in ancient dark Phrygia, the land of many tears.
+SIBYLLINE 3:408 That time goes by the name of the Earth-shaking time.
+SIBYLLINE 3:409 It shall shatter the recesses of the earth and pull down the walls,
+SIBYLLINE 3:410 and signs shall spring forth which are the beginning not of good but of evil.
+SIBYLLINE 3:411 It shall have kings expert in the war of every tribe,
+SIBYLLINE 3:412 *wily indigenous descendants of Aeneas, an aboriginal race*.
+SIBYLLINE 3:413 But in after times thou shalt be a prey to thy lovers.
+SIBYLLINE 3:414 Ilium, I pity thee: for in Sparta an avenging fury
+SIBYLLINE 3:415 shall put forth a shoot exceeding fair, ever famed and noble,
+SIBYLLINE 3:416 leaving the far-spread sea of Asia and Europe.
+SIBYLLINE 3:417 But to thee above all it shall bring lamentations and labours and groanings,
+SIBYLLINE 3:418 and set them down; yet to future generations thy fame shall never wax old.
+SIBYLLINE 3:419 Then again there shall be an aged wight false in writing,
+SIBYLLINE 3:420 and false in birthplace: and the light in his eyes shall set.
+SIBYLLINE 3:421 Yet he shall have much wit, and a verse fitted to his thoughts
+SIBYLLINE 3:422 blended under two names. Chian shall he call
+SIBYLLINE 3:423 himself, and he shall write the story of Ilium, not truthfully indeed,
+SIBYLLINE 3:424 but with poetic skill; for he shall gain possession of my verses and measures.
+SIBYLLINE 3:425 He first shall unfold my books with his hands:
+SIBYLLINE 3:426 and then right well shall he deck out the helmed men of war,
+SIBYLLINE 3:427 Hector Priam's son and Achilles, offspring of Peleus,
+SIBYLLINE 3:428 and all the rest who cared for doughty deeds.
+SIBYLLINE 3:429 Yea and he shall make gods stand by the warriors' side
+SIBYLLINE 3:430 leading astray in every way the mortals of empty head.
+SIBYLLINE 3:431 Their widespread glory rather will it be to have died
+SIBYLLINE 3:432 in Ilium: but he himself shall receive his recompense.
+SIBYLLINE 3:433 To Lycia too the race of Locros shall bring forth many evils.
+SIBYLLINE 3:434 Chalcedon, to whose lot has fallen the passage of the narrow sea,
+SIBYLLINE 3:435 to thee too shalt the scion of Ætolia come and work ruin.
+SIBYLLINE 3:436 Cyzicus, from thee the sea shall rend away thy ponderous wealth.
+SIBYLLINE 3:437 *And thou, Byzantium, one day wilt look on Ares' shield*,
+SIBYLLINE 3:438 and then thou shalt receive groanings and seas of blood.
+SIBYLLINE 3:439 Thou too, Krasos, lofty mountain of Lycia, from a rock
+SIBYLLINE 3:440 opening in chasms from thy peak water shall bubble forth,
+SIBYLLINE 3:441 until it cause even Patara's prophetic wonders to cease.
+SIBYLLINE 3:442 O Cyzicus, thou that dwellest in vine-growing Propontis,
+SIBYLLINE 3:443 the crested wave of Rhyndacus shall thunder round about thee.
+SIBYLLINE 3:444 And thou, Rhodes, shalt for a long time escape slavery,
+SIBYLLINE 3:445 thou daughter of the day, and great shall be thy wealth in later times,
+SIBYLLINE 3:446 and on the sea thou shalt have strength pre-eminent over others.
+SIBYLLINE 3:447 But in the end thou shalt be a prey to thy lovers
+SIBYLLINE 3:448 with thy beauty and thy wealth: a grievous yoke shalt thou put upon thy neck.
+SIBYLLINE 3:449 Furthermore, a Lydian earthquake shall lay Persia in ruins,
+SIBYLLINE 3:450 bringing most direful woes on Europe and Asia.
+SIBYLLINE 3:451 †The Sidonians' baleful king, and the war of others
+SIBYLLINE 3:452 shall bring baleful destruction to the sea-faring Samians.†
+SIBYLLINE 3:453 With the blood of perishing men the plain shall bubble to the sea: and wives with bright-robed girls
+SIBYLLINE 3:455 shall shout aloud for their own hideous violence,
+SIBYLLINE 3:456 some for their bridegrooms, some for their perishing sons.
+SIBYLLINE 3:457 The token of Cyprus: an earthquake shall destroy its ravines,
+SIBYLLINE 3:458 and Hades at one fell swoop shall possess himself of many souls.
+SIBYLLINE 3:459 Trallis, neighbour to Ephesus, shall shake down with an earthquake
+SIBYLLINE 3:460 its well-built walls and people of stout-hearted men.
+SIBYLLINE 3:461 And the earth shall be drenched by boiling water,
+SIBYLLINE 3:462 and the stupefied earth shall drink in mist as well: and there shall be an odour of sulphur.
+SIBYLLINE 3:463 Samos too at that time shall build a royal mansion.
+SIBYLLINE 3:464 Italy, to thee no foreign war shall come,
+SIBYLLINE 3:465 but a people of thy blood shall destroy thee,
+SIBYLLINE 3:466 shameless one, with many woes, stalwart as thou art and much renowned.
+SIBYLLINE 3:467 And thou, stretched by thine own warm ashes,
+SIBYLLINE 3:468 †careless of thy children's future, shalt slay thyself,†
+SIBYLLINE 3:469 and thou shalt be not the mother of heroes but the nurse of beasts.
+SIBYLLINE 3:470 But when from Italy a destroyer shall come,
+SIBYLLINE 3:471 then Laodicea,
+SIBYLLINE 3:472 thou fair city of the Carians beside the wondrous waters of Lycus, thou shalt be dashed headlong,
+SIBYLLINE 3:473 and be silent after bemoaning thy much-vaunted parent.
+SIBYLLINE 3:474 The Thracian Crobuzi shall rise throughout Haemus.
+SIBYLLINE 3:475 On the Campanians there falls chattering of teeth, by reason of the city-wasting famine,
+SIBYLLINE 3:476 and they shall bewail their long-lived ancestor.
+SIBYLLINE 3:477 Cyrnos and Sardo, by the great storm eddies
+SIBYLLINE 3:478 and the lashes of the Holy God through the depths of the sea,
+SIBYLLINE 3:479 shall sink beneath the wave with their sea-faring children.
+SIBYLLINE 3:480 Alas for all the maids that Death shall wed,
+SIBYLLINE 3:481 and the lads whom the deep shall attend unanealed.
+SIBYLLINE 3:482 Alas for the infant children floating on the sea, and the stores of wealth.
+SIBYLLINE 3:483 The happy Mysian land shall suddenly produce a royal race.
+SIBYLLINE 3:484 But not for long shall Carthage †truly† be.
+SIBYLLINE 3:485 And the Galatians shall have a miserable and piteous fate.
+SIBYLLINE 3:486 To Tenedos too there shall come a final unequalled evil.
+SIBYLLINE 3:487 And brazen Sicyon and thou, Corinth, too
+SIBYLLINE 3:488 †shalt resound with howls for all and Aulis shall shout in equal measure†.
+SIBYLLINE 3:489 Then when my spirit ceased its inspired strain,
+SIBYLLINE 3:490 again the oracle of Mighty God stirred within my breast,
+SIBYLLINE 3:491 and bade me prophesy of several lands.
+SIBYLLINE 3:492 Woe to the race of Phoenicians, men and women,
+SIBYLLINE 3:493 and to all their sea-coast cities: not one of you,
+SIBYLLINE 3:494 shall come to the light of the sun in that light that is common to all.
+SIBYLLINE 3:495 Nor shall there be any more any numbering of thy life nor tribe to thee,
+SIBYLLINE 3:496 because of thine unrighteous tongue and thy lawless and unclean life
+SIBYLLINE 3:497 which all have led, opening their mouth for uncleanness,
+SIBYLLINE 3:498 and because they covenanted with monstrous words, false and unjust,
+SIBYLLINE 3:499 and stood before God the Great King,
+SIBYLLINE 3:500 and opened with falsehood their filthy mouth. Therefore shall he
+SIBYLLINE 3:501 marvellously bring them low with His scourges more than any
+SIBYLLINE 3:502 land, and God shall send on them a bitter fate,
+SIBYLLINE 3:503 burning their cities from the ground and their many foundations.
+SIBYLLINE 3:504 Woe to thee, much-vexed Crete. To thee shall come a scourge
+SIBYLLINE 3:505 and a dread eternal destruction. And all the earth shall see thee once more wreathed in smoke,
+SIBYLLINE 3:507 and fire shall never leave thee but thou shalt burn.
+SIBYLLINE 3:508 Woe unto thee, Thrace: how shalt thou come to the yoke of bondage:
+SIBYLLINE 3:509 when Galatians mingled with the sons of Dardanus
+SIBYLLINE 3:510 swoop on to ravage Hellas, then shall be thine evil day,
+SIBYLLINE 3:511 and to a strange land thou shalt give (thine own) and receive nought.
+SIBYLLINE 3:512 †Woe unto thee, Gog and Magog, and to all the several tribes,
+SIBYLLINE 3:513 Marsians and Dacians†, how many evils fate brings near to you:
+SIBYLLINE 3:514 (many, too), to the sons of the Lycians, Mysians and Phrygians.
+SIBYLLINE 3:515 And many tribes of the Pamphylians and Lydians shall fall,
+SIBYLLINE 3:516 of Moors and Ethiopians and nations of barbarous speech,
+SIBYLLINE 3:517 Cappadocians and Arabians. But why should I proclaim the fate of each severally?
+SIBYLLINE 3:518 for upon all nations who dwell on the earth
+SIBYLLINE 3:519 the Most High shall send a grievous scourge.
+SIBYLLINE 3:520 But whensoever a numerous barbarian race shall fall upon the Greeks,
+SIBYLLINE 3:521 it shall destroy many heads of picked men,
+SIBYLLINE 3:522 and many of men's fat flocks shall they ravish,
+SIBYLLINE 3:523 and herds of horses and mules and lowing oxen.
+SIBYLLINE 3:524 And well-built houses shall they lawlessly burn with fire.
+SIBYLLINE 3:525 And many miserable wights shall they carry by force as slaves to another land,
+SIBYLLINE 3:526 children and tender deep-girdled women,
+SIBYLLINE 3:527 snatched from their chambers and with delicate feet falling forward.
+SIBYLLINE 3:528 They shall see them in bonds at the hand of strange-tongued foes
+SIBYLLINE 3:529 suffering every horror of outrage. And they shall have
+SIBYLLINE 3:530 no man to lend them but a little aid in war and to succour their lives.
+SIBYLLINE 3:531 They shall see the foe reaping the enjoyment of their own possessions and of all their wealth,
+SIBYLLINE 3:532 and trembling shall be underneath their knees.
+SIBYLLINE 3:533 An hundred shall flee and one shall slay them all:
+SIBYLLINE 3:534 and five shall rout a heavy squadron; and they, thrown one against another
+SIBYLLINE 3:535 in shameful confusion by the dread din of battle,
+SIBYLLINE 3:536 shall bring exultation to the foe but to Greeks mourning.
+SIBYLLINE 3:537 Then all Hellas shall lie under the yoke of slavery,
+SIBYLLINE 3:538 and war and pestilence shall come upon all mankind at once,
+SIBYLLINE 3:539 and God shall make the great heaven above brazen,
+SIBYLLINE 3:540 and drought over the whole earth, and it of iron.
+SIBYLLINE 3:541 Then all mankind shall grievously lament
+SIBYLLINE 3:542 no sowing and no ploughing: and fire upon earth
+SIBYLLINE 3:543 shall He send down column upon column, who created heaven and earth:
+SIBYLLINE 3:544 and of all mankind the third part shall be destroyed.
+SIBYLLINE 3:545 Hellas, why dost thou put thy trust in governors,
+SIBYLLINE 3:546 mortal men who are powerless to escape the consummation of death?
+SIBYLLINE 3:547 With what view dost thou proffer vain gifts to the dead
+SIBYLLINE 3:548 and sacrifice to idols? Who has put error in thine heart,
+SIBYLLINE 3:549 that thou shouldst perform these rites and forsake the face of Mighty God?
+SIBYLLINE 3:550 Reverence the name of the Father of all and forget him not.
+SIBYLLINE 3:551 There are a thousand years and five hundred more,
+SIBYLLINE 3:552 since the reign of the haughty kings
+SIBYLLINE 3:553 of the Greeks who were the pioneers of evils to mankind,
+SIBYLLINE 3:554 holding fast to many idols of defunct gods,
+SIBYLLINE 3:555 whereby ye have been taught to think vain things.
+SIBYLLINE 3:556 But when the wrath of the great God shall be upon you,
+SIBYLLINE 3:557 then shall ye know the face of the great God.
+SIBYLLINE 3:558 And every soul of men with deep groans,
+SIBYLLINE 3:559 upraising their hands straight to the broad heaven,
+SIBYLLINE 3:560 shall begin to call to his succour the Mighty king,
+SIBYLLINE 3:561 and to seek who shall come as a deliverer from the mighty wrath.
+SIBYLLINE 3:562 But come and learn this and store it in thy mind,
+SIBYLLINE 3:563 how many shall be the woes of the circling years. [For not even if thou shouldst offer up hecatombs of sacrifices],
+SIBYLLINE 3:564 as many as Hellas offered of old, of kine and bellowing bulls,
+SIBYLLINE 3:565 bringing whole burnt sacrifices to the temple of the Mighty God,
+SIBYLLINE 3:566 not even so wilt thou escape from jarring war and panic
+SIBYLLINE 3:567 and pestilence, and the yoke of bondage again.
+SIBYLLINE 3:568 But so long the race of godless men shall exist,
+SIBYLLINE 3:569 until the day of fate reaches its appointed end.
+SIBYLLINE 3:570 Ye shall not sacrifice to God until all these things come to pass.
+SIBYLLINE 3:571 Whatsoever the one God purposes fails not of its accomplishment.
+SIBYLLINE 3:572 For that all things be accomplished the stress of necessity will insist.
+SIBYLLINE 3:573 There shall be thereafter a holy race of God-fearing men,
+SIBYLLINE 3:574 adhering to the counsels and the mind of the Most High:
+SIBYLLINE 3:575 who pay full honour to the temple of the mighty God,
+SIBYLLINE 3:576 with drink offerings and fat offerings and sacred hecatombs,
+SIBYLLINE 3:577 with sacrifices of lusty bulls and unblemished rams,
+SIBYLLINE 3:578 and piously offer as whole burnt sacrifices rich flocks of firstling sheep and lambs upon the great altar.
+SIBYLLINE 3:580 And in righteousness possessing the law of the Most High,
+SIBYLLINE 3:581 they shall dwell happily in their cities and rich fields,
+SIBYLLINE 3:582 themselves as prophets exalted by the Immortal One,
+SIBYLLINE 3:583 and bringing great joy to all mortals.
+SIBYLLINE 3:584 For to them alone the Mighty God has given discreet counsel,
+SIBYLLINE 3:585 and faith and an excellent understanding in their hearts:
+SIBYLLINE 3:586 in that they give not themselves to vain deceits, nor honour the works of men's hands,
+SIBYLLINE 3:587 of gold and brass, silver or ivory,
+SIBYLLINE 3:588 idols of dead gods of wood and stone,
+SIBYLLINE 3:589 idols of clay vermilion painted, pictured likenesses of beasts,
+SIBYLLINE 3:590 such things as men with minds void of counsel do honour.
+SIBYLLINE 3:591 But they instead raise heavenwards holy arms,
+SIBYLLINE 3:592 rising early from their bed and ever cleansing their flesh
+SIBYLLINE 3:593 with water, and they honour Him alone who reigns for ever,
+SIBYLLINE 3:594 the Eternal, and after him their parents: and more than any
+SIBYLLINE 3:595 men they are mindful of the purity of marriage.
+SIBYLLINE 3:596 Nor do they hold unholy intercourse with boys,
+SIBYLLINE 3:597 as do the Phoenicians, Egyptians, and Latins,
+SIBYLLINE 3:598 and spacious Hellas, and many nations of other men,
+SIBYLLINE 3:599 Persians and Galatians and all Asia, transgressing
+SIBYLLINE 3:600 the holy law of the immortal God which he ordained.
+SIBYLLINE 3:601 For which cause the Eternal shall impose on all men
+SIBYLLINE 3:602 retribution and famine and woes and groans,
+SIBYLLINE 3:603 war, too, and pestilence and fearful calamities;
+SIBYLLINE 3:604 because they would not honour in holiness the eternal Father of all men,
+SIBYLLINE 3:605 but reverenced and honoured idols
+SIBYLLINE 3:606 made by men's hands, which men themselves shall cast
+SIBYLLINE 3:607 into the crannies of rocks and hide in shame,
+SIBYLLINE 3:608 whensoever a youthful king of Egypt, seventh in line,
+SIBYLLINE 3:609 of his own land reckoned from the Greeks shall reign over
+SIBYLLINE 3:610 an empire, over which the doughty Macedonians shall reign;
+SIBYLLINE 3:611 and there comes from Asia a mighty king, a fiery eagle,
+SIBYLLINE 3:612 who shall darken every land with foot and horse,
+SIBYLLINE 3:613 and shall break up everything and fill everything with miseries:
+SIBYLLINE 3:614 he shall cast down the kingdom of Egypt, and taking all
+SIBYLLINE 3:615 its wealth, shall ride upon the broad surface of the sea.
+SIBYLLINE 3:616 And then at length to God the great King, the Eternal,
+SIBYLLINE 3:617 they shall bend the white knee upon the fruitful earth,
+SIBYLLINE 3:618 and the works of men's hand shall all fall into the flame of fire.
+SIBYLLINE 3:619 And then God shall give great joy to men.
+SIBYLLINE 3:620 For the earth and the trees and the innumerable flocks of sheep,
+SIBYLLINE 3:621 shall give their true fruit to mankind,
+SIBYLLINE 3:622 of wine and sweet honey and white milk
+SIBYLLINE 3:623 and corn which is to men the most excellent gift of all.
+SIBYLLINE 3:624 But thou, O man of wiles, tarry not with hesitation,
+SIBYLLINE 3:625 but turning round again make intercession to God.
+SIBYLLINE 3:626 Sacrifice to God hundreds of bulls and firstling lambs
+SIBYLLINE 3:627 and of goats in the circling seasons.
+SIBYLLINE 3:628 Yea, make intercession to Him, the Immortal God, if perchance He may have mercy upon thee.
+SIBYLLINE 3:629 For He alone is God, and there is none beside.
+SIBYLLINE 3:630 Honour righteousness and oppress no man:
+SIBYLLINE 3:631 for these are the commands of the Eternal to wretched mortals.
+SIBYLLINE 3:632 But do thou beware of the wrath of the mighty God,
+SIBYLLINE 3:633 whenever the consummation of pestilence comes upon all mortals,
+SIBYLLINE 3:634 and, overthrown, they meet with a terrible retribution
+SIBYLLINE 3:635 and king captures king and takes his land,
+SIBYLLINE 3:636 and nations ravage nations and potentates people,
+SIBYLLINE 3:637 and rulers all flee to another land,
+SIBYLLINE 3:638 and the land is changed in men and a barbarian empire
+SIBYLLINE 3:639 ravages Hellas, and drains the rich land
+SIBYLLINE 3:640 of its wealth, and men come face to face in strife
+SIBYLLINE 3:641 for the sake of gold and silver,
+SIBYLLINE 3:642 (the love of money shall be the shepherd of evils to many)
+SIBYLLINE 3:643 in a foreign land. And all shall be unburied,
+SIBYLLINE 3:644 and vultures and savage beasts of the earth
+SIBYLLINE 3:645 shall devour the flesh of some. And when all these things are fulfilled,
+SIBYLLINE 3:646 the giant earth shall devour the relics of the dead.
+SIBYLLINE 3:647 And it shall all be unsown and unploughed,
+SIBYLLINE 3:648 proclaiming in its misery the corruption of myriads of men.
+SIBYLLINE 3:649 And then for many spaces of time in circling years [men shall gather and burn in their houses]
+SIBYLLINE 3:650 targes and shields and javelins and divers kinds of weapons.
+SIBYLLINE 3:651 Nor shall wood be cut from the thicket to kindle fire.
+SIBYLLINE 3:652 And then from the sunrise God shall send a king,
+SIBYLLINE 3:653 who shall give every land relief from the bane of war:
+SIBYLLINE 3:654 some he shall slay and to others he shall consecrate faithful vows.
+SIBYLLINE 3:655 Nor shall he do all these things by his own will,
+SIBYLLINE 3:656 but in obedience to the good ordinances of the mighty God.
+SIBYLLINE 3:657 And again the people of the mighty God shall be laden with excellent wealth,
+SIBYLLINE 3:658 with gold and silver and purple adornment.
+SIBYLLINE 3:659 The land shall bear her increase, and the sea
+SIBYLLINE 3:660 shall be full of good things. And kings shall begin to be weary
+SIBYLLINE 3:661 of repelling evil one against another with wrath.
+SIBYLLINE 3:662 Envy is no good thing for miserable mortals.
+SIBYLLINE 3:663 But again the kings of the nations shall throw themselves against this land
+SIBYLLINE 3:664 in troops, bringing retribution on themselves.
+SIBYLLINE 3:665 For the shrine of the mighty God and the noblest men
+SIBYLLINE 3:666 they shall seek to ravage whensoever they come to the land.
+SIBYLLINE 3:667 In a ring round the city the accursed kings shall place
+SIBYLLINE 3:668 each one his throne with his infidel people by him.
+SIBYLLINE 3:669 And then with a mighty voice God shall speak unto all
+SIBYLLINE 3:670 the undisciplined empty-minded people, and -judgement shall come upon them
+SIBYLLINE 3:671 from the mighty God, and all shall perish
+SIBYLLINE 3:672 at the hand of the Eternal. From heaven shall fall
+SIBYLLINE 3:673 fiery swords down to the earth: lights shall come bright
+SIBYLLINE 3:674 and great, flashing into the midst of men.
+SIBYLLINE 3:675 And earth, the universal Mother, shall shake in those days
+SIBYLLINE 3:676 at the hand of the Eternal, and the fishes in the sea,
+SIBYLLINE 3:677 and all the beasts of the earth and the countless tribes of flying things,
+SIBYLLINE 3:678 and all souls of men and every sea
+SIBYLLINE 3:679 shall shudder at the presence of the Eternal and there shall be panic.
+SIBYLLINE 3:680 And the towering mountain peaks and the hills of the giants
+SIBYLLINE 3:681 He shall rend, and the murky abyss shall be visible to all.
+SIBYLLINE 3:682 And the high-hung ravines in the lofty mountains
+SIBYLLINE 3:683 shall be full of dead bodies: the rocks shall flow
+SIBYLLINE 3:684 with blood, and each torrent shall flood the plain.
+SIBYLLINE 3:685 The well-built walls of the disaffected men shall all fall to the ground,
+SIBYLLINE 3:686 because they knew not the law
+SIBYLLINE 3:687 nor the judgement of the Mighty God, but with witless mind
+SIBYLLINE 3:688 with one united onslaught †ye cast your spears† against the Holy One.
+SIBYLLINE 3:689 And God shall judge all with war and sword,
+SIBYLLINE 3:690 and with fire and cataclysms of rain. And there shall be
+SIBYLLINE 3:691 brimstone from heaven, yea stones and hail
+SIBYLLINE 3:692 incessant and grievous: and death shall be upon the fourfooted beasts.
+SIBYLLINE 3:693 And then shall they know the Immortal God, who ordains these things.
+SIBYLLINE 3:694 †Wailing and lamenting through the length and breadth of the land†
+SIBYLLINE 3:695 shall come with the perishing of men: and all the shameless
+SIBYLLINE 3:696 shall be washed with blood. Yea, the land itself shall drink
+SIBYLLINE 3:697 of the blood of the perishing: the beasts shall eat their fill of flesh.
+SIBYLLINE 3:698 God Himself, the great eternal God
+SIBYLLINE 3:699 bade me prophesy these things: and they shall not lack their fulfilment.
+SIBYLLINE 3:700 Nothing fails of its appointed end when He but conceives the thought.
+SIBYLLINE 3:701 For all over the world the Spirit of God cannot lie.
+SIBYLLINE 3:702 Then again all the sons of the great God
+SIBYLLINE 3:703 shall live quietly around the temple, rejoicing in those gifts
+SIBYLLINE 3:704 which He shall give, who is the Creator, and sovereign righteous Judge.
+SIBYLLINE 3:705 For He by Himself shall shield them, standing beside them alone in His might,
+SIBYLLINE 3:706 encircling them, as it were, with a wall of flaming fire.
+SIBYLLINE 3:707 Free from war shall they be in city and country.
+SIBYLLINE 3:708 For they shall not feel the touch of horrid war, for the Eternal shall be
+SIBYLLINE 3:709 Himself their champion, and the hand of the Holy One.
+SIBYLLINE 3:710 And then all the isles and the cities shall say,
+SIBYLLINE 3:711 How doth the Eternal love those men!
+SIBYLLINE 3:712 For all things work in sympathy with them and help them,
+SIBYLLINE 3:713 the heaven and God's chariot the sun, and the moon.
+SIBYLLINE 3:715 A sweet strain shall they utter from their mouths in hymns.
+SIBYLLINE 3:716 Come, let us all fall upon the earth and supplicate
+SIBYLLINE 3:717 the Eternal King, the mighty, everlasting God.
+SIBYLLINE 3:718 Let us make procession to His Temple, for He is the sole Potentate.
+SIBYLLINE 3:719 And let us all ponder the law of the Most High God,
+SIBYLLINE 3:720 who is the most righteous of all on earth.
+SIBYLLINE 3:721 But we had gone astray from the path of the Eternal,
+SIBYLLINE 3:722 and with foolish heart worshipped the works of men's hands,
+SIBYLLINE 3:723 idols and images of men that are dead.
+SIBYLLINE 3:724 So shall the souls of the faithful raise their cry.
+SIBYLLINE 3:725 Come, let us throughout God's people fall upon our faces,
+SIBYLLINE 3:726 and gladden with hymns God our Father throughout our households,
+SIBYLLINE 3:727 furnishing ourselves with the weapons of our enemies throughout the whole land
+SIBYLLINE 3:728 for seven spans of circling years,
+SIBYLLINE 3:729 targes and shields and helms and weapons of all and sundry kinds
+SIBYLLINE 3:730 in great numbers, and quantities of bows and arrows and javelins.
+SIBYLLINE 3:731 For even wood shall not be cut from the thicket for kindling fire.
+SIBYLLINE 3:732 But, wretched Hellas, cease thine arrogance:
+SIBYLLINE 3:733 supplicate the great heart of the Eternal and take heed to thyself.
+SIBYLLINE 3:734 To dispatch indeed against this city thine ill-advised people,
+SIBYLLINE 3:735 which comes not of the holy land of the Mighty!
+SIBYLLINE 3:736 Arouse not Camarina: 'tis better not aroused. (Rouse not)
+SIBYLLINE 3:737 a leopard from its lair, lest mischief befall.
+SIBYLLINE 3:738 Nay, withhold thine hand, and cherish not a spirit of overweening arrogance in thy breast,
+SIBYLLINE 3:739 dispatching to a mighty contest.
+SIBYLLINE 3:740 And serve the Mighty God, that thou mayst have a share in these gifts.
+SIBYLLINE 3:741 But when the fated day shall reach this consummation,
+SIBYLLINE 3:742 and there shall come to mortals the judgement of the Eternal God,
+SIBYLLINE 3:743 there shall come upon men a great judgement and empire.
+SIBYLLINE 3:744 For Earth the universal mother shall give to mortals her best
+SIBYLLINE 3:745 fruit in countless store of corn, wine and oil.
+SIBYLLINE 3:746 Yea, from heaven shall come a sweet draught of luscious honey,
+SIBYLLINE 3:747 the trees shall yield their proper fruits, and rich flocks,
+SIBYLLINE 3:748 and kine and lambs of sheep and kids of goats.
+SIBYLLINE 3:749 He will cause sweet fountains of white milk to burst forth.
+SIBYLLINE 3:750 And the cities shall be full of good things and the fields rich:
+SIBYLLINE 3:751 neither shall there be any sword throughout the land nor battle din:
+SIBYLLINE 3:752 nor shall the earth be convulsed any more with deep-drawn groans.
+SIBYLLINE 3:753 No war shall there be any more nor drought throughout the land,
+SIBYLLINE 3:754 no famine nor hail to work havoc on the crops.
+SIBYLLINE 3:755 But there shall be a great peace throughout all the earth,
+SIBYLLINE 3:756 and king shall be friendly with king till the end
+SIBYLLINE 3:757 of the age, and a common law for men throughout all the earth
+SIBYLLINE 3:758 shall the Eternal perfect in the starry heaven
+SIBYLLINE 3:759 for all those things which have been wrought by miserable mortals.
+SIBYLLINE 3:760 For He above is God and there is none else.
+SIBYLLINE 3:761 He too shall burn with fire the race of stubborn men.
+SIBYLLINE 3:762 But consecrate your minds within your breasts,
+SIBYLLINE 3:763 and eschew unlawful service: serve the Living God.
+SIBYLLINE 3:764 Shun adultery and confused intercourse with males.
+SIBYLLINE 3:765 Rear thine own offspring and slay it not:
+SIBYLLINE 3:766 for the Eternal will surely be wroth with him who commits these sins.
+SIBYLLINE 3:767 And then indeed he will raise up his kingdom for all ages
+SIBYLLINE 3:768 over men, he who once gave a holy law
+SIBYLLINE 3:769 to godly men, to all of whom He promised to open out the earth
+SIBYLLINE 3:770 and the world, and the portals of the blessed, and all joys,
+SIBYLLINE 3:771 and everlasting sense and eternal gladness.
+SIBYLLINE 3:772 And from every land they shall bring frankincense and gifts to the house
+SIBYLLINE 3:773 of the great God: and there shall be no other
+SIBYLLINE 3:774 house for men even in future generations to know
+SIBYLLINE 3:775 but only that which He has given to faithful men to honour.
+SIBYLLINE 3:776 For mortals call that alone (the house) of the great God.
+SIBYLLINE 3:777 And all the paths of the plain and the sheer banks,
+SIBYLLINE 3:778 and the lofty mountains and the wild sea waves
+SIBYLLINE 3:779 shall become easy to travel over by foot or sail in those days.
+SIBYLLINE 3:780 For nought but peace shall come upon the land of the good:
+SIBYLLINE 3:781 and the prophets of the Mighty God shall take away the sword.
+SIBYLLINE 3:782 For they are the judges of mortal men and just kings.
+SIBYLLINE 3:783 Even wealth shall be righteous among men:
+SIBYLLINE 3:784 for this is the judgement and the rule of the Mighty God.
+SIBYLLINE 3:785 Rejoice, O virgin, and exult: for to thee
+SIBYLLINE 3:786 the Creator of heaven and earth has given everlasting joy.
+SIBYLLINE 3:787 And in thee shall he dwell, and thou shalt have eternal light.
+SIBYLLINE 3:788 And wolves and lambs together shall crop grass upon the mountains,
+SIBYLLINE 3:789 and leopards shall feed with kids.
+SIBYLLINE 3:790 Prowling bears shall lie with calves,
+SIBYLLINE 3:791 and the carnivorous lion shall eat hay in the manger
+SIBYLLINE 3:792 like the ox, and the tiniest infants shall lead them in bonds,
+SIBYLLINE 3:793 for He shall make the beasts upon the earth incapable of harm.
+SIBYLLINE 3:794 Serpents and asps shall sleep with babes,
+SIBYLLINE 3:795 and shall not harm them: for God's hand shall be stretched over them.
+SIBYLLINE 3:796 Now I will tell thee a very evident sign, that thou mayst understand
+SIBYLLINE 3:797 when the end of all things is coming on the earth.
+SIBYLLINE 3:798 When swords in the star-lit heaven
+SIBYLLINE 3:799 appear by night towards dusk and towards dawn,
+SIBYLLINE 3:800 and straightway dust is carried from heaven
+SIBYLLINE 3:801 †to earth, and all the brightness of the sun
+SIBYLLINE 3:802 fails at midday from the heavens†, and the moon's
+SIBYLLINE 3:803 rays shine forth and come back to earth,
+SIBYLLINE 3:804 and a sign comes from the rocks with dripping streams of blood:
+SIBYLLINE 3:805 and in a cloud ye shall see a battle of foot and horse,
+SIBYLLINE 3:806 as a hunt of wild beasts, like unto misty clouds.
+SIBYLLINE 3:807 This is the consummation of war which God, whose dwelling is in heaven, is bringing to pass.
+SIBYLLINE 3:808 But all must sacrifice to the Mighty king.
+SIBYLLINE 3:809 These are the acts of the wrath of God which I, leaving the far-off walls of Assyrian Babylon
+SIBYLLINE 3:810 impelled by frenzy, and coming as a fire launched forth against Hellas,
+SIBYLLINE 3:811 am proclaiming unto all mankind,
+SIBYLLINE 3:812 so as to proclaim unto mortals the mysteries of God.
+SIBYLLINE 3:813 And mortals throughout Greece shall call me a stranger of another land,
+SIBYLLINE 3:814 born of Erythrae and shameless. Others shall call me, born of my mother Circe
+SIBYLLINE 3:815 and my father Gnostos, the Sibyl,
+SIBYLLINE 3:816 a crazy impostor. But when all these things come to pass,
+SIBYLLINE 3:817 then ye shall make mention of me, and no man any more
+SIBYLLINE 3:818 shall call me crazy, the prophetess of the Mighty God.
+SIBYLLINE 3:819 For he did not reveal to me those things which before he revealed to my parents,
+SIBYLLINE 3:820 but all those things which happened first of all God hath (not) detailed to me,
+SIBYLLINE 3:821 but of the later things God hath put all in my understanding,
+SIBYLLINE 3:822 so that I may proclaim the things that shall be and that were before
+SIBYLLINE 3:823 and tell them to mortal men. For when the world was being swallowed up
+SIBYLLINE 3:824 by the waters, and one man only who found favour was left,
+SIBYLLINE 3:825 floating on the waters in a dwelling of hewn wood,
+SIBYLLINE 3:826 with beasts and birds, that the world might be replenished again:
+SIBYLLINE 3:827 his daughter-in-law was I, and of his blood I came,
+SIBYLLINE 3:828 to whom the first things happened: and now the latter things have all been told.
+SIBYLLINE 3:829 So let all these things be accounted true that are spoken of my mouth.
+SIBYLLINE 4:1 Hear, O ye people of vaunting Asia and Europe,
+SIBYLLINE 4:2 what prophetic strains of truth I purpose to pour forth, through the honied speech of my mouth from our shrine.
+SIBYLLINE 4:4 No oracle-monger I of a false Phoebus whom vain
+SIBYLLINE 4:5 men have called a god and falsely termed a seer;
+SIBYLLINE 4:6 but the prophetess of the mighty God whom men's hands fashioned not,
+SIBYLLINE 4:7 like to dumb idols of polished stones.
+SIBYLLINE 4:8 For He has not as His habitation a stone set up in a temple,
+SIBYLLINE 4:9 dumb and helpless, a bugbear of many woes to mortals.
+SIBYLLINE 4:10 But He is one whom none can see from earth, nor measure
+SIBYLLINE 4:11 with mortal eyes, seeing He was not fashioned by mortal hand.
+SIBYLLINE 4:12 With all-embracing view He beholds all, yet Himself is seen by none.
+SIBYLLINE 4:13 His is the murky night and day, the sun,
+SIBYLLINE 4:14 the stars and moon, and sea the haunt of fish;
+SIBYLLINE 4:15 and land and rivers and the source of perennial streams,
+SIBYLLINE 4:16 creatures ordained for sustaining life and showers that cause the cornfield fruit to grow,
+SIBYLLINE 4:17 and trees and vines and olive trees.
+SIBYLLINE 4:18 He has driven a goad right through my heart
+SIBYLLINE 4:19 to tell out exactly all that is happening to men now and all that is to happen,
+SIBYLLINE 4:20 reaching from the first generation to the tenth.
+SIBYLLINE 4:21 For He shall vindicate all
+SIBYLLINE 4:22 by bringing it to pass. But do thou, O people, hearken in all things to the Sibyl
+SIBYLLINE 4:23 as she pours forth true speech from holy mouth.
+SIBYLLINE 4:24 Happy shall those men be throughout the earth who shall truly love the Mighty God, blessing Him
+SIBYLLINE 4:26 before eating and drinking, staunch in their godliness.
+SIBYLLINE 4:27 Who, when they see them, shall disown all temples
+SIBYLLINE 4:28 and altars, vain erections of senseless stones,
+SIBYLLINE 4:29 befouled with constant blood of living things and sacrifices
+SIBYLLINE 4:30 of four-footed beasts. But they shall look to the great glory of the one God
+SIBYLLINE 4:31 neither committing dastard murder, nor bartering for dishonest
+SIBYLLINE 4:32 gain, which things are altogether evil.
+SIBYLLINE 4:33 Nor do they set their foul affection on another's bed,
+SIBYLLINE 4:34 [nor on the hateful and hideous abuse of males].
+SIBYLLINE 4:35 Whose conversation and godliness and manners other men
+SIBYLLINE 4:36 will never emulate, men whose affections are set on shamelessness.
+SIBYLLINE 4:37 But mocking them with ribald jest and laughter,
+SIBYLLINE 4:38 fools in their senselessness, they will falsely attribute to them
+SIBYLLINE 4:39 all the dastardly and evil deeds that they shall do.
+SIBYLLINE 4:40 For slow of faith is all the race of men. But when
+SIBYLLINE 4:41 the assizes of the world and of mortals shall come, which God himself
+SIBYLLINE 4:42 shall hold when he judges ungodly and godly alike:
+SIBYLLINE 4:43 then shall he send the ungodly in the fire beneath the murky gloom,
+SIBYLLINE 4:44 and then shall they know what grievous impiety they have committed.
+SIBYLLINE 4:45 But the godly shall remain upon the fruitful field,
+SIBYLLINE 4:46 when God has given them breath and life and grace.
+SIBYLLINE 4:47 But all these things are to be accomplished in the tenth generation.
+SIBYLLINE 4:48 Now I will tell all that is to come to pass from the first generation.
+SIBYLLINE 4:49 First of all, the Assyrians shall rule over all mankind,
+SIBYLLINE 4:50 holding the world for six generations under their sway,
+SIBYLLINE 4:51 from the time when, since the heavenly God was wroth with
+SIBYLLINE 4:52 the cities themselves and all mankind,
+SIBYLLINE 4:53 the sea covered the earth with the outbreak of the flood.
+SIBYLLINE 4:54 Them shall the Medes subdue and vaunt themselves on their throne,
+SIBYLLINE 4:55 yet their generations shall be but two. In their time shall be these mighty works.
+SIBYLLINE 4:56 Darkling night shall fall at the middle hour of day:
+SIBYLLINE 4:57 the stars and the moon's disk shall fail from heaven.
+SIBYLLINE 4:58 And the earth shaken by the upheaval of a mighty earthquake
+SIBYLLINE 4:59 shall cast down headlong many cities and works of men.
+SIBYLLINE 4:60 And then islands shall peep forth from the depths of the sea.
+SIBYLLINE 4:61 But when great Euphrates shall run in torrents of blood,
+SIBYLLINE 4:62 then betwixt Medes and Persians the dread din of battle
+SIBYLLINE 4:63 shall arise in war. And the Medes, overthrown by the Persians' spears,
+SIBYLLINE 4:64 shall flee over the broad waters of the Tigris.
+SIBYLLINE 4:65 And the Persians' might shall be supreme in all the world;
+SIBYLLINE 4:66 yet they shall have but one generation of prosperous kingship.
+SIBYLLINE 4:67 Then there shall be all those evil works which men pray to be spared,
+SIBYLLINE 4:68 wars and murders, schisms and exiles,
+SIBYLLINE 4:69 the headlong crash of towers and the overthrow of cities,
+SIBYLLINE 4:70 when proud Hellas shall sail to the broad Hellespont,
+SIBYLLINE 4:71 bringing grievous doom to Phrygians and to Asia.
+SIBYLLINE 4:72 Then into Egypt the many-furrowed land of wheat,
+SIBYLLINE 4:73 famine and failure of crops shall stalk for twenty circling years,
+SIBYLLINE 4:74 when the Nile, the cornblade's nurse,
+SIBYLLINE 4:75 shall hide its black water somewhere else beneath the earth.
+SIBYLLINE 4:76 There shall come from Asia a king brandishing a mighty sword
+SIBYLLINE 4:77 with ships innumerable; and over the watery paths of the deep
+SIBYLLINE 4:78 he shall journey on foot, and shall cut a path for his ships through a lofty mountain peak.
+SIBYLLINE 4:79 Yet craven Asia shall receive him back a fugitive from war.
+SIBYLLINE 4:80 Wretched Sicily shall be burned up from end to end
+SIBYLLINE 4:81 by a stream of mighty fire when Etna's flame belches forth.
+SIBYLLINE 4:82 And Croton's great city shall fall into the deep stream.
+SIBYLLINE 4:83 Hellas shall have strife: and men distraught with rage one against another
+SIBYLLINE 4:84 shall cast down headlong many cities and shall slay many
+SIBYLLINE 4:85 in battle: and the strife shall be of doubtful issue.
+SIBYLLINE 4:86 But when the race of mortals comes to the tenth generation,
+SIBYLLINE 4:87 then the Persians shall experience the yoke of slavery and terror.
+SIBYLLINE 4:88 But when the Macedonians boast of the sceptre,
+SIBYLLINE 4:89 then Thebes too in later days shall experience capture.
+SIBYLLINE 4:90 And Carians shall occupy Tyre and the Tyrians shall perish;
+SIBYLLINE 4:91 and sand shall envelop the whole of Samos under sandhills,
+SIBYLLINE 4:92 and Delos shall appear no more, but all Delos shall disappear.
+SIBYLLINE 4:93 And Babylon mighty to behold but puny in battle
+SIBYLLINE 4:94 shall stand buoyed up by ineffective hopes.
+SIBYLLINE 4:95 Macedonians shall occupy Bactra; and the fugitives from Bactra
+SIBYLLINE 4:96 and Susa shall all flee to the land of Greece.
+SIBYLLINE 4:97 Posterity shall know a time when silvery eddying Pyramus
+SIBYLLINE 4:98 pushing forward its strand shall come to the holy island.
+SIBYLLINE 4:99 And thou, Baris, shalt fall and Cyzicus too when the earth
+SIBYLLINE 4:100 quivers with earthquakes and cities perish.
+SIBYLLINE 4:101 And to the Rhodians there shall come a last but crowning disaster.
+SIBYLLINE 4:102 Nor shall the might of Macedonia last. But from the west
+SIBYLLINE 4:103 a great Italian war shall blossom forth, whereby the world
+SIBYLLINE 4:104 shall serve as slaves under the yoke of the sons of Italy.
+SIBYLLINE 4:105 And thou, ill-starred Corinth, shalt one day look on thy capture.
+SIBYLLINE 4:106 Carthage, thy tower, too, shall bend the knee to earth.
+SIBYLLINE 4:107 Miserable Laodicea, thee too an earthquake shall one day raze
+SIBYLLINE 4:108 in precipitate ruin, but thou shalt stand built up again as a city.
+SIBYLLINE 4:109 O fair Lycian Myra, thy quivering earth shall no longer
+SIBYLLINE 4:110 hold thee firm but falling down headlong on the earth,
+SIBYLLINE 4:111 thou shalt be fain to flee as an exile to another land,
+SIBYLLINE 4:112 †what time over the impieties of Patara the Lord
+SIBYLLINE 4:113 shall spread the dark sea wave with thunderings and earthquakes†.
+SIBYLLINE 4:114 For thee, too, Armenia, the stress of slavery is in store.
+SIBYLLINE 4:115 To Solyma too the evil blast of war shall come
+SIBYLLINE 4:116 from Italy, and shall lay in ruins God's great temple.
+SIBYLLINE 4:117 whenever, confident in their folly, they shall cast godliness to the winds
+SIBYLLINE 4:118 and commit hateful murders before the temple.
+SIBYLLINE 4:119 And then from Italy a great king, like a fugitive slave,
+SIBYLLINE 4:120 shall flee unseen, unheard of, over the passage of the Euphrates;
+SIBYLLINE 4:121 when he shall dare even the hateful pollution of a mother's murder,
+SIBYLLINE 4:122 and many other things beside, venturing so far with wicked hand.
+SIBYLLINE 4:123 And many for the throne of Rome shall dye the ground with their blood,
+SIBYLLINE 4:124 when he has run away beyond the Parthian land.
+SIBYLLINE 4:125 And a Roman leader shall come to Syria, who shall burn down Solyma's temple with fire,
+SIBYLLINE 4:126 and therewith slay many men,
+SIBYLLINE 4:127 and shall waste the great land of the Jews with its broad way.
+SIBYLLINE 4:128 And then an earthquake shall destroy Salamis and Paphos together,
+SIBYLLINE 4:129 when the dark stormy water shall swamp Cyprus.
+SIBYLLINE 4:130 But when a firebrand starting from a deep cavern in the land of Italy
+SIBYLLINE 4:131 shall reach the broad heaven,
+SIBYLLINE 4:132 and burn many a city and consume its men,
+SIBYLLINE 4:133 and clouds of sooty ashes beset the great heaven,
+SIBYLLINE 4:134 and grains fall from the sky like red earth,
+SIBYLLINE 4:135 then recognize the wrath of the God of heaven,
+SIBYLLINE 4:136 because they shall destroy the guiltless race of godly men.
+SIBYLLINE 4:137 And to the west shall come the strife of gathering war,
+SIBYLLINE 4:138 and the exile from Rome, brandishing a mighty sword,
+SIBYLLINE 4:139 crossing the Euphrates with many myriads.
+SIBYLLINE 4:140 Ill-starred Antioch, they shall call thee no longer a city,
+SIBYLLINE 4:141 when in thy folly thou fallest under Italian spears.
+SIBYLLINE 4:142 And Cyrrhus shall be consumed by pestilence and dreadful strife.
+SIBYLLINE 4:143 Woe to thee, wretched Cyprus, the level sea-wave
+SIBYLLINE 4:144 shall envelop thee tossed up and down with wintry blasts.
+SIBYLLINE 4:145 There shall come to Asia great wealth which Rome once
+SIBYLLINE 4:146 stole for herself and stored in her rich treasure-house.
+SIBYLLINE 4:147 And twofold and more shall she restore
+SIBYLLINE 4:148 to Asia, and then there shall be a surfeit of war.
+SIBYLLINE 4:149 The cities of the Carians by the waters of the Maeander,
+SIBYLLINE 4:150 with all their battlements exceeding fair, shall be destroyed by pinching
+SIBYLLINE 4:151 famine, when Maeander buries her black water.
+SIBYLLINE 4:152 But when faith in godliness shall perish from men,
+SIBYLLINE 4:153 and justice is hidden away in the world,
+SIBYLLINE 4:154 †and men, becoming renegades† and living on unholy enterprises,
+SIBYLLINE 4:155 commit deeds of shame and acts dastardly and evil,
+SIBYLLINE 4:156 and no man takes account of the godly, but even
+SIBYLLINE 4:157 in their senselessness, fond fools, destroy them all,
+SIBYLLINE 4:158 rejoicing in acts of violence and turning their hands to deeds of bloodshed;
+SIBYLLINE 4:159 then be sure that God is no more of tender mercy,
+SIBYLLINE 4:160 but gnashing His teeth in wrath and destroying at once
+SIBYLLINE 4:161 the whole race of men by means of a mighty conflagration.
+SIBYLLINE 4:162 O ill-starred mortals, let not these things be, and
+SIBYLLINE 4:163 drive not the great God to divers deeds of wrath; but have done with
+SIBYLLINE 4:164 swords and moanings and killing of men, and deeds of violence,
+SIBYLLINE 4:165 and wash your whole bodies in ever-running rivers,
+SIBYLLINE 4:166 and, stretching your hands to heaven, seek forgiveness for your former deeds,
+SIBYLLINE 4:167 and with praises ask pardon for your bitter ungodliness.
+SIBYLLINE 4:168 God will grant repentance
+SIBYLLINE 4:169 and will not slay: He will stay his wrath once more if with one accord
+SIBYLLINE 4:170 ye practise precious godliness in your hearts.
+SIBYLLINE 4:171 But if with evil mind ye obey me not, but delighting in ungodliness
+SIBYLLINE 4:172 ye receive all these words with ill-affected ears,
+SIBYLLINE 4:173 then fire shall come upon the whole world, and a mighty sign
+SIBYLLINE 4:174 with sword and trumpet at the rising of the sun.
+SIBYLLINE 4:175 The whole world shall hear a rumbling and a mighty roar.
+SIBYLLINE 4:176 And he shall burn the whole earth, and consume the whole race of men,
+SIBYLLINE 4:177 and all the cities and rivers and the sea.
+SIBYLLINE 4:178 He shall burn everything out, and there shall be sooty dust.
+SIBYLLINE 4:179 But when at last everything shall have been reduced to dust and ashes
+SIBYLLINE 4:180 and God shall quench the giant fire, even as he kindled it,
+SIBYLLINE 4:181 then God Himself shall fashion again the bones and ashes of men,
+SIBYLLINE 4:182 and shall raise up mortals once more as they were before.
+SIBYLLINE 4:183 And then the judgement shall come wherein God himself shall give sentence,
+SIBYLLINE 4:184 judging the world again. And all who have sinned with deeds of impiety
+SIBYLLINE 4:185 a heap of earth shall cover again,
+SIBYLLINE 4:186 and murky Tartarus and the black recesses of hell.
+SIBYLLINE 4:187 But all who are godly shall live again on earth
+SIBYLLINE 4:189 when God gives breath and life and grace to them,
+SIBYLLINE 4:190 the godly. And then all shall behold themselves,†
+SIBYLLINE 4:191 beholding the lovely and pleasant sunlight.
+SIBYLLINE 4:192 Thrice blest the man who lives until that time.
+SIBYLLINE 5:1 Now come, hearken unto the woful chronicle of the sons of Latium.
+SIBYLLINE 5:2 Verily first of all after the decease of the kings
+SIBYLLINE 5:3 of Egypt, all of whom a like measure of earth bore down;
+SIBYLLINE 5:4 and after the citizen of Pella, under whom the whole
+SIBYLLINE 5:5 East had been subdued and the West with its stores of wealth,
+SIBYLLINE 5:6 whom Babylon disillusioned and handed over, a corpse, to Philip,
+SIBYLLINE 5:7 famed by no true report a son of Zeus, of Ammon:
+SIBYLLINE 5:8 and after the man of the family and blood of Assaracus,
+SIBYLLINE 5:9 who came from Troy, who clave the onrushing fire;
+SIBYLLINE 5:10 and after many kings and warlike wights,
+SIBYLLINE 5:11 and after infants, children of the beast who preys on sheep,
+SIBYLLINE 5:12 there shall be a king first of all, who shall sum up twice ten
+SIBYLLINE 5:13 with his initial letter: and in wars he shall conquer for long.
+SIBYLLINE 5:14 He shall have his first initial of ten: and so after him
+SIBYLLINE 5:15 shall reign one who has the first of letters.
+SIBYLLINE 5:16 Before him Thrace shall cower, and Sicily, and, later, Memphis:
+SIBYLLINE 5:17 Memphis hurled headlong by the wickedness of its rulers
+SIBYLLINE 5:18 and of an untamable woman who fell upon the wave.
+SIBYLLINE 5:19 And he shall ordain laws for the people and bring all things under his sway.
+SIBYLLINE 5:20 After a long time he shall hand over the empire to another,
+SIBYLLINE 5:21 who shall have his first letter of the number of three hundred,
+SIBYLLINE 5:22 and a river's own name, who shall also reign over the Persians
+SIBYLLINE 5:23 and Babylon: then he shall subdue the Medes with his spear.
+SIBYLLINE 5:24 Then one shall reign who has the letter of the number three.
+SIBYLLINE 5:25 The next king who shall reign shall have twice ten for his first letter:
+SIBYLLINE 5:26 and he shall go to Ocean's farthest
+SIBYLLINE 5:27 water, †directing his ebb against the Ausonians†.
+SIBYLLINE 5:28 Then he shall be sovereign who has the letter of fifty,
+SIBYLLINE 5:29 a direful serpent causing grievous war, who shall one day put forth his hands
+SIBYLLINE 5:30 on his own family and slay them, and shall throw all into confusion,
+SIBYLLINE 5:31 as athlete, charioteer, murderer, and doer of a thousand extravagant acts.
+SIBYLLINE 5:32 He shall pierce, too, the hill between two seas, and besprinkle it with blood;
+SIBYLLINE 5:33 Yea, even when he disappears, he shall be malignant. Then he shall return,
+SIBYLLINE 5:34 making himself equal to God: but God shall convince him that he is not.
+SIBYLLINE 5:35 Three kings after him shall perish at each other's hands.
+SIBYLLINE 5:36 Then there shall come a great destroyer of godly men
+SIBYLLINE 5:37 who displays the letter of seventy.
+SIBYLLINE 5:38 His son, who has the initial of three hundred, shall overcome him
+SIBYLLINE 5:39 and take away his power: and after him there shall be a sovereign
+SIBYLLINE 5:40 of the letter of four, a cursed man. And next
+SIBYLLINE 5:41 a reverend man of the number of fifty. And after him
+SIBYLLINE 5:42 one whose initial signifies three hundred,
+SIBYLLINE 5:43 a Celtic mountaineer; and he, hot-footed for Eastern war,
+SIBYLLINE 5:44 shall not escape ignoble fate, but shall succumb. A foreign dust shall hide his corpse,
+SIBYLLINE 5:45 even one that has the name of the Nemean flower. And after him another shall reign,
+SIBYLLINE 5:46 a silver-helmed man: he shall have the name of a sea.
+SIBYLLINE 5:47 He shall be a most excellent man and shall understand everything.
+SIBYLLINE 5:48 And in thy time, most excellent, most noble, dark-haired prince,
+SIBYLLINE 5:50 and in the time of thy scions, all these days shall come.
+SIBYLLINE 5:51 After him three shall reign, but the third shall rule late in life.
+SIBYLLINE 5:52 Thrice wretched I, I am wearied to conceive the message of evil in my heart,
+SIBYLLINE 5:53 I the familiar friend of Isis, and the inspired strain of oracles.
+SIBYLLINE 5:54 First of all around the steps of thy lamented temple,
+SIBYLLINE 5:55 frenzied priestesses shall rush, and thou shalt be in evil hands
+SIBYLLINE 5:56 on that day when the Nile passes over
+SIBYLLINE 5:57 the whole land of Egypt up to sixteen cubits,
+SIBYLLINE 5:58 so as to flood the whole land and drench it with its streams.
+SIBYLLINE 5:59 And the grace of the land shall subside and the glory of its face.
+SIBYLLINE 5:60 Memphis, thou shalt mourn more than all for Egypt.
+SIBYLLINE 5:61 For thou, who before wast the mighty mistress of earth, shalt become
+SIBYLLINE 5:62 miserable, so that even He whose delight is in the thunder shall shout
+SIBYLLINE 5:63 from heaven with a loud voice: O Memphis, mighty in strength,
+SIBYLLINE 5:64 thou who of old didst boast so loudly to miserable men,
+SIBYLLINE 5:65 shalt mourn wretched and ill-starred,
+SIBYLLINE 5:66 so that the eternal immortal God will notice thee in the clouds.
+SIBYLLINE 5:67 Where is thy spirit that has been so masterful among men?
+SIBYLLINE 5:68 Forasmuch as thou hast spent thy fury upon my divinely anointed servants,
+SIBYLLINE 5:69 and hast launched forth evil upon men that are good,
+SIBYLLINE 5:70 in return for such things thou shalt have such a nurse for thy recompense.
+SIBYLLINE 5:71 Thou shalt have no longer any right †openly† among the blessed.
+SIBYLLINE 5:72 Thou hast fallen from the stars: thou shalt not ascend to heaven.
+SIBYLLINE 5:73 These things God bade me tell forth to Egypt
+SIBYLLINE 5:74 in the last time when men shall be wholly evil.
+SIBYLLINE 5:75 But wicked men exhaust wickedness awaiting
+SIBYLLINE 5:76 the wrath of the immortal, loud-thundering God of heaven,
+SIBYLLINE 5:77 and worshipping stones in place of God, and beasts,
+SIBYLLINE 5:78 and fearing a motley crowd of deities, which have no speech,
+SIBYLLINE 5:79 no understanding and no hearing, such things as it is a shame for me even to mention,
+SIBYLLINE 5:80 each several form of idols which owe their being to the hands of mortal men.
+SIBYLLINE 5:81 And from their own labours and miserable devices
+SIBYLLINE 5:82 men have taken to themselves gods of wood and stone,
+SIBYLLINE 5:83 of brass and gold and silver too, vain gods,
+SIBYLLINE 5:84 lifeless and dumb and smelted in the fire,
+SIBYLLINE 5:85 have they made, putting their trust in vain in such as these.
+SIBYLLINE 5:86 †Thmouis and Xouis are in tribulation. Abydos laments,†
+SIBYLLINE 5:87 and (the cities) of Heracles, Zeus and Hermes.
+SIBYLLINE 5:88 And thee Alexandria, famous nurse of cities,
+SIBYLLINE 5:89 war shall not leave, nor famine, but thou shalt pay the penalty
+SIBYLLINE 5:90 of thy haughtiness and all thy former deeds.
+SIBYLLINE 5:91 Long ages shalt thou be in silence and the day of return thou shalt not see.
+SIBYLLINE 5:92 And no more shall the Nile flow for thee with its boon of delicious drink.
+SIBYLLINE 5:93 For the Persian shall come upon thy field like hail
+SIBYLLINE 5:94 and shall destroy thy land and thy men of evil arts,
+SIBYLLINE 5:95 with blood and corpses, †beside thy glorious altars†;
+SIBYLLINE 5:96 a people of uncouth mind, stalwart, red with blood, of senseless rage,
+SIBYLLINE 5:97 in full force like the sand to hasten thy doom.
+SIBYLLINE 5:98 And then, O thou rich with the wealth of cities, thou shalt be rich with distress.
+SIBYLLINE 5:99 All Asia shall mourn because of those gifts of thine from which
+SIBYLLINE 5:100 she joyed to crown her head, now falling upon earth.
+SIBYLLINE 5:101 And he to whose lot fell the Persians' land shall war thee down,
+SIBYLLINE 5:102 and killing man by man shall crush out thy whole life,
+SIBYLLINE 5:103 so that but a third part shall remain to wretched men.
+SIBYLLINE 5:104 And he shall leap on thee with light spring from the West,
+SIBYLLINE 5:105 blockading thy whole land and laying it all in waste.
+SIBYLLINE 5:106 But when he reaches his zenith of power, and his boldness knows no shame,
+SIBYLLINE 5:107 he shall come fain even to sack the city of the blessed.
+SIBYLLINE 5:108 And then a king sent from God against him
+SIBYLLINE 5:109 shall destroy all the mighty kings and the best of the men.
+SIBYLLINE 5:110 And so shall the judgement come from the Immortal upon men.
+SIBYLLINE 5:111 Woe unto thee, my craven heart, why dost thou provoke me
+SIBYLLINE 5:112 to declare these things unto Egypt, even the grievous partition of sovereignty?
+SIBYLLINE 5:113 Go to the East, to the senseless Persian tribes, and signify to them the present and that which is to be.
+SIBYLLINE 5:115 The stream of the river Euphrates shall bring on a flood
+SIBYLLINE 5:116 and it shall destroy Persians and Iberians and Babylonians,
+SIBYLLINE 5:117 and Massagetae lovers of war and trusting in bows.
+SIBYLLINE 5:118 The whole of Asia shall blaze with flames of fire as far as the islands.
+SIBYLLINE 5:119 Pergamus, of old so venerable, shall perish as a cluster of grapes,
+SIBYLLINE 5:120 and Pitane shall appear among men as a mass of ruins.
+SIBYLLINE 5:121 The whole of Lesbos shall sink into the deep abyss to perish.
+SIBYLLINE 5:122 Smyrna shall one day mourn rolled down the cliffs;
+SIBYLLINE 5:123 she that of old was revered and renowned shall perish.
+SIBYLLINE 5:124 The Bithynians shall mourn their land reduced to ashes,
+SIBYLLINE 5:125 and great Syria and Phoenice with its multitude of peoples.
+SIBYLLINE 5:126 Woe to thee, Lycia, for all the evils that the sea is devising against thee,
+SIBYLLINE 5:127 invading of its own accord thy woebegone land,
+SIBYLLINE 5:128 so as to flood with evil earthquake and bitter streams
+SIBYLLINE 5:129 the myrrhless myrrh-breathing land of Lycia.
+SIBYLLINE 5:130 Phrygia, too, shall have grievous wrath on account of the infatuation
+SIBYLLINE 5:131 whereby Rhea the (mother) of Zeus came and stayed there.
+SIBYLLINE 5:132 The sea shall destroy the family of the Tauri and their barbarian folk,
+SIBYLLINE 5:133 and a devourer shall slay the Lapithae throughout their land†.
+SIBYLLINE 5:134 The deep-eddying river shall destroy the Thessalian land,
+SIBYLLINE 5:135 even Peneius with its deep stream chasing mortals from the land.
+SIBYLLINE 5:137 Poets shall sing well-a-day for thrice-wretched Hellas, when one from Italy shall pierce the neck of the isthmus, even the mighty king of mighty Rome, a godlike man,
+SIBYLLINE 5:140 to whom, they say, Zeus himself gave birth and our lady Hera.
+SIBYLLINE 5:141 Who courting applause with honied strains uttered with melodious voice
+SIBYLLINE 5:142 shall destroy many together with his ill-starred mother.
+SIBYLLINE 5:143 Then shall flee from Babylon a king fearful and shameless
+SIBYLLINE 5:144 whom all mortals and all the best men loathe.
+SIBYLLINE 5:145 For he destroyed many and laid his hands on the womb
+SIBYLLINE 5:146 and sinned against wives and was born of abominable parentage.
+SIBYLLINE 5:147 He shall come to the Medes and to the kings of the Persians,
+SIBYLLINE 5:148 the first whom he desired and to whom he added glory,
+SIBYLLINE 5:149 making his lair with these evil men against the true people.
+SIBYLLINE 5:150 He seized the temple built by God, and burnt the citizens and the people who went up to it, whom I have justly sung.
+SIBYLLINE 5:152 For when he died the whole of creation was shaken
+SIBYLLINE 5:153 and kings perished, and those among whom the empire remained
+SIBYLLINE 5:154 destroyed the great city and the righteous people.
+SIBYLLINE 5:155 But when after the fourth year a great star shines,
+SIBYLLINE 5:156 which by itself shall destroy the (whole) land, †because of the honour
+SIBYLLINE 5:157 which they first paid to Poseidon god of the sea†,
+SIBYLLINE 5:158 then shall come a great star from heaven into the divine sea,
+SIBYLLINE 5:159 and shall burn up the deep sea and Babylon itself,
+SIBYLLINE 5:160 and the land of Italy on whose account
+SIBYLLINE 5:161 many faithful saints of the Hebrews have perished, and the true people.
+SIBYLLINE 5:162 Thou shalt be afflicted with evil among evil men,
+SIBYLLINE 5:163 but thou shalt remain utterly desolate for whole ages hereafter,
+SIBYLLINE 5:165 hating thy soil because thou didst love magic.
+SIBYLLINE 5:166 Adulteries are with thee and unlawful intercourse with boys,
+SIBYLLINE 5:167 effeminate and unjust, thou wicked city, most ill-starred of all.
+SIBYLLINE 5:168 Woe unto thee all unclean city of Latin land,
+SIBYLLINE 5:169 frenzied and †poison-loving†, in widowhood shalt thou sit beside thy banks,
+SIBYLLINE 5:170 and river Tiber shall mourn for thee, his wife,
+SIBYLLINE 5:171 that hadst a bloodthirsty heart and a godless mind.
+SIBYLLINE 5:172 Didst thou not know what God can do and what are his designs?
+SIBYLLINE 5:173 But thou hast said, I am unique, and none shall bring ruin on me.
+SIBYLLINE 5:174 But now God whose Being is for ever shall destroy thee and all of thine,
+SIBYLLINE 5:175 and there shall be no token of thee in that land,
+SIBYLLINE 5:176 as of old when the Mighty God found for thee thine honour.
+SIBYLLINE 5:177 Remain. O lawless one, unique, and, wedded unto flaming fire,
+SIBYLLINE 5:178 make thine home in the nether region of Hades where laws are not.
+SIBYLLINE 5:179 But now once more, Egypt, I bemoan thy doom.
+SIBYLLINE 5:180 Memphis, thou shalt be in the van of troubles, †smitten in thine ankles†.
+SIBYLLINE 5:181 The very pyramids in thee shall utter a speechless voice.
+SIBYLLINE 5:182 Python, thou that of old wast justly called the double city,
+SIBYLLINE 5:183 be thou silent for ages that thou mayst cease from thy wickedness.
+SIBYLLINE 5:184 Insolence, storehouse of evil woes, frenzied with much lamentation,
+SIBYLLINE 5:185 direful sufferer, full of tears, thou shalt remain a widow for ever.
+SIBYLLINE 5:186 For many a year thou wast the sole sovereign of the world.
+SIBYLLINE 5:187 But when Barca puts on the white kilt
+SIBYLLINE 5:188 over soiled clothes, may I not live or be born.
+SIBYLLINE 5:189 O Thebes, where is thy great strength? a savage man
+SIBYLLINE 5:190 shall utterly destroy thy people. And thou, taking thy sombre garments
+SIBYLLINE 5:191 shalt mourn, poor wretch, alone, and shalt make full amends
+SIBYLLINE 5:192 for all that thou didst before in the shamelessness of thine heart.
+SIBYLLINE 5:193 And they shall make grievous lament because of their lawless deeds.
+SIBYLLINE 5:194 Syene an Ethiopian hero shall destroy.
+SIBYLLINE 5:195 Teuchira the dark-skinned Indians shall forcibly occupy.
+SIBYLLINE 5:196 Pentapolis, thou shalt mourn: †a man of mighty strength shall destroy thee.†
+SIBYLLINE 5:197 O Libya, steeped in tears, who shall tell forth thy dooms?
+SIBYLLINE 5:198 And what mortal. Cyrene, shall weep piteous tears for thee?
+SIBYLLINE 5:199 Thou shalt not cease thy lament to the time of thine hateful destruction.
+SIBYLLINE 5:200 Among the Britains and the Gauls rich in gold
+SIBYLLINE 5:201 the ocean shall roar filled with streams of blood:
+SIBYLLINE 5:202 forasmuch as they too committed wickedness against the children of God
+SIBYLLINE 5:203 †when the red king brought against the Sidonians
+SIBYLLINE 5:204 a great horde of Gauls out of Syria†. And he shall slay even thee,
+SIBYLLINE 5:205 O Ravenna, and shall rule over thee with bloodshed.
+SIBYLLINE 5:206 Ye Indians, be not overbold, and ye stout-hearted Ethiopians.
+SIBYLLINE 5:207 For when the circle of the arched Axis, Capricorn
+SIBYLLINE 5:208 and Taurus among the Twins revolve round mid heaven,
+SIBYLLINE 5:209 and Virgo is coming forth, and the sun
+SIBYLLINE 5:210 reigns fixing his fire-flashing belt about his brow:
+SIBYLLINE 5:211 then there shall be a great celestial conflagration on the earth,
+SIBYLLINE 5:212 and in the battle of the stars a new creation shall come forth, so that
+SIBYLLINE 5:213 the whole land of the Ethiopians shall perish with fire and moanings.
+SIBYLLINE 5:214 Do thou too, Corinth, bemoan the piteous destruction that is in thee.
+SIBYLLINE 5:215 For when with their weft of twisted thread the three sister-Fates
+SIBYLLINE 5:216 bring back him that fled by guile to the bank of the Isthmus
+SIBYLLINE 5:217 in mid-air that all may see him,
+SIBYLLINE 5:218 who once pierced the rock with ductile brass,
+SIBYLLINE 5:219 then he shall destroy thy land and waste it, as it was determined before.
+SIBYLLINE 5:220 For to him God hath given strength to do
+SIBYLLINE 5:221 such things as none of all the former kings have done.
+SIBYLLINE 5:222 For first of all cutting off with a mighty blow the roots from three heads,
+SIBYLLINE 5:223 he shall give them to his mighty comrades to devour
+SIBYLLINE 5:224 so that they shall eat the flesh of the parents of the unholy king.
+SIBYLLINE 5:225 For for all men blood and horrors are in store
+SIBYLLINE 5:226 because of the great city and the righteous people,
+SIBYLLINE 5:227 brought safe through all, whom Providence exalted.
+SIBYLLINE 5:228 O thou unsettled and of evil counsel, beset with evil fate,
+SIBYLLINE 5:229 source of trouble and its great end unto men
+SIBYLLINE 5:230 when creation is vexed and again saved by the Fates,
+SIBYLLINE 5:231 O violence, fountainhead of evils and great bane unto men,
+SIBYLLINE 5:232 who of mortals hath desired thee, who within him hath not been vexed?
+SIBYLLINE 5:233 By thee a king cast down has lost his august life.
+SIBYLLINE 5:234 Thou hast ordered all amiss and hast brought on all the flood-tide of evil,
+SIBYLLINE 5:235 and through thee the fair plains of the earth have been altered.
+SIBYLLINE 5:236 Throw out these seeds of strife (perhaps they are thy last) for our contention.
+SIBYLLINE 5:237 How and what dost thou speak? I will persuade thee, yea, even if I blame thee I say it.
+SIBYLLINE 5:238 There was once among men the bright sun-ray, when the beam of the prophets was shed forth in concord.
+SIBYLLINE 5:240 A tongue distilling a fair honied drink to all mortals
+SIBYLLINE 5:241 came forth and waxed greater, and reared its gentle crop for all.
+SIBYLLINE 5:242 Therefore, O thou of cramped counsel, fountain-head of the greatest of evils,
+SIBYLLINE 5:243 the hooked knife and mourning shall come on that day.
+SIBYLLINE 5:244 O thou source of trouble and its great end unto men,
+SIBYLLINE 5:245 when creation is vexed and again saved by the Fates,
+SIBYLLINE 5:246 listen to my bitter speech of evil sound, thou bane unto men.
+SIBYLLINE 5:247 But when the Persian land shall be quit of war
+SIBYLLINE 5:248 and of pestilence and lamentation, then there shall be on that day
+SIBYLLINE 5:249 the godlike heavenly race of the blessed Jews,
+SIBYLLINE 5:250 who dwell around the city of God at the centre of earth.
+SIBYLLINE 5:251 Building a great ring-wall as far as Joppa
+SIBYLLINE 5:252 they are exalted on high up to the darkling clouds.
+SIBYLLINE 5:253 No more shall the trumpet hiss forth the blast of war's turmoil,
+SIBYLLINE 5:254 nor shall they perish any more by the fanatic hands of their foes.
+SIBYLLINE 5:255 But they shall set up trophies around in an age innocent of harm.
+SIBYLLINE 5:256 Then there shall come from the sky a certain exalted man,
+SIBYLLINE 5:257 whose hands they nailed upon the fruitful tree,
+SIBYLLINE 5:258 the noblest of the Hebrews, who shall one day cause the sun to stand still,
+SIBYLLINE 5:259 when he cries with fair speech and pure lips.
+SIBYLLINE 5:260 Let thy spirit within thy breast no longer be vexed, thou blessed one,
+SIBYLLINE 5:261 child of God, excellent in wealth, only longed-for blossom,
+SIBYLLINE 5:262 pleasant light, august offshoot, longed-for branch,
+SIBYLLINE 5:263 well-favoured Judaea, fair city, inspired in hymns.
+SIBYLLINE 5:264 No longer shall the Greeks' unclean foot run riot in thy land,
+SIBYLLINE 5:265 for they shall have within their breasts a mind that conforms to thy laws.
+SIBYLLINE 5:266 But thy noble sons shall encircle thee with honour,
+SIBYLLINE 5:267 and with holy music they shall attend thy table,
+SIBYLLINE 5:268 with divers kinds of sacrifices and prayers to the honour of God.
+SIBYLLINE 5:269 All those righteous men who from short-lived affliction have endured troubles,
+SIBYLLINE 5:270 shall have a more ample and well-favoured rope of life.
+SIBYLLINE 5:271 But the evil men who trim to the breeze a lawless tongue
+SIBYLLINE 5:272 shall cease to speak one against another,
+SIBYLLINE 5:273 and they shall hide themselves †until the world pass away†.
+SIBYLLINE 5:274 And then shall come from the clouds a rain of flaming fire.
+SIBYLLINE 5:275 No longer shall men gather in the blithe corn-blade from the earth.
+SIBYLLINE 5:276 All shall remain unsown and unploughed, until mortal men take note of
+SIBYLLINE 5:277 God, the Chief of all, the Immortal and Eternal,
+SIBYLLINE 5:278 and no longer pay homage to mortal things,
+SIBYLLINE 5:279 nor dogs and vultures, which Egypt has taught
+SIBYLLINE 5:280 to reverence with vain mouths and foolish lips.
+SIBYLLINE 5:281 But the holy land of the godly alone shall bear all these things.
+SIBYLLINE 5:282 An ambrosial stream distilling honey and milk shall flow from rock and fountain for all the righteous.
+SIBYLLINE 5:284 For they fixed their hope on the one God, the Father who alone is excellent,
+SIBYLLINE 5:285 and they held fast to great piety and faith.
+SIBYLLINE 5:286 But why, O why, does my wise mind lay this burden on me?
+SIBYLLINE 5:287 Now it is thou, O wretched Asia, that I piteously lament, and the race of the Ionians, Carians, and Lydians rich in gold.
+SIBYLLINE 5:289 Woe to thee, Sardis: and to thee, lovely Trallis.
+SIBYLLINE 5:290 Woe to thee, Laodicea, fair city, how shall ye perish
+SIBYLLINE 5:291 destroyed by earthquakes and reduced to dust.
+SIBYLLINE 5:292 To dusky Asia and (the race) of the Lydians rich in gold
+SIBYLLINE 5:293 The shrine of Artemis fashioned (by the citizens) of Ephesus
+SIBYLLINE 5:294 shall one day by yawnings and quakings of the earth sink into the divine sea
+SIBYLLINE 5:295 headlong, even as tempests overwhelm ships.
+SIBYLLINE 5:296 Ephesus shall lament prostrate and weeping by her shores,
+SIBYLLINE 5:297 and seeking for her temple which is no longer inhabited.
+SIBYLLINE 5:298 And then in wrath the Immortal God who dwells in heaven
+SIBYLLINE 5:299 shall hurl from the sky a fiery meteor down on the unholy head.
+SIBYLLINE 5:300 And instead of winter there shall be summer on that day,
+SIBYLLINE 5:301 and then indeed shall be autumn's end to mortal men.
+SIBYLLINE 5:302 For He who thunders from on high shall utterly destroy all the shameless men,
+SIBYLLINE 5:303 with thunderings and lightnings and flaming thunderbolts,
+SIBYLLINE 5:304 on those who are his enemies, and he shall destroy them as ungodly
+SIBYLLINE 5:305 so that dead bodies shall remain on the earth more numerous than the sand.
+SIBYLLINE 5:306 Smyrna too shall come bemoaning her minstrel
+SIBYLLINE 5:307 to the gates of Ephesus, and she shall perish more thoroughly.
+SIBYLLINE 5:308 And Cyme, the foolish, with her streams inspired of God,
+SIBYLLINE 5:309 hurled down by the hands of godless men, unjust and lawless,
+SIBYLLINE 5:310 shall not so much as put forth a branch toward heaven,
+SIBYLLINE 5:311 but shall remain dead by its swelling streams.
+SIBYLLINE 5:312 And then they shall groan together awaiting an evil doom.
+SIBYLLINE 5:313 They shall know when they have a token wherefore they have laboured,
+SIBYLLINE 5:314 that stubborn folk and shameless race of the Cymaeans.
+SIBYLLINE 5:315 Then when they shall bemoan their wicked land reduced to ashes
+SIBYLLINE 5:316 Lesbos shall be for ever destroyed by Eridanus.
+SIBYLLINE 5:317 Woe unto thee Cibyra, thou fair city, cease thy rout,
+SIBYLLINE 5:318 and Hierapolis, thou land uniquely wedded to the god of wealth.
+SIBYLLINE 5:319 Thou shalt have, what thou hast longed to have, gold but gold of many tears,
+SIBYLLINE 5:320 burying it in the earth by the streams of Thermodon.
+SIBYLLINE 5:321 And rock-clinging Tripolis by Maeander's waters,
+SIBYLLINE 5:322 left widowed by the billows at night against the shore,
+SIBYLLINE 5:323 God's Providence shall one day make a full end of thee unto the ground.
+SIBYLLINE 5:324 May it never befall me to choose willingly the land that is neighbour to Phoebus.
+SIBYLLINE 5:325 One day a meteor from on high shall destroy delicate Miletus,
+SIBYLLINE 5:326 forasmuch as she chose the deceitful verse of Phoebus,
+SIBYLLINE 5:327 and men's learned study and prudent counsel.
+SIBYLLINE 5:328 Be favourable, Father of all, to the delicate fruitful land,
+SIBYLLINE 5:329 to great Judaea, that we may see thy purposes.
+SIBYLLINE 5:330 Her first didst thou know, O God, with thine acts of favour,
+SIBYLLINE 5:331 so that she seemed to all mankind to be the object of thy special grace,
+SIBYLLINE 5:332 and to realize what a charge she had from thee.
+SIBYLLINE 5:333 Thrice wretched me, I long to see the Thracians' works,
+SIBYLLINE 5:334 and the wall that spans two seas, dragged by Ares
+SIBYLLINE 5:335 river-like in the dust like a fishing diver.
+SIBYLLINE 5:336 Wretched Hellespont, a son of the Assyrians shall one day yoke thee.
+SIBYLLINE 5:337 †The Thracians' battle shall come and utterly destroy thy might†:
+SIBYLLINE 5:338 and an Egyptian king shall take Macedonia,
+SIBYLLINE 5:339 and a barbarian clime shall cast down the might of rulers.
+SIBYLLINE 5:340 Lydians and Galatians, Pamphylians and Pisidians
+SIBYLLINE 5:341 bear rule with all their people armed with bitter strife.
+SIBYLLINE 5:342 Thrice-wretched Italy, thou shalt remain all desolate, unwept.
+SIBYLLINE 5:343 A baleful beast in thy luxuriant land shall destroy thee.
+SIBYLLINE 5:344 †When the broad heaven above is clear†,
+SIBYLLINE 5:345 men shall hear a crash, as of thunder, even the voice of God.
+SIBYLLINE 5:346 And even the imperishable fires of the sun itself shall be no more,
+SIBYLLINE 5:347 nor shall there be any more the bright moonlight
+SIBYLLINE 5:348 in the last time when God shall reign.
+SIBYLLINE 5:349 All things shall become black and darkness shall be over the earth,
+SIBYLLINE 5:350 (and mortals shall be blind and beasts evil) and trouble.
+SIBYLLINE 5:351 That day shall last long time, so that
+SIBYLLINE 5:352 men will take note of God Himself, the King, the Watcher of all from heaven.
+SIBYLLINE 5:353 Then he shall have no pity for those who are his foes,
+SIBYLLINE 5:354 when they spend themselves in sacrificing herds of lambs and sheep and lowing bulls,
+SIBYLLINE 5:355 of great calves too with gilded horns
+SIBYLLINE 5:356 to lifeless Hermes and gods of stone.
+SIBYLLINE 5:357 But let justice, wisdom, and glory hold sway over the just,
+SIBYLLINE 5:358 lest the Immortal God in anger destroy
+SIBYLLINE 5:359 the whole bloodstained race of men and their shameless kin.
+SIBYLLINE 5:360 We needs must love God the Father, the Wise, the Everlasting.
+SIBYLLINE 5:361 There shall be at the last time, about the waning of the moon,
+SIBYLLINE 5:362 a world-convulsing war deceitful in guilefulness.
+SIBYLLINE 5:363 And there shall come from the ends of the earth a matricide
+SIBYLLINE 5:364 fleeing and devising sharp-edged plans in his mind.
+SIBYLLINE 5:365 He shall ruin all the earth, and gain all power,
+SIBYLLINE 5:366 and surpass all men in the cunning of his mind.
+SIBYLLINE 5:367 That for which he perished he shall seize at once.
+SIBYLLINE 5:368 And he shall destroy many men and great tyrants,
+SIBYLLINE 5:369 and shall burn all men as none other ever did.
+SIBYLLINE 5:370 And those that were fallen he shall raise up again through contrary zeal.
+SIBYLLINE 5:371 And from the west shall come much war to men,
+SIBYLLINE 5:372 and streams of blood shall flow up to the banks of the deep-eddying rivers.
+SIBYLLINE 5:373 And gall shall distil in the plains of Macedonia†
+SIBYLLINE 5:374 alliance, but to the king from the west destruction†.
+SIBYLLINE 5:375 And then a wintry blast shall blow throughout the earth,
+SIBYLLINE 5:376 and the plain shall be filled again with cruel war.
+SIBYLLINE 5:377 For fire shall rain on mortal men from the fields of heaven,
+SIBYLLINE 5:378 fire and blood, water, meteor, darkness, heaven's night,
+SIBYLLINE 5:379 and consumption in war and a mist over the slain
+SIBYLLINE 5:380 shall destroy at once all kings and the best of men.
+SIBYLLINE 5:381 Then at last war's piteous ruin shall be stopped
+SIBYLLINE 5:382 and no man shall fight any more with swords or steel,
+SIBYLLINE 5:383 nor with javelins either, for these things shall no more be permitted.
+SIBYLLINE 5:384 But the wise people that are left shall have peace,
+SIBYLLINE 5:385 having had trial of evil that later they might rejoice.
+SIBYLLINE 5:386 Ye matricides, cease from your shamelessness and wicked boldness.
+SIBYLLINE 5:387 Ye that of old foully furnished boys for abuse,
+SIBYLLINE 5:388 and set in your houses as harlots those who before were pure
+SIBYLLINE 5:389 with wanton violence and punishment and laboured foulness.
+SIBYLLINE 5:390 In thee a mother had incestuous commerce with her child,
+SIBYLLINE 5:391 and a daughter became the bride of her own father.
+SIBYLLINE 5:392 In thee even kings befouled their ill-starred mouth:
+SIBYLLINE 5:393 in thee evil men even found means to lie with beasts.
+SIBYLLINE 5:394 Silence, thou miserable, wicked city, from the revel that thou hadst.
+SIBYLLINE 5:395 For no longer under the roof of thy virgin-loving court shall the virgins tend the divine fire.
+SIBYLLINE 5:397 Quenched from thee was thine house, desired of old,
+SIBYLLINE 5:398 when for the second time I saw thine house hurled
+SIBYLLINE 5:399 headlong down, lapped with fire, by an unholy hand,
+SIBYLLINE 5:400 thine ever flourishing house, the temple that guarded thy god,
+SIBYLLINE 5:401 made with holy hands,
+SIBYLLINE 5:402 and such as men from their soul and body itself trusted would be ever immortal.
+SIBYLLINE 5:403 Not recklessly do they praise a God of senseless earth,
+SIBYLLINE 5:404 nor did a cunning workman among them make a god of stone:
+SIBYLLINE 5:405 no ornament of gold to lead souls astray do they worship.
+SIBYLLINE 5:406 But God, the great Father of all within whom is the breath of God,
+SIBYLLINE 5:407 they were wont to reverence with holy sacrifices and hecatombs.
+SIBYLLINE 5:408 But now an obscure unholy king has gone up
+SIBYLLINE 5:409 and cast it down and left it without inhabitant
+SIBYLLINE 5:410 with a great multitude and with doughty warriors.
+SIBYLLINE 5:411 But he himself perished when he landed on the mainland from the Eternal Land,
+SIBYLLINE 5:412 and no such sign has yet been wrought on men
+SIBYLLINE 5:413 that others should think to lay in ruins the great city.
+SIBYLLINE 5:414 For there has come from the plains of heaven a blessed man
+SIBYLLINE 5:415 with the sceptre in his hand which God has committed to his clasp:
+SIBYLLINE 5:416 and he has won fair dominion over all, and has restored to all
+SIBYLLINE 5:417 the good the wealth which the former men took.
+SIBYLLINE 5:418 And he has destroyed every city from its foundations with sheets of fire,
+SIBYLLINE 5:419 and burnt up the families of the men who before wrought evil,
+SIBYLLINE 5:420 and the city which God loved he made
+SIBYLLINE 5:421 more radiant than the stars and the sun and the moon;
+SIBYLLINE 5:422 and he set it as the jewel of the world, and made a temple
+SIBYLLINE 5:423 exceeding fair in its fair sanctuary, and fashioned it
+SIBYLLINE 5:424 in size of many furlongs, with a giant tower
+SIBYLLINE 5:425 touching the very clouds and seen of all,
+SIBYLLINE 5:426 so that all the faithful and all the righteous may see
+SIBYLLINE 5:427 the glory of the invisible God, the vision of delight.
+SIBYLLINE 5:428 East and West have hymned forth the glory of God:
+SIBYLLINE 5:429 for no longer are wretched mortals beset with deeds of shame,
+SIBYLLINE 5:430 adulteries and unnatural passions for boys,
+SIBYLLINE 5:431 murder and tumult, but rivalry is fair among all.
+SIBYLLINE 5:432 It is the last time of the saints, when God accomplishes these things,
+SIBYLLINE 5:433 God the sender of thunder, the Creator of the great Temple.
+SIBYLLINE 5:434 Woe to thee, Babylon, golden-throned and golden-sandalled,
+SIBYLLINE 5:435 thou who for many a year wast queen, sole sovereign of the world,
+SIBYLLINE 5:436 of old so great and cosmopolitan, no more shalt thou lie
+SIBYLLINE 5:437 on golden mountains and by Euphrates' streams.
+SIBYLLINE 5:438 Thou shalt be levelled by an earthquake's shock: and the dread Parthians
+SIBYLLINE 5:439 have made thee rattle through and through. Keep thy mouth with the bridle of constraint,
+SIBYLLINE 5:440 thou race of the Chaldees, and ask not nor care
+SIBYLLINE 5:441 how thou mayst rule the Persians or have dominion over the Medes.
+SIBYLLINE 5:442 For because of the empire that thou hadst, †thou shalt send hostages
+SIBYLLINE 5:443 to Rome, even those who were in bondage to Asia†.
+SIBYLLINE 5:444 Therefore thou thyself, thou haughty queen, shalt come to the summons of thine
+SIBYLLINE 5:445 adversaries on whose account thou hast sent ransom,
+SIBYLLINE 5:446 and for thy crooked words thou shalt give a bitter reckoning to thine enemies.
+SIBYLLINE 5:447 And in the last time the sea shall be dry,
+SIBYLLINE 5:448 and no longer shall ships sail to Italy,
+SIBYLLINE 5:449 and great Asia which produces everything shall be water,
+SIBYLLINE 5:450 and Crete a plain. Cyprus shall have a great sorrow
+SIBYLLINE 5:451 and Paphos shall lament aloud her grievous fate, so that
+SIBYLLINE 5:452 even Salamis the great city shall perceive that she has suffered a great sorrow.
+SIBYLLINE 5:453 Now again the dry land up to the sea-shore shall be barren,
+SIBYLLINE 5:454 and swarms of locusts shall waste the land of Cyprus.
+SIBYLLINE 5:455 Ye ill-starred mortals, ye shall weep when ye look toward Tyre.
+SIBYLLINE 5:456 Phoenicia, grievous wrath awaits thee, till thou fallest
+SIBYLLINE 5:457 with a grievous fall so that the Sirens in very truth should weep.
+SIBYLLINE 5:458 There shall be a time in the fifth generation, when Egypt's destruction shall cease,
+SIBYLLINE 5:459 when kings ally themselves in shameless marriages.
+SIBYLLINE 5:460 And Pamphylian races shall settle in Egypt,
+SIBYLLINE 5:461 and in Macedonia and in Asia and among the Lycians
+SIBYLLINE 5:462 there shall be a world-convulsing war with streams of blood in the dust,
+SIBYLLINE 5:463 which a king of Rome and western princes shall arrest.
+SIBYLLINE 5:464 When a wintry blast distils in form of snow,
+SIBYLLINE 5:465 and a great river and the largest lakes are frozen,
+SIBYLLINE 5:466 straightway a barbarian horde shall make its way to the land of Asia,
+SIBYLLINE 5:467 and shall destroy the race of the dreaded Thracians as though it were but puny.
+SIBYLLINE 5:468 And then mortals in desperation shall devour their own parents
+SIBYLLINE 5:469 in the last stages of famine, and shall consume them greedily as food.
+SIBYLLINE 5:470 And from every house beasts shall devour the table
+SIBYLLINE 5:471 and the very birds shall devour all mortals,
+SIBYLLINE 5:472 and as a result of grievous war the bloodstained ocean shall be filled
+SIBYLLINE 5:473 with the flesh and blood of the insensate men.
+SIBYLLINE 5:474 Then such faintness shall there be throughout the earth
+SIBYLLINE 5:475 that one may tell the number of men and the measure of women.
+SIBYLLINE 5:476 Myriad shall be the lamentations of the wretched generation about the term
+SIBYLLINE 5:477 when the sun sets never to rise again,
+SIBYLLINE 5:478 waiting to be bathed in the waters of ocean.
+SIBYLLINE 5:479 For it has seen the unholy villainies of many men.
+SIBYLLINE 5:480 There shall be a moonless darkness even around the great heaven,
+SIBYLLINE 5:481 and no slight mist shall envelop the folds of earth
+SIBYLLINE 5:482 a second time. But then God's light shall guide
+SIBYLLINE 5:483 all those good men who have raised their hymns to God.
+SIBYLLINE 5:484 Isis, thou goddess thrice ill-starred, thou shalt remain by the streams of Nile
+SIBYLLINE 5:485 alone, frenzied but speechless by the sands of Acheron,
+SIBYLLINE 5:486 and no memory of thee shall remain throughout the whole earth.
+SIBYLLINE 5:487 And thou, Sarapis, covered with many useless stones,
+SIBYLLINE 5:488 shalt lie a giant corpse in Egypt thrice ill-starred.
+SIBYLLINE 5:489 And all who have brought the precious things of Egypt to thee,
+SIBYLLINE 5:490 shall weep for thee bitterly, bethinking them of the Immortal God.
+SIBYLLINE 5:491 They shall know thee to be nothing, all who have sung hymns to thee as God.
+SIBYLLINE 5:492 And then one of the priests shall say, a linen-clad man,
+SIBYLLINE 5:493 Come, let us set up the fair temple of the true God.
+SIBYLLINE 5:494 Come, let us change the grievous custom we have received from our fathers,
+SIBYLLINE 5:495 whereby, performing processions and rites to gods of stone and earthenware, they had no sense.
+SIBYLLINE 5:497 Let us turn ourselves and hymn the Immortal God,
+SIBYLLINE 5:498 the Father himself who is from everlasting,
+SIBYLLINE 5:499 the Chief of all, the True, the King,
+SIBYLLINE 5:500 the Father, Sustainer of souls, the Great Eternal God.
+SIBYLLINE 5:501 And then in Egypt there shall be a great and holy temple,
+SIBYLLINE 5:502 . and to it the people whom God made shall bring sacrifices.
+SIBYLLINE 5:503 To these God shall grant a life without decay.
+SIBYLLINE 5:504 But when, leaving the shameless tribes of the Triballi,
+SIBYLLINE 5:505 the Ethiopians tarry to till the land of Egypt,
+SIBYLLINE 5:506 they shall begin their evil deeds that all the latter things may come to pass.
+SIBYLLINE 5:507 For they shall destroy the great temple of the land of Egypt.
+SIBYLLINE 5:508 And God shall rain grievous wrath upon them down to earth,
+SIBYLLINE 5:509 so as to destroy all the evil and all the lawless.
+SIBYLLINE 5:510 And there shall be no more any sparing in that land
+SIBYLLINE 5:511 because they did not keep that which God entrusted to them.
+SIBYLLINE 5:512 I saw the threatening of the gleaming sun among the stars,
+SIBYLLINE 5:513 and the moon's grievous wrath among the lightning flashes.
+SIBYLLINE 5:514 The stars travailed with war: and God suffered them to fight.
+SIBYLLINE 5:515 For instead of the sun long flames rose in revolt,
+SIBYLLINE 5:516 Lucifer waged battle, mounted on Leo's back.
+SIBYLLINE 5:517 and the two-horned revolution of the moon was changed.
+SIBYLLINE 5:518 Capricorn smote the heel of the young Taurus:
+SIBYLLINE 5:519 and Taurus snatched from Capricorn his day of return.
+SIBYLLINE 5:520 Orion removed the Scales so that they remained no more.
+SIBYLLINE 5:521 Virgo changed her sphere with the Twins in Aries.
+SIBYLLINE 5:522 The Pleiad appeared no more: and the Dragon disowned the Belt.
+SIBYLLINE 5:523 Pisces entered into the girdle of Leo.
+SIBYLLINE 5:524 Cancer did not stay, for he feared Orion.
+SIBYLLINE 5:525 Scorpio drew up his tail, because of savage Leo:
+SIBYLLINE 5:526 and the dog-star perished from the sun's flame.
+SIBYLLINE 5:527 The might of doughty Lucifer burned up Aquarius.
+SIBYLLINE 5:528 Heaven itself was stirred till it shook the warriors,
+SIBYLLINE 5:529 and in anger cast them headlong to the earth.
+SIBYLLINE 5:530 And smitten swiftly into the waters of Ocean,
+SIBYLLINE 5:531 they kindled the whole earth: and the sky remained starless.
