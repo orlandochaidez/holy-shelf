@@ -862,3 +862,50 @@ file data/jewish-testament-of-solomon-conybeare.txt. Pseudepigraphon:
 not by Solomon; present form usually dated to the early centuries CE,
 with Christian touches over older Jewish Solomon traditions. Spanish
 stub only. Meaning-search index stale for these rows until next rebuild.
+
+## Catholic mystics pack (Dec 24, 2026, app.js v215)
+Seven works, Catholic tradition. Meaning-search index stale until rebuild.
+- Teresa of Avila, The Interior Castle: English Benedictines of Stanbrook,
+  rev. Benedict Zimmerman, 3rd ed. London 1921 (1st ed. 1912), public
+  domain via CCEL (David Lewis never translated it; Peers 1946 in
+  copyright, not used). Spanish Las Moradas original (1577), modernized
+  spelling, public domain. Both complete: Prologue (ch. 0) + 27 chapters
+  across seven Mansions + Epilogue (ch. 28); EN 463 rows/~64k words,
+  ES 380 rows/~60k words, paragraph division differs. Files
+  data/catholic-interior-castle-english.txt,
+  data/catholic-castillo-interior-spanish.txt.
+- John of the Cross, Dark Night of the Soul: English David Lewis,
+  Zimmermann-corrected (London, 1908), public domain, transcription of
+  IA scan darknightofsoul00sain, residual OCR errors possible. Spanish
+  Noche oscura original, modernized orthography, public domain, not a
+  critical edition. Both complete as transmitted: poem + Book I 14 chs +
+  Book II 25 chs (shelf chs. 0-39); commentary unfinished, ends in
+  stanza-3 exposition. EN 463 rows/~45k words, ES 529 rows/~45k words.
+  Files data/catholic-dark-night-english.txt,
+  data/catholic-noche-oscura-spanish.txt.
+- The Cloud of Unknowing: Evelyn Underhill ed., MS Harl. 674, 2nd ed.
+  London 1922, public domain via CCEL. Complete: Prayer/Prologue (ch. 0)
+  + 75 chapters, 319 rows/~36k words. Epistle of Privy Counsel not in
+  this edition, not shelved. File data/catholic-cloud-of-unknowing.txt.
+- Julian of Norwich, Revelations of Divine Love: Grace Warrack ed.
+  (London, 1901), MS Sloane 2499 Long Text, public domain, PG #52958.
+  Complete 86 chapters, 587 rows/~54k words. File
+  data/catholic-julian-revelations.txt.
+- Catherine of Siena, The Dialogue: Algar Thorold translation, new and
+  abridged edition (London, 1907; full 1896), public domain via CCEL.
+  ABRIDGED as titled: 93 chapters, 359 rows/~82k words, omitting most
+  of Treatise of Tears and Divine Providence proper (Italian 135-153)
+  of the full 167 chapters. Files data/catholic-catherine-dialogue-1/2.txt.
+- Meister Eckhart: C. de B. Evans vol. I (London, 1924), public domain
+  via Internet Archive. SELECTIONS: 104 sermons + 19 tractates + Sayings
+  + Liber Positionum, 1,582 rows/~235k words. Evans vol. II (1931) and
+  Blakney (1941) in copyright, not used. OCR-derived, not fully
+  proofread. Files data/catholic-eckhart-sermons-1/2/3/4.txt.
+- Pseudo-Dionysius: John Parker, Works (Part I 1897, Part II 1899),
+  public domain via CCEL. Complete Mystical Theology (5 chs), Celestial
+  Hierarchy (15 chs), Divine Names (13 chs); 240 rows/~47k words.
+  Letters/Liturgy/Ecclesiastical Hierarchy not shelved. File
+  data/catholic-dionysius-works.txt.
+Spanish stubs (ES_WORKS) for Cloud, Julian, Catherine, Eckhart,
+Dionysius; Teresa and John shelved in Spanish original.
+Remaining candidates: Philokalia (English in copyright), Aquinas Summa.
