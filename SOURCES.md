@@ -1025,3 +1025,28 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
 - Ovid — Metamorphoses: Riley prose (1851/1893), PD,
   PG #21765 + #26073. 15 books complete, 801 rows/~152.1k words.
   Files data/roman-ovid-metamorphoses-1..2.txt.
+
+## More Egyptian pack (Dec 24, 2026, v220)
+- Litany of Ra: Naville (1876), PD. 4 chapters, 75 forms complete,
+  138 rows/~6.5k words. File data/egyptian-litany-of-ra-naville.txt.
+- Book of Breathings: Budge (1898), PD, Kerasher papyrus complete,
+  25 rows/~1.8k. File data/egyptian-book-of-breathing-budge.txt.
+- Instruction of Ptahhotep: Gunn (1906), PD USA, 43 maxims complete,
+  111 rows/~4.4k. File data/egyptian-ptahhotep-gunn.txt.
+- Instruction of Amenemope: Budge (1924), PD USA, 30 chapters complete,
+  561 rows/~6.9k. File data/egyptian-amenemope-budge.txt.
+- Great Hymn to the Aten: Breasted (1912), PD USA, complete,
+  152 rows/~1k. File data/egyptian-hymn-to-the-aten-breasted.txt.
+- Shabaka Stone: Breasted (1901/1903), PD USA, preliminary consecutive
+  translation, central lacuna marked, 36 rows/~1.4k.
+  File data/egyptian-shabaka-stone-breasted.txt.
+- Story of Sinuhe / Eloquent Peasant / Papyrus Westcar / Great Hymn to
+  Osiris / Hymns to Amun / Hymn to the Nile: Erman, English by Blackman
+  (1927), PD in the USA (Blackman d. 1956, life+70 may differ to end
+  of 2026). Amun: Great Hymn complete + Leiden selections labeled.
+  Files data/egyptian-{sinuhe,eloquent-peasant,westcar-papyrus,
+  great-hymn-to-osiris,hymns-to-amun,hymn-to-the-nile}-erman*.txt.
+- Skipped, no lawful translation exists: Book of Caverns, Book of the
+  Earth, Books of Night and Day (first translations Frankfort 1933 /
+  Piankoff 1942-54, in copyright; Budge never translated them).
+  Greek Magical Papyri skipped (filter risk, per brief).
