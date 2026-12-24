@@ -970,3 +970,36 @@ Spanish stubs (ES_WORKS) for all nine; tradition "Canaanite" added.
   (SBL sells reprint, permission credits); Hall 1887 is an inferior
   Syriac recension. Philo/Josephus = future mega-job.
 Spanish stubs (ES_WORKS) for all ten.
+
+## Greek philosophy pack (Dec 24, 2026, v218)
+New tradition "Greek" (ES "Griego"). Spanish stubs (ES_WORKS) for all seven.
+- Plato — Dialogues: Jowett (3rd ed. 1892), PD, via Project Gutenberg
+  (#1656/#1657/#1658/#1600/#1497/#1572). Apology, Crito, Phaedo,
+  Symposium, Republic (10 books), Timaeus complete, 5,413 rows/~216k
+  words. Files data/greek-plato-jowett-1..4.txt.
+- Aristotle — Nicomachean Ethics: Peters (1893), PD, Standard Ebooks
+  CC0 transcription; 10 books/116 chapters, 1,613 rows/~91.5k words.
+  Files data/greek-aristotle-ethics-peters-1..2.txt.
+- Aristotle — Metaphysics: Ross (1908/2nd ed. 1928), PD in USA
+  (pre-1931); Ross d.1971, life+70 jurisdictions may differ. MIT
+  Internet Classics Archive; Book VII truncated ending restored from
+  archive.org scan of Ross 1928. 14 books/142 chapters, 812 rows/
+  ~111.7k words. Files data/greek-aristotle-metaphysics-ross-1..2.txt.
+- Hesiod — Theogony + Works and Days: Evelyn-White (Loeb 1914), PD,
+  PG #348. Complete; verse = first line of printed line range
+  (sparse numbering by design). 173 rows/~18.7k words.
+  File data/greek-hesiod-evelynwhite.txt.
+- Homeric Hymns: Evelyn-White (1914), PD, PG #348. All 33 hymns,
+  253 rows/~23.9k words. File data/greek-homeric-hymns-evelynwhite.txt.
+- Orphic Hymns: Taylor (1792), PD. Proem + 86 hymns as Taylor prints
+  (modern count 87; Hecate hymn in Taylor's proem). 925 rows/~11.9k.
+  File data/greek-orphic-hymns-taylor.txt.
+- Plotinus — Enneads: MacKenna (1917-1930), PD in USA (pre-1931).
+  All 6 Enneads, 54/54 treatises, 4,880 rows/~303k words.
+  Files data/greek-plotinus-mackenna-1..6.txt.
+- Iamblichus — On the Mysteries: Taylor (1821), PD, PG #72815.
+  Porphyry's Epistle (ch. 0) + Sections I-X complete, 428 rows/~58.8k.
+  File data/greek-iamblichus-taylor.txt.
+Remaining Greek candidates: more Plato (Laws, Phaedrus, Gorgias,
+Parmenides), Aristotle Politics/Poetics, Proclus, Epictetus Discourses,
+Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
