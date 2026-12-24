@@ -822,3 +822,30 @@ later editorial matter omitted; reading follows 1909/1913 editions
 220 verses (66/79/75), ~5.9k words, file data/occult-book-of-law.txt.
 New "Occult" tradition. Spanish stub only.
 Meaning-search index stale for these rows until next rebuild.
+
+## Occult pack, Batch 2 (Dec 24, 2026, app.js v213)
+Eliphas Levi, Transcendental Magic, trans. Arthur Edward Waite (London,
+1896), public domain. Complete primary text: Doctrine + Ritual, 22
+chapters each, introductions and Nuctemeron supplement = 47 sections,
+736 rows, ~126k words, files data/occult-levi-transcendental-magic-1/2.txt.
+Waite preface/footnotes/illustrations/index omitted.
+Heinrich Kramer, Malleus Maleficarum (1487), trans. Montague Summers
+(London: John Rodker, 1928; Summers d.1948). Public domain in the USA
+(95-year term expired end of 2023) and UK (life+70 expired end of 2018).
+Complete: Bull of Innocent VIII, Parts I-III, Cologne Approbation;
+82 chapters, 1,791 rows, ~208k words, files
+data/occult-malleus-maleficarum-1/2/3.txt via Standard Ebooks text.
+Summers introduction/footnotes omitted. Historical document; not endorsed.
+John Dee, A True and Faithful Relation, ed. Meric Casaubon (London, 1659),
+public domain; EEBO-TCP A37412 transcription, CC0. Selections: 18
+actions/conferences, 1,681 rows, ~54k words, file
+data/occult-dee-true-faithful-relation.txt. Most actions omitted.
+Picatrix (Ghayat al-Hakim, 10th c.): English translation from the Arabic,
+Celestia / 626 Labs, 2026, after Ritter's 1933 Arabic edition, CC BY 4.0
+(https://celestia.626labs.dev/learn/picatrix). Draft translation,
+AI-assisted, second-checked, not scholar-reviewed; 1,522 of 1,600
+passages, 64 withheld + 14 gaps marked in place. 1,600 rows, ~128k words,
+files data/occult-picatrix-1/2.txt. Modern scholarly English translations
+(Attrell & Porreca 2019; Greer & Warnock 2011) are in copyright, not used.
+Agrippa Three Books was not shelved in this batch.
+Spanish stubs only for all four. Meaning-search index stale until rebuild.
