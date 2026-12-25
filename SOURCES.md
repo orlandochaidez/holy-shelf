@@ -1117,3 +1117,41 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   Fortune Mystical Qabalah 1935 (URAA-restored, PD US 2031), Gurdjieff
   (Beelzebub 1950), Alice Bailey corpus (except 1922-25 titles PD USA,
   future pick).
+
+## Sephardic pack (2026-12-24, app.js v223)
+- Saadia Gaon, Book of Beliefs and Opinions, SELECTIONS: Introduction
+  complete trans. Zachary Kleiman "Saadia For All" (CC-BY-SA via Sefaria);
+  Treatise I intro + ch.1 Sefaria Community Translation (CC0); rest own
+  AI-assisted translation from Ibn Tibbon Hebrew (Leipzig 1864, PD).
+  Rosenblatt 1948 (renewed 1976, in copyright) not used.
+  File data/jewish-saadia-beliefs-opinions.txt.
+- Bahya ibn Paquda, Duties of the Heart, near-complete: Rabbi Yosef
+  Sebag translation (CC-BY via Sefaria) for Introduction + Gates 1, 4-10;
+  gaps own AI-assisted translation from CC0 Hebrew. Hyamson not used
+  (later volumes not clearly PD). Files
+  data/jewish-bahya-duties-of-heart{,-2}.txt.
+- Ibn Gabirol, Fountain of Life, SELECTIONS (Treatise I complete +
+  V.39-43): own AI-assisted translation from PD Latin Fons Vitae
+  (John of Spain/Gundissalinus, Baeumker ed. 1892-95). Wedeck 1962 not
+  used. File data/jewish-ibngabirol-fountain-of-life.txt.
+- Judah Halevi, The Kuzari, trans. Hirschfeld 1905, PD, complete
+  Parts 1-5. Files data/jewish-halevi-kuzari-hirschfeld-{1,2}.txt.
+- Maimonides, Guide for the Perplexed, trans. Friedlander 2nd ed. 1910,
+  PD, complete (Gutenberg #73584). Files
+  data/jewish-maimonides-guide-friedlander-{1..4}.txt.
+- Cordovero, Pardes Rimonim, SELECTIONS (Gates 1-2 complete, Gate 3
+  chs.1-4): Sefaria Community Translation CC0. File
+  data/jewish-cordovero-pardes-rimonim.txt.
+- Hayim Vital, Etz Chaim, SELECTIONS (Heichal Adam Kadmon Gates 1-2
+  complete + Breaking of the Vessels ch.2): Sefaria Community
+  Translation CC0. File data/jewish-vital-etz-chaim.txt.
+- Joseph Caro, Shulchan Aruch, SELECTIONS (57 simanim, all 4 sections):
+  Sefaria Community Translation CC0, except OC Siman 1 own AI-assisted
+  translation from PD Hebrew. File data/jewish-caro-shulchan-aruch.txt.
+- Me'am Lo'ez (Jacob Culi, 1730), SELECTIONS in original Ladino:
+  Latin-letter transcription by Yehuda Sidi (2017) of Izmir 1864 ed. via
+  eSefarad; transcriber glosses stripped. File
+  data/jewish-meam-loez-ladino.txt.
+- Ferrara Bible (1553), SELECTIONS in original Ladino from Amsterdam
+  1661 reprint via Internet Archive, PD. File
+  data/jewish-ferrara-bible-ladino.txt.
