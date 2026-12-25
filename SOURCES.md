@@ -1082,3 +1082,38 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   together. Skipped/no lawful text: full Florentine Codex English
   (Anderson/Dibble copyright), Garibay/León-Portilla Cantares (copyright),
   Codex Borgia/Dresden (pictorial).
+
+## Esoteric pack (2026-12-24, app.js v222)
+- Blavatsky, The Voice of the Silence (1889), complete, PD. File
+  data/theosophy-voice-of-the-silence.txt.
+- Blavatsky, Isis Unveiled (1877; 4th ed. 1878, Gutenberg #68705/#75871),
+  PD, SELECTIONS 14 of 27 chapters complete. Files
+  data/theosophy-isis-unveiled-{1..5}.txt.
+- Steiner, Knowledge of the Higher Worlds, early English version complete:
+  The Way of Initiation trans. Gysi 1910 (Gutenberg #39986) + Initiation
+  and Its Results trans. Bax 1909, PD USA. Not the revised 1918 text.
+  File data/anthroposophy-knowledge-higher-worlds.txt.
+- Steiner, Theosophy (1904), trans. Shields 1910, PD USA, complete.
+  File data/anthroposophy-theosophy.txt.
+- Manly P. Hall, The Secret Teachings of All Ages (1928), PD USA
+  (95-year term expired end of 2023; not renewed; author d.1990 life+70
+  caveat), SELECTIONS 12 of 45 chapters, text only, no illustrations.
+  Files data/occult-hall-secret-teachings-selections-{1,2}.txt.
+- Mathers, The Kabbalah Unveiled (1887), PD, complete primary text of
+  three Zohar books (overlaps shelved Zohar). Files
+  data/occult-mathers-kabbalah-unveiled-{1,2}.txt. Golden Dawn theory/
+  translation only; no ritual-procedure material shelved.
+- Attar, Conference of the Birds, FitzGerald 1889 abridged verse, PD,
+  complete as printed. File data/sufi-attar-conference-of-birds.txt.
+- Rumi, Masnavi, Whinfield 1887/1898 abridged all six books, PD,
+  complete as printed. Files data/sufi-rumi-masnavi-whinfield-{1,2}.txt.
+- Ibn Arabi, Tarjuman al-Ashwaq, Nicholson 1911, PD, 61 odes + abridged
+  author commentary. File data/sufi-ibn-arabi-tarjumanalashwaq.txt.
+- Shiva Sutras (Vasugupta) and Vijnana Bhairava Tantra: own AI-assisted
+  translations from PD Sanskrit (2026), complete; Singh/Reps in
+  copyright, not used. Files data/hindu-shiva-sutras.txt,
+  data/hindu-vijnana-bhairava.txt.
+- New traditions Anthroposophy, Sufi. Skipped (in copyright US): Dion
+  Fortune Mystical Qabalah 1935 (URAA-restored, PD US 2031), Gurdjieff
+  (Beelzebub 1950), Alice Bailey corpus (except 1922-25 titles PD USA,
+  future pick).
