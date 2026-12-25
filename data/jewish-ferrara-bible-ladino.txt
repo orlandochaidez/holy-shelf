@@ -1,0 +1,129 @@
+# Ferrara Bible (Biblia en lengua española traduzida palabra por palabra de la verdad hebrayca, Ferrara 1553; Abraham Usque / Yom Tob Athias) — selections in original Ladino (Judeo-Spanish), Latin letters
+# Source: Amsterdam 1661 reprint (Joseph Athias press, corrected by Samuel de Caceres) of the Ferrara 1553 text, scan and OCR on Internet Archive: https://archive.org/details/biblia-en-lengua-espanola-1661-por-duque-de-ferrara (item marked Public Domain Mark 1.0). The 1553 original was printed in Latin (Gothic) letters, unlike Ottoman Ladino in Hebrew letters; 'el Dio' (singular) and 'A.' for the divine name are characteristic of this translation.
+# Rights/license analysis: the 1553 translation and the 1661 reprint are public domain by age; the archive.org item carries a Public Domain Mark. No modern edition (e.g. Moshe Lazar, The Ladino Bible of Ferrara, 1992; Fundacion Jose Antonio de Castro, 2026) was used.
+# Completeness and text quality: SELECTIONS ONLY — Genesis 1-3 complete, Leviticus 19:9-18 and 32-37, Deuteronomy 5:6-21 (Ten Words), Deuteronomy 6:4-9 (Shema). Text was cleaned by hand from the archive.org OCR of the 1661 print (long-s, spacing, and obvious OCR errors corrected; archaic spelling and vocabulary retained; accents lightly regularized). This is a reading text, NOT a critical edition, and individual spellings may differ from the 1553 first edition. Verse numbers are the standard ones; in selection chapters they are given in [vn] prefixes.
+# Format: chapter = selection division above; verse 1 is a bracketed heading; following verses are biblical verses in order.
+FERRARA 1:1 [Genesis 1 — Beresith, Cap. 1]
+FERRARA 1:2 En principio crió el Dio a los cielos y a la tierra.
+FERRARA 1:3 Y la tierra era vana y vazía, y escuridad sobre faces de abismo, y espíritu del Dio se movía sobre faces de las aguas.
+FERRARA 1:4 Y dixo el Dio: sea luz; y fue luz.
+FERRARA 1:5 Y vido el Dio a la luz, que buena; y apartó el Dio entre la luz y entre la escuridad.
+FERRARA 1:6 Y llamó el Dio a la luz día, y a la escuridad llamó noche; y fue tarde y fue mañana, día uno.
+FERRARA 1:7 Y dixo el Dio: sea espandidura en medio de las aguas, y sea apartante entre aguas a aguas.
+FERRARA 1:8 Y hizo el Dio a la espandidura, y apartó entre las aguas que de abaxo a la espandidura y entre las aguas que de arriba a la espandidura; y fue así.
+FERRARA 1:9 Y llamó el Dio a la espandidura cielos; y fue tarde y fue mañana, día segundo.
+FERRARA 1:10 Y dixo el Dio: apáñense las aguas de abaxo de los cielos a lugar uno, y aparézcase la seca; y fue así.
+FERRARA 1:11 Y llamó el Dio a la seca tierra, y a apañamiento de las aguas llamó mares; y vido el Dio que bueno.
+FERRARA 1:12 Y dixo el Dio: hermollesca la tierra hermollo, yerva asimientan simiente, árbol de fruto hazién fruto a su manera, que su simiente en él, sobre la tierra; y fue así.
+FERRARA 1:13 Y sacó la tierra hermollo, yerva asimientan simiente a su manera, y árbol hazién fruto, que su simiente en él, a su manera; y vido el Dio que bueno.
+FERRARA 1:14 Y fue tarde y fue mañana, día tercero.
+FERRARA 1:15 Y dixo el Dio: sean luminarias en espandidura de los cielos, para apartar entre el día y entre la noche, y sean por señales y por plazos, y por días y años.
+FERRARA 1:16 Y sean por luminarias en espandidura de los cielos, para alumbrar sobre la tierra; y fue así.
+FERRARA 1:17 Y hizo el Dio a dos las luminarias las grandes: la luminaria la grande, por podestanía del día, y a la luminaria la pequeña, por podestanía de la noche, y a las estrellas.
+FERRARA 1:18 Y dio a ellas el Dio en espandidura de los cielos, para alumbrar sobre la tierra,
+FERRARA 1:19 y para podestar en el día y en la noche, y para apartar entre la luz y entre la escuridad; y vido el Dio que bueno.
+FERRARA 1:20 Y fue tarde y fue mañana, día cuarto.
+FERRARA 1:21 Y dixo el Dio: sierpan las aguas serpiente de alma biva, y ave que buele sobre la tierra, sobre faces de espandidura de los cielos.
+FERRARA 1:22 Y crió el Dio a los culebros los grandes, y a toda alma la biva la removiente, que sierperon las aguas, a sus maneras, y a toda ave de ala, a su manera; y vido el Dio que bueno.
+FERRARA 1:23 Y bendixo a ellos el Dio, por dezir: fruchiguad y muchiguad, y hinchid a las aguas en los mares, y la ave se muchigue en la tierra.
+FERRARA 1:24 Y fue tarde y fue mañana, día quinto.
+FERRARA 1:25 Y dixo el Dio: saque la tierra alma biva a su manera, cuatropea y removilla y animal de la tierra, a su manera; y fue así.
+FERRARA 1:26 Y hizo el Dio al animal de la tierra a su manera, y a la cuatropea a su manera, y a toda removilla de la tierra a su manera; y vido el Dio que bueno.
+FERRARA 1:27 Y dixo el Dio: hagamos hombre en nuestra figura, como nuestra semejanza, y podeste en pescado de la mar, y en ave de los cielos, y en la cuatropea, y en toda la tierra, y en toda la removilla la removiente sobre la tierra.
+FERRARA 1:28 Y crió el Dio al hombre en su figura, en figura del Dio crió a él; macho y hembra crió a ellos.
+FERRARA 1:29 Y bendixo a ellos el Dio, y dixo a ellos el Dio: fruchiguad y muchiguad, y hinchid a la tierra y sojuzgalda, y podestad en pescado de la mar, y en ave de los cielos, y en todo animal el removiente sobre la tierra.
+FERRARA 1:30 Y dixo el Dio: he di a vos a toda yerva asimientan simiente, que sobre faces de toda la tierra, y a todo árbol, que en él fruto de árbol asimientan simiente: a vos será para comer.
+FERRARA 1:31 Y a todo animal de la tierra, y a toda ave de los cielos, y a todo removiente sobre la tierra, que en él alma biva, a toda verdura de yerva para comer; y fue así.
+FERRARA 1:32 Y vido el Dio a todo lo que hizo, y he bueno mucho; y fue tarde y fue mañana, día el sexto.
+FERRARA 2:1 [Genesis 2 — Beresith, Cap. 2]
+FERRARA 2:2 Y atemáronse los cielos y la tierra, y todo su fonsado.
+FERRARA 2:3 Y atemó el Dio en el día el seteno su obra que hizo, y holgó en el día seteno de toda su obra que hizo.
+FERRARA 2:4 Y bendixo el Dio a día el seteno, y santificó a él, que en él holgó de toda su obra que crió el Dio para hazer.
+FERRARA 2:5 Estas generaciones de los cielos y de la tierra en ser criados, en día de hazer A. Dio tierra y cielos.
+FERRARA 2:6 Y todo árbol del campo antes que fuese en la tierra, y toda yerva del campo antes que hermollesciese, que no hizo llover A. Dio sobre la tierra, y hombre no para labrar a la tierra.
+FERRARA 2:7 Y vapor subía de la tierra, y abrevaba a todas faces de la tierra.
+FERRARA 2:8 Y formó A. Dio al hombre, polvo de la tierra, y sopló en sus narizes aliento de vidas, y fue el hombre por alma biva.
+FERRARA 2:9 Y plantó A. Dio huerto en Heden de oriente, y puso allí al hombre que formó.
+FERRARA 2:10 Y hizo hermollescer A. Dio de la tierra todo árbol cobdicioso a vista y bueno para comer, y árbol de las vidas entre el huerto, y árbol del saber bien y mal.
+FERRARA 2:11 Y río saliente de Heden para abrevar al huerto, y de allí se apartía, y era por cuatro cabezas.
+FERRARA 2:12 Nombre del uno Pissón: él el arrodeante a toda tierra de Havilá, que allí el oro.
+FERRARA 2:13 Y oro de la tierra la essa bueno; allí el cristal, y piedra de Soam.
+FERRARA 2:14 Y nombre del río el segundo Guihón: él el arrodeante a toda tierra de Ethiopia.
+FERRARA 2:15 Y nombre del río el tercero Hidekel: él el andante a oriente de Assiria; y el río el cuarto, él el Perat.
+FERRARA 2:16 Y tomó A. Dio al hombre, y púsolo en huerto de Heden para labrarla y para guardarlo.
+FERRARA 2:17 Y encomendó A. Dio sobre el hombre, por dezir: de todo árbol del huerto comer comerás.
+FERRARA 2:18 Y de árbol del saber bien y mal no comerás de él, que en día de tu comer de él morir morirás.
+FERRARA 2:19 Y dixo A. Dio: no bueno ser el hombre a sus solas; haré a él ayuda, como escuentra él.
+FERRARA 2:20 Y formó A. Dio de la tierra todo animal del campo, y a toda ave de los cielos, y truxo al hombre para veer qué llamaría a él; y todo lo que llamó a él el hombre alma biva, él su nombre.
+FERRARA 2:21 Y llamó el hombre nombres a toda la cuatropea, y a ave de los cielos, y a todo animal del campo; y al hombre no halló ayuda como escuentra él.
+FERRARA 2:22 Y hizo caer A. Dio adormidura sobre el hombre, y adormecióse; y tomó una de sus costillas, y cerró carne en su lugar.
+FERRARA 2:23 Y fraguó A. Dio a la costilla que tomó del hombre por muger, y truxola al hombre.
+FERRARA 2:24 Y dixo el hombre: esta la vez hueso de mis huesos, y carne de mi carne; a esta será llamada muger, que de varón fue tomada esta.
+FERRARA 2:25 Por tanto dexará varón a su padre y a su madre, y apegarse ha con su muger, y serán por carne una.
+FERRARA 2:26 Y eran ambos ellos desnudos, el hombre y su muger, y no se avergonçavan.
+FERRARA 3:1 [Genesis 3 — Beresith, Cap. 3]
+FERRARA 3:2 Y el culebro era hartero, más de todo animal del campo que hizo A. Dio; y dixo a la muger: ¿cuanto más que dixo el Dio, no comades de todo árbol del huerto?
+FERRARA 3:3 Y dixo la muger al culebro: de fruto de árbol del huerto comeremos.
+FERRARA 3:4 Y de fruto del árbol que entre el huerto dixo el Dio: no comades de él, y no toquedes en él, por cuanto moriredes.
+FERRARA 3:5 Y dixo el culebro a la muger: no morir moriredes.
+FERRARA 3:6 Que sabién el Dio que en día de vuestro comer de él, y abrirse han vuestros ojos, y seredes como uno de los ángeles, sabientes bien y mal.
+FERRARA 3:7 Y vido la muger que bueno el árbol para comer, y que cobdicia él para los ojos, y cobdiciado el árbol para entender; y tomó de su fruto y comió, y dio también a su marido con ella, y comió.
+FERRARA 3:8 Y abriéronse ojos de ambos ellos, y supieron que desnudos ellos; y cosieron hoja de higuera, y hizieron para ellos cinturas.
+FERRARA 3:9 Y oyeron a boz de A. Dio andán en el huerto, al ayre del día; y escondióse el hombre y su muger de delante A. Dio, entre árbol del huerto.
+FERRARA 3:10 Y llamó A. Dio al hombre, y dixo a él: ¿adó ti?
+FERRARA 3:11 Y dixo: a tu boz oyí en el huerto, y temí, porque desnudo yo, y escondime.
+FERRARA 3:12 Y dixo: ¿quién denunció a ti que desnudo tu? ¿Si de el árbol que te encomendé por no comer de él comiste?
+FERRARA 3:13 Y dixo el hombre: la muger que diste conmigo, ella dio a mí de el árbol, y comí.
+FERRARA 3:14 Y dixo A. Dio a la muger: ¿qué esto hiziste? Y dixo la muger: el culebro me engañó, y comí.
+FERRARA 3:15 Y dixo A. Dio al culebro: porque hiziste esto, maldito tu más de toda la cuatropea, y de todo animal del campo; sobre tu pecho andarás, y polvo comerás todos días de tus vidas.
+FERRARA 3:16 Y malquerencia porné entre ti y entre la muger, y entre tu simiente y entre su simiente; él te herirá cabeza, y tu le herirás calcañar.
+FERRARA 3:17 A la muger dixo: muchiguar muchiguaré tu dolor y tu encintamiento; con dolor parirás hijos, y a tu marido tu deseo, y él podestará en ti.
+FERRARA 3:18 Y al hombre dixo: porque oyiste a boz de tu muger, y comiste de el árbol que te encomendé por dezir no comas de él, maldita la tierra por ti; con dolor la comerás todos días de tus vidas.
+FERRARA 3:19 Y espino y cardo hermollescerá a ti, y comerás a yerva del campo.
+FERRARA 3:20 Con sudor de tus narizes comerás pan, hasta tu tornar a la tierra, que de ella fuiste tomado; que polvo tu, y a polvo tornarás.
+FERRARA 3:21 Y llamó el hombre nombre de su muger Havá, que ella fue madre de todo bivo.
+FERRARA 3:22 Y hizo A. Dio para el hombre y para su muger túnicas de cuero, y hízolos vestir.
+FERRARA 3:23 Y dixo A. Dio: he el hombre fue como uno de nos, por saber bien y mal; y agora quizá tenderá su mano, y tomará también de árbol de las vidas, y comerá, y bivirá para siempre.
+FERRARA 3:24 Y enviólo A. Dio de huerto de Heden, para labrar a la tierra que fue tomado de allí.
+FERRARA 3:25 Y desterró al hombre, y hizo morar de oriente a huerto de Heden a los querubines, y a llama de la espada la trastornante, por guardar a carrera de árbol de las vidas.
+FERRARA 4:1 [Leviticus 19:9-18, 32-37 — Quedosim, Cap. 19 (selection)]
+FERRARA 4:2 [v9] Y en vuestro segar a segada de vuestra tierra, no atemes rincón de tu campo por segar, y cogimiento de tu segada no cojas.
+FERRARA 4:3 [v10] Y tu viña no rebusques, y grano de tu viña no cojas: al pobre y al peregrino dexarás a ellos; yo A. vuestro Dio.
+FERRARA 4:4 [v11] No hurtedes, y no neguedes, y no falsedes varón en su compañero.
+FERRARA 4:5 [v12] Y no juredes en mi nombre a falsías, ni abiltes a nombre de tu Dio; yo A.
+FERRARA 4:6 [v13] No sobrefuerces a tu compañero, y no robes; no quedará salario de alquiladizo contigo hasta mañana.
+FERRARA 4:7 [v14] No maldigas sordo, y delante ciego no des tropiezo, y temerás de tu Dio; yo A.
+FERRARA 4:8 [v15] No hagades tortura en el juizio: no recibas faces de mendigo, y no honres faces de grande; con justedad juzgarás a tu compañero.
+FERRARA 4:9 [v16] No andes mesturero en tu pueblo; no estés sobre sangre de tu compañero; yo A.
+FERRARA 4:10 [v17] No aborrezcas a tu hermano en tu corazón: reprehender reprehenderás a tu compañero, y no llevarás sobre él peccado.
+FERRARA 4:11 [v18] No te vengues, y no guardes malquerencia a hijos de tu pueblo, y amarás a tu compañero como a ti; yo A.
+FERRARA 4:12 [v32] Delante canezas te levantarás, y honrarás faces de viejo, y temerás de tu Dio; yo A.
+FERRARA 4:13 [v33] Y cuando peregrinare contigo peregrino en vuestra tierra, no engañedes a él.
+FERRARA 4:14 [v34] Como arraigado de vos será a vos el peregrino el peregrinán con vos, y amarás a él como a ti, que peregrinos fuistes en tierra de Egypto; yo A. vuestro Dio.
+FERRARA 4:15 [v35] No hagades tortura en el juizio, en la medida, en el peso, y en la mesura.
+FERRARA 4:16 [v36] Balanzas de justedad, piedras de justedad, fanega de justedad, y medida de justedad serán a vos; yo A. vuestro Dio, que saqué a vos de tierra de Egypto.
+FERRARA 4:17 [v37] Y guardareedes a todos mis fueros, y a todos mis juizios, y hareedes a ellos; yo A.
+FERRARA 5:1 [Deuteronomy 5:6-21 — Vaethanan, Cap. 5, the Ten Words (selection)]
+FERRARA 5:2 [v6] Yo A. tu Dio, que te saqué de tierra de Egypto, de casa de siervos.
+FERRARA 5:3 [v7] No sea a ti dioses otros sobre mis faces.
+FERRARA 5:4 [v8] No hagas a ti doladizo, toda semejanza que en los cielos de arriba, y que en tierra de abaxo, y que en las aguas debaxo a la tierra.
+FERRARA 5:5 [v9] No te encorves a ellos, y no los sirvas, que yo A. tu Dio, Dio celoso, execután delito de padres sobre hijos, y sobre terceros, y sobre cuartos, a mis aborrescientes.
+FERRARA 5:6 [v10] Y hazién merced a milles a mis amigos, y guardantes mis encomendanzas.
+FERRARA 5:7 [v11] No jures a nombre de A. tu Dio a vanidad, que no quitará A. al que jurare a su nombre a la vanidad.
+FERRARA 5:8 [v12] Guardando a día del Sabath por santificarlo, como te encomendó A. tu Dio.
+FERRARA 5:9 [v13] Seis días labrarás, y harás toda tu obra.
+FERRARA 5:10 [v14] Y día el seteno Sabath a A. tu Dio: no hagas toda obra, tu y tu hijo, y tu hija, y tu siervo, y tu sierva, y tu buey, y tu asno, y toda tu cuatropea, y tu peregrino que en tus villas, porque huelgue tu siervo y tu sierva como tu.
+FERRARA 5:11 [v15] Y membrarte has que siervo fuiste en tierra de Egypto, y sacóte A. tu Dio de allí con mano fuerte y con brazo tendido; por tanto te encomendó A. tu Dio por hazer a día del Sabath.
+FERRARA 5:12 [v16] Honra a tu padre y a tu madre, como te encomendó A. tu Dio, porque se alarguen tus días, y porque sea bien a ti, sobre la tierra que A. tu Dio dan a ti.
+FERRARA 5:13 [v17] No mates.
+FERRARA 5:14 [v18] Y no forniques.
+FERRARA 5:15 [v19] Y no hurtes.
+FERRARA 5:16 [v20] Y no atestigues en tu compañero testigo de falsedad.
+FERRARA 5:17 [v21] Y no cobdicies muger de tu compañero, y no desees casa de tu compañero, su campo, y su siervo, y su sierva, su buey, y su asno, y todo lo que a tu compañero.
+FERRARA 6:1 [Deuteronomy 6:4-9 — Vaethanan, Cap. 6, the Shema (selection)]
+FERRARA 6:2 [v4] Oye Israel: A. nuestro Dio, A. uno.
+FERRARA 6:3 [v5] Y amarás a A. tu Dio con todo tu corazón, y con toda tu alma, y con todo tu aver.
+FERRARA 6:4 [v6] Y serán las palabras las estas, que yo te encomendán oy, sobre tu corazón.
+FERRARA 6:5 [v7] Y repetirlas has a tus hijos, y hablarás en ellas en tu estar en tu casa, y en tu andar en la carrera, y en tu echar, y en tu levantar.
+FERRARA 6:6 [v8] Y atarlas has por señal sobre tu mano, y serán por tephilin entre tus ojos.
+FERRARA 6:7 [v9] Y escrivirlas has sobre umbrales de tu casa, y en tus puertas.

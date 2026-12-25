@@ -1,0 +1,281 @@
+# The Fountain of Life (Fons Vitae; Mekor Hayim) — Solomon ibn Gabirol (Avicebron), 11th century; selections
+# Translation: new AI-assisted English translation made for Holy Shelf from the public-domain Latin version (translated from the lost Arabic by John of Spain and Dominicus Gundissalinus, 12th century), as edited by Clemens Baeumker, Avencebrolis (Ibn Gebirol) Fons Vitae (Muenster: Aschendorff, 1892-1895), public domain; source scan https://archive.org/details/bub_gb_VagQAAAAYAAJ
+# Rights: underlying work and Latin edition public domain. The Wedeck 1962 English translation was NOT used, nor was the Laumakis 2014 translation. This English rendering is AI-assisted and has not been reviewed by a specialist editor; the Latin OCR of the Baeumker edition is imperfect, so occasional wording is reconstructed from context.
+# Completeness: SELECTIONS, not the complete work (five treatises). Included: Treatise I complete (sections 1-17), on what must be set out first for assigning universal matter and universal form and matter and form in composite substances; and the closing selection of Treatise V (sections 39-43), on creation, the divine Will, and the end of the inquiry. Treatises II-IV and the rest of Treatise V are not included.
+# Scheme: FOUNTAIN C:V; C=1-17 the sections of Treatise I, C=18 the closing selection from Treatise V; V=0 bracketed heading, V>=1 one speech of the dialogue (Master or Disciple) or paragraph, sequential.
+FOUNTAIN 1:0 [Treatise I, Section 1: On proof, and what a human being should seek]
+FOUNTAIN 1:1 Master: Since, by the goodness of your nature and your zeal for knowledge, so much progress has already come to you, begin to ask what seems most pressing among your inquiries; but in this approach the final question, by which it is asked why man was made. Let our manner of speaking run between us as question and answer according to the rule of proof.
+FOUNTAIN 1:2 Disciple: How will the ordering of questions and answers according to the rules of proof be arranged by us without great delay and much preparation? For if we wish to observe the rules of proof in every proposition that arises between us, the labour will be prolonged and the trouble increased.
+FOUNTAIN 1:3 Master: It is as you say. But let us set down scattered arguments and propositions about what passes between us in our inquiries, until we begin to order them afterwards according to the rules of logic, after finding their terms and grasping all that belongs to them in themselves and in their relations. Yet if it should happen in some question that we order it according to the rule of the dialectical figure, we shall do so without considering the ordering of the terms in the propositions, since consideration of that kind would turn us aside from our beginning.
+FOUNTAIN 1:4 Disciple: You know my zeal for the art of proof and my desire for it over a long time; but because I find many inquiries in my soul, I fear that proof will fail me for comprehending the truth of them all.
+FOUNTAIN 1:5 Master: Take care not to think that there is any question for whose certainty proof will fail you, once you have fully given the art of logic its due and do not hasten to judge things suddenly.
+FOUNTAIN 1:6 Disciple: Make this certain for me by proof, for I shall be much strengthened by it.
+FOUNTAIN 1:7 Master: You must divide things into two kinds: some it is possible for a human being to know, inasmuch as they fall under human intelligence; others it is not possible for a human being to know, inasmuch as they exceed his intelligence. Of those it is possible to know, some must be known through themselves, and others not. For those known through themselves, there is no need to bring proofs in order to know them; for those not known through themselves, knowledge of them comes by means of proof, and according to diligence in observing the rules of proof — that is, the rules of the art of dialectic — the certainty of the inquiry is perfected.
+FOUNTAIN 1:8 Disciple: You have greatly satisfied me by this saying and roused me to the knowledge of proof. But now I wish to ask you about the inquiries that seem most necessary, having taken confidence to ask from the kindness of your spirit.
+FOUNTAIN 1:9 Master: Ask about whatever you wish, for I shall be kind to you.
+FOUNTAIN 1:10 Disciple: What, then, is it that a human being ought to inquire into in this life?
+FOUNTAIN 2:0 [Treatise I, Section 2: The final cause of man]
+FOUNTAIN 2:1 Master: Since the knowing part of man is better than all his parts, what he most needs to inquire into is knowledge. And what is most necessary to know of knowledge is that he know himself, so that through this he may know the other things that are apart from himself, because his essence comprehends all things and penetrates them, and all things are subject to his power. With this he must also inquire into the knowledge of the final cause for which he was created, and strive greatly after it, because through this he will attain happiness.
+FOUNTAIN 2:2 Disciple: Does the essence of man have a final cause why it exists?
+FOUNTAIN 2:3 Master: Why not, since all things are subject to the Will of the one Great One?
+FOUNTAIN 2:4 Disciple: Make this clear to me.
+FOUNTAIN 2:5 Master: Because the Will is a divine power inventing all things and moving all things, it is not possible for anything to come to be without it.
+FOUNTAIN 2:6 Disciple: How is this?
+FOUNTAIN 2:7 Master: Because the motion by which all generated things are generated is bound to the Will, their motion must be from its motion and their rest from its rest.
+FOUNTAIN 2:8 Disciple: What follows from this?
+FOUNTAIN 2:9 Master: This follows: that rest and motion in the generation of man and of other things are from the compelling cause of the Will.
+FOUNTAIN 2:10 Disciple: What, then, is the final cause of the generation of man?
+FOUNTAIN 2:11 Master: The joining of his soul with the higher world, so that each thing may return to its like.
+FOUNTAIN 2:12 Disciple: How shall we attain this?
+FOUNTAIN 2:13 Master: By knowledge and by action, because through knowledge and action the soul is joined to the higher world. For knowledge leads to action, and action separates the soul from its contraries that harm it and brings it back to its nature and its substance; and altogether knowledge and action free the soul from the captivity of nature and purge it of its darkness and obscurity, and so the soul returns to its higher world.
+FOUNTAIN 3:0 [Treatise I, Section 3: Proof that knowledge is the final cause]
+FOUNTAIN 3:1 Disciple: What is the proof that the cause of the generation of man is knowledge and action?
+FOUNTAIN 3:2 Master: The proof of this is taken from his definition.
+FOUNTAIN 3:3 Disciple: Make this plainer to me.
+FOUNTAIN 3:4 Master: Do you grant that whatever is perfect in potentiality, and whose perfection can be brought into act, must have as the necessary cause of its being the coming forth of that perfection into act?
+FOUNTAIN 3:5 Disciple: I say nothing but this.
+FOUNTAIN 3:6 Master: Do you grant that the perfection of the soul is its knowledge, and its imperfection its ignorance, and that from the beginning of its being in this world it changes from ignorance to knowledge and so comes forth from potentiality to act?
+FOUNTAIN 3:7 Disciple: I say nothing but this.
+FOUNTAIN 3:8 Master: Since the perfection of the soul is to come forth from potentiality to act, and whatever is perfect in potentiality and can come to act must have as the cause of its essence the coming forth of its perfection into act, what follows?
+FOUNTAIN 3:9 Disciple: This follows: that the cause of the generation of man is the coming forth of the soul's knowledge from potentiality to act.
+FOUNTAIN 3:10 Master: Therefore it is now clear to you that the cause of the generation of man is knowledge.
+FOUNTAIN 3:11 Disciple: In this way it is clear to me; but show it also in another way, and set a general rule in this.
+FOUNTAIN 3:12 Master: Consider the essence of the soul and its form, by which it is distinguished from other things, and likewise attend to the conversion of the elements in generations and the conversion of some generations into others, and to the composition of the instruments of the knowing soul, that is, the senses, and in each of them the hidden and manifest powers of the soul, and from these you will take proofs of this.
+FOUNTAIN 4:0 [Treatise I, Section 4: The knowledge for which man was created]
+FOUNTAIN 4:1 Disciple: It is plain to me from these things that knowledge is the final cause of the generation of man; but I see that we must inquire into the perpetuity of the soul in itself, and what the knowledge it learns works in it, and which knowledges remain in it after its separation from the body and which do not. But these inquiries are not of the way we are on; for I have already known them when I directed myself to the knowledge of the soul. Now I must ask what is that knowledge for which man was created.
+FOUNTAIN 4:2 Master: The knowledge for which man was created is the knowledge of all that is, and most of all the knowledge of the First Essence, which sustains all things and moves them.
+FOUNTAIN 4:3 Disciple: Is there a way to attain knowledge of the First Essence?
+FOUNTAIN 4:4 Master: To know this is not impossible, nor is it possible in every respect.
+FOUNTAIN 4:5 Disciple: What, then, of this is possible, and what impossible?
+FOUNTAIN 4:6 Master: This is impossible: to know the essence of the First Essence apart from the works that are generated from it. And this is possible: to know it, but only from its works that are generated from it.
+FOUNTAIN 4:7 Disciple: Why is knowledge of the Essence impossible?
+FOUNTAIN 4:8 Master: Because it is above all things and is infinite.
+FOUNTAIN 4:9 Disciple: How, then, does the human soul know the Intelligence that is above it?
+FOUNTAIN 4:10 Master: Because the Intelligence is like the soul and they touch one another, and therefore it can know it; but the First Essence is not like the Intelligence nor has it any affinity with it, because it is not joined to any composite or simple thing, and the proportion of the simple to it in impossibility of knowing it is such as the proportion of the composite to the simple in impossibility of knowing that.
+FOUNTAIN 4:11 Disciple: Why is knowledge of the Essence impossible because it is infinite?
+FOUNTAIN 4:12 Master: Because the knowledge of the knower is a comprehension of the thing known; and therefore it is impossible for an infinite thing to be comprehended by knowledge.
+FOUNTAIN 4:13 Disciple: How, then, can we find a way of knowing whether the Essence is?
+FOUNTAIN 4:14 Master: Let us first consider the essence of universal being and whatever affections can occur in it; then, motion and the Will that holds and sustains the essence of all things.
+FOUNTAIN 5:0 [Treatise I, Section 5: Universal matter and universal form, the two roots]
+FOUNTAIN 5:1 Disciple: Is the essence of universal being one or manifold?
+FOUNTAIN 5:2 Master: It is manifold indeed; but though it is manifold and diverse, it nevertheless agrees in two things by which it is sustained and has being.
+FOUNTAIN 5:3 Disciple: What are those two?
+FOUNTAIN 5:4 Master: Universal matter and universal form.
+FOUNTAIN 5:5 Disciple: How does all that is agree in these two?
+FOUNTAIN 5:6 Master: Because these two are the root of all things, and from them is generated whatever is.
+FOUNTAIN 5:7 Disciple: How were these two the roots of all that is?
+FOUNTAIN 5:8 Master: Because by nature they precede all things, and into them also all things are resolved.
+FOUNTAIN 5:9 Disciple: How are all things resolved into them?
+FOUNTAIN 5:10 Master: Because universal first matter is simpler than all matter and is the ultimate end of all matter; likewise universal form is simpler than all form, and that form is the joiner of all form.
+FOUNTAIN 5:11 Disciple: Is the resolution of all things into these in act, or in thought?
+FOUNTAIN 5:12 Master: Not in act, but in thought.
+FOUNTAIN 5:13 Disciple: First I need to know whether all diverse things are brought back to one root or to two that agree with them, before I know that one of these is matter and the other form.
+FOUNTAIN 5:14 Master: Is it already certain to you what substance is and what accident is?
+FOUNTAIN 5:15 Disciple: It is so.
+FOUNTAIN 5:16 Master: If all substances agree in that they are substances, there must be here a substance common to all, which unites some with others and gives the notion of substantiality to all equally.
+FOUNTAIN 5:17 Disciple: How can this be said, when I know each substance to be other than another?
+FOUNTAIN 5:18 Master: Each substance in its essence is not other than another.
+FOUNTAIN 5:19 Disciple: What is the proof of this?
+FOUNTAIN 5:20 Master: If substances were diversified in being substance, each of them could not be a substance.
+FOUNTAIN 5:21 Disciple: Why not?
+FOUNTAIN 5:22 Master: For substantiality is added to essence; but substantiality is not variable in itself. Therefore it is not possible for essence to be diversified in that in which it is not diverse.
+FOUNTAIN 5:23 Disciple: This is so.
+FOUNTAIN 5:24 Master: Therefore it is not impossible for all diverse things to return to two roots that agree with them.
+FOUNTAIN 5:25 Disciple: This is so; but why is it not said that the root of all diverse things is one?
+FOUNTAIN 6:0 [Treatise I, Section 6: Why the root is two, not one]
+FOUNTAIN 6:1 Master: If the root of all things were one, since they themselves are diverse, it would be necessary that in that in which they agree they be diverse; and although the root of all things were one, it would nevertheless be necessary in this root itself to return to two.
+FOUNTAIN 6:2 Disciple: How is this?
+FOUNTAIN 6:3 Master: For if the root is one, it cannot be without being of some property diverse from itself.
+FOUNTAIN 6:4 Disciple: Why is this?
+FOUNTAIN 6:5 Master: For whatever things are generated from it are marked by properties diverse from it; therefore it itself must be marked by a property that is not itself.
+FOUNTAIN 6:6 Disciple: It is clear to me that all things must return to two roots; but what is the proof that one of them is universal matter and the other universal form, as you said?
+FOUNTAIN 6:7 Master: When you have granted that there are two roots to which all things return, then you will necessarily grant that one of them sustains and the other is sustained.
+FOUNTAIN 6:8 Disciple: This is now enough for me. But since these two are the roots of the things that are, we must strive to inquire into them.
+FOUNTAIN 6:9 Master: This is useful and necessary for the knowledge of the Will and the knowledge of the First Essence.
+FOUNTAIN 7:0 [Treatise I, Section 7: The three parts of knowledge]
+FOUNTAIN 7:1 Disciple: Is there another knowledge besides the knowledge of matter and form and the knowledge of the First Essence?
+FOUNTAIN 7:2 Master: The parts of all knowledge are three: namely, the knowledge of matter and form, the knowledge of the Will, and the knowledge of the First Essence.
+FOUNTAIN 7:3 Disciple: Why are there three parts of the whole of knowledge?
+FOUNTAIN 7:4 Master: Because in being there are only these three: namely matter and form, and the First Essence, and the Will, which is the mean between the extremes.
+FOUNTAIN 7:5 Disciple: What is the cause that in being there are only these three?
+FOUNTAIN 7:6 Master: The cause in this is that every created thing needs a cause and some mean between itself and the cause. The cause is the First Essence; the created thing is matter and form; and the mean between them is the Will.
+FOUNTAIN 7:7 Disciple: Give an example of the binding of these to one another and of their ordering, some from others.
+FOUNTAIN 7:8 Master: The example of matter and form is like the body of man and his form — understand by his form the composition of his members; the example of the Will is the soul; and the example of the First Essence is the Intelligence.
+FOUNTAIN 7:9 Disciple: Which of these knowledges precedes another?
+FOUNTAIN 7:10 Master: According to teaching, the knowledge of matter and form is before the knowledge of the Will and before the knowledge of the First Essence; but according to being, it is the reverse.
+FOUNTAIN 7:11 Disciple: Does it seem to you that after these knowledges no other knowledge remains that we ought to inquire into?
+FOUNTAIN 7:12 Master: No, because these knowledges are the foundations and roots of wisdom; but its branches are many.
+FOUNTAIN 7:13 Disciple: Is one of these things a branch of another?
+FOUNTAIN 7:14 Master: Matter and form are branches of the Will. Beyond this, however, it is impossible to say anything until you know the knowledge of matter and form and of the Will. Now first inquire into the knowledge of matter and form, because this first part of wisdom is prior in order to the last two.
+FOUNTAIN 8:0 [Treatise I, Section 8: Beginning from the soul]
+FOUNTAIN 8:1 Disciple: Make me attain certainty of the knowledge of universal matter and universal form.
+FOUNTAIN 8:2 Master: What is most worthy and useful of all to begin to contemplate, after the knowledge of proof is well known, is this: to contemplate the essence of the substance of the soul and its powers and its accidents and whatever belongs and cleaves to it, because the soul itself is subject to knowledge and is itself the attainer of all things by its powers, which penetrate all things. And if you have looked into this, well; if not, let this be the beginning of your contemplation.
+FOUNTAIN 8:3 Disciple: I swear that it is long since I directed myself to the knowledge of the soul and to subtle inquiry into it, and from this I attained knowledge by which I knew its nobility, perpetuity, and subtlety in comprehending all things, so much that, when I see its substance sustaining all things, I wonder how this can be.
+FOUNTAIN 8:4 Master: Attend whether your essence contains all that you know of the things that are, and whether what you know is fixed in your essence in some way.
+FOUNTAIN 8:5 Disciple: Do I not know this, when I see myself encompassing the whole world and comprehending it more swiftly than the glance of an eye? And this I could not do unless the essence of the soul were subtle and strong and penetrating all things and perceptive of all things.
+FOUNTAIN 8:6 Master: If you well know the certainty of the essence of the soul and have imagined its comprehension of all things, begin to divide the things that are and resolve their composites into their simples, which are matter and form.
+FOUNTAIN 8:7 Disciple: I have already known of the soul what it was possible for me to know, even if I have not reached the end of what I ought to know of it. Nevertheless, let us now begin to inquire into universal matter and universal form. But I wish you first to enumerate their chapters — namely, what we ought to contemplate in them, in this inquiry on whose way we are — and to divide the treatises of inquiry into them with a reasonable division, so that I may have all things at hand.
+FOUNTAIN 9:0 [Treatise I, Section 9: The division of the work into five treatises]
+FOUNTAIN 9:1 Master: Since our intention was to contemplate universal matter and universal form, we must say that what is composite of matter and form is divided into two: one is composite corporeal substance, the other simple spiritual substance. And corporeal substance is divided into two, because one part of it is corporeal matter sustaining the form of qualities, and the other is spiritual matter sustaining corporeal form. And because of this there must be two treatises here whose consideration is necessary for us. The first of them is on the things that must be set out first for assigning universal matter and universal form, and for inquiring into the knowledge of matter and form in sensible things, and for speaking of corporeal matter that sustains qualities. The second is for speaking of spiritual matter that sustains corporeal form. And because spiritual substance needs proofs by which its being is assigned, and demonstrations by which it is made certain, since it is not yet known through itself by necessary knowledge, there had also to be a third treatise here, for speaking of the affirmation of simple substances. There also had to be a fourth treatise here, for speaking of the inquiry into the knowledge of matter and form of simple substances. And when consideration in these four treatises is complete, we shall then have to look at universal matter and universal form in themselves; there will therefore be a fifth treatise here, which is proper to the consideration of this intention. Therefore all that we must consider of matter and form will be in these five treatises that we have distinguished; and this is all that this book contains.
+FOUNTAIN 10:0 [Treatise I, Section 10: The two ways of knowing universal matter and form]
+FOUNTAIN 10:1 Disciple: How well you have divided the treatises of contemplation of matter and form! Let us therefore set about seeking what our intention was to inquire into concerning them.
+FOUNTAIN 10:2 Master: The being of universal matter and universal form is known not in one way.
+FOUNTAIN 10:3 Disciple: Show me these ways.
+FOUNTAIN 10:4 Master: The ways by which the being of universal matter and universal form can be known according to the first intention are two: one of them is universal and common, the other particular and proper.
+FOUNTAIN 10:5 Disciple: How can the being of matter and form be known according to the universal way?
+FOUNTAIN 10:6 Master: Every investigated thing that we wish to know by signs is inquired into only through properties inseparable from it; and when it is known that they are its properties and what they are, then the thing whose properties they are will be known to be.
+FOUNTAIN 10:7 Disciple: Give an example of what you say in this inquiry.
+FOUNTAIN 10:8 Master: If there is one universal matter of all things, these properties cleave to it: namely, that it exists through itself, is of one essence, sustains diversity, and gives to all things their essence and name.
+FOUNTAIN 10:9 Disciple: What is the proof that these properties are fixed to universal matter and belong to it?
+FOUNTAIN 10:10 Master: Universal matter must have these properties, if it has being.
+FOUNTAIN 10:11 Disciple: How is this?
+FOUNTAIN 10:12 Master: Matter must have being, because what is not cannot be matter to what is; but it is said to subsist through itself, lest reasoning go on to infinity, if matter existed not in itself. It is of one essence, because we sought only one matter of all things. It sustains diversity, because diversity is only from forms, and forms do not exist through themselves. It gives to all things their essence and name, because, since it sustains all things, it must be in all things, and since it exists in all things, it must give its essence and name to all things.
+FOUNTAIN 10:13 Disciple: It is now plain that universal matter must have these properties.
+FOUNTAIN 10:14 Master: Therefore seek these properties in all things that are, and if you find them in them, you have found first matter.
+FOUNTAIN 10:15 Disciple: How shall I inquire into this?
+FOUNTAIN 10:16 Master: By intelligible resolution: that is, by abstracting each form of what is from another, and by proceeding from the manifest to the hidden, until you come to the form after which there is no other form; and this is the form that precedes all the forms of that which sustains it.
+FOUNTAIN 10:17 Disciple: Give an example of this.
+FOUNTAIN 10:18 Master: An example of this thing is heaven: of its forms, the first that occurs is colour, then figure, then corporeality, then substantiality, then the rest, namely the spiritual intelligibles, until you reach the notion of a created thing, one, existing through itself, sustaining all these forms. And then you will find it described by the aforesaid properties, and you will find that it is the hidden end after which there is no end but one, namely the Maker, whose name is exalted.
+FOUNTAIN 10:19 Disciple: I have resolved the forms of what is, some under others, and proceeded from the manifest to the hidden, until I reached the hidden end after which there is no other end, as you said.
+FOUNTAIN 10:20 Master: Go forth again also from that hidden end to the manifest, and from the manifest to another, more manifest end, until you reach the limit from which you entered, and you will find the properties of that hidden end accompanying you and going with you from the hidden to the manifest.
+FOUNTAIN 10:21 Disciple: I have sought these properties in the things that are, and found them infused in them and passing through from the highest to the lowest, until I reached the individual that is not divided; and yet I did not see that it must therefore be that there is a universal matter sustaining all things, and that it is other than them.
+FOUNTAIN 10:22 Master: Did you not grant that it belongs to the properties of universal matter to give to all things its substance and name? And therefore, from where will the things that are have these properties, if there is no universal matter there to give them this?
+FOUNTAIN 11:0 [Treatise I, Section 11: How matter is other than the things that are]
+FOUNTAIN 11:1 Disciple: It is as you say; but how will this matter be other than the things that are?
+FOUNTAIN 11:2 Master: It cannot be that the essence of matter is other than the essence of the things that are; but the things that are have become other than matter through the forms that come to it, namely the differences that divide it. Hence the manifest diversity among the things that are comes only through manifest forms; likewise the hidden diversity among the things that are occurs only through hidden forms. Therefore diversity occurs only through the forms of the things that are; but the hidden essence that receives forms — this is universal first matter, one, having no diversity.
+FOUNTAIN 11:3 Disciple: Give an example of this thing.
+FOUNTAIN 11:4 Master: Look at golden bracelets and necklaces made of gold, and put them in the place of the things that are; and if you find them diverse through their forms, and find the matter sustaining them to be one, and the essence of the matter is not other than the essence of them, you will know through this that the things that are are diverse in forms, but the matter sustaining them is one, and its essence is not other than their essence.
+FOUNTAIN 12:0 [Treatise I, Section 12: The properties of universal form]
+FOUNTAIN 12:1 Disciple: You have well made me find universal matter, because I found its properties in the things that are. Make me now also find universal form in like manner.
+FOUNTAIN 12:2 Master: Attend likewise to the properties of universal form, which are: to subsist in another, to perfect the essence of that in which it is, and to give it being. If you find these properties in the forms of the things that are, you have found universal form.
+FOUNTAIN 12:3 Disciple: What reasoning do you bring that these properties are fixed to universal form?
+FOUNTAIN 12:4 Master: It is necessary for form to be sustained, because if it is not sustained, it will sustain; and so form would be matter and would have the notion of matter. To perfect the essence in which it is and to give it being belongs to form, because a thing has being as it is only through form.
+FOUNTAIN 12:5 Disciple: Did we not say before that matter also has being?
+FOUNTAIN 12:6 Master: We do not say that matter has being except when we compare to it spiritual form. In itself it does not have the being that it has when form is joined to it; and this is being in act. Otherwise, when we say that it is, it has being only in potentiality.
+FOUNTAIN 12:7 Disciple: I have sought these properties and found them accompanying all the forms of the things that are; but from where shall I say that here is a universal form from which is the being and perfection of all forms?
+FOUNTAIN 12:8 Master: Rest now from this question and do not hasten so much, because its solution will follow afterwards.
+FOUNTAIN 13:0 [Treatise I, Section 13: The particular way: matter and form in sensible things]
+FOUNTAIN 13:1 Disciple: Show, then, now the being of universal matter and universal form according to the second, proper way that you mentioned before, because it is already clear to me according to the common way.
+FOUNTAIN 13:2 Master: Look at universal and particular natural sensible things, and you will find in them nothing besides these.
+FOUNTAIN 13:3 Disciple: What is an example of this in particulars?
+FOUNTAIN 13:4 Master: Animals, plants, and inanimate things each consist of matter and form.
+FOUNTAIN 13:5 Disciple: It is so.
+FOUNTAIN 13:6 Master: Look also at artificial particulars, such as a statue and a bed.
+FOUNTAIN 13:7 Disciple: I have looked, and found it so also.
+FOUNTAIN 13:8 Master: So it is also in universal natural things, which are the four elements.
+FOUNTAIN 13:9 Disciple: How is this?
+FOUNTAIN 13:10 Master: Do you not see that the form of each element is not another's, and therefore there must be here one form common to them?
+FOUNTAIN 13:11 Disciple: What is this necessity that compels me to say there is another thing besides these sensible forms that is common to them?
+FOUNTAIN 13:12 Master: It is necessary to say this because these forms are accidental, not existing through themselves. They therefore have the same relation to what sustains them as particular forms have to what sustains them.
+FOUNTAIN 13:13 Disciple: I have understood the subjects of particular forms, such as the humours in animals and the elements in plants and stones, and that they are resolved into them; but I have not seen the subject of universal forms. How, then, ought I to grant that here is a subject, as I granted there are subjects there?
+FOUNTAIN 13:14 Master: Did you see the four elements themselves in animals, plants, and stones?
+FOUNTAIN 13:15 Disciple: No; but I saw animals, and then resolved them into the elements.
+FOUNTAIN 13:16 Master: So also you will see these universal forms resolved into their subjects, and it will necessarily be judged that their subject is one.
+FOUNTAIN 13:17 Disciple: I have understood; but still add explanation.
+FOUNTAIN 13:18 Master: The witness of this is the contrariety of the qualities.
+FOUNTAIN 13:19 Disciple: How is this?
+FOUNTAIN 13:20 Master: Because the qualities do not love mixture or joining. Hence there must be something other than them that joins them and holds them. I do not here understand a joining of action or a holding of work, but a joining and holding in place, because action belongs to the maker in the subject, not to the subject.
+FOUNTAIN 13:21 Disciple: I have understood this; but still add explanation.
+FOUNTAIN 13:22 Master: Do you grant that generation comes only from contraries?
+FOUNTAIN 13:23 Disciple: I say nothing but this.
+FOUNTAIN 13:24 Master: Know that, if there were no thing here subject to the contraries, it would follow that substance comes from non-substance, and that what is not substance is prior to substance.
+FOUNTAIN 13:25 Disciple: How is this?
+FOUNTAIN 13:26 Master: Some element, which is a substance, is made from another element; likewise animals, plants, and stones are substances and are made from the elements. And if there were no subject here in which generation takes place, and no thing from which generation comes prior to what is generated from it, then what I said before necessarily follows.
+FOUNTAIN 13:27 Disciple: I have understood; but still add explanation.
+FOUNTAIN 14:0 [Treatise I, Section 14: Body as the subject of the forms of the elements]
+FOUNTAIN 14:1 Master: The elements also are diverse in these respects and are alike in that they are body; therefore body must be the subject in them.
+FOUNTAIN 14:2 Disciple: It cannot be otherwise: if these elements are alike in corporeality, as you said, there must be here one body subject to the forms of the elements. But what do you say of the nature of this body?
+FOUNTAIN 14:3 Master: Of this we shall speak afterwards, when we resolve this body and divide its property, which is quantity, from its subject, which is substance. There it will be plain to you that the relation of the subject to the body sustaining the forms of the elements is such as that of this body to these forms. And so it will be made clear to you through this consideration what is after the substance subject to body, among the other substances that are subject to one another and subsist some in others, until you come to the first subject, which is the universal matter we intend; and then you will know the relations between these subjects and predicates — that is, the middle substances between the highest hidden, which is first matter, and the highest manifest, which is the sensible forms.
+FOUNTAIN 14:4 Disciple: Let us return to what we were speaking of, the body subject to the forms of the elements.
+FOUNTAIN 15:0 [Treatise I, Section 15: Universal and particular forms]
+FOUNTAIN 15:1 Master: It is clear to you that the elements, which are diverse in forms — namely, in the four qualities — agree in body, and it was plain to you that here is one body subject to the four forms.
+FOUNTAIN 15:2 Disciple: This is plain to me.
+FOUNTAIN 15:3 Master: These forms will therefore be universal in the elements, just as particular forms are in relation to the things generated from them.
+FOUNTAIN 15:4 Disciple: It must be so.
+FOUNTAIN 15:5 Master: Likewise the body that is subject to these universal forms will be just as the elements are subject to these particular forms.
+FOUNTAIN 15:6 Disciple: This too must be so.
+FOUNTAIN 15:7 Master: Take this as a rule, and consider according to it the rest that follows.
+FOUNTAIN 15:8 Disciple: I think you are hinting this to me about heaven, because it agrees with the elements in corporeality, and the same judgment must hold of it.
+FOUNTAIN 15:9 Master: It must be not otherwise than so.
+FOUNTAIN 15:10 Disciple: But how can I say that in a thing in which form is never separated from matter, matter is other than form?
+FOUNTAIN 15:11 Master: When you see a form like it subsisting in matter that is other than the form itself, then you will know through this that there form is other than matter, because if they were one they could not be separated from one another. After this we shall assign certainty about the separation of form and matter, when we consider the substance that sustains the nine categories.
+FOUNTAIN 15:12 Disciple: I have understood what you say.
+FOUNTAIN 15:13 Master: Therefore the form sustained in the body of heaven will be just as the universal forms subsisting in the bodies of the elements, just as those were as particular forms subsisting in composites from the elements.
+FOUNTAIN 15:14 Disciple: It must be so; but why do you separate the body of heaven from the body of the natures, when they agree in quantity, and therefore both must be one body?
+FOUNTAIN 15:15 Master: Certainly it is true that heaven and the elements are one body, because both agree in quantity; except that the difference of heaven and the elements does not occur in this respect, but in that the body of heaven does not receive the qualities of the elements nor receive generation and corruption, and the form of heaven is diverse from the forms of the elements.
+FOUNTAIN 15:16 Disciple: How can it be that we say the body of heaven and of the elements are one body, when the body of heaven does not receive generation and corruption and the body of the elements receives this?
+FOUNTAIN 15:17 Master: Just as we could say the body of the elements is one, although they are diverse in qualities: so also this.
+FOUNTAIN 15:18 Disciple: What would you answer one who denies that heaven is a body?
+FOUNTAIN 15:19 Master: One who denies that heaven is a body cannot do so, because the properties and differences of body are manifest in it. But one can deny that it is a body such as these bodies are; and you have no need now to contend about this. Say now, then, what fruit you have gained from the foregoing reasonings.
+FOUNTAIN 16:0 [Treatise I, Section 16: The four kinds of matter and form]
+FOUNTAIN 16:1 Disciple: I have perceived four kinds of matter and four of form.
+FOUNTAIN 16:2 Master: What are they?
+FOUNTAIN 16:3 Disciple: Particular artificial matter, particular natural matter, universal natural matter receiving generation, and celestial matter; and correspondingly, in each of these matters, its form sustained in it.
+FOUNTAIN 16:4 Master: You have understood well. But understand further that these four kinds of matters and forms, although they are diverse, nevertheless agree in the notion of matter and form.
+FOUNTAIN 16:5 Disciple: It is so.
+FOUNTAIN 16:6 Master: And in sensible things there is nothing besides these.
+FOUNTAIN 16:7 Disciple: No.
+FOUNTAIN 17:0 [Treatise I, Section 17: Conclusion of the first treatise]
+FOUNTAIN 17:1 Master: We have now found that in universal and particular natural sensible things there is only matter and form.
+FOUNTAIN 17:2 Disciple: It is so.
+FOUNTAIN 17:3 Master: Parts agree and a whole is made; and these matters and these forms are parts; they must therefore be united and become a whole.
+FOUNTAIN 17:4 Disciple: How can it be that, when they are diverse, they agree?
+FOUNTAIN 17:5 Master: Do not the elements, when they are diverse, nevertheless agree in that they are body? Likewise forms agree in that they are forms of body. Therefore forms are one in species, namely sensible form, and many in individuals, namely in each thing.
+FOUNTAIN 17:6 Disciple: It is so.
+FOUNTAIN 17:7 Master: Therefore there must be in sensible things universal matter, that is, body, and universal form, namely all that is sustained in body.
+FOUNTAIN 17:8 Disciple: So it must be.
+FOUNTAIN 17:9 Master: Since it is certain to you in this first treatise through this disputation that in sensible things there is only matter, that is, universal body, and only form, which is all that is sustained in this body: let us therefore consider in this second treatise what follows after this sensible body, namely the substance that sustains quantity; and this is the first thing we shall consider of intelligible substances.
+FOUNTAIN 18:0 [Treatise V, Sections 39-43: The closing selection — creation, the Will, and the end of the inquiry]
+FOUNTAIN 18:1 Disciple: You have now taught me the knowledge of matter and form and of the Will, according to what I was capable of in this teaching and according to what you saw me able to receive of the knowledge of the Will. Teach me, then, the knowledge of creation, as much as it is possible for me to know; and give me an example of how the high and holy Creator created the being composed of matter and form, so that this may be a help to me to raise myself to the knowledge of what is beyond matter and form.
+FOUNTAIN 18:2 Master: You must not believe that what has passed between us can suffice you for having the knowledge of the Will, because discourse about the Will is long, and because the perfection of wisdom is the knowledge of the Will, since the Will is the origin of the form of the Intelligence, which is perfect wisdom — as it were, the knowledge of acting and being acted upon, which are diffused in all substances. And to understand what they are, and of what kind they are, and why they are, and the rest that befalls them, is drawn only from the knowledge of the Will, because it is the agent of the whole and the mover of the whole.
+FOUNTAIN 18:3 Disciple: What, then, do you counsel me to seek of the knowledge of the Will, now that I know the knowledge of matter and form?
+FOUNTAIN 18:4 Master: You must refrain from inquiry into the knowledge of the Will for a long time, because all knowledge is only in it; hence one must not direct oneself to any of the knowledges as much as to the knowledge of the Will, because it is sublime and broad and subtle, and its works are many and its actions diverse.
+FOUNTAIN 18:5 Disciple: What, then, is needed to contemplate in the knowledge of the Will?
+FOUNTAIN 18:6 Master: Since you have granted that the Will is, you need knowledge of the Will in order to consider its essence and what it is and how far it reaches, and what its action is and its separation from Unity and its union with it, and the difference between it and matter and form, and the setting out of its descriptions and its ways and actions in spiritual and corporeal substances; and to know the actions of wisdom and its works and the bounds of its disposition and equality in its motions and impressions; and to know the rest of its motion and the state of its course and the places of its appearing and its hiding; and to know how form is from it before it appears and after it appears, and the rest that follows this, about which we have not yet inquired in this disputation. And I have already set out words about all these things in the book that treats of the knowledge of the Will; and this book is called the Origin of Bounty and the Cause of Being, and it ought to be read after this one; and through it you will know the certainty of creation, about which you asked.
+FOUNTAIN 18:7 Master: But now I shall assign something of this according to what you can bear and according to what I see will profit you. I say, then, that the creation of things by the high and great Creator, which is the coming forth of form from the first origin — that is, the Will — and its flowing upon matter, is like the coming forth of water flowing from its origin and its outflow following one part after another; but that is without intermission and without rest, and this is without motion and without time. And the sealing of form in matter, when it comes to it from the Will, is like the reflection of form in a mirror when it is reflected in it from one looking into it. Therefore, according to this example, matter receives form from the Will, as a mirror receives form from one looking into it, although matter does not receive the essence of that from which it receives form. And this is also exemplified in this way: as sense receives the form of the sensed thing without its matter — for sense receives the form of the sensed thing without receiving its matter — and as the Intelligence receives the form of the intelligible without matter, so everything that acts on another acts on it only through its form, which it impresses on it.
+FOUNTAIN 18:8 Disciple: Therefore, according to what you have said, must genera, species, differences, properties, accidents, and altogether all forms sustained in matter be only an impression from wisdom upon matter?
+FOUNTAIN 18:9 Master: I have also often told you this.
+FOUNTAIN 18:10 Disciple: Why, then, is this impression diverse in matter?
+FOUNTAIN 18:11 Master: Because of distance from the origin, and because of reception with something mediating and without anything mediating.
+FOUNTAIN 18:12 Disciple: Make me know why the soul is deprived of these impressions of wisdom and does not have them except by much study of teaching and memory.
+FOUNTAIN 18:13 Master: You must know that the soul was created knowing; hence it ought to have in itself knowledge proper to it. But after the soul was united with substance and mingled itself with it, it was distanced from receiving those impressions in itself, because the veil of the darkness of substance covered it and extinguished its light, and its substance became dense; and it became like a clear mirror which, when joined to a dense substance, has its light obscured and its substance made gross. And because this is as I said, God the Great in his subtlety formed substance — that is, this world — and disposed it according to this beautiful order in which it is, and fitted the soul with senses by which it apprehends sensible forms and figures, because when the soul apprehends these sensible forms and figures, it apprehends through them intelligible forms and figures, and in it they come forth from potentiality to act. And because of this it is said that apprehension of second substances and second accidents is only through knowledge of first substances and first accidents.
+FOUNTAIN 18:14 Disciple: From this, then, it appears that sensible knowledge does not act on the soul except as memory and a coming forth into act.
+FOUNTAIN 18:15 Master: Certainly it is so, because the soul in apprehending sensible things is like a man seeing many things, and when he departs from them, nothing remains in him but the vision of imagination and memory.
+FOUNTAIN 18:16 Disciple: Since this is so, what is the benefit that the soul gains from its binding with sensible things?
+FOUNTAIN 18:17 Master: The benefit is this: that the soul is clarified and exercised in them, and what is hidden in it is made manifest in act, as I said before; that is, because it knows second substances and second accidents through knowledge of the first.
+FOUNTAIN 18:18 Disciple: Let us return to saying what we were in: namely, that all forms, whatever subsist in matter, are impressions from the wisdom of the First Essence; and since we say this of form, what shall we say of matter?
+FOUNTAIN 18:19 Master: Of matter the same is said as of form: namely, that matter is created from the Essence, and form is from the property of the Essence, that is, wisdom and unity, although the Essence is not endowed with a property extrinsic to it. And this is the difference between the Maker and the made: that the Maker is an essence marked essentially, and the made is two essences, which are matter and form, as I showed when I assigned why there are matter and form.
+FOUNTAIN 18:20 Disciple: Make that same thing manifest here also.
+FOUNTAIN 18:21 Master: The First and holy Essence — it and its property are altogether one, not distinct. But matter and form are distinct, because they are the beginning of the action of Unity, because this is what first follows it without a mean. And consider this from the multiplicity that befalls form the more a substance distances itself from the order of the origin of Unity. The manifestation of this is that the matter of the Intelligence is more united with form and of greater simplicity than the matter of the soul, and the matter of the soul more than the matter of nature, until one reaches body, in which multiplicity and diversity are greatest. Likewise it must also be said of the orders of body, because the body of heaven is more one and simpler than the body of the elements, and among the elements themselves the higher is more one and simpler than the lower. And in this is a sign that universal matter and universal form follow universality with the succession of a creature, and that matter receives form from Unity according to the diversity of reception in nature, because one of them is sustaining and the other sustained.
+FOUNTAIN 18:22 Disciple: It is now plain from what has gone before that matter does not have being, and creation is the acquisition of being; whence it follows that matter is not created.
+FOUNTAIN 18:23 Master: Matter was not without form for the glance of an eye, so as therefore to be uncreated and not have being; but it is created together with form, because it had being only from form — that is, because it was created with the creation of the form sustained in it, without interval of time.
+FOUNTAIN 18:24 Disciple: According to what you said, that the First and holy Essence is of some essential property because of which it is distant from everything, it must have being from that essence which is of an extrinsic property, which is matter and form; and this seems as it were necessary. But the philosophers are accustomed to call matter possibility.
+FOUNTAIN 18:25 Master: They called matter possibility only because it was possible for it to receive form, that is, to be clothed with its light; and this necessity arises only because it is below the Will, and the Will is above form; hence it is no wonder.
+FOUNTAIN 18:26 Disciple: Add explanation that matter is from the Essence and form from the property.
+FOUNTAIN 18:27 Master: Is it possible for the Will to act against what is in the Essence?
+FOUNTAIN 18:28 Disciple: It is not possible.
+FOUNTAIN 18:29 Master: Therefore matter must come from the Essence, and form from the Will, that is, from wisdom.
+FOUNTAIN 18:30 Disciple: If matter and form are from the Essence and the property, why is form said to come to matter, and from where does form come to matter?
+FOUNTAIN 18:31 Master: Form comes from above, and matter receives it from below, because matter is subject, in that it has being under form, and form is sustained above it.
+FOUNTAIN 18:32 Disciple: What is the proof of this?
+FOUNTAIN 18:33 Master: The proof of this is that the giver of form is above all things; hence its receiver must be below it. And also, because he is true being, being must flow from him; and being, the nearer it is to the origin of being, will be stronger light and more stable in being. And this is shown in sense, because substance is worthier in being than accident, and among accidents quantity is worthier in being than quality.
+FOUNTAIN 18:34 Disciple: Is matter the receiver of form from the First Essence without a mean, or with a mean?
+FOUNTAIN 18:35 Master: Rather, by means of the Will. And therefore it is said that matter is like the throne of the One, and the Will, the giver of form, sits in it and rests upon it. And the proof that the Will is other than form is the need of form, by which it requires a mover and a measurer and a divider and the rest, through which the Will is understood, of which we have already said something before.
+FOUNTAIN 18:36 Disciple: In what has gone before you likened creation to the flowing of water from its origin and to the reflection of form in a mirror. Is there still another likeness?
+FOUNTAIN 18:37 Master: Creation is likened to a word that a man speaks, because when a man speaks a word, its form and notion are impressed in the hearing of the hearer and in his intellect. And according to this likeness it is said that the sublime and holy Creator spoke a word, and its notion was impressed in the essence of matter and matter retained it — namely, because created form was impressed on matter and depicted in it.
+FOUNTAIN 18:38 Disciple: Declare this likeness and fit this to that.
+FOUNTAIN 18:39 Master: Voice is like universal matter, because voice is universal matter sustaining all particular voices, in which are tones, motions, and intervals; and this manifest form is the form of the heard word, and it is divided into particular forms subsisting in each particular matter — I understand by particular forms the motions, and by particular matters the tones — but the hidden form is the notion of what the word signifies.
+FOUNTAIN 18:40 Disciple: What is the likeness of creation?
+FOUNTAIN 18:41 Master: Speech: namely, with the utterance of the word, when one speaks through it, matter has being, sustaining the manifest form of the word and its hidden form, namely the notion it signifies; and their existence is together.
+FOUNTAIN 18:42 Disciple: Do this example and what it exemplifies agree in any way?
+FOUNTAIN 18:43 Master: In this also they agree, that each of them needs its maker for its being and existence.
+FOUNTAIN 18:44 Disciple: From all that you have set out it is now clear to me that in all created things there is only matter and form; and I have understood universal matter and universal form; and it is plain to me that motion is a power flowing from the Will, and that the Will is a divine power penetrating all things, diffused in all things, like the diffusion of light in air and of soul in body and of Intelligence in soul. Give me counsel, then: what ought I to inquire into next?
+FOUNTAIN 18:45 Master: You must not believe that the knowledge of matter and form can suffice you for all things, but hold back, do not hasten; and always strive to understand the essence of each, namely universal matter and universal form, stripped of the other, and how the diversity that occurs in form is, and how its outflow and infusion into matter absolutely is, and how it passes through all substances according to their orders; and discern matter from form, and form from the Will, and the Will from motion, in your intelligence with the most certain discernment. Because when you do this, your soul will be made subtle and your intellect clarified, and it will penetrate as far as the world of the Intelligence. And then you will understand the universality of matter and form; and matter with all the forms in it will become for you like a book set before you, and you will be a contemplator through the Intelligence of its depictions and perceive its figures through your intellect; and then you will hope to be able to ascend to the knowledge of what is after these things.
+FOUNTAIN 18:46 Disciple: And what is after these things?
+FOUNTAIN 18:47 Master: The cause for which whatever is, is. And this is the knowledge of the world of deity, which is the greatest whole; and whatever is below it is very little in comparison with it.
+FOUNTAIN 18:48 Disciple: What is the way of reaching this most worthy knowledge?
+FOUNTAIN 18:49 Master: There are two ways of reaching this knowledge. One is through knowledge of the Will according as it is infused in all matter and form; and the second is through knowledge of the Will comprehending matter and form, which is the highest power, according as it is mingled with nothing of matter and form. But to ascend to knowledge of this power, according as it is not mingled with matter and form, you will be able by the suspension of the soul in the power, according as it is mingled with matter and form, and by raising yourself through this power step by step, until you reach its beginning and origin.
+FOUNTAIN 18:50 Disciple: What is the fruit we shall gain from this study?
+FOUNTAIN 18:51 Master: Escape from death and joining to the origin of life.
+FOUNTAIN 18:52 Disciple: What will be the help for attaining this noble hope?
+FOUNTAIN 18:53 Master: To be separated first from sensible things, and in mind infused with intelligible things, and wholly suspended from the Giver of goodness; and when you do this, he will look upon you and be generous to you, as befits him. Amen.
