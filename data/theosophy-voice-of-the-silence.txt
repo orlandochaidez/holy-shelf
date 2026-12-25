@@ -1,0 +1,368 @@
+# The Voice of the Silence — H. P. Blavatsky (1889)
+# Subtitle: Being Chosen Fragments from the "Book of the Golden Precepts," for the daily use of Lanoos (disciples); translated and annotated by "H. P. B."
+# Edition/source: Theosophical University Press online edition (Pasadena), reproducing the 1889 first edition text; https://www.theosociety.org/pasadena/voice/voice.htm (fragments: voice1.htm, voice2.htm, voice3.htm), retrieved 2026-12-24.
+# Rights: Public domain. Author Helena Petrovna Blavatsky died 1891; first published London, 1889.
+# Completeness: COMPLETE primary text of all three fragments (I. The Voice of the Silence; II. The Two Paths; III. The Seven Portals).
+# Encoding: VOICE C:V — C = fragment number (1-3), V = paragraph number within fragment; VOICE C:0 is the fragment title row. One paragraph per row.
+# Omissions: Preface, glossaries/footnotes to each part, and footnote reference numbers omitted (primary text only); bracketed in-text gloss lines printed in the body (e.g. "[*The Higher SELF.]") retained as printed; dotted separator lines retained.
+VOICE 1:0 [Fragment I — The Voice of the Silence]
+VOICE 1:1 These instructions are for those ignorant of the dangers of the lower IDDHI.
+VOICE 1:2 He who would hear the voice of Nâda, "the Soundless Sound," and comprehend it, he has to learn the nature of Dhâranâ.
+VOICE 1:3 Having become indifferent to objects of perception, the pupil must seek out the râja of the senses, the Thought-Producer, he who awakes illusion.
+VOICE 1:4 The Mind is the great Slayer of the Real.
+VOICE 1:5 Let the Disciple slay the Slayer.
+VOICE 1:6 For: — When to himself his form appears unreal, as do on waking all the forms he sees in dreams;
+VOICE 1:7 When he has ceased to hear the many, he may discern the ONE — the inner sound which kills the outer.
+VOICE 1:8 Then only, not till then, shall he forsake the region of Asat, the false, to come unto the realm of Sat, the true.
+VOICE 1:9 Before the soul can see, the Harmony within must be attained, and fleshly eyes be rendered blind to all illusion.
+VOICE 1:10 Before the Soul can hear, the image (man) has to become as deaf to roarings as to whispers, to cries of bellowing elephants as to the silvery buzzing of the golden fire-fly.
+VOICE 1:11 Before the soul can comprehend and may remember, she must unto the Silent Speaker be united just as the form to which the clay is modelled, is first united with the potter's mind.
+VOICE 1:12 For then the soul will hear, and will remember.
+VOICE 1:13 And then to the inner ear will speak —
+VOICE 1:14 THE VOICE OF THE SILENCE
+VOICE 1:15 And say: —
+VOICE 1:16 If thy soul smiles while bathing in the Sunlight of thy Life; if thy soul sings within her chrysalis of flesh and matter; if thy soul weeps inside her castle of illusion; if thy soul struggles to break the silver thread that binds her to the MASTER; know, O Disciple, thy Soul is of the earth.
+VOICE 1:17 When to the World's turmoil thy budding soul lends ear; when to the roaring voice of the great illusion thy Soul responds; when frightened at the sight of the hot tears of pain, when deafened by the cries of distress, thy soul withdraws like the shy turtle within the carapace of SELFHOOD, learn, O Disciple, of her Silent "God," thy Soul is an unworthy shrine.
+VOICE 1:18 When waxing stronger, thy Soul glides forth from her secure retreat: and breaking loose from the protecting shrine, extends her silver thread and rushes onward; when beholding her image on the waves of Space she whispers, "This is I," — declare, O Disciple, that thy soul is caught in the webs of delusion.
+VOICE 1:19 This Earth, Disciple, is the Hall of Sorrow, wherein are set along the Path of dire probations, traps to ensnare thy EGO by the delusion called "Great Heresy".
+VOICE 1:20 This earth, O ignorant Disciple, is but the dismal entrance leading to the twilight that precedes the valley of true light — that light which no wind can extinguish, that light which burns without a wick or fuel.
+VOICE 1:21 Saith the Great Law: — "In order to become the knower of ALL SELF thou hast first of self to be the knower." To reach the knowledge of that self, thou hast to give up Self to Non-Self, Being to Non-Being, and then thou canst repose between the wings of the GREAT BIRD. Aye, sweet is rest between the wings of that which is not born, nor dies, but is the AUM throughout eternal ages.
+VOICE 1:22 Bestride the Bird of Life, if thou would'st know.
+VOICE 1:23 Give up thy life, if thou would'st live.
+VOICE 1:24 Three Halls, O weary pilgrim, lead to the end of toils. Three Halls, O conqueror of Mâra, will bring thee through three states into the fourth and thence into the seven worlds, the worlds of Rest Eternal.
+VOICE 1:25 If thou would'st learn their names, then hearken, and remember.
+VOICE 1:26 The name of the first Hall is IGNORANCE — Avidyâ.
+VOICE 1:27 It is the Hall in which thou saw'st the light, in which thou livest and shalt die.
+VOICE 1:28 The name of Hall the second is the Hall of Learning.* In it thy Soul will find the blossoms of life, but under every flower a serpent coiled.
+VOICE 1:29 [*The Hall of Probationary Learning.]
+VOICE 1:30 The name of the third Hall is Wisdom, beyond which stretch the shoreless waters of AKSHARA, the indestructible Fount of Omniscience.
+VOICE 1:31 If thou would'st cross the first Hall safely, let not thy mind mistake the fires of lust that burn therein for the Sunlight of life.
+VOICE 1:32 If thou would'st cross the second safely, stop not the fragrance of its stupefying blossoms to inhale. If freed thou would'st be from the Karmic chains, seek not for thy Guru in those Mâyâvic regions.
+VOICE 1:33 The WISE ONES tarry not in pleasure-grounds of senses.
+VOICE 1:34 The WISE ONES heed not the sweet-tongued voices of illusion.
+VOICE 1:35 Seek for him who is to give thee birth, in the Hall of Wisdom, the Hall which lies beyond, wherein all shadows are unknown, and where the light of truth shines with unfading glory.
+VOICE 1:36 That which is uncreate abides in thee, Disciple, as it abides in that Hall. If thou would'st reach it and blend the two, thou must divest thyself of thy dark garments of illusion. Stifle the voice of flesh, allow no image of the senses to get between its light and thine that thus the twain may blend in one. And having learnt thine own Ajñâna, flee from the Hall of Learning. This Hall is dangerous in its perfidious beauty, is needed but for thy probation. Beware, Lanoo, lest dazzled by illusive radiance thy Soul should linger and be caught in its deceptive light.
+VOICE 1:37 This light shines from the jewel of the Great Ensnarer, (Mâra). The senses it bewitches, blinds the mind, and leaves the unwary an abandoned wreck.
+VOICE 1:38 The moth attracted to the dazzling flame of thy night-lamp is doomed to perish in the viscid oil. The unwary Soul that fails to grapple with the mocking demon of illusion, will return to earth the slave of Mâra.
+VOICE 1:39 Behold the Hosts of Souls. Watch how they hover o'er the stormy sea of human life, and how exhausted, bleeding, broken-winged, they drop one after other on the swelling waves. Tossed by the fierce winds, chased by the gale, they drift into the eddies and disappear within the first great vortex.
+VOICE 1:40 If through the Hall of Wisdom, thou would'st reach the Vale of Bliss, Disciple, close fast thy senses against the great dire heresy of separateness that weans thee from the rest.
+VOICE 1:41 Let not thy "Heaven-born," merged in the sea of Mâyâ, break from the Universal Parent (SOUL), but let the fiery power retire into the inmost chamber, the chamber of the Heart and the abode of the World's Mother.
+VOICE 1:42 Then from the heart that Power shall rise into the sixth, the middle region, the place between thine eyes, when it becomes the breath of the ONE-SOUL, the voice which filleth all, thy Master's voice.
+VOICE 1:43 'Tis only then thou canst become a "Walker of the Sky" who treads the winds above the waves, whose step touches not the waters.
+VOICE 1:44 Before thou set'st thy foot upon the ladder's upper rung, the ladder of the mystic sounds, thou hast to hear the voice of thy inner GOD* in seven manners.
+VOICE 1:45 [*The Higher SELF.]
+VOICE 1:46 The first is like the nightingale's sweet voice chanting a song of parting to its mate.
+VOICE 1:47 The second comes as the sound of a silver cymbal of the Dhyânis, awakening the twinkling stars.
+VOICE 1:48 The next is as the plaint melodious of the ocean-sprite imprisoned in its shell.
+VOICE 1:49 And this is followed by the chant of Vînâ.
+VOICE 1:50 The fifth like sound of bamboo-flute shrills in thine ear.
+VOICE 1:51 It changes next into a trumpet-blast.
+VOICE 1:52 The last vibrates like the dull rumbling of a thunder-cloud.
+VOICE 1:53 The seventh swallows all the other sounds. They die, and then are heard no more.
+VOICE 1:54 When the six are slain and at the Master's feet are laid, then is the pupil merged into the ONE, becomes that ONE and lives therein.
+VOICE 1:55 Before that path is entered, thou must destroy thy lunar body, cleanse thy mind-body and make clean thy heart.
+VOICE 1:56 Eternal life's pure waters, clear and crystal, with the monsoon tempest's muddy torrents cannot mingle.
+VOICE 1:57 Heaven's dew-drop glittering in the morn's first sun-beam within the bosom of the lotus, when dropped on earth becomes a piece of clay; behold, the pearl is now a speck of mire.
+VOICE 1:58 Strive with thy thoughts unclean before they overpower thee. Use them as they will thee, for if thou sparest them and they take root and grow, know well, these thoughts will overpower and kill thee. Beware, Disciple, suffer not, e'en though it be their shadow, to approach. For it will grow, increase in size and power, and then this thing of darkness will absorb thy being before thou hast well realized the black foul monster's presence.
+VOICE 1:59 Before the "mystic Power" * can make of thee a god, Lanoo, thou must have gained the faculty to slay thy lunar form at will.
+VOICE 1:60 [*Kundalinî, the "Serpent Power" or mystic fire.]
+VOICE 1:61 The Self of matter and the SELF of Spirit can never meet. One of the twain must disappear; there is no place for both.
+VOICE 1:62 Ere thy Soul's mind can understand, the bud of personality must be crushed out, the worm of sense destroyed past resurrection.
+VOICE 1:63 Thou canst not travel on the Path before thou hast become that Path itself.
+VOICE 1:64 Let thy Soul lend its ear to every cry of pain like as the lotus bares its heart to drink the morning sun.
+VOICE 1:65 Let not the fierce Sun dry one tear of pain before thyself hast wiped it from the sufferer's eye.
+VOICE 1:66 But let each burning human tear drop on thy heart and there remain, nor ever brush it off, until the pain that caused it is removed.
+VOICE 1:67 These tears, O thou of heart most merciful, these are the streams that irrigate the fields of charity immortal. 'Tis on such soil that grows the midnight blossom of Buddha more difficult to find, more rare to view than is the flower of the Vogay tree. It is the seed of freedom from rebirth. It isolates the Arhat both from strife and lust, it leads him through the fields of Being unto the peace and bliss known only in the land of Silence and Non-Being.
+VOICE 1:68 Kill out desire; but if thou killest it take heed lest from the dead it should again arise.
+VOICE 1:69 Kill love of life, but if thou slayest tanhâ, let this not be for thirst of life eternal, but to replace the fleeting by the everlasting.
+VOICE 1:70 Desire nothing. Chafe not at Karma, nor at Nature's changeless laws. But struggle only with the personal, the transitory, the evanescent and the perishable.
+VOICE 1:71 Help Nature and work on with her; and Nature will regard thee as one of her creators and make obeisance.
+VOICE 1:72 And she will open wide before thee the portals of her secret chambers, lay bare before thy gaze the treasures hidden in the very depths of her pure virgin bosom. Unsullied by the hand of matter she shows her treasures only to the eye of Spirit — the eye which never closes, the eye for which there is no veil in all her kingdoms.
+VOICE 1:73 Then will she show thee the means and way, the first gate and the second, the third, up to the very seventh. And then, the goal — beyond which lie, bathed in the sunlight of the Spirit, glories untold, unseen by any save the eye of Soul.
+VOICE 1:74 There is but one road to the Path; at its very end alone the "Voice of the Silence" can be heard. The ladder by which the candidate ascends is formed of rungs of suffering and pain; these can be silenced only by the voice of virtue. Woe, then, to thee, Disciple, if there is one single vice thou hast not left behind. For then the ladder will give way and overthrow thee; its foot rests in the deep mire of thy sins and failings, and ere thou canst attempt to cross this wide abyss of matter thou hast to lave thy feet in Waters of Renunciation. Beware lest thou should'st set a foot still soiled upon the ladder's lowest rung. Woe unto him who dares pollute one rung with miry feet. The foul and viscous mud will dry, become tenacious, then glue his feet unto the spot, and like a bird caught in the wily fowler's lime, he will be stayed from further progress. His vices will take shape and drag him down. His sins will raise their voices like as the jackal's laugh and sob after the sun goes down; his thoughts become an army, and bear him off a captive slave.
+VOICE 1:75 Kill thy desires, Lanoo, make thy vices impotent, ere the first step is taken on the solemn journey.
+VOICE 1:76 Strangle thy sins, and make them dumb for ever, before thou dost lift one foot to mount the ladder.
+VOICE 1:77 Silence thy thoughts and fix thy whole attention on thy Master whom yet thou dost not see, but whom thou feelest.
+VOICE 1:78 Merge into one sense thy senses, if thou would'st be secure against the foe. 'Tis by that sense alone which lies concealed within the hollow of thy brain, that the steep path which leadeth to thy Master may be disclosed before thy Soul's dim eyes.
+VOICE 1:79 Long and weary is the way before thee, O Disciple. One single thought about the past that thou hast left behind, will drag thee down and thou wilt have to start the climb anew.
+VOICE 1:80 Kill in thyself all memory of past experiences. Look not behind or thou art lost.
+VOICE 1:81 Do not believe that lust can ever be killed out if gratified or satiated, for this is an abomination inspired by Mâra. It is by feeding vice that it expands and waxes strong, like to the worm that fattens on the blossom's heart.
+VOICE 1:82 The rose must re-become the bud born of its parent stem, before the parasite has eaten through its heart and drunk its life-sap.
+VOICE 1:83 The golden tree puts forth its jewel-buds before its trunk is withered by the storm.
+VOICE 1:84 The pupil must regain the child-state he has lost 'ere the first sound can fall upon his ear.
+VOICE 1:85 The light from the ONE Master, the one unfading golden light of Spirit, shoots its effulgent beams on the disciple from the very first. Its rays thread through the thick dark clouds of matter.
+VOICE 1:86 Now here, now there, these rays illumine it, like sun-sparks light the earth through the thick foliage of the jungle growth. But, O Disciple, unless the flesh is passive, head cool, the soul as firm and pure as flaming diamond, the radiance will not reach the chamber, its sunlight will not warm the heart, nor will the mystic sounds of the Âkâśic heights reach the ear, however eager, at the initial stage.
+VOICE 1:87 Unless thou hearest, thou canst not see.
+VOICE 1:88 Unless thou seest thou canst not hear. To hear and see this is the second stage.
+VOICE 1:89 .........
+VOICE 1:90 When the disciple sees and hears, and when he smells and tastes, eyes closed, ears shut, with mouth and nostrils stopped; when the four senses blend and ready are to pass into the fifth, that of the inner touch — then into stage the fourth he hath passed on.
+VOICE 1:91 And in the fifth, O slayer of thy thoughts, all these again have to be killed beyond reanimation.
+VOICE 1:92 Withhold thy mind from all external objects, all external sights. Withhold internal images, lest on thy Soul-light a dark shadow they should cast.
+VOICE 1:93 Thou art now in DHÂRANÂ, the sixth stage.
+VOICE 1:94 When thou hast passed into the seventh, O happy one, thou shalt perceive no more the sacred three, for thou shalt have become that three thyself. Thyself and mind, like twins upon a line, the star which is thy goal, burns overhead. The three that dwell in glory and in bliss ineffable, now in the world of Mâyâ have lost their names. They have become one star, the fire that burns but scorches not, that fire which is the Upâdhi of the Flame.
+VOICE 1:95 And this, O Yogi of success, is what men call Dhyâna, the right precursor of Samâdhi.
+VOICE 1:96 And now thy Self is lost in SELF, thyself unto THYSELF, merged in THAT SELF from which thou first didst radiate.
+VOICE 1:97 Where is thy individuality, Lanoo, where the Lanoo himself? It is the spark lost in the fire, the drop within the ocean, the ever-present Ray become the all and the eternal radiance.
+VOICE 1:98 And now, Lanoo, thou art the doer and the witness, the radiator and the radiation, Light in the Sound, and the Sound in the Light.
+VOICE 1:99 Thou art acquainted with the five impediments, O blessed one. Thou art their conqueror, the Master of the sixth, deliverer of the four modes of Truth. The light that falls upon them shines from thyself, O thou who wast disciple but art Teacher now.
+VOICE 1:100 And of these modes of Truth: —
+VOICE 1:101 Hast thou not passed through knowledge of all misery — Truth the first?
+VOICE 1:102 Hast thou not conquered the Mâras' King at Tsi, the portal of assembling — truth the second?.
+VOICE 1:103 Hast thou not sin at the third gate destroyed and truth the third attained?
+VOICE 1:104 Hast not thou entered Tao, "the Path" that leads to knowledge — the fourth truth?.
+VOICE 1:105 And now, rest 'neath the Bodhi tree, which is perfection of all knowledge, for, know, thou art the Master of SAMÂDHI — the state of faultless vision.
+VOICE 1:106 Behold! thou hast become the light, thou hast become the Sound, thou art thy Master and thy God. Thou art THYSELF the object of thy search: the VOICE unbroken, that resounds throughout eternities, exempt from change, from sin exempt, the seven sounds in one, the
+VOICE 1:107 VOICE OF THE SILENCE
+VOICE 1:108 Om Tat Sat
+VOICE 2:0 [Fragment II — The Two Paths]
+VOICE 2:1 And now, O Teacher of Compassion, point thou the way to other men. Behold, all those who knocking for admission, await in ignorance and darkness, to see the gate of the Sweet Law flung open!
+VOICE 2:2 The voice of the Candidates:
+VOICE 2:3 Shalt not thou, Master of thine own Mercy, reveal the Doctrine of the Heart? Shalt thou refuse to lead thy Servants unto the Path of Liberation?
+VOICE 2:4 Quoth the Teacher:
+VOICE 2:5 The Paths are two; the great Perfections three; six are the Virtues that transform the body into the Tree of Knowledge.
+VOICE 2:6 Who shall approach them?
+VOICE 2:7 Who shall first enter them?
+VOICE 2:8 Who shall first hear the doctrine of two Paths in one, the truth unveiled about the Secret Heart? The Law which, shunning learning, teaches Wisdom, reveals a tale of woe.
+VOICE 2:9 Alas, alas, that all men should possess Alaya, be one with the great Soul, and that possessing it, Alaya should so little avail them!
+VOICE 2:10 Behold how like the moon, reflected in the tranquil waves, Alaya is reflected by the small and by the great, is mirrored in the tiniest atoms, yet fails to reach the heart of all. Alas, that so few men should profit by the gift, the priceless boon of learning truth, the right perception of existing things, the Knowledge of the non-existent!
+VOICE 2:11 Saith the pupil:
+VOICE 2:12 O Teacher, what shall I do to reach to Wisdom?
+VOICE 2:13 O Wise one, what, to gain perfection?
+VOICE 2:14 Search for the Paths. But, O Lanoo, be of clean heart before thou startest on thy journey. Before thou takest thy first step learn to discern the real from the false, the ever-fleeting from the everlasting. Learn above all to separate Head-learning from Soul-Wisdom, the "Eye" from the "Heart" doctrine.
+VOICE 2:15 Yea, ignorance is like unto a closed and airless vessel; the soul a bird shut up within. It warbles not, nor can it stir a feather; but the songster mute and torpid sits, and of exhaustion dies.
+VOICE 2:16 But even ignorance is better than Head-learning with no Soul-wisdom to illuminate and guide it.
+VOICE 2:17 The seeds of Wisdom cannot sprout and grow in airless space. To live and reap experience the mind needs breadth and depth and points to draw it towards the Diamond Soul. Seek not those points in Mâyâ's realm; but soar beyond illusions, search the eternal and the changeless sat, mistrusting fancy's false suggestions.
+VOICE 2:18 For mind is like a mirror; it gathers dust while it reflects. It needs the gentle breezes of Soul-Wisdom to brush away the dust of our illusions. Seek O Beginner, to blend thy Mind and Soul.
+VOICE 2:19 Shun ignorance, and likewise shun illusion. Avert thy face from world deceptions; mistrust thy senses, they are false. But within thy body — the shrine of thy sensations — seek in the Impersonal for the "eternal man"; and having sought him out, look inward: thou art Buddha.
+VOICE 2:20 Shun praise, O Devotee. Praise leads to self-delusion. Thy body is not self, thy self is in itself without a body, and either praise or blame affects it not.
+VOICE 2:21 Self-gratulation, O disciple, is like unto a lofty tower, up which a haughty fool has climbed. Thereon he sits in prideful solitude and unperceived by any but himself.
+VOICE 2:22 False learning is rejected by the Wise, and scattered to the Winds by the good Law. Its wheel revolves for all, the humble and the proud. The "Doctrine of the Eye" is for the crowd, the "Doctrine of the Heart," for the elect. The first repeat in pride: "Behold, I know," the last, they who in humbleness have garnered, low confess, "thus have I heard".
+VOICE 2:23 "Great Sifter" is the name of the "Heart Doctrine," O disciple.
+VOICE 2:24 The wheel of the good Law moves swiftly on. It grinds by night and day. The worthless husks it drives from out the golden grain, the refuse from the flour. The hand of Karma guides the wheel; the revolutions mark the beatings of the Karmic heart.
+VOICE 2:25 True knowledge is the flour, false learning is the husk. If thou would'st eat the bread of Wisdom, thy flour thou hast to knead with Amrita's* clear waters. But if thou kneadest husks with Mâyâ's dew, thou canst create but food for the black doves of death, the birds of birth, decay and sorrow.
+VOICE 2:26 [*Immortality.]
+VOICE 2:27 If thou art told that to become Arhan thou hast to cease to love all beings — tell them they lie.
+VOICE 2:28 If thou art told that to gain liberation thou hast to hate thy mother and disregard thy son; to disavow thy father and call him "householder"; for man and beast all pity to renounce — tell them their tongue is false.
+VOICE 2:29 Thus teach the Tîrthikas, the unbelievers.*
+VOICE 2:30 [*Brahman ascetics.]
+VOICE 2:31 If thou art taught that sin is born of action and bliss of absolute inaction, then tell them that they err. Non-permanence of human action; deliverance of mind from thraldom by the cessation of sin and faults, are not for "Deva Egos."* Thus saith the "Doctrine of the Heart."
+VOICE 2:32 [*The reincarnating Ego.]
+VOICE 2:33 The Dharma of the "Eye" is the embodiment of the external, and the non-existing.
+VOICE 2:34 The Dharma of the "Heart" is the embodiment of Bodhi,* the Permanent and Everlasting.
+VOICE 2:35 [*True, divine Wisdom.]
+VOICE 2:36 The Lamp burns bright when wick and oil are clean. To make them clean a cleaner is required. The flame feels not the process of the cleaning. "The branches of a tree are shaken by the wind; the trunk remains unmoved."
+VOICE 2:37 Both action and inaction may find room in thee; thy body agitated, thy mind tranquil, thy Soul as limpid as a mountain lake.
+VOICE 2:38 Would'st thou become a Yogi of "Time's Circle"? Then, O Lanoo: —
+VOICE 2:39 Believe thou not that sitting in dark forests, in proud seclusion and apart from men; believe thou not that life on roots and plants, that thirst assuaged with snow from the great Range — believe thou not, O Devotee, that this will lead thee to the goal of final liberation.
+VOICE 2:40 Think not that breaking bone, that rending flesh and muscle, unites thee to thy "silent Self". Think not, that when the sins of thy gross form are conquered, O Victim of thy Shadows, thy duty is accomplished by nature and by man.
+VOICE 2:41 The blessed ones have scorned to do so. The Lion of the Law, the Lord of Mercy,* perceiving the true cause of human woe, immediately forsook the sweet but selfish rest of quiet wilds. From Âranyaka He became the Teacher of mankind. After Julai had entered the Nirvâna, He preached on mount and plain, and held discourses in the cities, to Devas, men and gods.
+VOICE 2:42 [*Buddha.]
+VOICE 2:43 Sow kindly acts and thou shalt reap their fruition. Inaction in a deed of mercy becomes an action in a deadly sin.
+VOICE 2:44 Thus saith the Sage.
+VOICE 2:45 Shalt thou abstain from action? Not so shall gain thy soul her freedom. To reach Nirvâna one must reach Self-Knowledge, and Self-Knowledge is of loving deeds the child.
+VOICE 2:46 Have patience, Candidate, as one who fears no failure, courts no success. Fix thy Soul's gaze upon the star whose ray thou art, the flaming star that shines within the lightless depths of ever-being, the boundless fields of the Unknown.
+VOICE 2:47 Have perseverance as one who doth for evermore endure. Thy shadows live and vanish; that which in thee shall live for ever, that which in thee knows, for it is knowledge, is not of fleeing life: it is the man that was, that is, and will be, for whom the hour shall never strike.
+VOICE 2:48 If thou would'st reap sweet peace and rest, Disciple, sow with the seeds of merit the fields of future harvests. Accept the woes of birth.
+VOICE 2:49 Step out from sunlight into shade, to make more room for others. The tears that water the parched soil of pain and sorrow, bring forth the blossoms and the fruits of Karmic retribution. Out of the furnace of man's life and its black smoke, winged flames arise, flames purified, that soaring onward, 'neath the Karmic eye, weave in the end the fabric glorified of the three vestures of the Path.
+VOICE 2:50 These vestures are: Nirmânakâya, Sambhogakâya, and Dharmakâya, robe Sublime..
+VOICE 2:51 The Shangna robe, 'tis true, can purchase light eternal. The Shangna robe alone gives the Nirvâna of destruction; it stops rebirth, but, O Lanoo, it also kills — compassion. No longer can the perfect Buddhas, who don the Dharmakâya glory, help man's salvation. Alas! shall selves be sacrificed to Self; mankind, unto the weal of Units?
+VOICE 2:52 Know, O beginner, this is the Open Path, the way to selfish bliss, shunned by the Bodhisattvas of the "Secret Heart," the Buddhas of Compassion.
+VOICE 2:53 To live to benefit mankind is the first step. To practise the six glorious virtues is the second.
+VOICE 2:54 To don Nirmânakâya's humble robe is to forego eternal bliss for Self, to help on man's salvation. To reach Nirvâna's bliss, but to renounce it, is the supreme, the final step — the highest on Renunciation's Path.
+VOICE 2:55 Know, O Disciple, this is the Secret Path, selected by the Buddhas of Perfection, who sacrificed The SELF to weaker Selves.
+VOICE 2:56 Yet, if the "Doctrine of the Heart" is too high-winged for thee. If thou need'st help thyself and fearest to offer help to others, — then, thou of timid heart, be warned in time: remain content with the "Eye Doctrine" of the Law. Hope still. For if the "Secret Path" is unattainable this "day," it is within thy reach "to-morrow.". Learn that no efforts, not the smallest — whether in right or wrong direction — can vanish from the world of causes. E'en wasted smoke remains not traceless. "A harsh word uttered in past lives, is not destroyed but ever comes again."* The pepper plant will not give birth to roses, nor the sweet jessamine's silver star to thorn or thistle turn.
+VOICE 2:57 [*Precepts of the Prasanga School.]
+VOICE 2:58 Thou canst create this "day" thy chances for thy "morrow." In the "Great Journey," causes sown each hour bear each its harvest of effects, for rigid Justice rules the World. With mighty sweep of never erring action, it brings to mortals lives of weal or woe, the Karmic progeny of all our former thoughts and deeds.
+VOICE 2:59 Take then as much as merit hath in store for thee, O thou of patient heart. Be of good cheer and rest content with fate. Such is thy Karma, the Karma of the cycle of thy births, the destiny of those, who, in their pain and sorrow, are born along with thee, rejoice and weep from life to life, chained to thy previous actions.
+VOICE 2:60 .........
+VOICE 2:61 Act thou for them to "day," and they will act for thee "to morrow."
+VOICE 2:62 'Tis from the bud of Renunciation of the Self, that springeth the sweet fruit of final Liberation.
+VOICE 2:63 To perish doomed is he, who out of fear of Mâra refrains from helping man, lest he should act for Self. The pilgrim who would cool his weary limbs in running waters, yet dares not plunge for terror of the stream, risks to succumb from heat. Inaction based on selfish fear can bear but evil fruit.
+VOICE 2:64 The Selfish devotee lives to no purpose. The man who does not go through his appointed work in life — has lived in vain.
+VOICE 2:65 Follow the wheel of life; follow the wheel of duty to race and kin, to friend and foe, and close thy mind to pleasures as to pain. Exhaust the law of Karmic retribution. Gain Siddhis for thy future birth.
+VOICE 2:66 If Sun thou can'st not be, then be the humble planet. Aye, if thou art debarred from flaming like the noon-day Sun upon the snow-capped mount of purity eternal, then choose, O Neophyte, a humbler course.
+VOICE 2:67 Point out the "Way" — however dimly, and lost among the host — as does the evening star to those who tread their path in darkness.
+VOICE 2:68 Behold Migmar,* as in his crimson veils his "Eye" sweeps over slumbering Earth. Behold the fiery aura of the "Hand" of Lhagpa† extended in protecting love over the heads of his ascetics. Both are now servants to Nyima‡ left in his absence silent watchers in the night. Yet both in Kalpas past were bright Nyimas, and may in future "Days" again become two Suns. Such are the falls and rises of the Karmic Law in nature.
+VOICE 2:69 [*Mars.] [†Mercury.] [‡The Sun.]
+VOICE 2:70 Be, O Lanoo, like them. Give light and comfort to the toiling pilgrim, and seek out him who knows still less than thou; who in his wretched desolation sits starving for the bread of Wisdom and the bread which feeds the shadow, without a Teacher, hope or consolation, and — let him hear the Law.
+VOICE 2:71 Tell him, O Candidate, that he who makes of pride and self-regard bond-maidens to devotion; that he, who cleaving to existence, still lays his patience and submission to the Law, as a sweet flower at the feet of Shakya-Thub-pa,* becomes a Srotâpatti in this birth. The Siddhis of perfection may loom far, far away; but the first step is taken, the stream is entered, and he may gain the eye-sight of the mountain eagle, the hearing of the timid doe.
+VOICE 2:72 [*Buddha.]
+VOICE 2:73 Tell him, O Aspirant, that true devotion may bring him back the knowledge, that knowledge which was his in former births. The deva-sight and deva-hearing are not obtained in one short birth.
+VOICE 2:74 Be humble, if thou would'st attain to Wisdom.
+VOICE 2:75 Be humbler still, when Wisdom thou hast mastered.
+VOICE 2:76 Be like the Ocean which receives all streams and rivers. The Ocean's mighty calm remains unmoved; it feels them not.
+VOICE 2:77 Restrain by thy Divine thy lower Self.
+VOICE 2:78 Restrain by the Eternal the Divine.
+VOICE 2:79 Aye, great is he, who is the slayer of desire.
+VOICE 2:80 Still greater he, in whom the Self Divine has slain the very knowledge of desire.
+VOICE 2:81 Guard thou the Lower lest it soil the Higher.
+VOICE 2:82 The way to final freedom is within thy self.
+VOICE 2:83 That way begins and ends outside of Self.
+VOICE 2:84 Unpraised by men and humble is the mother of all Rivers, in Tîrthika's proud sight; empty the human form though filled with Amrita's sweet waters, in the sight of fools. Withal, the birth-place of the sacred rivers is the sacred land, and he who Wisdom hath, is honoured by all men.
+VOICE 2:85 Arhans and Sages of the boundless Vision are rare as is the blossom of the Udumbara tree. Arhans are born at midnight hour, together with the sacred plant of nine and seven stalks, the holy flower that opes and blooms in darkness, out of the pure dew and on the frozen bed of snow-capped heights, heights that are trodden by no sinful foot.
+VOICE 2:86 No Arhan, O Lanoo, becomes one in that birth when for the first the Soul begins to long for final liberation. Yet, O thou anxious one, no warrior volunteering fight in the fierce strife between the living and the dead, not one recruit can ever be refused the right to enter on the Path that leads toward the field of Battle.
+VOICE 2:87 For, either he shall win, or he shall fall.
+VOICE 2:88 Yea, if he conquers, Nirvâna shall be his. Before he casts his shadow off his mortal coil, that pregnant cause of anguish and illimitable pain — in him will men a great and holy Buddha honour.
+VOICE 2:89 And if he falls, e'en then he does not fall in vain; the enemies he slew in the last battle will not return to life in the next birth that will be his.
+VOICE 2:90 But if thou would'st Nirvâna reach, or cast the prize away, let not the fruit of action and inaction be thy motive, thou of dauntless heart.
+VOICE 2:91 Know that the Bodhisattva who liberation changes for Renunciation to don the miseries of "Secret Life," is called, "thrice Honoured," O thou candidate for woe throughout the cycles.
+VOICE 2:92 The path is one, Disciple, yet in the end, twofold. Marked are its stages by four and seven Portals. At one end — bliss immediate, and at the other — bliss deferred. Both are of merit the reward: the choice is thine.
+VOICE 2:93 The One becomes the two, the Open and the Secret. The first one leadeth to the goal, the second, to Self-Immolation.
+VOICE 2:94 When to the Permanent is sacrificed the Mutable, the prize is thine: the drop returneth whence it came. The Open path leads to the changeless change — Nirvâna, the glorious state of Absoluteness, the Bliss past human thought.
+VOICE 2:95 Thus, the first Path is liberation.
+VOICE 2:96 But Path the Second is — renunciation, and therefore called the "Path of Woe."
+VOICE 2:97 That Secret Path leads the Arhan to mental woe unspeakable; woe for the living Dead, and helpless pity for the men of Karmic sorrow, the fruit of Karma Sages dare not still.
+VOICE 2:98 For it is written: "teach to eschew all causes; the ripple of effect, as the great tidal wave, thou shalt let run its course."
+VOICE 2:99 The "Open Way," no sooner hast thou reached its goal, will lead thee to reject the Bodhisattvic body and make thee enter the thrice glorious state of Dharmakâya which is oblivion of the World and men for ever.
+VOICE 2:100 The "Secret Way" leads also to Paranirvânic bliss — but at the close of Kalpas without number; Nirvânas gained and lost from boundless pity and compassion for the world of deluded mortals.
+VOICE 2:101 But it is said "The last shall be the greatest," Samyak Sambuddha, the Teacher of Perfection, gave up his SELF for the salvation of the World, by stopping at the threshold of Nirvâna — the pure state.
+VOICE 2:102 .........
+VOICE 2:103 Thou hast the knowledge now concerning the two Ways. Thy time will come for choice, O thou of eager Soul, when thou hast reached the end and passed the seven Portals. Thy mind is clear. No more art thou entangled in delusive thoughts, for thou hast learnèd all. Unveiled stands truth and looks thee sternly in the face. She says:
+VOICE 2:104 "Sweet are the fruits of Rest and Liberation for the sake of Self; but sweeter still the fruits of long and bitter duty. Aye, Renunciation for the sake of others, of suffering fellow men."
+VOICE 2:105 He, who becomes Pratyeka-Buddha, makes his obeisance but to his Self. The Bodhisattva who has won the battle, who holds the prize within his palm, yet says in his divine compassion:
+VOICE 2:106 "For others' sake this great reward I yield" — accomplishes the greater Renunciation.
+VOICE 2:107 A Saviour of the World is he.
+VOICE 2:108 .........
+VOICE 2:109 Behold! The goal of bliss and the long Path of Woe are at the furthest end. Thou canst choose either, O aspirant to Sorrow, throughout the coming cycles!....
+VOICE 2:110 Om Vajrapâni hum.
+VOICE 3:0 [Fragment III — The Seven Portals]
+VOICE 3:1 "Upâdhyâya, the choice is made, I thirst for Wisdom. Now hast thou rent the veil before the secret Path and taught the greater Yâna. Thy servant here is ready for thy guidance."
+VOICE 3:2 'Tis well, Śrâvaka. Prepare thyself, for thou wilt have to travel on alone. The Teacher can but point the way. The Path is one for all, the means to reach the goal must vary with the Pilgrims.
+VOICE 3:3 Which wilt thou choose, O thou of dauntless heart? The Samtan of "eye Doctrine," four-fold Dhyâna, or thread thy way through Pâramitâs, six in number, noble gates of virtue leading to Bodhi and to Prajñâ, seventh step of Wisdom?
+VOICE 3:4 The rugged Path of four-fold Dhyâna winds on uphill. Thrice great is he who climbs the lofty top.
+VOICE 3:5 The Pâramitâ heights are crossed by a still steeper path. Thou hast to fight thy way through portals seven, seven strongholds held by cruel crafty Powers — passions incarnate.
+VOICE 3:6 Be of good cheer, Disciple; bear in mind the golden rule. Once thou hast passed the gate Srotâpatti, "he who the stream hath entered"; once thy foot hath pressed the bed of the Nirvânic stream in this or any future life, thou hast but seven other births before thee, O thou of adamantine Will.
+VOICE 3:7 Look on. What see'st thou before thine eye, O aspirant to god-like Wisdom?
+VOICE 3:8 "The cloak of darkness is upon the deep of matter; within its folds I struggle. Beneath my gaze it deepens, Lord; it is dispelled beneath the waving of thy hand. A shadow moveth, creeping like the stretching serpent coils.... It grows, swells out and disappears in darkness."
+VOICE 3:9 It is the shadow of thyself outside the Path, cast on the darkness of thy sins.
+VOICE 3:10 "Yea, Lord; I see the PATH; its foot in mire, its summits lost in glorious light Nirvânic. And now I see the ever narrowing Portals on the hard and thorny way to Jñâna."*
+VOICE 3:11 [*Knowledge, Wisdom.]
+VOICE 3:12 Thou seest well, Lanoo. These Portals lead the aspirant across the waters on "to the other shore". Each Portal hath a golden key that openeth its gate; and these keys are: —
+VOICE 3:13 1. Dâna, the key of charity and love immortal.
+VOICE 3:14 2. Shîla, the key of Harmony in word and act, the key that counterbalances the cause and the effect, and leaves no further room for Karmic action.
+VOICE 3:15 3. Kshânti, patience sweet, that nought can ruffle.
+VOICE 3:16 4. Virâg', indifference to pleasure and to pain, illusion conquered, truth alone perceived.
+VOICE 3:17 5. Vîrya, the dauntless energy that fights its way to the supernal TRUTH, out of the mire of lies terrestrial.
+VOICE 3:18 6. Dhyâna, whose golden gate once opened leads the Naljor* toward the realm of Sat eternal and its ceaseless contemplation.
+VOICE 3:19 [*A saint, an adept.]
+VOICE 3:20 7. Prajñâ, the key to which makes of a man a god, creating him a Bodhisattva, son of the Dhyânis.
+VOICE 3:21 Such to the Portals are the golden keys.
+VOICE 3:22 Before thou canst approach the last, O weaver of thy freedom, thou hast to master these Pâramitâs of perfection — the virtues transcendental six and ten in number — along the weary Path.
+VOICE 3:23 For, O Disciple! Before thou wert made fit to meet thy Teacher face to face, thy MASTER light to light, what wert thou told?
+VOICE 3:24 Before thou canst approach the foremost gate thou hast to learn to part thy body from thy mind, to dissipate the shadow, and to live in the eternal. For this, thou hast to live and breathe in all, as all that thou perceivest breathes in thee; to feel thyself abiding in all things, all things in SELF.
+VOICE 3:25 Thou shalt not let thy senses make a playground of thy mind.
+VOICE 3:26 Thou shalt not separate thy being from BEING, and the rest, but merge the Ocean in the drop, the drop within the Ocean.
+VOICE 3:27 So shalt thou be in full accord with all that lives; bear love to men as though they were thy brother-pupils, disciples of one Teacher, the sons of one sweet mother.
+VOICE 3:28 Of teachers there are many; the MASTER-SOUL is one, Alaya, the Universal Soul. Live in that MASTER as Its ray in thee. Live in thy fellows as they live in It.
+VOICE 3:29 Before thou standest on the threshold of the Path; before thou crossest the foremost Gate, thou hast to merge the two into the One and sacrifice the personal to SELF impersonal, and thus destroy the "path" between the two — Antahkarana.
+VOICE 3:30 Thou hast to be prepared to answer Dharma, the stern law, whose voice will ask thee at thy first, at thy initial step:
+VOICE 3:31 "Hast thou complied with all the rules, O thou of lofty hopes?"
+VOICE 3:32 "Hast thou attuned thy heart and mind to the great mind and heart of all mankind? For as the sacred River's roaring voice whereby all Nature-sounds are echoed back, so must the heart of him 'who in the stream would enter,' thrill in response to every sigh and thought of all that lives and breathes."
+VOICE 3:33 Disciples may be likened to the strings of the soul-echoing Vînâ; mankind, unto its sounding board; the hand that sweeps it to the tuneful breath of the great world-soul. The string that fails to answer 'neath the Master's touch in dulcet harmony with all the others, breaks — and is cast away. So the collective minds of Lanoo-Śrâvakas. They have to be attuned to the Upâdhyâya's mind — one with the Over-Soul — or, break away.
+VOICE 3:34 Thus do the "Brothers of the Shadow" — the murderers of their Souls, the dread Dad-Dugpa clan.
+VOICE 3:35 Hast thou attuned thy being to Humanity's great pain, O candidate for light?
+VOICE 3:36 Thou hast?... Thou mayest enter. Yet, ere thou settest foot upon the dreary Path of sorrow, 'tis well thou should'st first learn the pitfalls on thy way.
+VOICE 3:37 .........
+VOICE 3:38 Armed with the key of Charity, of love and tender mercy, thou art secure before the gate of Dâna, the gate that standeth at the entrance of the path.
+VOICE 3:39 Behold, O happy Pilgrim! The portal that faceth thee is high and wide, seems easy of access. The road that leads therethrough is straight and smooth and green. 'Tis like a sunny glade in the dark forest depths, a spot on earth mirrored from Amitâbha's paradise. There, nightingales of hope and birds of radiant plumage sing perched in green bowers, chanting success to fearless Pilgrims. They sing of Bodhisattvas' virtues five, the fivefold source of Bodhi power, and of the seven steps in Knowledge.
+VOICE 3:40 Pass on! For thou hast brought the key; thou art secure.
+VOICE 3:41 And to the second gate the way is verdant too. But it is steep and winds up hill; yea, to its rocky top. Grey mists will over-hang its rough and stony height, and all be dark beyond. As on he goes, the song of hope soundeth more feeble in the pilgrim's heart. The thrill of doubt is now upon him; his step less steady grows.
+VOICE 3:42 Beware of this, O candidate! Beware of fear that spreadeth, like the black and soundless wings of midnight bat, between the moonlight of thy Soul and thy great goal that loometh in the distance far away.
+VOICE 3:43 Fear, O disciple, kills the will and stays all action. If lacking in the Śîla virtue, — the pilgrim trips, and Karmic pebbles bruise his feet along the rocky path.
+VOICE 3:44 Be of sure foot, O candidate. In Kshânti's* essence bathe thy Soul; for now thou dost approach the portal of that name, the gate of fortitude and patience.
+VOICE 3:45 [*Kshânti, "patience," vide supra the enumeration of the golden keys.]
+VOICE 3:46 Close not thine eyes, nor lose thy sight of Dorje; Mâra's arrows ever smite the man who has not reached Virâga*.
+VOICE 3:47 [*Ibid.]
+VOICE 3:48 Beware of trembling. 'Neath the breath of fear the key of Kshânti rusty grows: the rusty key refuseth to unlock.
+VOICE 3:49 The more thou dost advance, the more thy feet pitfalls will meet. The path that leadeth on, is lighted by one fire — the light of daring, burning in the heart. The more one dares, the more he shall obtain. The more he fears, the more that light shall pale — and that alone can guide. For as the lingering sunbeam, that on the top of some tall mountain shines, is followed by black night when out it fades, so is heart-light. When out it goes, a dark and threatening shade will fall from thine own heart upon the path, and root thy feet in terror to the spot.
+VOICE 3:50 Beware, disciple, of that lethal shade. No light that shines from Spirit can dispel the darkness of the nether Soul, unless all selfish thought has fled therefrom, and that the pilgrim saith: "I have renounced this passing frame; I have destroyed the cause: the shadows cast can, as effects, no longer be."
+VOICE 3:51 For now the last great fight, the final war between the Higher and the Lower Self, hath taken place. Behold, the very battlefield is now engulphed in the great war, and is no more.
+VOICE 3:52 But once that thou hast passed the gate of Kshânti, step the third is taken. Thy body is thy slave. Now, for the fourth prepare, the Portal of temptations which do ensnare the inner man.
+VOICE 3:53 Ere thou canst near that goal, before thine hand is lifted to upraise the fourth gate's latch, thou must have mustered all the mental changes in thy Self and slain the army of the thought sensations that, subtle and insidious, creep unasked within the Soul's bright shrine.
+VOICE 3:54 If thou would'st not be slain by them, then must thou harmless make thy own creations, the children of thy thoughts, unseen, impalpable, that swarm round humankind, the progeny and heirs to man and his terrestrial spoils. Thou hast to study the voidness of the seeming full, the fulness of the seeming void. O fearless Aspirant, look deep within the well of thine own heart, and answer. Knowest thou of Self the powers, O thou perceiver of external shadows?
+VOICE 3:55 If thou dost not — then art thou lost.
+VOICE 3:56 For, on Path fourth, the lightest breeze of passion or desire will stir the steady light upon the pure white walls of Soul. The smallest wave of longing or regret for Mâyâ's gifts illusive, along Antahkarana — the path that lies between thy Spirit and thy self, the highway of sensations, the rude arousers of Ahankâra — a thought as fleeting as the lightning flash will make thee thy three prizes forfeit — the prizes thou hast won.
+VOICE 3:57 For know, that the ETERNAL knows no change.
+VOICE 3:58 "The eight dire miseries forsake for evermore. If not, to wisdom, sure, thou can'st not come, nor yet to liberation," saith the great Lord, the Tathâgata of perfection, "he who has followed in the footsteps of his predecessors.".
+VOICE 3:59 Stern and exacting is the virtue of Virâga. If thou its path would'st master, thou must keep thy mind and thy perceptions far freer than before from killing action.
+VOICE 3:60 Thou hast to saturate thyself with pure Alaya, become as one with Nature's Soul-Thought. At one with it thou art invincible; in separation, thou becomest the playground of Samvriti, origin of all the world's delusions.
+VOICE 3:61 All is impermanent in man except the pure bright essence of Alaya. Man is its crystal ray; a beam of light immaculate within, a form of clay material upon the lower surface. That beam is thy life-guide and thy true Self, the Watcher and the silent Thinker, the victim of thy lower Self. Thy Soul cannot be hurt but through thy erring body; control and master both, and thou art safe when crossing to the nearing "Gate of Balance."
+VOICE 3:62 Be of good cheer, O daring pilgrim "to the other shore." Heed not the whisperings of Mâra's hosts; wave off the tempters, those ill-natured Sprites, the jealous Lhamayin in endless space.
+VOICE 3:63 Hold firm! Thou nearest now the middle portal, the gate of Woe, with its ten thousand snares.
+VOICE 3:64 Have mastery o'er thy thoughts, O striver for perfection, if thou would'st cross its threshold.
+VOICE 3:65 Have mastery o'er thy Soul, O seeker after truths undying, if thou would'st reach the goal.
+VOICE 3:66 Thy Soul-gaze centre on the One Pure Light, the Light that is free from affection, and use thy golden Key....
+VOICE 3:67 .........
+VOICE 3:68 The dreary task is done, thy labour well-nigh o'er. The wide abyss that gaped to swallow thee is almost spanned....
+VOICE 3:69 .........
+VOICE 3:70 Thou hast now crossed the moat that circles round the gate of human passions. Thou hast now conquered Mâra and his furious host.
+VOICE 3:71 Thou hast removed pollution from thine heart and bled it from impure desire. But, O thou glorious combatant, thy task is not yet done. Build high, Lanoo, the wall that shall hedge in the Holy Isle,* the dam that will protect thy mind from pride and satisfaction at thoughts of the great feat achieved.
+VOICE 3:72 [*The Higher Ego, or Thinking Self.]
+VOICE 3:73 A sense of pride would mar the work. Aye, build it strong, lest the fierce rush of battling waves, that mount and beat its shore from out the great World Mâyâ's Ocean, swallow up the pilgrim and the isle — yea, even when the victory's achieved.
+VOICE 3:74 Thine "Isle" is the deer, thy thoughts the hounds that weary and pursue his progress to the stream of Life. Woe to the deer that is o'ertaken by the barking fiends before he reach the Vale of Refuge — Jñâna Mârga, "path of pure knowledge" named.
+VOICE 3:75 Ere thou canst settle in Jñâna Mârga and call it thine, thy Soul has to become as the ripe mango fruit: as soft and sweet as its bright golden pulp for others' woes, as hard as that fruit's stone for thine own throes and sorrows, O Conqueror of Weal and Woe.
+VOICE 3:76 Make hard thy Soul against the snares of Self; deserve for it the name of "Diamond-Soul.".
+VOICE 3:77 For, as the diamond buried deep within the throbbing heart of earth can never mirror back the earthly lights; so are thy mind and Soul; plunged in Jñâna Mârga, these must mirror nought of Mâyâ's realm illusive.
+VOICE 3:78 When thou hast reached that state, the Portals that thou hast to conquer on the Path fling open wide their gates to let thee pass, and Nature's strongest mights possess no power to stay thy course. Thou wilt be master of the sevenfold Path: but not till then, O candidate for trials passing speech.
+VOICE 3:79 Till then, a task far harder still awaits thee: thou hast to feel thyself ALL-THOUGHT, and yet exile all thoughts from out thy Soul.
+VOICE 3:80 Thou hast to reach that fixity of mind in which no breeze, however strong, can waft an earthly thought within. Thus purified, the shrine must of all action, sound, or earthly light be void; e'en as the butterfly, o'ertaken by the frost, falls lifeless at the threshold — so must all earthly thoughts fall dead before the fane.
+VOICE 3:81 Behold it written:
+VOICE 3:82 "Ere the gold flame can burn with steady light, the lamp must stand well guarded in a spot free from all wind."* Exposed to shifting breeze, the jet will flicker and the quivering flame cast shades deceptive, dark and ever-changing, on the Soul's white shrine.
+VOICE 3:83 [*Bhagavadgîtâ.]
+VOICE 3:84 And then, O thou pursuer of the truth, thy Mind-Soul will become as a mad elephant, that rages in the jungle. Mistaking forest trees for living foes, he perishes in his attempts to kill the ever-shifting shadows dancing on the wall of sunlit rocks.
+VOICE 3:85 Beware, lest in the care of Self thy Soul should lose her foothold on the soil of Deva-knowledge.
+VOICE 3:86 Beware, lest in forgetting SELF, thy Soul lose o'er its trembling mind control, and forfeit thus the due fruition of its conquests.
+VOICE 3:87 Beware of change! For change is thy great foe. This change will fight thee off, and throw thee back, out of the Path thou treadest, deep into viscous swamps of doubt.
+VOICE 3:88 Prepare, and be forewarned in time. If thou hast tried and failed, O dauntless fighter, yet lose not courage: fight on and to the charge return again, and yet again.
+VOICE 3:89 The fearless warrior, his precious life-blood oozing from his wide and gaping wounds, will still attack the foe, drive him from out his stronghold, vanquish him, ere he himself expires. Act then, all ye who fail and suffer, act like him; and from the stronghold of your Soul, chase all your foes away — ambition, anger, hatred, e'en to the shadow of desire — when even you have failed...
+VOICE 3:90 Remember, thou that fightest for man's liberation, each failure is success, and each sincere attempt wins its reward in time. The holy germs that sprout and grow unseen in the disciple's soul, their stalks wax strong at each new trial, they bend like reeds but never break, nor can they e'er be lost. But when the hour has struck they blossom forth...
+VOICE 3:91 .........
+VOICE 3:92 But if thou cam'st prepared, then have no fear.
+VOICE 3:93 .........
+VOICE 3:94 Henceforth thy way is clear right through the Vîrya gate, the fifth one of the Seven Portals. Thou art now on the way that leadeth to the Dhyâna haven, the sixth, the Bodhi Portal.
+VOICE 3:95 The Dhyâna gate is like an alabaster vase, white and transparent; within there burns a steady golden fire, the flame of Prajñâ that radiates from Âtman.
+VOICE 3:96 Thou art that vase.
+VOICE 3:97 Thou hast estranged thyself from objects of the senses, travelled on the "Path of seeing," on the "Path of hearing," and standest in the light of Knowledge. Thou hast now reached Titikshâ state.
+VOICE 3:98 O Naljor thou art safe.
+VOICE 3:99 .........
+VOICE 3:100 Know, Conqueror of Sins, once that a Sowanee hath cross'd the seventh Path, all Nature thrills with joyous awe and feels subdued. The silver star now twinkles out the news to the night-blossoms, the streamlet to the pebbles ripples out the tale; dark ocean-waves will roar it to the rocks surf-bound, scent-laden breezes sing it to the vales, and stately pines mysteriously whisper: "A Master has arisen, a master of the day.".
+VOICE 3:101 He standeth now like a white pillar to the west, upon whose face the rising Sun of thought eternal poureth forth its first most glorious waves. His mind, like a becalmed and boundless ocean, spreadeth out in shoreless space. He holdeth life and death in his strong hand.
+VOICE 3:102 Yea, He is mighty. The living power made free in him, that power which is himself, can raise the tabernacle of illusion high above the gods, above great Brahm and Indra. Now he shall surely reach his great reward!
+VOICE 3:103 Shall he not use the gifts which it confers for his own rest and bliss, his well-earn'd weal and glory — he, the subduer of the great Delusion?
+VOICE 3:104 Nay, O thou candidate for Nature's hidden lore! If one would follow in the steps of holy Tathâgata, those gifts and powers are not for Self.
+VOICE 3:105 Would'st thou thus dam the waters born on Sumeru? Shalt thou divert the stream for thine own sake, or send it back to its prime source along the crests of cycles?
+VOICE 3:106 If thou would'st have that stream of hard-earn'd knowledge, of Wisdom heaven-born, remain sweet running waters, thou should'st not leave it to become a stagnant pond.
+VOICE 3:107 Know, if of Amitâbha, the "Boundless Age," thou would'st become co-worker, then must thou shed the light acquired, like to the Bodhisattvas twain, upon the span of all three worlds.
+VOICE 3:108 Know that the stream of superhuman knowledge and the Deva-Wisdom thou hast won, must, from thyself, the channel of Alaya, be poured forth into another bed.
+VOICE 3:109 Know, O Naljor, thou of the Secret Path, its pure fresh waters must be used to sweeter make the Ocean's bitter waves — that mighty sea of sorrow formed of the tears of men.
+VOICE 3:110 Alas! when once thou hast become like the fix'd star in highest heaven, that bright celestial orb must shine from out the spatial depths for all — save for itself; give light to all, but take from none.
+VOICE 3:111 Alas! when once thou hast become like the pure snow in mountain vales, cold and unfeeling to the touch, warm and protective to the seed that sleepeth deep beneath its bosom — 'tis now that snow which must receive the biting frost, the northern blasts, thus shielding from their sharp and cruel tooth the earth that holds the promised harvest, the harvest that will feed the hungry.
+VOICE 3:112 Self-doomed to live through future Kalpas,* unthanked and unperceived by man; wedged as a stone with countless other stones which form the "Guardian Wall", such is thy future if the seventh gate thou passest. Built by the hands of many Masters of Compassion, raised by their tortures, by their blood cemented, it shields mankind, since man is man, protecting it from further and far greater misery and sorrow.
+VOICE 3:113 [*Cycles of ages.]
+VOICE 3:114 Withal man sees it not, will not perceive it, nor will he heed the word of Wisdom... for he knows it not.
+VOICE 3:115 But thou hast heard it, thou knowest all, O thou of eager guileless Soul..... and thou must choose. Then hearken yet again.
+VOICE 3:116 On Sowan's Path, O Srotâpatti,* thou art secure. Aye, on that Mârga,† where nought but darkness meets the weary pilgrim, where torn by thorns the hands drip blood, the feet are cut by sharp unyielding flints, and Mâra wields his strongest arms — there lies a great reward immediately beyond.
+VOICE 3:117 [*Sowan and Srotâpatti are synonymous terms.] [†Mârga — "Path." ]
+VOICE 3:118 Calm and unmoved the Pilgrim glideth up the stream that to Nirvâna leads. He knoweth that the more his feet will bleed, the whiter will himself be washed. He knoweth well that after seven short and fleeting births Nirvâna will be his....
+VOICE 3:119 Such is the Dhyâna Path, the haven of the Yogi, the blessed goal that Srotâpattis crave.
+VOICE 3:120 Not so when he hath crossed and won the Aryahata Path.*
+VOICE 3:121 [*From the Sanskrit Arhat or Arhan.]
+VOICE 3:122 There Kleśa is destroyed for ever, Tanhâ's roots torn out. But stay, Disciple... Yet, one word. Canst thou destroy divine compassion? Compassion is no attribute. It is the LAW of laws — eternal Harmony, Alaya's SELF; a shoreless universal essence, the light of everlasting Right, and fitness of all things, the law of love eternal.
+VOICE 3:123 The more thou dost become at one with it, thy being melted in its BEING, the more thy Soul unites with that which IS, the more thou wilt become Compassion Absolute.
+VOICE 3:124 Such is the Ârya Path, Path of the Buddhas of perfection.
+VOICE 3:125 Withal, what mean the sacred scrolls which make thee say?
+VOICE 3:126 "Om! I believe it is not all the Arhats that get of the Nirvânic Path the sweet fruition."
+VOICE 3:127 "Om! I believe that the Nirvâna-Dharma is entered not by all the Buddhas"*.
+VOICE 3:128 [*Thegpa Chenpoido, "Mahâyâna Sûtra," Invocations to the Buddhas of Confession," Part 1., iv.]
+VOICE 3:129 "Yea; on the Ârya Path thou art no more Srotâpatti, thou art a Bodhisattva. The stream is cross'd. 'Tis true thou hast a right to Dharmakâya vesture; but Sambhogakâya is greater than a Nirvânî, and greater still is a Nirmânakâya — the Buddha of Compassion.
+VOICE 3:130 Now bend thy head and listen well, O Bodhisattva — Compassion speaks and saith: "Can there be bliss when all that lives must suffer? Shalt thou be saved and hear the whole world cry?"
+VOICE 3:131 Now thou hast heard that which was said.
+VOICE 3:132 Thou shalt attain the seventh step and cross the gate of final knowledge but only to wed woe — if thou would'st be Tathâgata, follow upon thy predecessor's steps, remain unselfish till the endless end.
+VOICE 3:133 Thou art enlightened — Choose thy way.
+VOICE 3:134 .........
+VOICE 3:135 Behold, the mellow light that floods the Eastern sky. In signs of praise both heaven and earth unite. And from the four-fold manifested Powers a chant of love ariseth, both from the flaming Fire and flowing Water, and from sweet-smelling Earth and rushing Wind.
+VOICE 3:136 Hark!... from the deep unfathomable vortex of that golden light in which the Victor bathes, ALL NATURE'S wordless voice in thousand tones ariseth to proclaim:
+VOICE 3:137 Joy unto ye, O men of Myalba.
+VOICE 3:138 A Pilgram hath returned back "from the other shore."
+VOICE 3:139 A new Arhan is born....
+VOICE 3:140 Peace to all beings.
