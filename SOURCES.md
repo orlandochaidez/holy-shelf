@@ -1155,3 +1155,28 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
 - Ferrara Bible (1553), SELECTIONS in original Ladino from Amsterdam
   1661 reprint via Internet Archive, PD. File
   data/jewish-ferrara-bible-ladino.txt.
+
+## Santa / Christmas pack (Dec 24, 2026, app.js v224)
+- Golden Legend (Jacobus de Voragine, c. 1260), SELECTIONS (Advent,
+  Nativity, Epiphany, Life of St. Nicholas, each complete): Caxton
+  1483 Englished, Ellis Temple Classics ed. 1900, PD. File
+  data/catholic-golden-legend-selections.txt.
+- Alban Butler, Life of St. Nicholas (Dec. 6), Lives of the Saints
+  1756-59, unabridged Duffy 1866 text, PD. Ancient Acts not separately
+  shelved. File data/catholic-st-nicholas-butler.txt.
+- Protoevangelium of James, complete 25 chapters: Walker trans.,
+  Ante-Nicene Fathers vol. 8 (1886), PD via CCEL. Pseudepigraphon,
+  2nd c., not canonical. File data/christian-protoevangelium-james.txt.
+- Infancy Gospel of Thomas, First Greek Form complete 19 chapters:
+  Walker trans., ANF vol. 8 (1886), PD. Second Greek/Latin forms not
+  shelved. File data/christian-infancy-thomas.txt.
+- Ephrem the Syrian, Nineteen Hymns on the Nativity: Morris (1847,
+  Hymns I-XIII) + Johnston (XIV-XIX), NPNF Second Series vol. XIII
+  (1898), PD. Wider modern cycle (~28 hymns) not claimed. File
+  data/christian-ephrem-nativity-hymns.txt.
+- A Visit from St. Nicholas (1823), complete 14 stanzas: text of
+  Moore's Poems (1844), PD; Livingston attribution claim noted.
+  File data/christian-visit-st-nicholas-moore.txt.
+- Dickens, A Christmas Carol (1843), complete Preface + 5 staves:
+  Project Gutenberg #46, PD. File
+  data/christian-christmas-carol-dickens.txt.
