@@ -1213,3 +1213,22 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   rev. Forester PG #6400. All PD. File
   data/roman-witnesses-christians.txt.
 - Josephus / Philo: future mega-job, not shelved in this pack.
+
+## Aquinas Batch 1 — Summa Theologica, Prima Pars (Dec 24, 2026, app.js v227)
+- Summa Theologica, Part I (Prima Pars), QQ. 1-119 complete with
+  Aquinas's Prologue (shelf chapter 0): Fathers of the English Dominican
+  Province translation (Benziger Brothers, American edition, 1911-1925),
+  public domain in the USA, via Project Gutenberg eBook #17611 (produced
+  by Sandra K. Perry for CCEL; corrections/supplementation by David
+  McClamrock). 7,125 rows / ~496k words, 574 articles.
+  Files data/catholic-summa-prima-pars-1..7.txt (split at Question
+  boundaries). Shelf chapter = Question; article headings bracketed
+  rows; verses are paragraphs keeping Objection / On the contrary /
+  I answer that / Reply structure. Dedication, contents, editor's
+  apparatus omitted. PG omits the "QUESTION 116" heading line (title
+  "ON FATE" only) and prints Q.42 Art.4's bracket as Q.4; both handled
+  from sequence and noted in file headers.
+- BATCH 1 of a planned ~5-6: Prima Secundae (PG #17897), Secunda
+  Secundae (PG #18755, may split), Tertia Pars (PG #19950), Supplement
+  (CCEL) not shelved yet. Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md
+  (scratch, not in repo). Spanish BAC rights murky — English first.
