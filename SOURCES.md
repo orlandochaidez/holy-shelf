@@ -1303,3 +1303,28 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   his death) not shelved yet. Plan:
   ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in repo).
   Spanish BAC rights murky — English first.
+
+## Aquinas Final Batch — Summa Theologica, Supplement (Dec 25, 2026, app.js v231)
+- Summa Theologica, Supplement to Part III, QQ. 1-99 complete with
+  Appendices 1-2: Fathers of the English Dominican Province
+  translation (Benziger Bros. edition, 1947, from the 1911-1925
+  American edition), public domain in the USA, via the Christian
+  Classics Ethereal Library (CCEL; produced by Sandra K. Perry).
+  5,875 rows / ~388k words, 456 articles (446 Supplement + 10
+  Appendices). Files data/catholic-summa-supplement-1..6.txt (split
+  at Question boundaries), book code SUMMASUPP on the same `summa`
+  card; card label updated to Complete. Editor's Note is shelf
+  chapter 0; Appendix 1 (two questions compiled by Nicolai) is
+  chapters 100-101; Appendix 2 (Two Articles on Purgatory) is
+  chapter 102.
+- The Supplement was compiled after Aquinas's death in 1274
+  (probably by Fra Rainaldo da Piperno) from his earlier commentary
+  on Book IV of Peter Lombard's Sentences, Aquinas having left
+  Part III unfinished at Q. 90. Treatise headings are bracketed
+  editorial rows at QQ. 1, 29, 34, 41, 69. Article counts validated
+  against each Question's declared count for all 99 Questions and
+  both Appendices — all match. Parser (scratch):
+  ~/workspace/holy-shelf-src/aquinas/build_supplement.py.
+- SUMMA COMPLETE: all five Parts shelved, 38,053 rows /
+  ~2.58M words total. Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md
+  (scratch, not in repo). Spanish BAC rights murky — English first.
