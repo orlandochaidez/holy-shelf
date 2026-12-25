@@ -1232,3 +1232,25 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   Secundae (PG #18755, may split), Tertia Pars (PG #19950), Supplement
   (CCEL) not shelved yet. Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md
   (scratch, not in repo). Spanish BAC rights murky — English first.
+
+## Aquinas Batch 2 — Summa Theologica, Prima Secundae (Dec 25, 2026, app.js v228)
+- Summa Theologica, Part I-II (Prima Secundae), QQ. 1-114 complete with
+  Aquinas's Prologue to the Part (shelf chapter 0): Fathers of the
+  English Dominican Province translation (Benziger Brothers, American
+  edition, 1911-1925), public domain in the USA, via Project Gutenberg
+  eBook #17897 (e-text prepared by Sandra K. Perry for CCEL; corrections
+  and supplementation by David McClamrock). 7,371 rows / ~499k words,
+  619 articles. Files data/catholic-summa-prima-secundae-1..7.txt
+  (split at Question boundaries), book code SUMMA12 on the same `summa`
+  card; card label updated to Batches 1-2.
+- PG heading defects restored from sequence and noted in file headers:
+  no "QUESTION 1" heading (title only); Q.23 Art.1 heading misprinted
+  as a second "QUESTION 23"; Q.82 title ends "(Question 82)" instead of
+  an article count; Q.38 title says Four Articles, text has five;
+  bracket typos Q.2 Art.6 / Q.61 Art.2 / Q.109 Art.6 (ordinal word
+  followed). Article counts validated against each Question's declared
+  count for all 114 Questions.
+- BATCHES 1-2 of a planned ~5-6 done: Secunda Secundae (PG #18755, may
+  split), Tertia Pars (PG #19950), Supplement (CCEL) not shelved yet.
+  Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in
+  repo). Spanish BAC rights murky — English first.
