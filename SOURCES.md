@@ -1254,3 +1254,28 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   split), Tertia Pars (PG #19950), Supplement (CCEL) not shelved yet.
   Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in
   repo). Spanish BAC rights murky — English first.
+
+## Aquinas Batch 3 — Summa Theologica, Secunda Secundae (Dec 25, 2026, app.js v229)
+- Summa Theologica, Part II-II (Secunda Secundae), QQ. 1-189 complete
+  (this Part has no Prologue of its own): Fathers of the English
+  Dominican Province translation (Benziger Brothers, American
+  edition, 1911-1925), public domain in the USA, via Project Gutenberg
+  eBook #18755 (produced by Sandra K. Perry for CCEL; corrections and
+  supplementation by David McClamrock). 10,941 rows / ~722k words,
+  917 articles — the biggest Part. Files
+  data/catholic-summa-secunda-secundae-1..10.txt (split at Question
+  boundaries), book code SUMMA22 on the same `summa` card; card label
+  updated to Batches 1-3.
+- PG heading defects restored from sequence and noted in file headers:
+  no "QUESTION 183" heading (title only); Q.19's second "SIXTH
+  ARTICLE" is Art. 7 and its printed SEVENTH is Art. 8; Q.24 Art. 6's
+  heading has no bracket; Q.40 Art. 3's bracket reads "Q., 40";
+  single-article QQ. 48/80/128/143 headings read "ARTICLE [II-II,
+  Q. n, Art.]" with no number; Q.128/Q.143 titles have no article
+  count; bracket typos Q.46/Q.87/Q.105/Q.146/Q.154/Q.163/Q.174/Q.181
+  (ordinal word followed). Article counts validated against each
+  Question's declared count for all 189 Questions.
+- BATCHES 1-3 of a planned ~5-6 done: Tertia Pars (PG #19950) and
+  Supplement (CCEL) not shelved yet. Plan:
+  ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in repo).
+  Spanish BAC rights murky — English first.
