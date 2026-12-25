@@ -1050,3 +1050,35 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   Earth, Books of Night and Day (first translations Frankfort 1933 /
   Piankoff 1942-54, in copyright; Budge never translated them).
   Greek Magical Papyri skipped (filter risk, per brief).
+
+## Mesoamerican pack (v221, 2026-12-24)
+- Florentine Codex (Selections): Sahagún, Historia general (1577), Spanish
+  Bustamante 1829 / Kingsborough 1830, PD; own AI-assisted English rendering.
+  Selections incl. Mictlan journey complete in substance, 83 rows/~8k words.
+  File data/mesoamerican-florentine-codex-selections.txt. Anderson/Dibble
+  (in copyright) not used.
+- Legend of the Suns: Nahuatl 1558; own AI-assisted English following
+  Paso y Troncoso Spanish (1903), PD. Cosmogonic core, 26 rows/~1.6k words.
+  File data/mesoamerican-legend-of-the-suns.txt.
+- Annals of Cuauhtitlan (Selections): Nahuatl c.1563-1570; own AI-assisted
+  English following Galicia Chimalpopoca et al. Spanish (1885), PD.
+  25 rows/~1.7k words. File data/mesoamerican-annals-of-cuauhtitlan-selections.txt.
+- Books of Chilam Balam: Chumayel complete, Roys 1933 (US non-renewal PD
+  claim via Sacred-Texts, non-commercial notice preserved in header;
+  life+70 jurisdictions may differ), 558 rows/~27k words; Katun Chronicles,
+  Brinton 1882, PG #20205, PD, 60 rows/~3.4k words. Files
+  data/mesoamerican-chilam-balam-{chumayel-roys,chronicles-brinton}.txt.
+- Rabinal Achí: Ziz K'iche' transcription 1850 + Brasseur de Bourbourg
+  French 1862, PD; new English translation for the Holy Shelf from the
+  French. Complete drama, 50 rows/~12.9k words.
+  File data/mesoamerican-rabinal-achi.txt.
+- Cantares Mexicanos: Brinton, Ancient Nahuatl Poetry (1887), PG #12219, PD.
+  27 songs, 244 rows/~7.9k words.
+  File data/mesoamerican-cantares-mexicanos-brinton.txt.
+- Huehuetlahtolli: Olmos Spanish discourses in Bautista (1600/1601), PD.
+  English own translation + Spanish original modernized, 68 rows each.
+  Files data/mesoamerican-huehuetlahtolli-{english,spanish}.txt.
+- Popol Vuh tradition renamed Maya -> Mesoamerican so the pack filters
+  together. Skipped/no lawful text: full Florentine Codex English
+  (Anderson/Dibble copyright), Garibay/León-Portilla Cantares (copyright),
+  Codex Borgia/Dresden (pictorial).

@@ -2,11 +2,11 @@
 /* The Holy Shelf service worker.
    Bump CACHE when app.js?v= or style.css?v= changes in index.html,
    so old shells are dropped on activate. */
-const CACHE = "holy-shelf-v220";
+const CACHE = "holy-shelf-v221";
 const SHELL = [
   "./",
   "index.html",
-  "app.js?v=220",
+  "app.js?v=221",
   "style.css?v=12",
   "manifest.webmanifest",
   "icon.svg"
