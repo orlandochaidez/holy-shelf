@@ -1,0 +1,726 @@
+# Farid ud-Din Attar (c. 1145–1221) — The Conference of the Birds (Mantiq ut-Tayr, c. 1177), as "Bird Parliament".
+# Translator/edition: Edward FitzGerald, abridged verse rendering worked on through 1857, first published posthumously in Letters and Literary Remains of Edward FitzGerald, ed. William Aldis Wright (London/New York: Macmillan, 1889). This is FitzGerald's abridgement, NOT a complete translation of Attar.
+# Rights basis: public domain in the United States (first published 1889; FitzGerald died 1883).
+# Source: Internet Sacred Text Archive proofed etext (John B. Hare, April 2007), via Internet Archive item BirdParliamentEnglishFareeduddinAttaarFitzgerald (djvu.txt). Sacred-texts direct fetch was Cloudflare-blocked; the archive.org copy of the same proofed text was used.
+# Completeness: complete as printed in FitzGerald's 1889 abridgement — all 1,435 printed verse lines, paired as couplets (final line unpaired). Three lines split across page/column breaks in the etext were rejoined, verified against the printed line numbers (every 10 lines).
+# Encoding: UTF-8. Format: BIRDS 1:V text — single chapter; V = couplet number, lines joined with " / ".
+# Omissions: Hare's introduction and the etext title/attribution pages omitted (not primary text); printed line numbers and page numbers stripped. A handful of obvious OCR slips corrected (e.g. "Yiisuf" to "Yusuf", "/" to "I").
+BIRDS 1:0 [Bird Parliament — The Conference of the Birds]
+BIRDS 1:1 Once on a time from all the Circles seven / Between the stedfast Earth and rolling Heaven
+BIRDS 1:2 THE BIRDS, of all Note, Plumage, and Degree, / That float in Air, and roost upon the Tree;
+BIRDS 1:3 And they that from the Waters snatch their Meat, / And they that scour the Desert with long Feet;
+BIRDS 1:4 Birds of all Natures, known or not to Man, / Flock'd from all Quarters into full Divan,
+BIRDS 1:5 On no less solemn business than to find / Or choose, a Sultan Khalif of their kind,
+BIRDS 1:6 For whom, if never theirs, or lost, they pined. / The Snake had his, 'twas said; and so the Beast
+BIRDS 1:7 His Lion-lord: and Man had his, at least: / And that the Birds, who nearest were the Skies,
+BIRDS 1:8 And went apparell'd in its Angel Dyes. / Should be without — under no better Law
+BIRDS 1:9 Than that which lost all other in the Maw — / Disperst without a Bond of Union — nay,
+BIRDS 1:10 Or meeting to make each the other's Prey — / This was the Grievance — this the solemn Thing
+BIRDS 1:11 On which the scatter'd Commonwealth of Wing, / From all the four Winds, flying like to Cloud
+BIRDS 1:12 That met and blacken'd Heav'n, and Thunder-loud / With Sound of whirring Wings and Beaks that clash'd
+BIRDS 1:13 Down like a Torrent on the Desert dash'd: / Till by Degrees, the Hubbub and Pell-mell
+BIRDS 1:14 Into some Order and Precedence fell, / And, Proclamation made of Silence, each
+BIRDS 1:15 In special Accent, but in general Speech / That all should understand, as seem'd him best,
+BIRDS 1:16 The Congregation of all Wings addrest. / And first, with Heart so full as from his Eyes
+BIRDS 1:17 Ran weeping, up rose Tajidar the Wise; / The mystic Mark upon whose Bosom show'd
+BIRDS 1:18 That He alone of all the Birds THE ROAD / Had travell'd: and the Crown upon his Head
+BIRDS 1:19 Had reach'd the Goal; and He stood forth and said: / 'O Birds, by what Authority divine
+BIRDS 1:20 I speak you know by His authentic Sign, / And Name, emblazon'd on my Breast and Bill:
+BIRDS 1:21 Whose Counsel I assist at, and fulfil: / At His Behest I measured as he plann'd
+BIRDS 1:22 The Spaces of the Air and Sea and Land; / I gauged the secret sources of the Springs
+BIRDS 1:23 From Cloud to Fish: the Shadow of my Wings / Dream'd over sleeping Deluge: piloted
+BIRDS 1:24 The Blast that bore Sulayman's Throne: and led / The Cloud of Birds that canopied his Head;
+BIRDS 1:25 Whose Word I brought to Balkis: and I shared / The Counsel that with Asaf he prepared.
+BIRDS 1:26 And now you want a Khalif: and I know / Him, and his whereabout, and How to go:
+BIRDS 1:27 And go alone I could, and plead your cause / Alone for all: but, by the eternal laws,
+BIRDS 1:28 Yourselves by Toil and Travel of your own / Must for your old Delinquency atone.
+BIRDS 1:29 Were you indeed not blinded by the Curse / Of Self-exile, that still grows worse and worse,
+BIRDS 1:30 Yourselves would know that, though you see him not, / He is with you this Moment, on this Spot,
+BIRDS 1:31 Your Lord through all Forgetfulness and Crime, / Here, There, and Everywhere, and through all Time.
+BIRDS 1:32 But as a Father, whom some wayward Child / By sinful Self-will has unreconciled,
+BIRDS 1:33 Waits till the sullen Reprobate at cost / Of long Repentance should regain the Lost;
+BIRDS 1:34 Therefore, yourselves to see as you are seen, / Yourselves must bridge the Gulf you made between
+BIRDS 1:35 By such a Search and Travel to be gone / Up to the mighty mountain Kaf, whereon
+BIRDS 1:36 Hinges the World, and round about whose Knees / Into one Ocean mingle the Sev'n Seas;
+BIRDS 1:37 In whose impenetrable Forest-folds / Of Light and Dark "Symurgh" his Presence holds;
+BIRDS 1:38 Not to be reach 'd, if to be reach'd at all / But by a Road the stoutest might apal;
+BIRDS 1:39 Of Travel not of Days or Months, but Years — / Life-long perhaps: of Dangers, Doubts, and Fears
+BIRDS 1:40 As yet unheard of: Sweat of Blood and Brain / Interminable — often all in vain —
+BIRDS 1:41 And, if successful, no Return again: / A Road whose very Preparation scared
+BIRDS 1:42 The Traveller who yet must be prepared. / Who then this Travel to Result would bring
+BIRDS 1:43 Needs both a Lion's Heart beneath the Wing, / And even more, a Spirit purified
+BIRDS 1:44 Of Worldly Passion, Malice, Lust, and Pride: / Yea, ev'n of Worldly Wisdom, which grows dim
+BIRDS 1:45 And dark, the nearer it approaches Him, / Who to the Spirit's Eye alone reveal'd,
+BIRDS 1:46 By sacrifice of Wisdom's self unseal'd; / Without which none who reach the Place could bear
+BIRDS 1:47 To look upon the Glory dwelling there.' / One Night from out the swarming City Gate
+BIRDS 1:48 Stept holy Bajazyd, to meditate / Alone amid the breathing Fields that lay
+BIRDS 1:49 In solitary Silence leagues away, / Beneath a Moon and Stars as bright as Day.
+BIRDS 1:50 And the Saint wondering such a Temple were, / And so lit up, and scarce one worshipper,
+BIRDS 1:51 A voice from Heav'n amid the stillness said: / 'The Royal Road is not for all to tread,
+BIRDS 1:52 Nor is the Royal Palace for the Rout, / Who, even if they reach it, are shut out.
+BIRDS 1:53 The Blaze that from my Harim window breaks / With fright the Rabble of the Roadside takes;
+BIRDS 1:54 And ev'n of those that at my Portal din, / Thousands may knock for one that enters in.'
+BIRDS 1:55 Thus spoke the Tajidar: and the wing'd Crowd, / That underneath his Word in Silence bow'd, 1
+BIRDS 1:56 Clapp'd Acclamation: and their Hearts and Eyes / Were kindled by the Firebrand of the Wise.
+BIRDS 1:57 They felt their Degradation: they believed / The word that told them how to be retrieved,
+BIRDS 1:58 And in that glorious Consummation won / Forgot the Cost at which it must be done.
+BIRDS 1:59 'They only long'd to follow: they would go / Whither he led, through Flood, or Fire, or Snow' —
+BIRDS 1:60 So cried the Multitude. But some there were / Who listen'd with a cold disdainful air,
+BIRDS 1:61 Content with what they were, or grudging Cost / Of Time or Travel that might all be lost;
+BIRDS 1:62 These, one by one, came forward, and preferr'd / Unwise Objection: which the wiser Word
+BIRDS 1:63 Shot with direct Reproof, or subtly round / With Argument and Allegory wound.
+BIRDS 1:64 The Pheasant first would know by what pretence / The Tajidar to that pre-eminence
+BIRDS 1:65 Was raised — a Bird, but for his lofty Crest / (And such the Pheasant had) like all the Rest —
+BIRDS 1:66 Who answer'd — 'By no Virtue of my own / Sulayman chose me, but by His alone:
+BIRDS 1:67 Not by the Gold and Silver of my Sighs / Made mine, but the free Largess of his Eyes.
+BIRDS 1:68 Behold the Grace of Allah comes and goes / As to Itself is good: and no one knows
+BIRDS 1:69 Which way it turns: in that mysterious Court / Not he most finds who furthest travels for't.
+BIRDS 1:70 For one may crawl upon his knees Life-long, / And yet may never reach, or all go wrong:
+BIRDS 1:71 Another just arriving at the Place / He toil'd for, and — the Door shut in his Face:
+BIRDS 1:72 Whereas Another, scarcely gone a Stride, / And suddenly — Behold he is Inside ! —
+BIRDS 1:73 But though the Runner win not, he that stands, / No Thorn will turn to Roses in his Hands:
+BIRDS 1:74 Each one must do his best and all endure, / And all endeavour, hoping but not sure.
+BIRDS 1:75 Heav'n its own Umpire is; its Bidding do, / And Thou perchance shalt be Sulayman's too.'
+BIRDS 1:76 One day Shah Mahmud, riding with the Wind / A-hunting, left his Retinue behind,
+BIRDS 1:77 And coming to a River, whose swift Course / Doubled back Game and Dog, and Man and Horse,
+BIRDS 1:78 Beheld upon the Shore a little Lad / A-fishing, very poor, and Tatter-clad
+BIRDS 1:79 He was, and weeping as his Heart would break. / So the Great Sultan, for good humour's sake
+BIRDS 1:80 Pull'd in his Horse a moment, and drew nigh, / And after making his Salam, ask'd why
+BIRDS 1:81 He wept — weeping, the Sultan said, so sore / As he had never seen one weep before.
+BIRDS 1:82 The Boy look'd up, and 'O Amir,' he said, / 'Sev'n of us are at home, and Father dead,
+BIRDS 1:83 And Mother left with scarce a Bit of Bread: / And now since Sunrise have I fish'd — and see!
+BIRDS 1:84 Caught nothing for our Supper — Woe is Me!' / The Sultan lighted from his horse. 'Behold,'
+BIRDS 1:85 Said he, 'Good Fortune will not be controll'd: / And, since Today yours seems to turn from you,
+BIRDS 1:86 Suppose we try for once what mine will do, / And we will share alike in all I win.'
+BIRDS 1:87 So the Shah took, and flung his Fortune in, / The Net; which, cast by the Great Mahmud's Hand,
+BIRDS 1:88 A hundred glittering Fishes brought to Land. / The Lad look'd up in Wonder — Mahmud smiled
+BIRDS 1:89 And vaulted into Saddle. But the Child / Ran after — 'Nay, Amir, but half the Haul
+BIRDS 1:90 Is yours by Bargain' — 'Nay, Today take all,' / The Sultan cried, and shook his Bridle free —
+BIRDS 1:91 'But mind — Tomorrow All belongs to Me — ' / And so rode off. Next morning at Divan
+BIRDS 1:92 The Sultan's Mind upon his Bargain ran, / And being somewhat in a mind for sport
+BIRDS 1:93 Sent for the Lad: who, carried up to Court, / And marching into Royalty's full Blaze
+BIRDS 1:94 With such a Catch of Fish as yesterday's, / The Sultan call'd and set him by his side,
+BIRDS 1:95 And asking him, 'What Luck?' The Boy replied, / 'This is the Luck that follows every Cast,
+BIRDS 1:96 Since o'er my Net the Sultan's Shadow pass'd.' / Then came The Nightingale, from such a Draught
+BIRDS 1:97 Of Ecstasy that from the Rose he quaff d / Reeling as drunk, and ever did distil
+BIRDS 1:98 In exquisite divisions from his Bill / To inflame the Hearts of Men — and thus sang He —
+BIRDS 1:99 'To me alone, alone, is giv'n the Key / Of Love; of whose whole Mystery possesst,
+BIRDS 1:100 When I reveal a little to the Rest, / Forthwith Creation listening forsakes
+BIRDS 1:101 The Reins of Reason, and my Frenzy takes: / Yea, whosoever once has quaint this wine
+BIRDS 1:102 He leaves unlisten'd David's Song for mine. / In vain do Men for my Divisions strive,
+BIRDS 1:103 And die themselves making dead Lutes alive: / I hang the Stars with Meshes for Men's Souls:
+BIRDS 1:104 The Garden underneath my Music rolls. / The long, long Morns that mourn the Rose away
+BIRDS 1:105 I sit in silence, and on Anguish prey: / But the first Air which the New Year shall breathe
+BIRDS 1:106 Up to my Boughs of Message from beneath / That in her green Harim my Bride unveils,
+BIRDS 1:107 My Throat bursts silence and her Advent hails, / Who in her crimson Volume registers
+BIRDS 1:108 The Notes of Him whose Life is lost in hers. / The Rose I love and worship now is here;
+BIRDS 1:109 If dying, yet reviving, Year by Year; / But that you tell of, all my Life why waste
+BIRDS 1:110 In vainly searching; or, if found, not taste?' / So with Division infinite and Trill
+BIRDS 1:111 On would the Nightingale have warbled still, / And all the World have listen'd; but a Note
+BIRDS 1:112 Of sterner Import check'd the lovesick Throat. / 'O watering with thy melodious Tears
+BIRDS 1:113 Love's Garden, and who dost indeed the Ears / Of men with thy melodious Fingers mould
+BIRDS 1:114 As David's Finger Iron did of old: / Why not, like David, dedicate thy Dower
+BIRDS 1:115 Of Song to something better than a Flower? / Empress indeed of Beauty, so they say,
+BIRDS 1:116 But one whose Empire hardly lasts a Day, / By Insurrection of the Morning's Breath
+BIRDS 1:117 That made her hurried to Decay and Death: / And while she lasts contented to be seen,
+BIRDS 1:118 And worshipt, for the Garden's only Queen, / Leaving thee singing on thy Bough forlorn,
+BIRDS 1:119 Or if she smile on Thee, perhaps in Scorn.' / Like that fond Dervish waiting in the throng
+BIRDS 1:120 When some World-famous Beauty went along, / Who smiling on the Antic as she pass'd —
+BIRDS 1:121 Forthwith Staff, Bead and Scrip away he cast, / And grovelling in the Kennel, took to whine
+BIRDS 1:122 Before her Door among the Dogs and Swine. / Which when she often went unheeding by,
+BIRDS 1:123 But one day quite as heedless ask'd him — Why?' — / He told of that one Smile, which, all the Rest
+BIRDS 1:124 Passing, had kindled Hope within his Breast — / Again she smiled and said, 'O self -beguiled
+BIRDS 1:125 Poor Wretch, at whom and not on whom I smiled.' / Then came the subtle Parrot in a coat
+BIRDS 1:126 Greener than Greensward, and about his Throat / A Collar ran of sub-sulphureous Gold;
+BIRDS 1:127 And in his Beak a Sugar-plum he troll'd, / That all his Words with luscious Lisping ran,
+BIRDS 1:128 And to this Tune — 'O cruel Cage, and Man / More iron still who did confine me there,
+BIRDS 1:129 Who else with him whose Livery I wear / Ere this to his Eternal Fount had been,
+BIRDS 1:130 And drunk what should have kept me ever-green. / But now I know the Place, and I am free
+BIRDS 1:131 To go, and all the Wise will follow Me. / Some' — and upon the Nightingale one Eye
+BIRDS 1:132 He leer'd — 'for nothing but the Blossom sigh: / But I am for the luscious Pulp that grows
+BIRDS 1:133 Where, and for which the Blossom only blows: / And which so long as the Green Tree provides
+BIRDS 1:134 What better grows along Kaf's dreary Sides? / And what more needful Prophet there than He
+BIRDS 1:135 Who gives me Life to nip it from the Tree?' / To whom the Tajidar — 'O thou whose Best
+BIRDS 1:136 In the green leaf of Paradise is drest, / But whose Neck kindles with a lower Fire —
+BIRDS 1:137 O slip the collar off of base Desire, / And stand apparell'd in Heav'n's Woof entire!
+BIRDS 1:138 This Life that hangs so sweet about your Lips / But, spite of all your Khizar, slips and slips,
+BIRDS 1:139 What is it but itself the coarser Rind / Of the True Life withinside and behind,
+BIRDS 1:140 Which he shall never never reach unto / Till the gross Shell of Carcase he break through?'
+BIRDS 1:141 For what said He, that dying Hermit, whom / Your Prophet came to, trailing through the Gloom
+BIRDS 1:142 His Emerald Vest, and tempted — 'Come with Me, / And Live.' The Hermit answered — 'Not with Thee.
+BIRDS 1:143 Two Worlds there are, and This was thy Design, / And thou hast got it; but The Next is mine;
+BIRDS 1:144 Whose Fount is this life's Death, and to whose Side / Ev'n now I find my Way without a Guide.'
+BIRDS 1:145 Then like a Sultan glittering in all Rays / Of Jewelry, and deckt with his own Blaze,
+BIRDS 1:146 The glorious Peacock swept into the Ring: / And, turning slowly that the glorious Thing
+BIRDS 1:147 Might fill all Eyes with wonder, thus said He. / 'Behold, the Secret Artist, making me,
+BIRDS 1:148 With no one Colour of the skies bedeckt, / But from its Angel's Feathers did select
+BIRDS 1:149 To make up mine withal, the Gabriel / Of all the Birds: though from my Place I fell
+BIRDS 1:150 In Eden, when Acquaintance I did make / In those blest days with that Sev'n-headed Snake,
+BIRDS 1:151 And thence with him, my perfect Beauty marr'd / With these ill Feet, was thrust out and debarr'd.
+BIRDS 1:152 Little I care for Worldly Fruit or Flower, / Would you restore me to lost Eden's Bower,
+BIRDS 1:153 But first my Beauty making all complete / With reparation of these ugly Feet.'
+BIRDS 1:154 'Were it,' 'twas answer'd, 'only to return / To that lost Eden, better far to burn
+BIRDS 1:155 In Self-abasement up thy plumed Pride, / And ev'n with lamer feet to creep inside —
+BIRDS 1:156 But all mistaken you and all like you / That long for that lost Eden as the true;
+BIRDS 1:157 Fair as it was, still nothing but the shade / And Out-court of the Majesty that made.
+BIRDS 1:158 That which I point you tow'rd, and which the King / I tell you of broods over with his Wing,
+BIRDS 1:159 With no deciduous leaf, but with the Rose / Of Spiritual Beauty, smells and glows:
+BIRDS 1:160 No plot of Earthly Pleasance, but the whole / True Garden of the Universal Soul.'
+BIRDS 1:161 For so Creation's Master-Jewel fell / From that same Eden: loving which too well,
+BIRDS 1:162 The Work before the Artist did prefer, / And in the Garden lost the Gardener.
+BIRDS 1:163 Wherefore one Day about the Garden went / A voice that found him in his false Content,
+BIRDS 1:164 And like a bitter Sarsar of the North / Shrivell'd the Garden up, and drove him forth
+BIRDS 1:165 Into the Wilderness: and so the Eye / Of Eden closed on him till by and by.
+BIRDS 1:166 Then from a Ruin where conceal'd he lay / Watching his buried Gold, and hating Day,
+BIRDS 1:167 Hooted The Owl. — T tell you, my Delight / Is in the Ruin and the Dead of Night
+BIRDS 1:168 Where I was born, and where I love to wone / All my Life long, sitting on some cold stone
+BIRDS 1:169 Away from all your roystering Companies, / In some dark Corner where a Treasure lies;
+BIRDS 1:170 That, buried by some Miser in the Dark, / Speaks up to me at Midnight like a Spark;
+BIRDS 1:171 And o'er it like a Talisman I brood, / Companion of the Serpent and the Toad.
+BIRDS 1:172 What need of other Sovereign, having found, / And keeping as in Prison underground,
+BIRDS 1:173 One before whom all other Kings bow down, / And with his glittering Heel their Foreheads crown?'
+BIRDS 1:174 'He that a Miser lives and Miser dies, / At the Last Day what Figure shall he rise?'
+BIRDS 1:175 A Fellow all his life lived hoarding Gold, / And, dying, hoarded left it. And behold,
+BIRDS 1:176 One Night his Son saw peering through the House / A Man, with yet the semblance of a Mouse,
+BIRDS 1:177 Watching a crevice in the Wall — and cried / 'My Father?' — 'Yes,' the Musulman replied,
+BIRDS 1:178 'Thy Father!' — 'But why watching thus?' — For fear / Lest any smell my Treasure buried here.'
+BIRDS 1:179 'But wherefore, Sir, so metamousified?' / 'Because, my Son, such is the true outside
+BIRDS 1:180 Of the inner Soul by which I lived and died.' / Aye,' said The Partridge, with his Foot and Bill
+BIRDS 1:181 Crimson with raking Rubies from the Hill, / And clattering his Spurs — Wherewith the Ground
+BIRDS 1:182 I stab,' said he, 'for Rubies, that, when found / I swallow; which, as soon as swallow'd, turn
+BIRDS 1:183 To Sparks which though my beak and eyes do burn. / Gold, as you say, is but dull Metal dead,
+BIRDS 1:184 And hanging on the Hoarder's Soul like Lead: / But Rubies that have Blood within, and grown
+BIRDS 1:185 And nourisht in the Mountain Heart of Stone, / Burn with an inward Light, which they inspire,
+BIRDS 1:186 And make their Owners Lords of their Desire.' / To whom the Tajidar — As idly sold
+BIRDS 1:187 To the quick Pebble as the drowsy Gold, / As dead when sleeping in their mountain mine
+BIRDS 1:188 As dangerous to Him who makes them shine: / Slavish indeed to do their Lord's Commands,
+BIRDS 1:189 And slave-like aptest to escape his Hands, / And serve a second Master like the first,
+BIRDS 1:190 And working all their wonders for the worst.' / Never was Jewel after or before
+BIRDS 1:191 Like that Sulayman for a Signet wore: / Whereby one Ruby, weighing scarce a grain
+BIRDS 1:192 Did Sea and Land and all therein constrain, / Yea, ev'n the Winds of Heav'n — made the fierce East
+BIRDS 1:193 Bear his League-wide Pavilion like a Beast, / Whither he would: yea, the Good Angel held
+BIRDS 1:194 His subject, and the lower Fiend compell'd. / Till, looking round about him in his pride,
+BIRDS 1:195 He overtax'd the Fountain that supplied, / Praying that after him no Son of Clay
+BIRDS 1:196 Should ever touch his Glory. And one Day / Almighty God his Jewel stole away,
+BIRDS 1:197 And gave it to the Div, who with the Ring / Wore also the Resemblance of the King,
+BIRDS 1:198 And so for forty days play'd such a Game / As blots Sulayman's forty years with Shame.
+BIRDS 1:199 Then The Shah-Falcon, tossing up his Head / Blink-hooded as it was — 'Behold,' he said,
+BIRDS 1:200 'I am the chosen Comrade of the King, / And perch upon the Fist that wears the Ring;
+BIRDS 1:201 Born, bred, and nourisht, in the Royal Court, / I take the Royal Name and make the Sport.
+BIRDS 1:202 And if strict Discipline I undergo / And half my Life am blinded — be it so;
+BIRDS 1:203 Because the Shah's Companion ill may brook / On aught save Royal Company to look.
+BIRDS 1:204 And why am Ito leave my King, and fare / With all these Rabble Wings I know not where?' —
+BIRDS 1:205 'O blind indeed' — the Answer was, 'and dark / To any but a vulgar Mortal Mark,
+BIRDS 1:206 And drunk with Pride of Vassalage to those / Whose Humour like their Kingdom comes and goes;
+BIRDS 1:207 All Mutability: who one Day please / To give: and next Day what they gave not seize:
+BIRDS 1:208 Like to the Fire: a dangerous Friend at best, / Which who keeps farthest from does wiseliest.
+BIRDS 1:209 A certain Shah there was in Days foregone / Who had a lovely Slave he doted on,
+BIRDS 1:210 And cherish'd as the Apple of his Eye, / Clad gloriously, fed sumptuously, set high,
+BIRDS 1:211 And never was at Ease were He not by, / Who yet, for all this Sunshine, Day by Day
+BIRDS 1:212 Was seen to wither like a Flower away. / Which, when observing, one without the Veil
+BIRDS 1:213 Of Favour ask'd the Favourite — Why so pale / And sad?' thus sadly answer'd the poor Thing —
+BIRDS 1:214 'No Sun that rises sets until the King, / Whose Archery is famous among Men,
+BIRDS 1:215 Aims at an Apple on my Head, and when / The stricken Apple splits, and those who stand
+BIRDS 1:216 Around cry "Lo! the Shah's unerring Hand!" / Then He too laughing asks me "Why so pale
+BIRDS 1:217 And sorrow-some? as could the Sultan fail, / Who such a master of the Bow confest,
+BIRDS 1:218 And aiming by the Head that he loves best.'" / Then on a sudden swoop 'd The Phoenix down
+BIRDS 1:219 As though he wore as well as gave The Crown: / And cried — 'I care not, I, to wait on Kings,
+BIRDS 1:220 Whose crowns are but the Shadow of my Wings!' / Aye,' was the Answer — And, pray, how has sped,
+BIRDS 1:221 On which it lighted, many a mortal Head?' / A certain Sultan dying, his Vizier
+BIRDS 1:222 In Dream beheld him, and in mortal Fear / Began — 'O mighty Shah of Shahs ! Thrice-blest' —
+BIRDS 1:223 But loud the Vision shriek'd and struck its Breast, / And 'Stab me not with empty Title!' cried —
+BIRDS 1:224 'One only Shah there is, and none beside, / Who from his Throne above for certain Ends
+BIRDS 1:225 Awhile some Spangle of his Glory lends / To Men on Earth; but calling in again
+BIRDS 1:226 Exacts a strict account of every Grain. / Sultan I lived, and held the World in scorn:
+BIRDS 1:227 O better had I glean'd the Field of Corn! / O better had I been a Beggar born,
+BIRDS 1:228 And for my Throne and Crown, down in the Dust / My living Head had laid where Dead I must!
+BIRDS 1:229 0 wither'd, wither'd, wither'd, be the Wing / Whose overcasting Shadow made me King!'
+BIRDS 1:230 Then from a Pond, where all day long he kept, / Waddled the dapper Duck demure, adept
+BIRDS 1:231 At infinite Ablution, and precise / In keeping of his Raiment clean and nice.
+BIRDS 1:232 And 'Sure of all the Race of Birds,' said He, / 'None for Religious Purity like Me,
+BIRDS 1:233 Beyond what strictest Rituals prescribe — / Methinks I am the Saint of all our Tribe,
+BIRDS 1:234 To whom, by Miracle, the Water, that / 1 wash in, also makes my Praying-Mat.'
+BIRDS 1:235 To whom, more angrily than all, replied / The Leader, lashing that religious Pride,
+BIRDS 1:236 That under ritual Obedience / To outer Law with inner might dispense:
+BIRDS 1:237 For, fair as all the Feather to be seen, / Could one see through, the Maw was not so clean:
+BIRDS 1:238 But He that made both Maw and Feather too / Would take account of, seeing through and through.
+BIRDS 1:239 A Shah returning to his Capital, / His subjects drest it forth in Festival,
+BIRDS 1:240 Thronging with Acclamation Square and Street, / And kneeling flung before his Horse's feet
+BIRDS 1:241 Jewel and Gold. All which with scarce an Eye / The Sultan superciliously rode by:
+BIRDS 1:242 Till coming to the public Prison, They / Who dwelt within those grisly Walls, by way
+BIRDS 1:243 Of Welcome, having neither Pearl nor Gold, / Over the wall chopt Head and Carcase roll'd,
+BIRDS 1:244 Some almost parcht to Mummy with the Sun, / Some wet with Execution that day done.
+BIRDS 1:245 At which grim Compliment at last the Shah / Drew Bridle: and amid a wild Hurrah
+BIRDS 1:246 Of savage Recognition, smiling threw / Silver and Gold among the wretched Crew,
+BIRDS 1:247 And so rode forward. Whereat of his Train / One wondering that, while others sued in vain
+BIRDS 1:248 With costly gifts, which carelessly he pass'd, / But smiled at ghastly Welcome like the last;
+BIRDS 1:249 The Shah made answer — All that Pearl and Gold / Of ostentatious Welcome only told:
+BIRDS 1:250 A little with great Clamour from the Store / Of hypocrites who kept at home much more.
+BIRDS 1:251 But when those sever'd Heads and Trunks I saw — / Save by strict Execution of my Law
+BIRDS 1:252 They had not parted company; not one / But told my Will not talk'd about, but done.'
+BIRDS 1:253 Then from a Wood was heard unseen to coo / The Ring-dove — Yusuf ! Yusuf ! Yusuf ! Yu-'
+BIRDS 1:254 (For thus her sorrow broke her Note in twain, / And, just where broken, took it up again)
+BIRDS 1:255 '-suf! Yusuf! Yusuf! Yusuf!'— But one Note, / Which still repeating, she made hoarse her throat:
+BIRDS 1:256 Till checkt — 'O You, who with your idle Sighs / Block up the Road of better Enterprise;
+BIRDS 1:257 Sham Sorrow all, or bad as sham if true, / When once the better thing is come to do;
+BIRDS 1:258 Beware lest wailing thus you meet his Doom / Who all too long his Darling wept, from whom
+BIRDS 1:259 You draw the very Name you hold so dear, / And which the World is somewhat tired to hear.'
+BIRDS 1:260 When Yusuf from his Father's Home was torn, / The Patriarch's Heart was utterly forlorn,
+BIRDS 1:261 And, like a Pipe with but one stop, his Tongue / With nothing but the name of Yusuf rung.
+BIRDS 1:262 Then down from Heaven's Branches flew the Bird / OfHeav'n and said 'God wearies of that word:
+BIRDS 1:263 Hast thou not else to do and else to say?' / So Jacob's lips were sealed from that Day.
+BIRDS 1:264 But one Night in a Vision, far away / His darling in some alien Field he saw
+BIRDS 1:265 Binding the Sheaf; and what between the Awe / Of God's Displeasure and the bitter Pass
+BIRDS 1:266 Of passionate Affection, sigh'd Alas — ' / And stopp'd — But with the morning Sword of Flame
+BIRDS 1:267 That oped his Eyes the sterner Angel's came / For the forbidden Word not utter'd by
+BIRDS 1:268 Thy Lips was yet sequester'd in that Sigh.' / And the right Passion whose Excess was wrong
+BIRDS 1:269 Blinded the aged Eyes that wept too long. / And after these came others — arguing,
+BIRDS 1:270 Enquiring and excusing — some one Thing, / And some another — endless to repeat,
+BIRDS 1:271 But, in the Main, Sloth, Folly, or Deceit. / Their Souls were to the vulgar Figure cast
+BIRDS 1:272 Of earthly Victual not of Heavenly Fast. / At last one smaller Bird, of a rare kind,
+BIRDS 1:273 Of modest Plume and unpresumptuous Mind, / Whisper'd 'O Tajidar, we know indeed
+BIRDS 1:274 How Thou both knowest, and would'st help our Need; / For thou art wise and holy, and hast been
+BIRDS 1:275 Behind the Veil, and there The Presence seen. / But we are weak and vain, with little care
+BIRDS 1:276 Beyond our yearly Nests and daily Fare — / How should we reach the Mountain? and if there
+BIRDS 1:277 How get so great a Prince to hear our Prayer? / For there, you say, dwells The Symurgh alone
+BIRDS 1:278 In Glory, like Sulayman on his Throne, / And we but Pismires at his feet: can He
+BIRDS 1:279 Such puny Creatures stoop to hear, or see; / Or hearing, seeing, own us — unakin
+BIRDS 1:280 As He to Folly, Woe, and Death, and Sin?' — / To whom the Tajidar, whose Voice for those
+BIRDS 1:281 Bewilder'd ones to full Compassion rose / 'O lost so long in exile, you disclaim
+BIRDS 1:282 The very Fount of Being whence you came, / Cannot be parted from, and, will or no,
+BIRDS 1:283 Whether for Good or Evil must re-flow ! / For look — the Shadows into which the Light
+BIRDS 1:284 Of his pure Essence down by infinite / Gradation dwindles, which at random play
+BIRDS 1:285 Through Space in Shape indefinite — one Ray / Of his Creative Will into defined
+BIRDS 1:286 Creation quickens: We that swim the Wind, / And they the Flood below, and Man and Beast
+BIRDS 1:287 That walk between, from Lion to the least / Pismire that creeps along Sulayman's Wall —
+BIRDS 1:288 Yea, that in which they swim, fly, walk, and crawl — / However near the Fountain Light, or far
+BIRDS 1:289 Removed, yet His authentic Shadows are; / Dead Matter's Self but the dark Residue
+BIRDS 1:290 Exterminating Glory dwindles to. / A Mystery too fearful in the Crowd
+BIRDS 1:291 To utter — scarcely to Thyself aloud — / But when in solitary Watch and Prayer
+BIRDS 1:292 Consider'd: and religiously beware / Lest Thou the Copy with the Type confound;
+BIRDS 1:293 And Deity, with Deity indrown'd, — / For as pure Water into purer Wine
+BIRDS 1:294 Incorporating shall itself reline / While the dull Drug lies half-re solved below,
+BIRDS 1:295 With Him and with his Shadows is it so: / The baser Forms, to whatsoever Change
+BIRDS 1:296 Subject, still vary through their lower Range: / To which the higher even shall decay,
+BIRDS 1:297 That, letting ooze their better Part away / For Things of Sense and Matter, in the End
+BIRDS 1:298 Shall merge into the Clay to which they tend. / Unlike to him, who straining through the Bond
+BIRDS 1:299 Of outward Being for a Life beyond, / While the gross Worldling to his Centre clings,
+BIRDS 1:300 That draws him deeper in, exulting springs / To merge him in the central Soul of Things.
+BIRDS 1:301 And shall not he pass home with other Zest / Who, with full Knowledge, yearns for such a Rest,
+BIRDS 1:302 Than he, who with his better self at strife, / Drags on the weary Exile call'd This Life? —
+BIRDS 1:303 One, like a child with outstretcht Arms and Face / Upturn'd, anticipates his Sire's Embrace;
+BIRDS 1:304 The other crouching like a guilty Slave / Till flogg'd to Punishment across the Grave.
+BIRDS 1:305 And, knowing that His glory ill can bear / The unpurged Eye; do thou Thy Breast prepare:
+BIRDS 1:306 And the mysterious Mirror He set there, / To temper his reflected Image in,
+BIRDS 1:307 Clear of Distortion, Doubleness, and Sin: / And in thy Conscience understanding this,
+BIRDS 1:308 The Double only seems, but The One is, / Thyself to Self-annihilation give
+BIRDS 1:309 That this false Two in that true One may live. / For this I say: if, looking in thy Heart,
+BIRDS 1:310 Thou for Self-whole mistake thy Shadow-part, / That Shadow-part indeed into The Sun
+BIRDS 1:311 Shall melt, but senseless of its Union: / But in that Mirror if with purged eyes
+BIRDS 1:312 Thy Shadow Thou for Shadow recognise, / Then shalt Thou back into thy Centre fall
+BIRDS 1:313 A conscious Ray of that eternal All.' / He ceased, and for awhile Amazement quell'd
+BIRDS 1:314 The Host, and in the Chain of Silence held: / A Mystery so awful who would dare —
+BIRDS 1:315 So glorious who would not wish — to share? / So Silence brooded on the feather'd Folk,
+BIRDS 1:316 Till here and there a timid Murmur broke / From some too poor in honest Confidence,
+BIRDS 1:317 And then from others of too much Pretence; / Whom both, as each unduly hoped or fear'd,
+BIRDS 1:318 The Tajidar in answer check'd or cheer'd. / Some said their Hearts were good indeed to go
+BIRDS 1:319 The Way he pointed out: but they were slow / Of Comprehension, and scarce understood
+BIRDS 1:320 Their present Evil or the promised Good: / And so, tho' willing to do all they could,
+BIRDS 1:321 Must not they fall short, or go wholly wrong, / On such mysterious Errand, and so long?
+BIRDS 1:322 Whom the wise Leader bid but Do their Best / In Hope and Faith, and leave to Him the rest,
+BIRDS 1:323 For He who fix'd the Race, and knew its Length / And Danger, also knew the Runner's Strength.
+BIRDS 1:324 Shah Mahmud, absent on an Enterprise, / Ayas, the very Darling of his eyes,
+BIRDS 1:325 At home under an Evil Eye fell sick, / Then cried the Sultan to a soldier 'Quick!
+BIRDS 1:326 To Horse! to Horse! without a Moment's Stay, — / The shortest Road with all the Speed you may, —
+BIRDS 1:327 Or, by the Lord, your Head shall pay for it!' — / Off went the Soldier, plying Spur and Bit —
+BIRDS 1:328 Over the sandy Desert, over green / Valley, and Mountain, and the Stream between,
+BIRDS 1:329 Without a Moment's Stop for rest or bait, / Up to the City — to the Palace Gate —
+BIRDS 1:330 Up to the Presence-Chamber at a Stride — / And Lo! The Sultan at his Darling's side! —
+BIRDS 1:331 Then thought the Soldier — I have done my Best, / And yet shall die for it.' The Sultan guess'd
+BIRDS 1:332 His Thought and smiled. 'Indeed your Best you did, / The nearest Road you knew, and well you rid:
+BIRDS 1:333 And if I knew a shorter, my Excess / Of Knowledge does but justify thy Less.'
+BIRDS 1:334 And then, with drooping Crest and Feather, came / Others, bow'd down with Penitence and Shame.
+BIRDS 1:335 They long'd indeed to go; 'but how begin, / Mesh'd and entangled as they were in Sin
+BIRDS 1:336 Which often-times Repentance of past Wrong / As often broken had but knit more strong?'
+BIRDS 1:337 Whom the wise Leader bid be of good cheer, / And, conscious of the Fault, dismiss the Fear,
+BIRDS 1:338 Nor at the very Entrance of the Fray / Their Weapon, ev'n if broken, fling away:
+BIRDS 1:339 Since Mercy on the broken Branch anew / Would blossom were but each Repentance true.
+BIRDS 1:340 For did not God his Prophet take to Task? / 'Sev'n-times of Thee did Karun Pardon ask;
+BIRDS 1:341 Which, hadst thou been like Me his Maker — yea, / But present at the Kneading of his Clay
+BIRDS 1:342 With those twain Elements of Hell and Heav'n, — / One prayer had won what Thou deny'st to Sev'n.'
+BIRDS 1:343 For like a Child sent with a fluttering Light / To feel his way along a gusty Night
+BIRDS 1:344 Man walks the World: again and yet again / The Lamp shall be by Fits of Passion slain:
+BIRDS 1:345 But shall not He who sent him from the Door / Relight the Lamp once more, and yet once more?
+BIRDS 1:346 When the rebellious Host from Death shall wake / Black with Despair of Judgment, God shall take
+BIRDS 1:347 Ages of holy Merit from the Count / Of Angels to make up Man's short Amount,
+BIRDS 1:348 And bid the murmuring Angel gladly spare / Of that which, undiminishing his Share,
+BIRDS 1:349 Of Bliss, shall rescue Thousands from the Cost / Of Bankruptcy within the Prison lost.
+BIRDS 1:350 Another Story told how in the Scale / Good Will beyond mere Knowledge would prevail.
+BIRDS 1:351 In Paradise the Angel Gabriel heard / The Lips of Allah trembling with the Word
+BIRDS 1:352 Of perfect Acceptation: and he thought / 'Some perfect Faith such perfect Answer wrought,
+BIRDS 1:353 But whose?' — And therewith slipping from the Crypt / Of Sidra, through the Angel-ranks he slipt
+BIRDS 1:354 Watching what Lip yet trembled with the Shot / That so had hit the Mark — but found it not.
+BIRDS 1:355 Then, in a Glance to Earth, he threaded through / Mosque, Palace, Cell and Cottage of the True
+BIRDS 1:356 Belief — in vain; so back to Heaven went / And — Allah's Lips still trembling with assent!
+BIRDS 1:357 Then the tenacious Angel once again / Threaded the Ranks of Heav'n and Earth — in vain —
+BIRDS 1:358 Till, once again return'd to Paradise, / There, looking into God's, the Angel's Eyes
+BIRDS 1:359 Beheld the Prayer that brought that Benison / Rising like Incense from the Lips of one
+BIRDS 1:360 Who to an Idol bowed — as best he knew / Under that False God worshipping the True.
+BIRDS 1:361 And then came others whom the summons found / Not wholly sick indeed, but far from sound:
+BIRDS 1:362 Whose light inconstant Soul alternate flew / From Saint to Sinner, and to both untrue;
+BIRDS 1:363 Who like a niggard Tailor, tried to match / Truth's single Garment with a worldly Patch.
+BIRDS 1:364 A dangerous Game; for, striving to adjust / The hesitating Scale of either Lust,
+BIRDS 1:365 That which had least within it upward flew, / And still the weightier to the Earth down drew,
+BIRDS 1:366 And, while suspended between Rise and Fall, / Apt with a shaking Hand to forfeit all.
+BIRDS 1:367 There was a Queen of Egypt like the Bride / Of Night, Full-moon-faced and Canopus-eyed,
+BIRDS 1:368 Whom one among the meanest of her Crowd / Loved — and she knew it (for he loved aloud),
+BIRDS 1:369 And sent for him, and said 'Thou lov'st thy Queen: / Now therefore Thou hast this to choose between:
+BIRDS 1:370 Fly for thy Life: or for this one night Wed / Thy Queen, and with the Sunrise lose thy Head.'
+BIRDS 1:371 He paused — he turn'd to fly — she struck him dead. / For had he truly loved his Queen,' said She,
+BIRDS 1:372 'He would at once have giv'n his Life for me, / And Life and Wife had carried: but he lied;
+BIRDS 1:373 And loving only Life, has justly died.' / And then came one who having clear'd his Throat
+BIRDS 1:374 With sanctimonious Sweetness in his Note / Thus lisp'd — 'Behold I languish from the first
+BIRDS 1:375 With passionate and unrequited Thirst / Of Love for more than any mortal Bird.
+BIRDS 1:376 Therefore have I withdrawn me from the Herd / To pine in Solitude. But Thou at last
+BIRDS 1:377 Hast drawn a line across the dreary Past, / And sure I am by Foretaste that the Wine
+BIRDS 1:378 I long'd for, and Thou tell'st of, shall be mine.' / But he was sternly checkt. 'I tell thee this:
+BIRDS 1:379 Such Boast is no Assurance of such Bliss: / Thou canst not even fill the sail of Prayer
+BIRDS 1:380 Unless from Him breathe that authentic Air / That shall lift up the Curtain that divides
+BIRDS 1:381 His Lover from the Harim where He hides — / And the Fulfilment of thy Vows must be,
+BIRDS 1:382 Not from thy Love for Him, but His for Thee.' / The third night after Bajazyd had died,
+BIRDS 1:383 One saw him, in a dream, at his Bedside, / And said, 'Thou Bajazyd? Tell me O Pyr,
+BIRDS 1:384 How fared it there with Munkar and Nakyr?' / And Bajazyd replied, 'When from the Grave
+BIRDS 1:385 They met me rising, and "If Allah's slave" / Ask'd me, "or collar'd with the Chain of Hell?"
+BIRDS 1:386 I said "Not I but God alone can tell: / My Passion for his service were but fond
+BIRDS 1:387 Ambition had not He approved the Bond: / Had He not round my neck the Collar thrown
+BIRDS 1:388 And told me in the Number of his own; / And that He only knew. What signifies
+BIRDS 1:389 A hundred Years of Prayer if none replies?'" / 'But,' said Another, 'then shall none the Seal
+BIRDS 1:390 Of Acceptation on his Forehead feel / Ere the Grave yield them on the other Side
+BIRDS 1:391 Where all is settled?' But the Chief replied — / 'Enough for us to know that who is meet
+BIRDS 1:392 Shall enter, and with unreproved Feet, / (Ev'n as he might upon the Waters walk)
+BIRDS 1:393 The Presence-room, and in the Presence talk / With such unbridled Licence as shall seem
+BIRDS 1:394 To the Uninitiated to blaspheme.' / Just as another Holy Spirit fled,
+BIRDS 1:395 The Skies above him burst into a Bed / Of Angels looking down and singing clear
+BIRDS 1:396 'Nightingale! Nightingale! thy Rose is here!' / And yet, the Door wide open to that Bliss,
+BIRDS 1:397 As some hot Lover slights a scanty Kiss, / The Saint cried All I sigh'd for come to this!
+BIRDS 1:398 I who lifelong have struggled, Lord, to be / Not of thy Angels one, but one with Thee!'
+BIRDS 1:399 Others were sure that all he said was true: / They were extremely wicked, that they knew:
+BIRDS 1:400 And much they long'd to go at once — but some, / They said, so unexpectedly had come
+BIRDS 1:401 Leaving their Nests half-built — in bad Repair — / With Children in — Themselves about to pair —
+BIRDS 1:402 'Might he not choose a better Season — nay, / Better perhaps a Year or Two's Delay,
+BIRDS 1:403 Till all was settled, and themselves more stout / And strong to carry their Repentance out — And then' —
+BIRDS 1:404 'And then, the same or like Excuse, / With harden'd Heart and Resolution loose
+BIRDS 1:405 With dallying: and old Age itself engaged / Still to shirk that which shirking we have aged:
+BIRDS 1:406 And so with Self-delusion, till, too late, / Death upon all Repentance shuts the Gate;
+BIRDS 1:407 Or some fierce blow compels the Way to choose, / And forced Repentance half its Virtue lose.'
+BIRDS 1:408 As of an aged Indian King they tell / Who, when his Empire with his Army fell
+BIRDS 1:409 Under young Mahmud's Sword of Wrath, was sent / At sunset to the Conqueror in his Tent;
+BIRDS 1:410 But, ere the old King's silver head could reach / The Ground, was lifted up — with kindly Speech,
+BIRDS 1:411 And with so holy Mercy reassured, / That, after due Persuasion, he abjured
+BIRDS 1:412 His idols, sate upon Mahmud's Divan, / And took the Name and Faith of Musulman.
+BIRDS 1:413 But when the Night fell, in his Tent alone / The poor old King was heard to weep and groan
+BIRDS 1:414 And smite his Bosom; which, when Mahmud knew, / He went to him and said 'Lo, if Thou rue
+BIRDS 1:415 Thy lost Dominion, Thou shalt wear the Ring / Of thrice as large a Realm.' But the dark King
+BIRDS 1:416 Still wept, and Ashes on his Forehead threw / And cried 'Not for my Kingdom lost I rue:
+BIRDS 1:417 But thinking how at the Last Day, will stand / The Prophet with The Volume in his Hand,
+BIRDS 1:418 And ask of me "How was't that, in thy Day / Of Glory, Thou didst turn from Me and slay
+BIRDS 1:419 My People; but soon as thy Infidel / Before my True Believers' Army fell
+BIRDS 1:420 Like Corn before the Reaper — thou didst own / His Sword who scoutedst Me." Of seed so sown
+BIRDS 1:421 What profitable Harvest should be grown?' / Then after cheering others who delay'd,
+BIRDS 1:422 Not of the Road but of Themselves afraid, / The Tajidar the Troop of those address'd,
+BIRDS 1:423 Whose uncomplying Attitude confess'd / Their Souls entangled in the old Deceit,
+BIRDS 1:424 And hankering still after forbidden Meat — / 'O ye who so long feeding on the Husk
+BIRDS 1:425 Forgo the Fruit, and doting on the Dusk / Of the false Dawn, are blinded to the True:
+BIRDS 1:426 That in the Maidan of this World pursue / The Golden Ball which, driven to the Goal,
+BIRDS 1:427 Wins the World's Game but loses your own Soul: / Or like to Children after Bubbles run
+BIRDS 1:428 That still elude your Fingers; or, if won, / Burst in Derision at your Touch; all thin
+BIRDS 1:429 Glitter without, and empty Wind within. / So as a prosperous Worldling on the Bed
+BIRDS 1:430 Of Death — "Behold, I am as one," he said, / "Who all my Life long have been measuring Wind,
+BIRDS 1:431 And, dying, now leave even that behind" — / This World's a Nest in which the Cockatrice
+BIRDS 1:432 Is warm'd and hatcht of Vanity and Vice: / A false Bazaar whose Wares are all a lie,
+BIRDS 1:433 Or never worth the Price at which you buy: / A many-headed Monster that, supplied
+BIRDS 1:434 The faster, faster is unsatisfied; / So as one, hearing a rich Fool one day
+BIRDS 1:435 To God for yet one other Blessing pray, / Bid him no longer bounteous Heaven tire
+BIRDS 1:436 For Life to feed, but Death to quench, the Fire. / And what are all the Vanities and Wiles
+BIRDS 1:437 In which the false World decks herself and smiles / To draw Men down into her harlot Lap?
+BIRDS 1:438 Lusts of the Flesh that Soul and Body sap, / And, melting Soul down into carnal Lust,
+BIRDS 1:439 Ev'n that for which 'tis sacrificed disgust: / Or Lust of worldly Glory — hollow more
+BIRDS 1:440 Than the Drum beaten at the Sultan's Door, / And fluctuating with the Breath of Man
+BIRDS 1:441 As the Vain Banner flapping in the Van. / And Lust of Gold — perhaps of Lusts the worst;
+BIRDS 1:442 The mis-created Idol most accurst / That between Man and Him who made him stands:
+BIRDS 1:443 The Felon that with suicidal hands / He sweats to dig and rescue from his Grave,
+BIRDS 1:444 And sets at large to make Himself its Slave. / For lo, to what worse than oblivion gone
+BIRDS 1:445 Are some the cozening World most doted on. / Pharaoh tried Glory: and his Chariots drown'd:
+BIRDS 1:446 Karun with all his Gold went underground: / Down toppled Nembroth with his airy Stair:
+BIRDS 1:447 Schedad among his Roses lived — but where! / 'And as the World upon her victims feeds
+BIRDS 1:448 So She herself goes down the Way she leads. / For all her false allurements are the Threads
+BIRDS 1:449 The Spider from her Entrail spins, and spreads / For Home and hunting-ground: And by and by
+BIRDS 1:450 Darts at due Signal on the tangled Fly, / Seizes, dis-wings, and drains the Life, and leaves
+BIRDS 1:451 The swinging Carcase, and forthwith re-weaves / Her Web: each Victim adding to the store
+BIRDS 1:452 Of poison'd Entrail to entangle more. / And so She bloats in Glory: till one Day
+BIRDS 1:453 The Master of the House, passing that way, / Perceives, and with one flourish of his Broom
+BIRDS 1:454 Of Web and Fly and Spider clears the Room. / 'Behold, dropt through the Gate of Mortal Birth,
+BIRDS 1:455 The Knightly Soul alights from Heav'n on Earth; / Begins his Race, but scarce the Saddle feels,
+BIRDS 1:456 When a foul Imp up from the distance steals, / And, double as he will, about his Heels
+BIRDS 1:457 Closer and ever closer circling creeps, / Then, half-invited, on the Saddle leaps,
+BIRDS 1:458 Clings round the Rider, and, once there, in vain / The strongest strives to thrust him off again.
+BIRDS 1:459 In Childhood just peeps up the Blade of 111, / That Youth to Lust rears, Fury, and Self-will:
+BIRDS 1:460 And, as Man cools to sensual Desire, / Ambition catches with as fierce a Fire;
+BIRDS 1:461 Until Old Age sends him with one last Lust / Of Gold, to keep it where he found — in Dust.
+BIRDS 1:462 Life at both ends so feeble and constrain'd / How should that Imp of Sin be slain or chain'd?
+BIRDS 1:463 And woe to him who feeds the hateful Beast / That of his Feeder makes an after-feast!
+BIRDS 1:464 We know the Wolf: by Strategem and Force / Can hunt the Tiger down: but what Resource
+BIRDS 1:465 Against the Plague we heedless hatch within, / Then, growing, pamper into full-blown Sin
+BIRDS 1:466 With the Soul's self: ev'n, as the wise man said, / Feeding the very Devil with God's own Bread;
+BIRDS 1:467 Until the Lord his Largess misapplied / Resent, and drive us wholly from his Side?
+BIRDS 1:468 For should the Greyhound whom a Sultan fed, / And by a jewell'd String a-hunting led,
+BIRDS 1:469 Turned by the Way to gnaw some nasty Thing / And snarl at Him who twitch'd the silken String,
+BIRDS 1:470 Would not his Lord soon weary of Dispute, / And turn adrift the incorrigible Brute?
+BIRDS 1:471 'Nay, would one follow, and without a Chain, / The only Master truly worth the Pain,
+BIRDS 1:472 One must beware lest, growing over-fond / Of even Life's more consecrated Bond,
+BIRDS 1:473 We clog our Footsteps to the World beyond. / Like that old Arab Chieftain, who confess'd
+BIRDS 1:474 His soul by two too Darling Things possess'd — / That only Son of his: and that one Colt
+BIRDS 1:475 Descended from the Prophet's Thunderbolt. / "And I might well bestow the last," he said,
+BIRDS 1:476 "On him who brought me Word the Boy was dead." / And if so vain the glittering Fish we get,
+BIRDS 1:477 How doubly vain to dote upon the Net, / Call'd Life, that draws them, patching up this thin
+BIRDS 1:478 Tissue of Breathing out and Breathing in, / And so by husbanding each wretched Thread
+BIRDS 1:479 Spin out Death's very terror that we dread — / For as the Raindrop from the sphere of God
+BIRDS 1:480 Dropt for a while into the Mortal Clod / So little makes of its allotted Time
+BIRDS 1:481 Back to its Heav'n itself to re- sublime, / That it but serves to saturate its Clay
+BIRDS 1:482 With Bitterness that will not pass away.' / One day the Prophet on a River Bank,
+BIRDS 1:483 Dipping his Lips into the Channel, drank / A Draught as sweet as Honey. Then there came
+BIRDS 1:484 One who an earthen Pitcher from the same / Drew up, and drank: and after some short stay
+BIRDS 1:485 Under the Shadow, rose and went his Way. / Leaving his earthen Bowl. In which, anew
+BIRDS 1:486 Thirsting, the Prophet from the River drew, / And drank from: but the Water that came up
+BIRDS 1:487 Sweet from the Stream, drank bitter from the Cup. / At which the Prophet in a still Surprise
+BIRDS 1:488 For Answer turning up to Heav'n his Eyes, / The Vessel's Earthen Lips with Answer ran —
+BIRDS 1:489 'The Clay that I am made of once was Man, / Who dying, and resolved into the same
+BIRDS 1:490 Obliterated Earth from which he came / Was for the Potter dug, and chased in turn
+BIRDS 1:491 Through long Vicissitude of Bowl and Urn: / But howsoever moulded, still the Pain
+BIRDS 1:492 Of that first mortal Anguish would retain, / And cast, and re-cast, for a Thousand years
+BIRDS 1:493 Would turn the sweetest Water into Tears.' / And after Death? — that, shirk it as we may,
+BIRDS 1:494 Will come, and with it bring its After-Day — / For ev'n as Yusuf (when his Brotherhood
+BIRDS 1:495 Came up from Egypt to buy Corn, and stood / Before their Brother in his lofty Place,
+BIRDS 1:496 Nor knew him, for a Veil before his Face) / Struck on his Mystic Cup, which straightway then
+BIRDS 1:497 Rung out their Story to those guilty Ten: — / Not to them only, but to every one;
+BIRDS 1:498 Whatever he have said and thought and done, / Unburied with the Body shall fly up,
+BIRDS 1:499 And gather into Heav'n's inverted Cup, / Which, stricken by God's Finger, shall tell all
+BIRDS 1:500 The Story whereby we must stand or fall. / And though we walk this World as if behind
+BIRDS 1:501 There were no Judgement, or the Judge half-blind, / Beware, for He with whom we have to do
+BIRDS 1:502 Outsees the Lynx, outlives the Phoenix too — / So Sultan Mahmud, coming Face to Face
+BIRDS 1:503 With mightier numbrs of the swarthy Race, / Vow'd that if God to him the battle gave,
+BIRDS 1:504 God's Dervish People all the Spoil should have. / And God the Battle gave him; and the Fruit
+BIRDS 1:505 Of a great Conquest coming to compute, / A Murmur through the Sultan's Army stirr'd
+BIRDS 1:506 Lest, ill committed to one hasty Word, / The Shah should squander on an idle Brood
+BIRDS 1:507 What should be theirs who earn'd it with their Blood, / Or go to fill the Coffers of the State.
+BIRDS 1:508 So Mahmud's Soul began to hesitate: / Till looking round in Doubt from side to side
+BIRDS 1:509 A raving Zealot in the Press he spied, / And call'd and had him brought before his Face,
+BIRDS 1:510 And, telling, bid him arbitrate the case. / Who, having listen'd, said — 'The Thing is plain:
+BIRDS 1:511 If Thou and God should never have again / To deal together, rob him of his share:
+BIRDS 1:512 But if perchance you should — why then Beware!' / So spake the Tajidar: but Fear and Doubt
+BIRDS 1:513 Among the Birds in Whispers went about: / Great was their Need: and Succour to be sought
+BIRDS 1:514 At any Risk: at any Ransom bought: / But such a Monarch — greater than Mahmud
+BIRDS 1:515 The Great Himself! Why how should he be woo'd / To listen to them? they too have come
+BIRDS 1:516 O So suddenly, and unprepared from home / With any Gold, or Jewel, or rich Thing
+BIRDS 1:517 To carry with them to so great a King — / Poor Creatures! with the old and carnal Blind,
+BIRDS 1:518 Spite of all said, so thick upon the Mind, / Devising how they might ingratiate
+BIRDS 1:519 Access, as to some earthly Potentate. / 'Let him that with this Monarch would engage
+BIRDS 1:520 Bring the Gold Dust of a long Pilgrimage: / The Ruby of a bleeding Heart, whose Sighs
+BIRDS 1:521 Breathe more than Amber-incense as it dies; / And while in naked Beggary he stands
+BIRDS 1:522 Hope for the Robe of Honour from his Hands.' / And, as no gift this Sovereign receives
+BIRDS 1:523 Save the mere Soul and Self of him who gives, / So let that Soul for other none Reward
+BIRDS 1:524 Look than the Presence of its Sovereign Lord.' / And as his Hearers seem'd to estimate
+BIRDS 1:525 Their Scale of Glory from Mahmud the Great, / A simple Story of the Sultan told
+BIRDS 1:526 How best a subject with his Shah made bold — / One night Shah Mahmud who had been of late
+BIRDS 1:527 Somewhat distemper'd with Affairs of State / Stroll'd through the Streets disguised, as wont to do —
+BIRDS 1:528 And, coming to the Baths, there on the Flue / Saw the poor Fellow who the Furnace fed
+BIRDS 1:529 Sitting beside his Water-jug and Bread. / Mahmud stept in — sat down — unask'd took up
+BIRDS 1:530 And tasted of the untasted Loaf and Cup, / Saying within himself, 'Grudge but a bit,
+BIRDS 1:531 And, by the Lord, your Head shall pay for it!' / So having rested, warm'd and satisfied
+BIRDS 1:532 Himself without a Word on either side, / At last the wayward Sultan rose to go.
+BIRDS 1:533 And then at last his Host broke silence — 'So? — / Art satisfied? Well, Brother, any Day
+BIRDS 1:534 Or Night, remember, when you come this Way / And want a bit of Provender — why, you
+BIRDS 1:535 Are welcome, and if not — why, welcome too.' — / The Sultan was so tickled with the whim
+BIRDS 1:536 Of this quaint Entertainment and of him / Who offer'd it, that many a Night again
+BIRDS 1:537 Stoker and Shah forgather'd in that Vein — / Till, the poor Fellow having stood the Test
+BIRDS 1:538 Of true Good-fellowship, Mahmud confess'd / One Night the Sultan that had been his Guest:
+BIRDS 1:539 And in requital of the scanty Dole / The Poor Man offer'd with so large a soul,
+BIRDS 1:540 Bid him ask any Largess that he would / A Throne — if he would have it, so he should.
+BIRDS 1:541 The Poor Man kiss'd the Dust, and All,' said he, / 'I ask is what and where I am to be;
+BIRDS 1:542 If but the Shah from time to time will come / As now and see me in the lowly Home
+BIRDS 1:543 His presence makes a palace, and my own / Poor Flue more royal than another's Throne.'
+BIRDS 1:544 So said the cheery Tale: and, as they heard, / Again the Heart beneath the Feather stirr'd:
+BIRDS 1:545 Again forgot the Danger and the Woes / Of the long Travel in its glorious Close: —
+BIRDS 1:546 'Here truly all was Poverty, Despair / And miserable Banishment — but there
+BIRDS 1:547 That more than Mahmud, for no more than Prayer / Who would restore them to their ancient Place,
+BIRDS 1:548 And round their Shoulders fling his Robe of Grace.' / They clapp'd their Wings, on Fire to be assay'd
+BIRDS 1:549 And prove of what true Metal they were made, / Although defaced, and wanting the true Ring
+BIRDS 1:550 And Superscription of their rightful King. / 'The Road! The Road!' in countless voices cried
+BIRDS 1:551 The Host — 'The Road! and who shall be our Guide?' / And they themselves 'The Tajidar!' replied:
+BIRDS 1:552 Yet to make doubly certain that the Voice / Of Heav'n according with the People's Choice,
+BIRDS 1:553 Lots should be drawn; and He on whom should light / Heav'n's Hand — they swore to follow him outright.
+BIRDS 1:554 This settled, and once more the Hubbub quell'd, / Once more Suspense the Host in Silence held,
+BIRDS 1:555 While, Tribe by Tribe, the Birds their fortune drew; / And Lo ! upon the Tajidar it flew.
+BIRDS 1:556 Then rising up again in wide and high / Circumference of wings that mesh'd the sky
+BIRDS 1:557 'The Tajidar! The Tajidar!' they cry — / 'The Tajidar! The Tajidar!' with Him
+BIRDS 1:558 Was Heav'n, and They would follow Life and Limb ! / Then, once more fluttering to their Places down,
+BIRDS 1:559 Upon his Head they set the Royal Crown / As Khalif of their Khalif so long lost,
+BIRDS 1:560 And Captain of his now repentant Host; / And setting him on high, and Silence call'd,
+BIRDS 1:561 The Tajidar, in Pulpit-throne install'd, / His Voice into a Trumpet-tongue so clear
+BIRDS 1:562 As all the winged Multitude should hear / Raised, to proclaim the Order and Array
+BIRDS 1:563 Of March; which, many as it frighten'd — yea, / The Heart of Multitudes at outset broke,
+BIRDS 1:564 Yet for due Preparation must be spoke. / — A Road indeed that never Wing before
+BIRDS 1:565 Flew, nor Foot trod, nor Heart imagined — o'er / Waterless Deserts — Waters where no Shore —
+BIRDS 1:566 Valleys comprising cloud-high Mountains: these / Again their Valleys deeper than the Seas:
+BIRDS 1:567 Whose Dust all Adders, and whose vapour Fire: / Where all once hostile Elements conspire
+BIRDS 1:568 To set the Soul against herself, and tear / Courage to Terror — Hope into Despair,
+BIRDS 1:569 And Madness; Terrors, Trials, to make stray / Or Stop where Death to wander or delay:
+BIRDS 1:570 Where when half dead with Famine, Toil, and Heat, / 'Twas Death indeed to rest, or drink, or eat.
+BIRDS 1:571 A Road still waxing in Self-sacrifice / As it went on: still ringing with the Cries
+BIRDS 1:572 And Groans of Those who had not yet prevail'd, / And bleaching with the Bones of those who fail'd:
+BIRDS 1:573 Where, almost all withstood, perhaps to earn / Nothing: and, earning, never to return. —
+BIRDS 1:574 And first the VALE OF SEARCH: an endless Maze, / Branching into innumerable Ways
+BIRDS 1:575 All courting Entrance: but one right: and this / Beset with Pitfall, Gulf, and Precipice,
+BIRDS 1:576 Where Dust is Embers, Air a fiery Sleet, / Through which with blinded Eyes and bleeding Feet
+BIRDS 1:577 The Pilgrim stumbles, with Hyena's Howl / Around, and hissing Snake, and deadly Ghoul,
+BIRDS 1:578 Whose Prey he falls if tempted but to droop, / Or if to wander famish'd from the Troop
+BIRDS 1:579 For fruit that falls to ashes in the Hand, / Water that reacht recedes into the Sand.
+BIRDS 1:580 The only word is 'Forward!' Guide in sight, / After him, swerving neither left nor right,
+BIRDS 1:581 Thyself for thine own Victual by Day, / At night thine own Self s Caravanserai.
+BIRDS 1:582 Till suddenly, perhaps when most subdued / And desperate, the Heart shall be renew'd
+BIRDS 1:583 When deep in utter Darkness, by one Gleam / Of Glory from the far remote Harim,
+BIRDS 1:584 That, with a scarcely conscious Shock of Change, / Shall light the Pilgrim toward the Mountain Range
+BIRDS 1:585 Of KNOWLEDGE: where, if stronger and more pure / The Light and Air, yet harder to endure;
+BIRDS 1:586 And if, perhaps, the Footing more secure, / Harder to keep up with a nimble Guide,
+BIRDS 1:587 Less from lost Road than insufficient Stride — / Yet tempted still by false Shows from the Track,
+BIRDS 1:588 And by false Voices call'd aside or back, / Which echo from the Bosom, as if won
+BIRDS 1:589 The Journey's End when only just begun, / And not a Mountain Peak with Toil attain'd
+BIRDS 1:590 But shows a top yet higher to be gain'd. / Wherefore still Forward, Forward! Love that fired
+BIRDS 1:591 Thee first to search, by Search so re-inspired / As that the Spirit shall the carnal Load
+BIRDS 1:592 Burn up, and double wing Thee on the Road; / That wert thou knocking at the very Door
+BIRDS 1:593 Of Heav'n, thou still would'st cry for More, More, More! / Till loom in sight Kaf s Mountain Peak ashroud
+BIRDS 1:594 In Mist — uncertain yet Mountain or Cloud, / But where the Pilgrim 'gins to hear the Tide
+BIRDS 1:595 Of that one Sea in which the Sev'n subside; / And not the Sev'n Seas only: but the sev'n
+BIRDS 1:596 And self-enfolded Spheres of Earth and Heav'n — / Yea, the Two Worlds, that now as Pictures sleep
+BIRDS 1:597 Upon its Surface — but when once the Deep / From its long Slumber 'gins to heave and sway —
+BIRDS 1:598 Under the Tempest shall be swept away / With all their Phases and Phenomena:
+BIRDS 1:599 Not senseless Matter only, but combined / With Life in all Varieties of Kind;
+BIRDS 1:600 Yea, ev'n the abstract Forms that Space and Time / Men call, and Weal and Woe, Virtue and Crime,
+BIRDS 1:601 And all the several Creeds like those who fell / Before them, Musulman and Infidel
+BIRDS 1:602 Shall from the Face of Being melt away, / Cancell'd and swept as Dreams before the Day.
+BIRDS 1:603 So hast thou seen the Astrologer prepare / His mystic Table smooth of sand, and there
+BIRDS 1:604 Inscribe his mystic figures, Square, and Trine, / Circle and Pentagram, and heavenly Sign
+BIRDS 1:605 Of Star and Planet: from whose Set and Rise, / Meeting and Difference, he prophesies;
+BIRDS 1:606 And, having done it, with his Finger clean / Obliterates as never they had been.
+BIRDS 1:607 Such is when reacht the Table Land of One / And Wonder: blazing with so fierce a Sun
+BIRDS 1:608 Of Unity that blinds while it reveals / The Universe that to a Point congeals,
+BIRDS 1:609 So, stunn'd with utter Revelation, reels / The Pilgrim, when that Double- seeming House,
+BIRDS 1:610 Against whose Beams he long had chafed his Brows, / Crumbles and cracks before that Sea, whose near
+BIRDS 1:611 And nearer Voice now overwhelms his Ear. / Till blinded, deafen'd, madden 'd, drunk with doubt
+BIRDS 1:612 Of all within Himself as all without, / Nay, whether a Without there be, or not,
+BIRDS 1:613 Or a Within that doubts: and if, then what? — / Ev'n so shall the bewilder'd Pilgrim seem
+BIRDS 1:614 When nearest waking deepliest in Dream, / And darkest next to Dawn; and lost what had
+BIRDS 1:615 When All is found: and just when sane quite Mad — / As one that having found the Key once more
+BIRDS 1:616 Returns, and Lo! he cannot find the Door / He stumbles over — So the Pilgrim stands
+BIRDS 1:617 A moment on the Threshold — with raised Hands / Calls to the eternal Saki for one Draught
+BIRDS 1:618 Of Light from the One Essence: which when quaff d, / He plunges headlong in: and all is well
+BIRDS 1:619 With him who never more returns to tell. / Such being then the Race and such the Goal,
+BIRDS 1:620 Judge if you must not Body both and Soul / With Meditation, Watch and Fast prepare.
+BIRDS 1:621 For he that wastes his body to a Hair / Shall seize the Locks of Truth: and He that prays
+BIRDS 1:622 Good Angels in their Ministry waylays: / And the Midnightly Watcher in the Folds
+BIRDS 1:623 Of his own Darkness God Almighty holds. / He that would prosper here must from him strip
+BIRDS 1:624 The World, and take the Dervish Gown and Scrip: / And as he goes must gather from all Sides
+BIRDS 1:625 Irrelevant Ambitions, Lusts and Prides, / Glory and Gold, and sensual Desire,
+BIRDS 1:626 Whereof to build the fundamental Pyre / Of Self-annihilation: and cast in
+BIRDS 1:627 All old Relations and Regards of Kin / And Country: and, the Pile with this perplext
+BIRDS 1:628 World platform'd, from the Fables of the Next / Raise it tow'rd Culmination, with the torn
+BIRDS 1:629 Rags and Integuments of Creeds out-worn; / And top the giddy Summit with the Scroll
+BIRDS 1:630 Of Reason that in dingy Smoke shall roll / Over the true Self-sacrifice of Soul:
+BIRDS 1:631 (For such a Prayer was his — 'O God, do Thou / With all my Wealth in the other World endow
+BIRDS 1:632 My Friends: and with my Wealth in this my Foes, / Till bankrupt in thy Riches I repose!')
+BIRDS 1:633 Then, all the Pile completed of the Pelf / Of either World — at last throw on Thyself,
+BIRDS 1:634 And with the torch of Self-negation fire; / And ever as the Flames rise high and higher,
+BIRDS 1:635 With Cries of agonising Glory still / All of that Self 'burn up that burn up will,
+BIRDS 1:636 Leaving the Phoenix that no Fire can slay / To spring from its own Ashes kindled — nay,
+BIRDS 1:637 Itself an inextinguishable Spark / Of Being, now beneath Earth-ashes dark,
+BIRDS 1:638 Transcending these, at last Itself transcends / And with the One Eternal Essence blends.
+BIRDS 1:639 The Moths had long been exiled from the Flame / They worship: so to solemn Council came,
+BIRDS 1:640 And voted One of them by Lot be sent / To find their Idol. One was chosen: went.
+BIRDS 1:641 And after a long Circuit in sheer Gloom, / Seeing, he thought, the TAPER in a Room
+BIRDS 1:642 Flew back at once to say so. But the chief / Of Mothistan slighted so slight Belief,
+BIRDS 1:643 And sent another Messenger, who flew / Up to the House, in at the window, through
+BIRDS 1:644 The Flame itself; and back the Message brings, / With yet no sign of Conflict on his wings.
+BIRDS 1:645 Then went a Third, and spurr'd with true Desire, / Plunging at once into the sacred Fire,
+BIRDS 1:646 Folded his Wings within, till he became / One Colour and one Substance with the Flame.
+BIRDS 1:647 He only knew the Flame who in it burn'd; / And only He could tell who ne'er to tell return'd.
+BIRDS 1:648 After declaring what of this declared / Must be, that all who went should be prepared,
+BIRDS 1:649 From his high Station ceased the Tajidar — / And lo ! the Terrors that, when told afar,
+BIRDS 1:650 Seem'd but as Shadows of a Noonday Sun, / Now that the talkt-of Thing was to be done,
+BIRDS 1:651 Lengthening into those of closing Day / Strode into utter Darkness: and Dismay
+BIRDS 1:652 Like Night on the husht Sea of Feathers lay, / Late so elate — 'So terrible a Track!
+BIRDS 1:653 Endless — or, ending, never to come back! — / Never to Country, Family, or Friend!' —
+BIRDS 1:654 In sooth no easy Bow for Birds to bend! — / Even while he spoke, how many Wings and Crests
+BIRDS 1:655 Had slunk away to distant Woods and Nests; / Others again in Preparation spent
+BIRDS 1:656 What little Strength they had, and never went: / And others, after preparation due —
+BIRDS 1:657 When up the Veil of that first Valley drew / From whose waste Wilderness of Darkness blew
+BIRDS 1:658 A Sarsar, whether edged of Flames or Snows, / That through from Root to Tip their Feathers froze —
+BIRDS 1:659 Up went a Multitude that overhead / A moment darken'd, then on all sides fled,
+BIRDS 1:660 Dwindling the World- assembled Caravan / To less than half the Number that began.
+BIRDS 1:661 Of those who fled not, some in Dread and Doubt / Sat without stirring: others who set out
+BIRDS 1:662 With frothy Force, or stupidly resign'd, / Before a League, flew off or fell behind.
+BIRDS 1:663 And howsoever the more Brave and Strong / In Courage, Wing, or Wisdom push'd along,
+BIRDS 1:664 Yet League by League the Road was thicklier spread / By the fast falling Foliage of the Dead:
+BIRDS 1:665 Some spent with Travel over Wave and Ground; / Scorcht, frozen, dead for Drought, or drinking drown'd.
+BIRDS 1:666 Famisht, or poison'd with the Food when found: / By Weariness, or Hunger, or Affright
+BIRDS 1:667 Seduced to stop or stray, become the Bite / Of Tiger howling round or hissing Snake,
+BIRDS 1:668 Or Crocodile that eyed them from the Lake: / Or raving Mad, or in despair Self-slain:
+BIRDS 1:669 Or slaying one another for a Grain: — / Till of the mighty Host that fledged the Dome
+BIRDS 1:670 Of Heav'n and Floor of Earth on leaving Home, / A Handful reach'd and scrambled up the Knees
+BIRDS 1:671 Of Kaf whose Feet dip in the Seven Seas; / And of the few that up his Forest- sides
+BIRDS 1:672 Of Light and Darkness where The Presence hides, / But Thirty — thirty desperate draggled Things,
+BIRDS 1:673 Half-dead, with scarce a Feather on their Wings, / Stunn'd, blinded, deafen'd with the Crash and Craze
+BIRDS 1:674 Of Rock and Sea collapsing in a Blaze / That struck the Sun to Cinder — fell upon
+BIRDS 1:675 The Threshold of the Everlasting One, / With but enough of Life in each to cry,
+BIRDS 1:676 On THAT which all absorb'd— And suddenly / Forth flash'd a winged Harbinger of Flame
+BIRDS 1:677 And Tongue of Fire, and 'Who?' and 'Whence they came?' / And Why?' demanded. And the Tajidar
+BIRDS 1:678 For all the Thirty answer'd him — We are / Those Fractions of the Sum of Being, far
+BIRDS 1:679 Dis-spent and foul disfigured, that once more / Strike for Admission at the Treasury Door.'
+BIRDS 1:680 To whom the Angel answer'd — 'Know ye not / That He you seek recks little who or what
+BIRDS 1:681 Of Quantity and Kind — himself the Fount / Of Being Universal needs no Count
+BIRDS 1:682 Of all the Drops o'erflowing from his Urn, / In what Degree they issue or return?'
+BIRDS 1:683 Then cried the Spokesman, 'Be it even so: / Let us but see the Fount from which we flow,
+BIRDS 1:684 And, seeing, lose Ourselves therein!' and, Lo! / Before the Word was utter'd, or the Tongue
+BIRDS 1:685 Of Fire replied, or Portal open flung. / They were within — they were before the Throne,
+BIRDS 1:686 Before the Majesty that sat thereon, / But wrapt in so insufferable a Blaze
+BIRDS 1:687 Of Glory as beat down their baffled Gaze. / Which, downward dropping, fell upon a Scroll
+BIRDS 1:688 That, Lightning-like, flash'd back on each the whole / Past half-forgotten Story of his Soul:
+BIRDS 1:689 Like that which Yusuf in his Glory gave / His Brethren as some Writing he would have
+BIRDS 1:690 Interpreted; and at a Glance, behold / Their own Indenture for their Brother sold!
+BIRDS 1:691 And so with these poor Thirty: who, abasht / In Memory all laid bare and Conscience lasht,
+BIRDS 1:692 By full Confession and Self-loathing flung / The Rags of carnal Self that round them clung;
+BIRDS 1:693 And, their old selves self-knowledged and self-loathed, / And in the Soul's Integrity re-clothed,
+BIRDS 1:694 Once more they ventured from the Dust to raise / Their Eyes — up to the Throne — into the Blaze,
+BIRDS 1:695 And in the Centre of the Glory there / Beheld the Figure of — Themselves — as 'twere
+BIRDS 1:696 Transfigured — looking to Themselves, beheld / The Figure on the Throne en-miracled,
+BIRDS 1:697 Until their Eyes themselves and That between / Did hesitate which Seer was, which Seen;
+BIRDS 1:698 They That, That They: Another, yet the Same: / Dividual, yet One: from whom there came
+BIRDS 1:699 A Voice of awful Answer, scarce discern'd / From which to Aspiration whose return'd
+BIRDS 1:700 They scarcely knew; as when some Man apart / Answers aloud the Question in his Heart —
+BIRDS 1:701 'The Sun of my Perfection is a Glass / Wherein from Seeing into Being pass
+BIRDS 1:702 All who, reflecting as reflected see / Themselves in Me, and Me in Them: not Me,
+BIRDS 1:703 But all of Me that a contracted Eye / Is comprehensive of Infinity:
+BIRDS 1:704 Nor yet Themselves: no Selves, but of The All / Fractions, from which they split and whither fall.
+BIRDS 1:705 As Water lifted from the Deep, again / Falls back in individual Drops of Rain
+BIRDS 1:706 Then melts into the Universal Main. / All you have been, and seen, and done, and thought,
+BIRDS 1:707 Not You but /, have seen and been and wrought: / I was the Sin that from Myself rebell'd:
+BIRDS 1:708 I the Remorse that tow'rd Myself compell'd: / I was the Tajidar who led the Track:
+BIRDS 1:709 I was the little Briar that pull'd you back: / Sin and Contrition — Retribution owed,
+BIRDS 1:710 And cancell'd — Pilgrim, Pilgrimage, and Road, / Was but Myself toward Myself: and Your
+BIRDS 1:711 Arrival but Myself at my own Door: / Who in your Fraction of Myself behold
+BIRDS 1:712 Myself within the Mirror Myself hold / To see Myself in, and each part of Me
+BIRDS 1:713 That sees himself, though drown'd, shall ever see. / Come you lost Atoms to your Centre draw,
+BIRDS 1:714 And be the Eternal Mirror that you saw: / Rays that have wander'd into Darkness wide
+BIRDS 1:715 Return, and back into your Sun subside.' — / This was the Parliament of Birds: and this
+BIRDS 1:716 The Story of the Host who went amiss, / And of the Few that better Upshot found;
+BIRDS 1:717 Which being now recounted, Lo, the Ground / Of Speech fails underfoot: But this to tell —
+BIRDS 1:718 Their Road is thine — Follow — and Fare thee well.

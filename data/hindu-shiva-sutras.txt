@@ -1,0 +1,88 @@
+# Shiva Sutras — attributed to Vasugupta (c. 9th century CE), Kashmir Shaivism
+# Translator/edition: own AI-assisted translation from the public-domain Sanskrit (2026), made for the Holy Shelf; Sanskrit transliteration shown in parentheses before each rendering. Not Jaideva Singh (1979, in copyright, not used).
+# Rights: Sanskrit text ancient/public domain; this translation is new and freely given.
+# Source: Sanskrit text as printed at atmagyan.online/Shiva-Sutras/verses, checked against sanskrit-trikashaivism.com; only the Sanskrit was used, no modern translation copied.
+# Completeness: complete, 78 sutras in the division followed here (I.22 + II.10 + III.46); some editions count 77 by dividing III differently. No commentary (Kshemaraja/Bhaskara) included.
+# Encoding: UTF-8, IAST transliteration.
+# Omissions: none of the sutras; commentary omitted.
+SHIVASUTRAS 1:0 [First Section: Shambhavopaya, the means of Shiva]
+SHIVASUTRAS 1:1 (caitanyamātmā) Consciousness is the Self.
+SHIVASUTRAS 1:2 (jñānaṃ bandhaḥ) Knowledge is bondage.
+SHIVASUTRAS 1:3 (yonivargaḥ kalāśarīram) The group of sources, and the body formed of the limited powers, are bondage too.
+SHIVASUTRAS 1:4 (jñānādhiṣṭhānaṃ mātṛkā) Matrika, the power of the letters, is the ground of knowledge.
+SHIVASUTRAS 1:5 (udyamo bhairavaḥ) The upsurge is Bhairava.
+SHIVASUTRAS 1:6 (śakticakrasandhāne viśvasaṃhāraḥ) When the wheel of powers is joined, the universe is withdrawn.
+SHIVASUTRAS 1:7 (jāgratsvapnasuṣuptabhede turyābhogasaṃbhavaḥ) Even amid the divisions of waking, dream and deep sleep, the enjoyment of the fourth state is possible.
+SHIVASUTRAS 1:8 (jñānaṃ jāgrat) Knowledge is waking.
+SHIVASUTRAS 1:9 (svapno vikalpāḥ) Dream is conceptual constructs.
+SHIVASUTRAS 1:10 (aviveko māyāsauṣuptam) Non-discrimination is maya, deep sleep.
+SHIVASUTRAS 1:11 (tritayabhoktā vīreśaḥ) The enjoyer of the three states is the lord of heroes.
+SHIVASUTRAS 1:12 (vismayo yogabhūmikāḥ) Wonder is the stages of yoga.
+SHIVASUTRAS 1:13 (icchā śaktirumā kumārī) The power of will is Uma, the maiden.
+SHIVASUTRAS 1:14 (dṛśyaṃ śarīram) What is seen is the body.
+SHIVASUTRAS 1:15 (hṛdaye cittasaṃghaṭṭād dṛśyasvāpadarśanam) When the mind is gathered in the heart, the seen appears as in dream.
+SHIVASUTRAS 1:16 (śuddhatattvasandhānād vā apaśuśaktiḥ) Or, by joining with the pure reality, freedom from the bound being's power.
+SHIVASUTRAS 1:17 (vitarka ātmajñānam) Right discernment is knowledge of the Self.
+SHIVASUTRAS 1:18 (lokānandaḥ samādhisukham) The bliss of the world is the bliss of absorption.
+SHIVASUTRAS 1:19 (śaktisandhāne śarīrotpattiḥ) When power is joined, the body arises at will.
+SHIVASUTRAS 1:20 (bhūtasandhāna bhūtapṛthaktva viśvasaṃghaṭṭāḥ) Joining the elements, separating the elements, and gathering the universe are its powers.
+SHIVASUTRAS 1:21 (śuddhavidyodayāccakreśatva siddhiḥ) When pure knowledge dawns, mastery of the wheel is attained.
+SHIVASUTRAS 1:22 (mahāhradānusandhānānmantravīryānubhavaḥ) By attending to the great lake, the potency of mantra is experienced.
+SHIVASUTRAS 2:0 [Second Section: Shaktopaya, the means of power]
+SHIVASUTRAS 2:1 (cittaṃ mantraḥ) The mind is mantra.
+SHIVASUTRAS 2:2 (prayatnaḥ sādhakaḥ) Effort is the accomplisher.
+SHIVASUTRAS 2:3 (vidyāśarīrasattā mantrarahasyam) The secret of mantra is the being of the body of knowledge.
+SHIVASUTRAS 2:4 (garbhe cittavikāso'viśiṣṭa vidyāsvapnaḥ) Expansion of mind in the womb of maya is undistinguished knowledge, a dream.
+SHIVASUTRAS 2:5 (vidyāsamutthāne svābhāvike khecarī śivāvasthā) When knowledge arises of itself, the sky-going Shiva-state appears.
+SHIVASUTRAS 2:6 (gururupāyaḥ) The guru is the means.
+SHIVASUTRAS 2:7 (mātṛkācakrasambodhaḥ) Awakening to the wheel of Matrika.
+SHIVASUTRAS 2:8 (śarīraṃ haviḥ) The body is the offering.
+SHIVASUTRAS 2:9 (jñānaṃ annam) Knowledge is the food.
+SHIVASUTRAS 2:10 (vidyāsaṃhāre taduttha svapna darśanam) When knowledge is withdrawn, the dream born of it is seen again.
+SHIVASUTRAS 3:0 [Third Section: Anavopaya, the means of the individual]
+SHIVASUTRAS 3:1 (ātmā cittam) The Self is mind.
+SHIVASUTRAS 3:2 (jñānaṃ bandhaḥ) Knowledge is bondage.
+SHIVASUTRAS 3:3 (kalādīnāṃ tattvānāṃ aviveko māyā) Non-discrimination among the realities beginning with the limited powers is maya.
+SHIVASUTRAS 3:4 (śarīre saṃhāraḥ kalānām) In the body, the limited powers are withdrawn.
+SHIVASUTRAS 3:5 (nāḍī saṃhāra bhūtajaya bhūtakaivalya bhūtapṛthaktvāni) Withdrawal of the channels, conquest of the elements, isolation of the elements, separation of the elements.
+SHIVASUTRAS 3:6 (mohāvaraṇāt siddhiḥ) From the veil of delusion come the powers.
+SHIVASUTRAS 3:7 (mohajayād anantābhogāt sahajavidyājayaḥ) By conquering delusion, through unbounded enjoyment, innate knowledge is conquered.
+SHIVASUTRAS 3:8 (jāgrad dvitīyakaraḥ) Waking, he makes a second.
+SHIVASUTRAS 3:9 (nartaka ātmā) The Self is the dancer.
+SHIVASUTRAS 3:10 (raṅgo'ntarātmā) The inner Self is the stage.
+SHIVASUTRAS 3:11 (prekṣakāṇīndriyāṇi) The senses are the spectators.
+SHIVASUTRAS 3:12 (dhīvaśāt sattvasiddhiḥ) By the power of intellect, the pure being is attained.
+SHIVASUTRAS 3:13 (siddhaḥ svatantrabhāvaḥ) The accomplished one is of free nature.
+SHIVASUTRAS 3:14 (yathā tatra tathānyatra) As there, so elsewhere.
+SHIVASUTRAS 3:15 (visargasvābhāvyād abahiḥ sthitestatsthitiḥ) Because emission is his nature, he who does not stand outside abides in that.
+SHIVASUTRAS 3:16 (bījāvadhānam) Attention to the seed.
+SHIVASUTRAS 3:17 (āsanasthaḥ sukhaṃ hrade nimajjati) Seated in the posture, he sinks blissfully into the lake.
+SHIVASUTRAS 3:18 (svamātrā nirmāṇaṃ āpādayati) He brings about creation in his own measure.
+SHIVASUTRAS 3:19 (vidyā avināśe janma vināśaḥ) When knowledge is not destroyed, birth is destroyed.
+SHIVASUTRAS 3:20 (kavargādiṣu māheśvaryādyāḥ paśumātaraḥ) In the ka-group and the rest, Maheshvari and the other mothers of the bound being dwell.
+SHIVASUTRAS 3:21 (triṣu caturthaṃ tailavadāsecyam) The fourth is to be poured like oil into the three states.
+SHIVASUTRAS 3:22 (magnaḥ svacittena praviśet) Immersed, he should enter with his own mind.
+SHIVASUTRAS 3:23 (prāṇa samācāre samadarśanam) In the movement of breath, even vision.
+SHIVASUTRAS 3:24 (madhye'vara prasavaḥ) In the middle, the lower creation arises.
+SHIVASUTRAS 3:25 (mātrāsvapratyaya sandhāne naṣṭasya punarutthānam) When what was lost is joined again at the arising of the measures, it rises once more.
+SHIVASUTRAS 3:26 (śivatulyo jāyate) He becomes like Shiva.
+SHIVASUTRAS 3:27 (śarīravṛttirvratam) The body's functioning is his vow.
+SHIVASUTRAS 3:28 (kathā japaḥ) Ordinary speech is repetition of mantra.
+SHIVASUTRAS 3:29 (dānaṃ ātmajñānam) Giving is knowledge of the Self.
+SHIVASUTRAS 3:30 (yo'vipastho jñāhetuśca) He who stands in the power of that knowledge is the cause of knowledge.
+SHIVASUTRAS 3:31 (svaśakti pracayo'sya viśvam) The universe is the expansion of his own power.
+SHIVASUTRAS 3:32 (sthitilayau) Abiding and dissolution are that too.
+SHIVASUTRAS 3:33 (tat pravṛttāvapyanirāsaḥ saṃvettṛbhāvāt) Even while that proceeds, there is no casting off, because he is the perceiver.
+SHIVASUTRAS 3:34 (sukha duḥkhayorbahirmananam) Pleasure and pain are regarded as external.
+SHIVASUTRAS 3:35 (tadvimuktastu kevalī) Freed from that, he is alone, absolute.
+SHIVASUTRAS 3:36 (mohapratisaṃhatastu karmātmā) But one gathered into delusion is bound to action.
+SHIVASUTRAS 3:37 (bheda tiraskāre sargāntara karmatvam) When difference is veiled, action produces another creation.
+SHIVASUTRAS 3:38 (karaṇaśaktiḥ svato'nubhavāt) The power of the senses comes from experiencing oneself.
+SHIVASUTRAS 3:39 (tripadādyanuprāṇanam) The three states and the rest are animated by him.
+SHIVASUTRAS 3:40 (cittasthitivat śarīra karaṇa bāhyeṣu) As with the mind's abiding, so with body, senses and outer things.
+SHIVASUTRAS 3:41 (abhilāṣādbahirgatiḥ saṃvāhyasya) From desire comes going outward, for the one carried along.
+SHIVASUTRAS 3:42 (tadārūḍhapramitestatkṣayājjīvasaṃkṣayaḥ) When the awareness mounted on that is destroyed, the individual soul is destroyed.
+SHIVASUTRAS 3:43 (bhūtakañcukī tadā vimukto bhūyaḥ patisamaḥ paraḥ) Then, wearing the elements as a mere cloak, he is freed, supreme, like the Lord once more.
+SHIVASUTRAS 3:44 (naisargikaḥ prāṇasaṃbandhaḥ) The connection with breath is natural.
+SHIVASUTRAS 3:45 (nāsikāntarmadhya saṃyamāt kimatra savyāpasavya sauṣumneṣu) Through restraint at the inner centre of the nostrils, what is there here in the left, right and central channels?
+SHIVASUTRAS 3:46 (bhūyaḥ syāt pratimīlanam) Again and again, there is the meeting of inner and outer.
