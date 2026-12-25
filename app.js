@@ -1499,7 +1499,7 @@ const ES = {
   "Filter the shelf — title, tradition, topic…":"Filtrar el estante — título, tradición, tema…",
   "On the shelf now":"Ya en el estante","Next shelves":"Próximos estantes",
   "No books match —":"Ningún libro coincide —","reset filters":"restablecer filtros",
-  "All":"Todo","coming":"pronto","Start here":"Empieza aquí",
+  "All":"Todo","Traditions":"Tradiciones","Clear tradition filter":"Quitar el filtro de tradición","coming":"pronto","Start here":"Empieza aquí",
   "Search the shelf":"Buscar en el estante",
   "Searching every version downloads each text once, then it is instant.":
   "Buscar en cada versión descarga cada texto una vez, luego es instantáneo.",
@@ -1755,7 +1755,9 @@ function renderHome(){
       <div class="tradition">${esc(tradName(c.tradition))} · ${c.link ? "buy the book" : t("coming")}</div>`;
     return `<section class="book-card soon" data-tradition="${esc(c.tradition)}" data-search="${esc((c.title+" "+c.tradition).toLowerCase())}">${c.link ? `<a href="${c.link}" style="text-decoration:none;color:inherit">${inner}</a>` : inner}</section>`;
   }).join("");
-  const traditions = ["All", ...new Set([...Object.values(WORKS).map(w=>w.tradition), ...COMING.map(c=>c.tradition)])];
+  const tradCounts = {};
+  [...Object.values(WORKS), ...COMING].forEach(w => { tradCounts[w.tradition] = (tradCounts[w.tradition] || 0) + 1; });
+  const traditions = Object.keys(tradCounts).sort((a,b) => tradName(a).localeCompare(tradName(b)));
   app.innerHTML = `
     <div class="hero">
       <div class="kicker">${t("Every tradition · Full text · Free")}</div>
@@ -1770,7 +1772,14 @@ function renderHome(){
     </div>
     <div class="utility-bar">
       <input id="shelf-filter" type="search" placeholder="${t("Filter the shelf — title, tradition, topic…")}" aria-label="Filter the shelf">
-      <div class="filter-pills">${traditions.map((tr,i)=>`<button type="button" data-filter="${esc(tr)}" aria-pressed="${i===0}">${esc(tr === "All" ? t("All") : tradName(tr))}</button>`).join("")}</div>
+      <div class="tradition-bar">
+        <button type="button" id="trad-all" data-filter="All" aria-pressed="true">${t("All")}</button>
+        <button type="button" id="trad-selected" hidden aria-label="${t("Clear tradition filter")}"></button>
+        <button type="button" id="trad-toggle" aria-expanded="false" aria-controls="trad-panel">${t("Traditions")} <span class="trad-count">${traditions.length}</span> <span class="chev" aria-hidden="true">▾</span></button>
+      </div>
+      <div class="trad-panel" id="trad-panel" hidden>
+        <div class="trad-grid">${traditions.map(tr=>`<button type="button" data-filter="${esc(tr)}" aria-pressed="false"><span>${esc(tradName(tr))}</span><span class="trad-count">${tradCounts[tr]}</span></button>`).join("")}</div>
+      </div>
     </div>
     ${(()=>{const recent=store.get("holy-shelf-recent",[]).filter(r=>WORKS[r.workId]);
       return recent.length ? `<div class="shelf-label">${t("Recently opened")}</div>
@@ -1796,15 +1805,26 @@ function renderHome(){
     $("#no-results").hidden = shown > 0;
   };
   $("#shelf-filter").addEventListener("input", applyFilter);
-  document.querySelectorAll("[data-filter]").forEach(btn => btn.addEventListener("click", () => {
-    activeTradition = btn.dataset.filter;
-    document.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
-    applyFilter();
-  }));
+  const tradPanel = $("#trad-panel"), tradToggle = $("#trad-toggle"), tradSelected = $("#trad-selected");
+  const closeTradPanel = () => { tradPanel.hidden = true; tradToggle.setAttribute("aria-expanded", "false"); };
+  const syncTraditionUI = () => {
+    document.querySelectorAll("[data-filter]").forEach(b =>
+      b.setAttribute("aria-pressed", String(b.dataset.filter === activeTradition)));
+    tradSelected.hidden = activeTradition === "All";
+    if (activeTradition !== "All") tradSelected.textContent = tradName(activeTradition) + " \u00d7";
+  };
+  const setTradition = tr => { activeTradition = tr; syncTraditionUI(); closeTradPanel(); applyFilter(); };
+  document.querySelectorAll("[data-filter]").forEach(btn =>
+    btn.addEventListener("click", () => setTradition(btn.dataset.filter)));
+  tradSelected.addEventListener("click", () => setTradition("All"));
+  tradToggle.addEventListener("click", () => {
+    tradPanel.hidden = !tradPanel.hidden;
+    tradToggle.setAttribute("aria-expanded", String(!tradPanel.hidden));
+  });
+  tradPanel.addEventListener("keydown", e => { if (e.key === "Escape") { closeTradPanel(); tradToggle.focus(); } });
   $("#reset-filters").addEventListener("click", () => {
-    $("#shelf-filter").value = ""; activeTradition = "All";
-    document.querySelectorAll("[data-filter]").forEach((b,i) => b.setAttribute("aria-pressed", String(i===0)));
-    applyFilter();
+    $("#shelf-filter").value = "";
+    setTradition("All");
   });
   window.scrollTo(0, 0);
 }

@@ -83,9 +83,24 @@ html[data-theme="light"] .btn{color:#fff}
 .cover .cover-title{font-size:1.15rem;line-height:1.25;font-weight:600}
 .utility-bar{display:flex;flex-direction:column;gap:12px;margin:26px 0 6px}
 .utility-bar input{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:1rem}
-.filter-pills{display:flex;flex-wrap:wrap;gap:8px}
-.filter-pills button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px}
-.filter-pills button[aria-pressed="true"]{background:var(--gold);color:#fff;border-color:var(--gold)}
+.tradition-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tradition-bar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;min-height:44px}
+.tradition-bar button:hover{border-color:var(--gold);color:var(--gold2)}
+#trad-all[aria-pressed="true"],#trad-selected{background:var(--gold);color:#fff;border-color:var(--gold)}
+#trad-selected:hover{color:#fff;filter:brightness(1.07)}
+#trad-toggle{margin-left:auto}
+#trad-toggle .chev{display:inline-block;transition:transform .15s ease}
+#trad-toggle[aria-expanded="true"]{border-color:var(--gold);color:var(--gold2)}
+#trad-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.trad-count{color:var(--faint);font-size:.85em}
+.trad-panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:var(--shadow)}
+.trad-panel[hidden]{display:none}
+.trad-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+@media(max-width:560px){.trad-grid{grid-template-columns:repeat(2,1fr)}}
+.trad-grid button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;min-height:48px;line-height:1.25}
+.trad-grid button:hover{border-color:var(--gold);color:var(--gold2)}
+.trad-grid button[aria-pressed="true"]{background:var(--gold);color:#fff;border-color:var(--gold)}
+.trad-grid button[aria-pressed="true"] .trad-count{color:rgba(255,255,255,.8)}
 .no-results{color:var(--muted);padding:24px 0}
 .book-card .glyph{font-size:2.6rem;color:var(--gold);line-height:1}
 .book-card h2{margin:.2em 0 .15em;font-size:1.12rem;font-weight:600;line-height:1.3}
