@@ -1180,3 +1180,36 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
 - Dickens, A Christmas Carol (1843), complete Preface + 5 staves:
   Project Gutenberg #46, PD. File
   data/christian-christmas-carol-dickens.txt.
+
+## Jesus-era pack (Dec 24, 2026, app.js v226)
+- Didache (16 chs. complete), 1 Clement (greeting + 65 chs.), Ignatius
+  seven genuine letters (shorter Greek recension), Polycarp letter +
+  Martyrdom: J. B. Lightfoot, The Apostolic Fathers (1891), PD.
+  Files data/christian-didache.txt, christian-1-clement.txt,
+  christian-ignatius-letters.txt, christian-polycarp.txt. Greetings are
+  shelf ch. 0; Ignatius/Polycarp verses editorial sentence-splits.
+- Shepherd of Hermas (Visions/Mandates/Similitudes complete), Epistle of
+  Barnabas (21 chs., pseudepigraphal), Epistle to Diognetus (12 chs.,
+  chs. 11-12 appendix): Ante-Nicene Christian Library vol. I (1870),
+  Roberts-Donaldson (Hermas Similitudes Crombie), via PG #77576, PD.
+  Files data/christian-shepherd-of-hermas.txt,
+  christian-epistle-of-barnabas.txt, christian-diognetus.txt.
+- Gospel of Peter (Akhmim fragment only): Robinson, ANF vol. IX (1896),
+  PD. File data/christian-gospel-of-peter.txt.
+- Gospel of Nicodemus (all six Greek/Latin forms, 86 shelf chs.) and
+  Acts of Paul and Thecla (complete): Walker, ANF vol. VIII (1886), PD.
+  Files data/christian-gospel-of-nicodemus.txt,
+  christian-acts-paul-thecla.txt.
+- Odes of Solomon (42 odes, Ode 2 lost): Harris 1909/1911, US PD, via
+  Forgotten Books of Eden reprint spot-checked vs 1911/1920 scans.
+  File data/christian-odes-of-solomon.txt.
+- Justin Martyr (First Apology 68 chs. + appended imperial epistles,
+  Second Apology 15 chs., Dialogue with Trypho 142 chs. complete as
+  transmitted): Dods & Reith, ANF vol. I (1885), PD via CCEL.
+  Files data/christian-justin-*.txt.
+- Roman Witnesses (selections, each passage complete): Tacitus Annals
+  15.44 Church & Brodribb 1876; Pliny Letters 10.96-97 Melmoth rev.
+  Bosanquet PG #2811; Suetonius Claudius 25.4 / Nero 16.2 Thomson 1796
+  rev. Forester PG #6400. All PD. File
+  data/roman-witnesses-christians.txt.
+- Josephus / Philo: future mega-job, not shelved in this pack.
