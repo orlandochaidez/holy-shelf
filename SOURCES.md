@@ -1279,3 +1279,27 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   Supplement (CCEL) not shelved yet. Plan:
   ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in repo).
   Spanish BAC rights murky — English first.
+
+## Aquinas Batch 4 — Summa Theologica, Tertia Pars (Dec 25, 2026, app.js v230)
+- Summa Theologica, Part III (Tertia Pars), QQ. 1-90 complete with
+  Aquinas's Prologue to the Part (shelf chapter 0): Fathers of the
+  English Dominican Province translation (Benziger Brothers, American
+  edition, 1911-1925), public domain in the USA, via Project Gutenberg
+  eBook #19950 (produced by Sandra K. Perry; corrections and
+  supplementation by David McClamrock). 6,741 rows / ~475k words,
+  549 articles. Files data/catholic-summa-tertia-pars-1..7.txt (split
+  at Question boundaries), book code SUMMA3 on the same `summa` card;
+  card label updated to Batches 1-4. Aquinas died in 1274 leaving the
+  Summa unfinished: this Part ends at Q. 90 (parts of Penance).
+- PG heading defects restored from sequence and noted in file headers:
+  Q.5 Art. 4 bracket reads "[II-II, Q. 5, Art. 4]"; Q.48 Art. 4
+  bracket repeats Art. 3; Q.60 Art. 6 bracket repeats Art. 5; Q.89
+  Art. 5 bracket reads "[III, Q. 86, Art. 5]" (ordinal word followed
+  in each case); Q.50 title has no "(In Six Articles)" line. Article
+  counts validated against each Question's declared count for all 90
+  Questions.
+- BATCHES 1-4 of a planned ~5-6 done: only the Supplement (QQ. 1-99 +
+  appendices, CCEL, compiled from Aquinas's earlier commentary after
+  his death) not shelved yet. Plan:
+  ~/workspace/holy-shelf-src/aquinas/PLAN.md (scratch, not in repo).
+  Spanish BAC rights murky — English first.
