@@ -1389,3 +1389,41 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
 - Books of Jeu not attempted (ritual procedure, filter risk
   per grimoire precedent). Spanish title/blurb stubs only.
   Builders: ~/workspace/holy-shelf-src/gnostic2/ (a-d).
+
+## Ethiopian pack (2026-12-28, v234)
+- New tradition "Ethiopian Orthodox" (ES "Ortodoxo etíope"); Kebra
+  Nagast stays on the Rastafari shelf. 9 works, 12 data files,
+  2,952 rows / ~184k words. Spanish title/blurb stubs for all;
+  meaning-search index stale for these rows until next rebuild.
+- 1-3 Meqabyan complete (36+21+10 chapters, 1,385 verses):
+  Audel Rouhi translation from the Ge'ez (Dec 2026), Open Ethiopian
+  Bible, CC0 1.0; Beta masahft base LIT1819/LIT5840/LIT5839, EMML
+  515 (EMML 652 for 2 Meq 20:1-21:3). Working translation pending
+  independent Ge'ez review; uncertainty markers retained. No PD
+  English existed before; Curtin 2018 and other modern copyrighted
+  translations not used.
+- Ascension of Isaiah complete, 11 chapters: R. H. Charles from the
+  Ethiopic (1900), PD USA. 4 Baruch longer version complete,
+  9 chapters: Kraft & Purintun in the Public Domain CATSS edition
+  (Kraft, 15 Dec 1987), non-commercial use with header included in
+  its entirety (reproduced in data file) — condition noted.
+- Fetha Nagast selections (preface excerpt, I.1 Church, I.2 the
+  81-book canon list, II.44 On Kings complete): own AI-assisted
+  translation from Guidi's Italian (1899, PD). Tzadua/Strauss 1968
+  in copyright, not used.
+- Synaxarium selections: 39 complete days, 3 per month x 13 months,
+  Budge, Book of the Saints of the Ethiopian Church (1928), PD USA;
+  OCR cleaned, errors remain in proper names. Gadla Takla Haymanot
+  selections: Preface + 27 complete chapters of 116, Budge (1906),
+  PD. Gadla Lalibela standalone skipped (Perruchon 1892 French is
+  PD, own translation possible later; Lalibela covered at Sane 12).
+- Ethiopian Anaphoras selections: 5 of 14 (Apostles, Our Lord, Our
+  Lady Mary abridged in Harden with omission notes, Chrysostom,
+  Dioscorus), Harden (1928), PD USA; Basil excluded as Coptic
+  translation. Ethiopic Didascalia selections: 6 of 43 chapters,
+  Harden (1920), PD USA. Book of the Covenant / Sinodos skipped
+  (no clean PD English from Ge'ez / partial only).
+- Inscriptions of King Ezana: Greek Beja + Ge'ez Noba inscriptions,
+  own rendering (AI-assisted, new wording) from published
+  translations (Littmann 1913 PD); no modern translation reproduced;
+  not a fresh translation direct from Greek/Ge'ez.
