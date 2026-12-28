@@ -1352,3 +1352,40 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   section 5 numeral restored (dropped in transcription).
   304 rows / ~39.9k words, no section gaps in any tractate.
   Builder (scratch): ~/workspace/holy-shelf-src/corpus-hermeticum/build.py
+
+## More Gnostic pack (2026-12-28, v233)
+- Irenaeus, Against Heresies, Books I-V complete (1,676 rows /
+  ~220.5k words), Roberts & Rambaut, ANF I (1885), PD, via
+  Wikisource ANF transcription. Hippolytus, Refutation of All
+  Heresies, Books I + IV-X complete as surviving (II-III lost;
+  1,242 rows / ~109.6k words), MacMahon, ANF V (1886), PD.
+  Both hostile sources for the schools they describe.
+- Manichaean Texts (390 rows / ~32.5k words): Fihrist account
+  of Mani, selections, own translation from Fluegel's German
+  (1862, PD); Khuastuanift via Burkitt (1925, PD); Faustus
+  blocks of Contra Faustum complete, Stothert/Newman (1887,
+  PD). Kephalaia (Gardner 1995), Cologne Mani Codex
+  (Cameron & Dewey 1979), Allberry Psalm-Book (1938, URAA-
+  restored in US to 2033), Jackson 1932 (renewed to 2027)
+  in copyright, not used.
+- Mandaean Book of John selections (22/76 tractates, 258 rows
+  / ~18k words), Mead 1924 PD from Lidzbarski 1915; shelf
+  chapters renumbered 1-22, headings keep section numbers.
+  Qolasta selections (18/103 prayers, 243 rows / ~3.8k words),
+  own translation from Lidzbarski, Mandaeische Liturgien
+  (1920, PD) + Mead Song of the Poor. Diwan Abatur and
+  Scroll of Exalted Kingship skipped: only in-copyright
+  translations (Drower 1950, Buckley 1993).
+- Cathar Scriptures (151 rows): Interrogatio Johannis
+  complete, M. R. James 1924 PD; Book of the Two Principles
+  selections, own condensed translation from medieval Latin
+  (Wakefield-Evans in copyright, not used).
+- Valentinus, Basilides & Their Schools (164 rows):
+  fragments via Clement (ANF II, PD), Mead 1900 PD, labelled
+  Irenaeus/Hippolytus system summaries, Ptolemy Letter to
+  Flora (Mead summary-translation), Heracleon selected
+  fragments own paraphrase-translation from PD Greek in
+  Origen. Hostile-source framing marked.
+- Books of Jeu not attempted (ritual procedure, filter risk
+  per grimoire precedent). Spanish title/blurb stubs only.
+  Builders: ~/workspace/holy-shelf-src/gnostic2/ (a-d).
