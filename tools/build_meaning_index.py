@@ -232,7 +232,7 @@ def main():
     vec_parts, vec_enc = write_parts("vec", q.tobytes())
     manifest = {"dim": DIM, "count": len(chunks), "meta": meta_parts,
                 "pca": "data/meaning/pca.b64.txt", "parts": vec_parts,
-                "model": "Xenova/all-MiniLM-L6-v2", "built": "2026-12-22"}
+                "model": "Xenova/all-MiniLM-L6-v2", "built": "2026-12-28"}
     with open(os.path.join(OUT, "manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
     total = meta_enc + pca_enc + vec_enc

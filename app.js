@@ -2769,7 +2769,7 @@ async function runSearch(q, scope){
    Index covers one version per work per language (English + Spanish);
    Talmud/Yerushalmi are excluded, same as keyword search-all. */
 const MEANING_MODEL_MB = 23;      // quantized model download, cached by browser
-const MEANING_INDEX_MB = 13;      // passage index download, cached by browser
+const MEANING_INDEX_MB = 18;      // passage index download, cached by browser
 let meaningState = null;          // {extractor, meta, vec, dim, pcaMean, pcaComp}
 let meaningLoading = null;
 

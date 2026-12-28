@@ -1,17 +1,20 @@
 {
  "dim": 96,
- "count": 90177,
+ "count": 129332,
  "meta": [
   "data/meaning/meta-0.b64.txt",
-  "data/meaning/meta-1.b64.txt"
+  "data/meaning/meta-1.b64.txt",
+  "data/meaning/meta-2.b64.txt"
  ],
  "pca": "data/meaning/pca.b64.txt",
  "parts": [
   "data/meaning/vec-0.b64.txt",
   "data/meaning/vec-1.b64.txt",
   "data/meaning/vec-2.b64.txt",
-  "data/meaning/vec-3.b64.txt"
+  "data/meaning/vec-3.b64.txt",
+  "data/meaning/vec-4.b64.txt",
+  "data/meaning/vec-5.b64.txt"
  ],
  "model": "Xenova/all-MiniLM-L6-v2",
- "built": "2026-12-22"
+ "built": "2026-12-28"
 }
