@@ -1328,3 +1328,27 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
 - SUMMA COMPLETE: all five Parts shelved, 38,053 rows /
   ~2.58M words total. Plan: ~/workspace/holy-shelf-src/aquinas/PLAN.md
   (scratch, not in repo). Spanish BAC rights murky — English first.
+
+## Corpus Hermeticum clean rebuild (2026-12-28, v232)
+- Replaced the dirty Mead OCR import (hermetica-mead-1/2.txt:
+  Google Books boilerplate, prefaces and commentary shelved as
+  verses) with clean primary text under the same `hermetica`
+  work key, retitled "Corpus Hermeticum", book code CORPUS
+  (old HERMES1/HERMES2 deep links renumbered and no longer
+  resolve to the same passages). Old data files left in repo,
+  unreferenced.
+- Text: Corpus Hermeticum I-XIV and XVI-XVIII (XV does not
+  survive; XVII is a fragment) + Asclepius (The Perfect Sermon,
+  sections I-XLI), trans. G.R.S. Mead, Thrice-Greatest Hermes
+  vol. 2 (London: Theosophical Publishing Society, 1906),
+  public domain (Mead d. 1933). Scott 1924 also PD but heavily
+  emended/reordered; Mead primary-only extraction chosen.
+  Transcription via the Gnostic Society Library (gnosis.org):
+  text-only pages for I-XIII, vol. 2 full-text pages for
+  XIV-XVIII and Asclepius with footnotes/page markers stripped.
+- Structure: chapter = tractate (19 = Asclepius), verse =
+  Mead's section number, continuation paragraphs joined into
+  their section; XVII verses are its paragraphs. CH XVI
+  section 5 numeral restored (dropped in transcription).
+  304 rows / ~39.9k words, no section gaps in any tractate.
+  Builder (scratch): ~/workspace/holy-shelf-src/corpus-hermeticum/build.py
