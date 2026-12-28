@@ -1,0 +1,60 @@
+# Arnhem Land Sisters — a public-outline summary of Yolngu traditions of north-east Arnhem Land, in Australia's Northern Territory, centred on the Djanggawul sisters and the Wawalag (Wawilak) sisters.
+# Rights and method: This file is a summary written for the Holy Shelf in its own words from published scholarship and reference works. It reproduces no modern text, song, or translation. Names are given in the spellings most common in public sources; Yolngu spellings vary by language and community.
+# Scope and restriction: Only versions already published for general audiences are outlined here. Yolngu law holds deeper layers of these stories, songs, designs, and ceremonies as restricted by clan, age, gender, and initiation. Those layers are omitted entirely, and nothing here should be read as the full or authoritative account, which belongs to its Yolngu custodians.
+# Sources and colonial flag: Early written records come largely from non-Indigenous anthropologists and missionaries of the twentieth century, notably W. Lloyd Warner's fieldwork of the 1920s and Ronald and Catherine Berndt's work from the 1940s. Their publications made public outlines widely known, but they wrote within colonial institutions, selected what they could record, and sometimes published material whose circulation is now questioned. Later Yolngu-led writing, art, and cultural centres present these traditions on Yolngu terms.
+# Neutrality note: Beliefs are reported as Yolngu custodians and scholars describe them, neither endorsed nor disputed. "Dreaming" is the common English rendering for ancestral creation time and law, though Yolngu terms such as Wangarr carry meanings the English word only partly covers.
+# Format: ARNHEM C:V, C = chapter (theme), V = 0 bracketed chapter title, V >= 1 summary rows in the editor's own words.
+ARNHEM 1:0 [Land, peoples, and what may be told]
+ARNHEM 1:1 [Summary] Arnhem Land is the large peninsula at the north-eastern top of Australia's Northern Territory, bordered by the Arafura Sea and the Gulf of Carpentaria, with a monsoonal climate of wet and dry seasons.
+ARNHEM 1:2 [Summary] Its Aboriginal peoples include the Yolngu of the north-east, whose many related languages and clan estates structure law, kinship, and ceremony across the region.
+ARNHEM 1:3 [Summary] In Yolngu understanding, ancestral beings of the Wangarr, often rendered "Dreaming," travelled the land, shaped its features, and laid down law for people, species, and places.
+ARNHEM 1:4 [Summary] Each clan holds rights and duties for particular estates, stories, songs, and designs, inherited through descent and confirmed through ceremony.
+ARNHEM 1:5 [Summary] Because ownership is specific, no single telling speaks for all Yolngu; the same ancestral journey may be held in different forms by different clans along its path.
+ARNHEM 1:6 [Summary] Public outlines of two sister journeys — the Djanggawul and the Wawalag — have been shared with wider audiences for decades, including through art made for sale.
+ARNHEM 1:7 [Summary] The deeper ceremonial layers behind those outlines remain restricted and are omitted here; this summary stays at the level custodians have allowed into public print and public art.
+ARNHEM 2:0 [The Djanggawul sisters]
+ARNHEM 2:1 [Summary] In the public outline, the Djanggawul are two ancestral sisters who travelled with their brother, arriving from across the sea to the north-east coast of Arnhem Land.
+ARNHEM 2:2 [Summary] Their journey is told as a founding passage: as they moved through the country, they named places, plants, and animals, and established the patterns of life people would follow.
+ARNHEM 2:3 [Summary] The sisters are associated with fertility, birth, and the increase of species, and with the first people of the clans who trace descent and law to their journey.
+ARNHEM 2:4 [Summary] Public versions link them to wells, waterholes, and sacred objects carried on the journey, and to the creation of features along the coast and inland.
+ARNHEM 2:5 [Summary] One well-known public motif is the sisters' digging and the making of water places in a land that then had to sustain human life.
+ARNHEM 2:6 [Summary] The brother's role is told differently across versions; in some public tellings he takes or learns things that had belonged to the sisters, a theme read as an account of how ceremonial knowledge came to be held as it now is.
+ARNHEM 2:7 [Summary] Djanggawul journeys are mapped onto real country: named sites in north-east Arnhem Land mark stages of the travel, and clan estates claim connection through those sites.
+ARNHEM 2:8 [Summary] The sisters appear widely in public bark paintings and carvings from the region, shown in forms approved for outside viewers, while restricted designs are kept from public display.
+ARNHEM 2:9 [Summary] Scholars once treated the Djanggawul cycle mainly as a fertility myth; Yolngu presentations emphasise law, land title, and identity, of which fertility is only one part.
+ARNHEM 3:0 [The Wawalag sisters and Witj]
+ARNHEM 3:1 [Summary] The Wawalag, also spelled Wawilak, are two ancestral sisters of a separate cycle, held especially by clans of the central and eastern parts of the region in public accounts.
+ARNHEM 3:2 [Summary] In the public outline, the elder sister is pregnant and the younger sister accompanies her as they travel through country gathering food.
+ARNHEM 3:3 [Summary] Their journey brings them to a waterhole that belongs to Witj, a great ancestral python, sometimes described in English as a rainbow serpent figure.
+ARNHEM 3:4 [Summary] Signs of the sisters' presence — in public versions, blood entering the water — wake or anger Witj, who rises with rain, flood, and storm.
+ARNHEM 3:5 [Summary] Witj swallows the sisters and, in many public tellings, their children, then later brings them back up; the swallowing and return are the heart of the cycle.
+ARNHEM 3:6 [Summary] The episode is linked in public explanation to the coming of the wet season, to flooding, and to the renewal of life after destruction.
+ARNHEM 3:7 [Summary] It is also linked to law: what happened at the waterhole is held to stand behind rules about places, kin, and proper conduct, whose detailed teaching is restricted.
+ARNHEM 3:8 [Summary] The sisters' songs and dances, in their public forms, are among the best-known ceremonial performances from Arnhem Land, presented at public festivals in approved versions.
+ARNHEM 3:9 [Summary] Paintings of the Wawalag sisters, Witj, and the waterhole are a recognised subject of Arnhem Land bark art, executed in clan-owned designs at a level cleared for sale.
+ARNHEM 3:10 [Summary] As with the Djanggawul, published versions differ by clan and recorder; the outline above is the shared public frame, not any clan's full account.
+ARNHEM 4:0 [Kunapipi, law, and the seasons]
+ARNHEM 4:1 [Summary] Public sources also name Kunapipi, an ancestral mother figure associated with fertility, increase, and the making of people and species across a wide arc of northern Australia.
+ARNHEM 4:2 [Summary] Kunapipi is mentioned here only at that public level: the ceremonies, songs, and teachings connected with her are among the most restricted in the region and are not described in this file.
+ARNHEM 4:3 [Summary] Together, these cycles tie human life to season and country: rain, flood, new growth, and the availability of foods all have ancestral precedents in the sisters' journeys.
+ARNHEM 4:4 [Summary] They also underwrite social order, since clan identity, marriage rules, and obligations to land are traced back to ancestral travel and law-giving.
+ARNHEM 4:5 [Summary] Ceremony in public life — funerals, festivals, and public dance — draws on these cycles in forms custodians judge suitable for mixed audiences.
+ARNHEM 4:6 [Summary] Mission stations from the early twentieth century, and later government settlement policies, pressured Yolngu ceremonial life, yet Yolngu communities maintained law and language to a degree unusual in colonised Australia.
+ARNHEM 4:7 [Summary] From the 1970s, Yolngu-led art centres and land-rights claims carried these traditions into national life on increasingly Yolngu terms, including the successful claim to Aboriginal title over much of Arnhem Land.
+ARNHEM 5:0 [Macassan contact across the sea]
+ARNHEM 5:1 [Summary] Long before British colonisation, Arnhem Land peoples traded with seafarers from Makassar, in what is now Indonesia, who sailed south on the monsoon winds.
+ARNHEM 5:2 [Summary] Macassan crews came chiefly for trepang, or sea cucumber, which they processed on the coast for trade into Chinese markets, working with Aboriginal permission and labour.
+ARNHEM 5:3 [Summary] The contact, regular by at least the eighteenth century and possibly earlier, brought goods such as metal, cloth, rice, and tobacco, and left loanwords in Yolngu and neighbouring languages.
+ARNHEM 5:4 [Summary] It also left traces in art and story: Macassan boats, or praus, appear in rock art and bark painting, and some public narratives remember the visitors and the terms of trade.
+ARNHEM 5:5 [Summary] Relations included negotiation, kinship ties, and at times conflict; Aboriginal owners set conditions for access to shores and waters, a pattern later cited as evidence of pre-colonial diplomacy and trade law.
+ARNHEM 5:6 [Summary] The trade was ended by Australian government licensing and customs policy in the first years of the twentieth century, closing a maritime connection older than the colonial state.
+ARNHEM 5:7 [Summary] Yolngu memory of the Macassan era remains a point of pride and research, and Yolngu delegations have renewed ties with Makassar communities in recent decades.
+ARNHEM 6:0 [Bark painting, sources, and the present]
+ARNHEM 6:1 [Summary] Bark painting — pigment on sheets of eucalyptus bark — is the best-known public art form of Arnhem Land, developed from designs also used in ceremony and on bodies and objects.
+ARNHEM 6:2 [Summary] Public paintings show ancestral beings, clan designs, and species in fine cross-hatched styles that differ between the east and west of Arnhem Land.
+ARNHEM 6:3 [Summary] What may be painted for sale is governed by clan ownership: artists paint their own designs, and restricted imagery is withheld or altered for public works.
+ARNHEM 6:4 [Summary] The twentieth-century art market, encouraged at first by missionaries and anthropologists, became a major Yolngu-controlled income through community art centres from the 1970s onward.
+ARNHEM 6:5 [Summary] The early anthropological record must be read with its colonial flag: Warner, the Berndts, and their contemporaries preserved public outlines that might otherwise be lost to print, but they worked amid missions and administration, and some material they published would not be released the same way today.
+ARNHEM 6:6 [Summary] Contemporary Yolngu writers, artists, and rangers present the sister cycles as living law tied to land management, language revival, and education, not as relics.
+ARNHEM 6:7 [Summary] Visitors encounter the public layer through art centres, festivals, and guided cultural tourism, where custodians decide what is shown and said.
+ARNHEM 6:8 [Summary] This file therefore ends where the public record ends: the Djanggawul and Wawalag sisters as founding travellers, Witj at the waterhole, Kunapipi named but not detailed, and deeper knowledge remaining with its owners.

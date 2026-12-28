@@ -1,0 +1,60 @@
+# Title: Sky Fathers — Baiame, Daramulum, Bunjil, and Altjira (Aboriginal Australian Traditions)
+# Rights / method: Original summary in the compiler's own words of public myths and
+#   public history only. No modern text is copied. No secret, sacred, or restricted
+#   ceremonial detail is included; initiation matters are noted only as restricted.
+# Sources summarized for facts: A. W. Howitt, The Native Tribes of South-East
+#   Australia (1904, public domain); other public-domain colonial ethnography,
+#   flagged as such; modern public museum, university, and community summaries.
+# Neutrality: Traditions are described as custodians and scholars present them,
+#   without endorsement or dismissal. Colonial labels such as "high god" and
+#   "sky father" are reported as historical interpretations, not adopted as fact.
+# Format: Rows are `CODE C:V text`. V=0 is a bracketed chapter title. V>=1 rows are
+#   [Summary] entries. Chapter = theme, verse = one summarized point.
+SKYFATHERS 1:0 [Chapter 1 — The Colonial Label and Its Problems]
+SKYFATHERS 1:1 [Summary] Nineteenth- and early twentieth-century European writers often described certain Aboriginal ancestral beings as sky fathers or high gods, comparing them to a single creator god in monotheistic religions.
+SKYFATHERS 1:2 [Summary] Modern scholars and many custodians caution that this label flattens diverse traditions: the beings differ by language group, country, and law, and none maps neatly onto European theology.
+SKYFATHERS 1:3 [Summary] Missionaries sometimes presented these beings as evidence of an original monotheism, and some Aboriginal people in turn adopted or adapted Christian language; disentangling pre-contact tradition from contact-era change is a standing scholarly problem.
+SKYFATHERS 1:4 [Summary] Public accounts agree that ancestral beings in many regions created landforms, species, languages, and law during the creative era, then withdrew to the sky, the earth, or particular places, remaining present in country.
+SKYFATHERS 1:5 [Summary] Knowledge of some of these beings was, and in places remains, restricted by initiation, age, or gender; this file uses only material already published for general audiences.
+SKYFATHERS 2:0 [Chapter 2 — Baiame of the South-East]
+SKYFATHERS 2:1 [Summary] Baiame, also spelled Baayami, Byamee, and other ways, is an ancestral creator figure in the public traditions of Wiradjuri, Gamilaraay (Kamilaroi), and neighbouring peoples of what is now New South Wales.
+SKYFATHERS 2:2 [Summary] Public stories describe Baiame as a powerful old man or sky being who made the land, rivers, animals, and people, gave law and language, and then withdrew to the sky.
+SKYFATHERS 2:3 [Summary] In some published versions Baiame is associated with a wife or wives, children, and a camp in the sky; details vary by narrator and community, and no single version is authoritative for all.
+SKYFATHERS 2:4 [Summary] Baiame is publicly linked with carved trees, initiation grounds, and moral law in parts of the south-east, though ceremonial specifics are restricted and omitted here.
+SKYFATHERS 2:5 [Summary] Colonial writers from the 1840s onward recorded Baiame traditions second-hand and often through interpreters; their accounts mix observation, translation problems, and theological speculation.
+SKYFATHERS 2:6 [Summary] Some missionaries equated Baiame with the Christian God in translation and preaching, a choice later criticised for distorting both traditions, though it also left Baiame's name widely known in the region.
+SKYFATHERS 2:7 [Summary] Contemporary Wiradjuri and Gamilaraay writers and artists retell Baiame stories publicly on their own terms, as part of language and cultural revival.
+SKYFATHERS 3:0 [Chapter 3 — Daramulum and Initiation Law]
+SKYFATHERS 3:1 [Summary] Daramulum, also spelled Daramulun and Daramoolan, is an ancestral being publicly associated with initiation and law among Wiradjuri and neighbouring south-eastern peoples.
+SKYFATHERS 3:2 [Summary] Published accounts commonly describe Daramulum as a son, messenger, or representative of Baiame who instituted initiation ceremonies and oversees moral conduct.
+SKYFATHERS 3:3 [Summary] Early ethnographers recorded that Daramulum's name and associated rites were restricted knowledge, revealed to initiates; public writing about him therefore rests on partial, sometimes unauthorised, disclosures.
+SKYFATHERS 3:4 [Summary] The anthropologist A. W. Howitt discussed Daramulum and related beings in The Native Tribes of South-East Australia (1904), a public-domain work based on decades of correspondence with settlers and Aboriginal informants.
+SKYFATHERS 3:5 [Summary] Howitt's book remains a major source for south-eastern traditions and simultaneously a colonial document: its categories, translations, and access to restricted matters require critical reading.
+SKYFATHERS 3:6 [Summary] Modern custodians decide what of this heritage is taught publicly; revival of language and ceremony in the south-east proceeds under community authority, not from old books alone.
+SKYFATHERS 4:0 [Chapter 4 — Bunjil the Eagle Ancestor]
+SKYFATHERS 4:1 [Summary] Bunjil is a creator ancestor of Kulin peoples, including Wurundjeri and Boonwurrung, in what is now Victoria, publicly represented as a wedge-tailed eagle.
+SKYFATHERS 4:2 [Summary] Public Kulin accounts describe Bunjil creating land, water, animals, and people, giving law, and then ascending into the sky, where he is associated with the star Altair in some published versions.
+SKYFATHERS 4:3 [Summary] Bunjil's brother or counterpart in published stories is often Pallian the bat, and other animal ancestors play supporting roles; versions differ between tellers.
+SKYFATHERS 4:4 [Summary] Colonial recorders such as William Thomas, a Protector of Aborigines in the 1840s, wrote down Bunjil traditions through the lens of their own religious expectations, and their manuscripts are read critically today.
+SKYFATHERS 4:5 [Summary] Bunjil's name is now widely used in public life in Melbourne and Victoria — in place names, organisations, and welcome-to-country contexts — with Kulin custodians guiding appropriate use.
+SKYFATHERS 4:6 [Summary] As with Baiame, calling Bunjil simply a sky god understates his identity as an eagle ancestor bound to specific country, kin, and law.
+SKYFATHERS 5:0 [Chapter 5 — Altjira: A Famous Misconception]
+SKYFATHERS 5:1 [Summary] In central Australia, early missionaries and the anthropologists Baldwin Spencer and Francis Gillen reported a supreme sky being called Altjira among Arrernte (Aranda) people.
+SKYFATHERS 5:2 [Summary] Later linguistic and ethnographic work showed the claim was largely a misunderstanding: the Arrernte word altyerre relates to the creative era and ancestral dreaming, not to a single sky god.
+SKYFATHERS 5:3 [Summary] Missionaries at Hermannsburg and elsewhere had used Altjira as a translation for God, which then fed back into ethnographic reports as if it were a traditional high god.
+SKYFATHERS 5:4 [Summary] Spencer, an influential and controversial figure, published confident generalisations about Aboriginal religion that later scholars revised or rejected, even while his field records remain historically important.
+SKYFATHERS 5:5 [Summary] The Altjira case is now taught as a cautionary example of how translation, mission influence, and European expectations can manufacture a sky father where custodians described something else.
+SKYFATHERS 5:6 [Summary] Arrernte custodians today present altyerre in their own terms, centred on ancestral creation, law, and country, and public summaries follow their lead.
+SKYFATHERS 6:0 [Chapter 6 — The High Gods Debate]
+SKYFATHERS 6:1 [Summary] The Scottish writer Andrew Lang argued in the 1890s and 1900s that Aboriginal sky beings proved an early, pure monotheism that later degenerated, a theory shaped by Victorian debates about religion's origins.
+SKYFATHERS 6:2 [Summary] Lang relied on missionary and settler reports rather than fieldwork, and selected examples that fit his argument; anthropologists who worked in Australia, including Howitt and Spencer, disputed his conclusions in different ways.
+SKYFATHERS 6:3 [Summary] The debate influenced European philosophy and theology far beyond Australia, even though its evidence base was thin and filtered through colonial intermediaries.
+SKYFATHERS 6:4 [Summary] Twentieth-century anthropology largely abandoned the search for a universal high god in Aboriginal traditions, focusing instead on local law, kinship, totemic relations, and country.
+SKYFATHERS 6:5 [Summary] Historians now treat the high gods debate mainly as intellectual history: evidence about European ideas, and only secondarily about Aboriginal traditions themselves.
+SKYFATHERS 6:6 [Summary] A balanced modern summary is that some ancestral beings are senior creators associated with the sky, within systems that also include many other ancestors, spirits, and laws — neither simple monotheism nor its absence.
+SKYFATHERS 7:0 [Chapter 7 — Reading These Traditions Today]
+SKYFATHERS 7:1 [Summary] Each being in this file belongs to particular peoples and country: Baiame and Daramulum to the south-east interior, Bunjil to Kulin country, and altyerre to Arrernte and neighbouring central Australian traditions.
+SKYFATHERS 7:2 [Summary] Public-domain sources such as Howitt (1904) may be quoted legally, but legality is not the same as cultural permission; custodians ask that restricted material in old books not be republished casually.
+SKYFATHERS 7:3 [Summary] Language revival, native title, and community publishing since the late twentieth century have returned authority over these stories increasingly to custodians.
+SKYFATHERS 7:4 [Summary] Readers should expect variation: oral traditions legitimately differ between families and places, and a printed version is one telling, not a scripture.
+SKYFATHERS 7:5 [Summary] Treated with that care, Baiame, Daramulum, and Bunjil remain living ancestral figures in public culture, while the Altjira episode stands as a warning against forcing Aboriginal traditions into imported categories.

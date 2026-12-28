@@ -1,0 +1,65 @@
+# Title: Wandjina — Rain Ancestors of the Kimberley (Aboriginal Australian Traditions)
+# Rights / method: Original summary in the compiler's own words of public myths and
+#   public history only. No modern text is copied. No secret, sacred, or restricted
+#   ceremonial detail is included. Where custodians keep knowledge restricted, this
+#   file notes the boundary and stops.
+# Sources summarized for facts: public museum, university, and heritage summaries of
+#   Kimberley rock art; published work by and with Worrorra, Ngarinyin (Ngardi), and
+#   Wunambal Gaambera custodians; public-domain early records by George Grey (1841)
+#   and later ethnographers, flagged as colonial sources where used.
+# Neutrality: Traditions are described as their custodians and scholars present them,
+#   without endorsement or dismissal. Spellings vary between language groups and
+#   sources; common public spellings are used and variants noted.
+# Format: Rows are `CODE C:V text`. V=0 is a bracketed chapter title. V>=1 rows are
+#   [Summary] entries. Chapter = theme, verse = one summarized point.
+WANDJINA 1:0 [Chapter 1 — Who the Wandjina Are]
+WANDJINA 1:1 [Summary] In the Kimberley region of north-western Australia, Wandjina are ancestral beings associated with rain, clouds, and the wet season, central to the traditions of Worrorra, Ngarinyin, and Wunambal Gaambera peoples.
+WANDJINA 1:2 [Summary] The name is also spelled Wanjina, Wondjina, and Wandjina in different sources; custodians of each language group use their own forms, and no single spelling covers all groups.
+WANDJINA 1:3 [Summary] In public accounts, Wandjina are creator ancestors who shaped country during Lalai, the creative era often translated in English as the Dreaming, then left their images and presence in rock shelters and water places.
+WANDJINA 1:4 [Summary] Wandjina are commonly described as tall, pale figures with large dark eyes, a nose, and no mouth, surrounded by a halo or headdress that public explanations link to clouds and rain.
+WANDJINA 1:5 [Summary] Public explanations of the missing mouth vary; a frequently repeated one says the Wandjina have no need to speak or eat, while custodians note that fuller meanings belong to initiated knowledge and are not for general publication.
+WANDJINA 1:6 [Summary] Wandjina are tied to specific places — particular gorges, pools, and rock shelters — and particular families hold custodial responsibility for particular Wandjina sites.
+WANDJINA 1:7 [Summary] Rainmaking, seasonal renewal, and care for country are publicly associated with Wandjina; the details of ceremony are restricted and are not described here.
+WANDJINA 2:0 [Chapter 2 — Lalai and the Making of Country]
+WANDJINA 2:1 [Summary] Lalai is the Worrorra term often used in public writing for the ancestral creative time; related concepts exist across Aboriginal Australia under different names, such as Tjukurrpa in central desert languages.
+WANDJINA 2:2 [Summary] The English word Dreaming, coined by early anthropologists, is an imperfect translation; custodians and scholars stress it refers to ancestral law, creation, and continuing presence, not to dreams in sleep.
+WANDJINA 2:3 [Summary] In public Lalai accounts, ancestral beings travelled across a formless land, creating rivers, ranges, waterholes, plants, animals, and human groups, and laying down law for how people should live.
+WANDJINA 2:4 [Summary] Wandjina are among the most prominent Lalai beings of the north-west Kimberley, associated especially with the monsoonal rains that fill rivers and renew food resources each wet season.
+WANDJINA 2:5 [Summary] After their creative work, public accounts say, Wandjina entered the earth or the rock at particular places, where their painted images remain as a continuing presence rather than mere pictures.
+WANDJINA 2:6 [Summary] Because the images embody ancestral presence, custodians treat Wandjina sites as living places under law, not as abandoned art galleries.
+WANDJINA 2:7 [Summary] Public teaching links Wandjina to respect for water, seasonal restraint, and obligations to kin and country; deeper instruction is given through proper custodial channels.
+WANDJINA 3:0 [Chapter 3 — The Rock Paintings]
+WANDJINA 3:1 [Summary] Wandjina paintings occur in sandstone shelters across the north-west Kimberley, often large — sometimes several metres tall — painted in white, red, yellow, and black ochres and charcoal.
+WANDJINA 3:2 [Summary] Typical public descriptions note the white face and body, dark oval eyes, a simple nose line, radiating lines or dots around the head, and sometimes chest markings, small companion figures, snakes, or other animals.
+WANDJINA 3:3 [Summary] The radiating headdress is publicly explained as cloud and lightning imagery; lines and dots are also said to represent rain falling.
+WANDJINA 3:4 [Summary] Some shelters hold a single Wandjina, others groups of figures; compositions differ by site and custodial tradition.
+WANDJINA 3:5 [Summary] Dating rock paintings is difficult; researchers generally place the Wandjina painting tradition within roughly the last few thousand years, with repainting continuing into the present, and exact ages for individual images remain debated.
+WANDJINA 3:6 [Summary] Pigments were prepared from local ochres and other materials; public studies of paint composition help archaeologists understand sequences of repainting at a site.
+WANDJINA 3:7 [Summary] Wandjina imagery appears in contemporary Kimberley Aboriginal art, with custodians controlling how the figures may be depicted and reproduced; unauthorised commercial use has drawn public objections from custodians.
+WANDJINA 4:0 [Chapter 4 — Repainting and Custodianship]
+WANDJINA 4:1 [Summary] Custodians repaint Wandjina images as an act of care and renewal, refreshing the ancestor's presence and, in public accounts, encouraging the coming of rain.
+WANDJINA 4:2 [Summary] Repainting is done by people with the right custodial authority for that site, following proper protocols; it is not open to visitors or the general public.
+WANDJINA 4:3 [Summary] Because repainting renews the image, a Wandjina painting may be both ancient in origin and freshly painted in its visible layer.
+WANDJINA 4:4 [Summary] Heritage agencies and researchers now generally work with Traditional Owners on recording and protecting sites, though earlier collecting and recording often occurred without consent.
+WANDJINA 4:5 [Summary] Many Wandjina sites are protected under Western Australian heritage law and are not open for public visitation; guided visits occur only where custodians choose to offer them.
+WANDJINA 4:6 [Summary] Custodians have publicly asked that images of Wandjina be treated respectfully and that restricted knowledge not be sought or published.
+WANDJINA 4:7 [Summary] Tourism and media interest since the late twentieth century has brought income to some communities and also pressure on sites, a tension custodians discuss openly in public forums.
+WANDJINA 5:0 [Chapter 5 — First Colonial Records, Flagged]
+WANDJINA 5:1 [Summary] The explorer George Grey published drawings and descriptions of large painted figures in the Kimberley in 1841, among the earliest colonial records of Wandjina imagery.
+WANDJINA 5:2 [Summary] Grey and other colonial writers interpreted the figures through European religious categories, sometimes comparing them to saints or halos; these comparisons reflect the writers' backgrounds, not custodial teaching.
+WANDJINA 5:3 [Summary] Later ethnographers, missionaries, and art historians recorded varying names, stories, and explanations, sometimes from limited or second-hand information, so early accounts must be read critically.
+WANDJINA 5:4 [Summary] Colonial pastoral expansion, missions, and government policies disrupted Kimberley communities from the late nineteenth century, even as custodians maintained law and site care under difficult conditions.
+WANDJINA 5:5 [Summary] From the later twentieth century, Aboriginal-led cultural organisations, native title determinations, and Indigenous ranger programs have strengthened custodial control over Wandjina country and heritage.
+WANDJINA 5:6 [Summary] Modern scholarship increasingly cites custodians as authorities on meaning, treating colonial texts as historical documents about contact as much as sources on tradition.
+WANDJINA 6:0 [Chapter 6 — Wandjina and Gwion Gwion: A Distinction]
+WANDJINA 6:1 [Summary] The Kimberley also holds an older, visually distinct painting tradition of elegant human figures with tassels and ornaments, called Gwion Gwion by custodians and formerly labelled Bradshaw figures after pastoralist Joseph Bradshaw, who publicised them in 1891.
+WANDJINA 6:2 [Summary] Custodians and researchers generally regard Gwion Gwion paintings as much older than Wandjina paintings, with some studies suggesting ages well over ten thousand years, though dating remains debated.
+WANDJINA 6:3 [Summary] The two traditions differ in style, subject, and custodial protocols; conflating them, or treating one as a simple continuation of the other, misrepresents both.
+WANDJINA 6:4 [Summary] Popular speculation linking Kimberley paintings to ancient visitors from overseas is not supported by archaeological evidence and is rejected by custodians and mainstream researchers.
+WANDJINA 6:5 [Summary] Both traditions are part of a long Aboriginal occupation of the Kimberley extending back tens of thousands of years, among the oldest continuous cultural landscapes in the world.
+WANDJINA 7:0 [Chapter 7 — Wandjina in Public Life Today]
+WANDJINA 7:1 [Summary] Wandjina imagery has appeared, with custodial involvement in some cases, in public art, festivals, and regional emblems of the Kimberley.
+WANDJINA 7:2 [Summary] Debates continue over reproduction of Wandjina images in advertising, merchandise, and media, with custodians asserting cultural and intellectual property rights beyond copyright law.
+WANDJINA 7:3 [Summary] Climate pressures — hotter dry seasons, intense rainfall, fire, and erosion — are publicly discussed by rangers and scientists as threats to rock shelters and the country Wandjina govern.
+WANDJINA 7:4 [Summary] School and museum programs developed with custodians teach the public version of Wandjina stories: rain ancestors, care for water and country, and respect for restricted boundaries.
+WANDJINA 7:5 [Summary] For Worrorra, Ngarinyin, and Wunambal Gaambera people, Wandjina are not folklore of a vanished past but living ancestors under continuing law, a point custodians make in their own public statements.

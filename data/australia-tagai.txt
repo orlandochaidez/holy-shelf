@@ -1,0 +1,61 @@
+# Tagai and the Torres Strait — a public-outline summary of Torres Strait Islander traditions from the islands between northern Australia and Papua New Guinea, centred on the star hero Tagai.
+# Rights and method: This file is a summary written for the Holy Shelf in its own words from published scholarship and reference works. It reproduces no modern text, song, or translation. Spellings follow common public usage and vary between island languages.
+# Scope and restriction: Only versions already published for general audiences are outlined here. Torres Strait Islander communities hold deeper ceremonial, clan, and family knowledge as restricted; those layers are omitted entirely, and nothing here should be read as the full or authoritative account, which belongs to its Islander custodians.
+# Distinct peoples: Torres Strait Islanders are a distinct Indigenous people of Australia, Melanesian in heritage and culture, separate from Aboriginal peoples of the mainland. Their languages, seafaring life, and traditions are their own, with close historical ties to the peoples of southern Papua New Guinea.
+# Sources and colonial flag: The largest early written record is the Cambridge Anthropological Expedition to the Torres Straits of 1898-99, led by A. C. Haddon, whose published reports are now public domain. They preserved much that colonisation was disrupting, but they were made within a colonial order, through interpreters, and sometimes recorded material whose circulation is now questioned. Later Islander-led writing, art, and cultural institutions present these traditions on Islander terms.
+# Neutrality note: Beliefs are reported as Islander custodians and scholars describe them, neither endorsed nor disputed.
+# Format: TAGAI C:V, C = chapter (theme), V = 0 bracketed chapter title, V >= 1 summary rows in the editor's own words.
+TAGAI 1:0 [A sea country of distinct peoples]
+TAGAI 1:1 [Summary] The Torres Strait is the shallow sea passage between Cape York, at Australia's north-eastern tip, and the south coast of Papua New Guinea, scattered with islands, reefs, and sand cays.
+TAGAI 1:2 [Summary] Its Indigenous peoples, Torres Strait Islanders, are seafarers whose gardens, villages, trade, and ceremony are organised around island estates and the surrounding sea.
+TAGAI 1:3 [Summary] Island groups differ in language and custom: the eastern islands speak Meriam Mir, the western and central islands speak Kala Lagaw Ya and related varieties, with Yumplatok, or Torres Strait Creole, widely used today.
+TAGAI 1:4 [Summary] Before colonisation, large outrigger canoes carried trade in shells, food, and crafted goods between islands and to both mainlands, along routes governed by kinship and law.
+TAGAI 1:5 [Summary] Ancestral heroes, often called culture heroes in English, are held to have travelled the strait, shaped islands and reefs, and laid down law, custom, and the patterns of sea life.
+TAGAI 1:6 [Summary] Each island and clan holds its own heroes and versions; a figure famous on one island may be minor or unknown on another, and no single telling speaks for the whole strait.
+TAGAI 1:7 [Summary] Christianity, brought by missionaries from 1871, became central to Islander life and now sits alongside older traditions in ways communities themselves negotiate.
+TAGAI 1:8 [Summary] This summary follows the public outlines of Tagai, the Zugub, Malu and Bomai, and Kodal, and notes where the record is a colonial one.
+TAGAI 2:0 [Tagai, the star hero]
+TAGAI 2:1 [Summary] Tagai is the great hero of the eastern islands, especially of the Meriam people of Mer (Murray Island) and its neighbours, and his figure is set in the stars.
+TAGAI 2:2 [Summary] In the public outline, Tagai was a man of the sea whose crew, in some tellings, drank the water he had stored for the voyage, or otherwise broke his instructions, while he slept or was ashore.
+TAGAI 2:3 [Summary] Finding the water gone and the voyage ruined, Tagai in anger cast his crew into the sea, or in other versions the crew were scattered by his action, and they became stars or sea creatures.
+TAGAI 2:4 [Summary] Tagai himself then took his place in the sky, where his outstretched figure forms one of the largest constellations recognised in the strait.
+TAGAI 2:5 [Summary] Public star charts identify his body with the stars of Scorpius and his hands with star groups to either side, one hand marked by the Southern Cross in Meriam teaching; exact identifications vary by telling and recorder.
+TAGAI 2:6 [Summary] The scattered crew are likewise remembered in star groups and in creatures of the reef, so that the story maps both sky and sea at once.
+TAGAI 2:7 [Summary] Tagai's rising, height, and setting through the year mark seasons for gardening, fishing, and voyaging, making the constellation a working calendar as well as a story.
+TAGAI 2:8 [Summary] The tale is also a teaching about provision and trust at sea: stored water, obedience to the captain, and the consequences of taking what the whole crew depends on.
+TAGAI 2:9 [Summary] Tagai appears in Islander art, dance, and public emblems, including the Torres Strait Islander flag's headdress motif associated with the region's heroes, as a sign of identity.
+TAGAI 3:0 [The Zugub]
+TAGAI 3:1 [Summary] The Zugub are ancestral spirit beings of Torres Strait tradition, remembered especially in the eastern islands, who are associated with particular places and with the stars.
+TAGAI 3:2 [Summary] In public accounts, the Zugub were once people or heroes whose power remained after death, and whose presence could help or harm the living depending on conduct and respect.
+TAGAI 3:3 [Summary] Certain star groups are identified with Zugub, so that their seasonal appearance is watched as a sign for weather, sea conditions, and the timing of activities.
+TAGAI 3:4 [Summary] Offerings, avoidance, and proper behaviour at Zugub places are described in early records at a general level; the detailed ceremonial knowledge behind them is restricted and omitted here.
+TAGAI 3:5 [Summary] Colonial-era writers often translated Zugub simply as "spirits" or "ghosts," flattening a category that in Islander understanding ties ancestry, place, power, and sky together.
+TAGAI 3:6 [Summary] Some Zugub are named heroes in their own right, with journeys and deeds attached to islands and reefs, while others are known mainly through their places and stars.
+TAGAI 3:7 [Summary] Islander presentations today treat Zugub knowledge as cultural heritage held by families and communities, shared publicly only in the forms custodians approve.
+TAGAI 4:0 [Malu and Bomai]
+TAGAI 4:1 [Summary] Malu is the great ancestral being of Mer and the eastern islands, remembered in public accounts in the form of an octopus, whose tentacles are said to reach across the strait.
+TAGAI 4:2 [Summary] The image is read as a map of connection: Malu's reach stands for the web of kinship, trade, and obligation binding the islands together.
+TAGAI 4:3 [Summary] Bomai is Malu's son or successor in the public outline, a hero who travelled, established customs, and is associated with the ceremonial order that bore their names.
+TAGAI 4:4 [Summary] The Malu-Bomai ceremonial tradition, centred on Mer, was among the most important in the eastern strait before missionaries suppressed it in the late nineteenth century.
+TAGAI 4:5 [Summary] Its great masks and regalia, some now held in overseas museums, were made to embody ancestral presence in performance; the detailed rites are restricted and are not described here.
+TAGAI 4:6 [Summary] Early researchers recorded public fragments of Malu and Bomai stories as the tradition was being dismantled under mission and colonial pressure, a loss Islander communities still reckon with.
+TAGAI 4:7 [Summary] In recent decades, Islander artists and cultural workers have revived Malu imagery in printmaking, dance, and public art, on terms set by custodians.
+TAGAI 4:8 [Summary] The famous land-rights case brought by Eddie Mabo, a Meriam man, was decided by Australia's High Court in 1992 and recognised native title in Australian law, with Meriam law and custom at its centre.
+TAGAI 5:0 [Kodal and other heroes]
+TAGAI 5:1 [Summary] Kodal is a crocodile hero of Torres Strait tradition, remembered in public accounts especially in the western and central islands.
+TAGAI 5:2 [Summary] In outline, Kodal is an ancestral being in crocodile form whose journeys and actions shaped places and set precedents for law and conduct.
+TAGAI 5:3 [Summary] Crocodiles are real dangers in strait waters, and Kodal stories carry practical as well as ancestral teaching about where to swim, hunt, and travel.
+TAGAI 5:4 [Summary] Like other heroes, Kodal belongs to particular islands and clans; versions differ, and the detailed songs and ceremonies attached to him are restricted and omitted here.
+TAGAI 5:5 [Summary] Other named heroes in the public record include figures associated with dugong, turtle, shark, and cassowary, each tying a species, a place, and a body of law together.
+TAGAI 5:6 [Summary] Hero journeys explain the strait's geography: a reef, a passage, or a stand of trees is where a hero acted, and the story is the title deed and the map at once.
+TAGAI 6:0 [Sea and sky calendar, Haddon, and the present]
+TAGAI 6:1 [Summary] Torres Strait life runs on a sea-and-sky calendar: monsoon winds, tides, currents, and the seasonal appearance of stars govern gardening, fishing, turtle and dugong hunting, and voyaging.
+TAGAI 6:2 [Summary] Star lore such as Tagai's and the Zugub groups works with wind and tide knowledge, so that astronomy in the strait is practical seamanship as much as story.
+TAGAI 6:3 [Summary] The Cambridge Anthropological Expedition of 1898-99, led by Alfred Cort Haddon, spent months in the strait recording language, custom, art, and story, and filming and photographing Islander life.
+TAGAI 6:4 [Summary] Its multi-volume reports, now public domain, remain a major source for the public outlines in this file, including early accounts of Tagai, Malu, and the Zugub.
+TAGAI 6:5 [Summary] Those reports carry a colonial flag: the expedition worked under British and Queensland rule, through interpreters, at a moment when missions and administration were suppressing the very ceremonies it recorded.
+TAGAI 6:6 [Summary] Objects, recordings, and human remains taken in that era are now subjects of repatriation and access negotiations led by Islander communities and museums.
+TAGAI 6:7 [Summary] Twentieth-century Islander history includes pearl-shell diving labour, wartime service, movement to mainland cities, and long campaigns for recognition as a distinct people with their own flag, adopted in 1992.
+TAGAI 6:8 [Summary] Today the Gab Titui Cultural Centre on Thursday Island and community art centres present Torres Strait traditions publicly, with custodians deciding what is shown and said.
+TAGAI 6:9 [Summary] Climate change and sea-level rise threaten low islands and the places hero stories name, making cultural recording and land care urgent Islander priorities.
+TAGAI 6:10 [Summary] This file ends where the public record ends: Tagai in the stars, the Zugub watching over places, Malu's reach across the strait, Kodal in the waters, and deeper knowledge remaining with its owners.
