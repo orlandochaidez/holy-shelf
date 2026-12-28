@@ -1506,3 +1506,6 @@ Wovoka (Mooney 1896 PD flagged), Handsome Lake Code
 California tribes (Chumash/Maidu/Miwok/Pomo/Modoc), Peyote &
 Native American Church: original Holy Shelf summaries (2026,
 AI-assisted) of public teaching and history. Spanish stubs only.
+
+## Pacific / Polynesian pack (2026-12-28, v242)
+8 works, original Holy Shelf summaries (AI-assisted) of public myths/history; no restricted ceremonial detail; colonial sources flagged in file headers: Kumulipo (Liliʻuokalani 1897 PD translation history; Beckwith 1951 noted, not reproduced), Pele & gods of Hawaiʻi, Tagaloa Samoa/Tonga, Māori Rangi/Papa/Māui, Taʻaroa Tahiti, Rapa Nui moai/rongorongo, John Frum Vanuatu, Melanesia ancestors/exchange. Spanish stubs only.
