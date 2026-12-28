@@ -1,0 +1,86 @@
+# Ifa and the Odu — the sixteen principal signs and the stories they carry (selections).
+# A Holy Shelf summary and retelling in new, plain English words. Ifa is the Yoruba system of
+# divination and the vast oral corpus that goes with it, presided over by Orunmila, in Cuba
+# Orula. Its verses, ese, its proverbs, owe, and its stories, pataki, are memorised by
+# babalawos, fathers of the secret, over years of training. UNESCO proclaimed the Ifa divination
+# system a Masterpiece of the Oral and Intangible Heritage of Humanity in 2005 and inscribed it
+# in 2008.
+# Rights and limits, stated plainly: no public-domain English translation of a body of ese Ifa
+# was found for this pack, and none is invented here. The standard English collections, William
+# Bascom's Ifa Divination (1969) and Wande Abimbola's Sixteen Great Poems of Ifa (1975) and Ifa:
+# An Exposition of Ifa Literary Corpus (1976), and the Cuban collections of Lydia Cabrera, are
+# in copyright and are not reproduced, paraphrased verse by verse, or mined for their wording.
+# What is lawful and is given here is: the names of the sixteen principal odu, which are facts;
+# early public-domain accounts of the system by A. B. Ellis (1894) and R. E. Dennett, Nigerian
+# Studies (1910), retold in new words; one story Dennett summarised from an earlier Yoruba
+# source, the breaking of the calabash of Ife; and a Holy Shelf history of Ifa in Cuba in its
+# own words.
+# Skipped, and why: E. M. Lijadu's Ifa (1898, in Yoruba, with a preface by Bishop Charles
+# Phillips) is the first printed collection of Ifa stories and is old enough to be public
+# domain, but no accessible copy could be read and translated reliably for this pack, so no
+# verse is quoted from it at second hand. A future pack that works from Lijadu's Yoruba text
+# directly would be the honest way to shelve actual ese.
+# Scope: history, structure and story only. This file gives no divination procedure, no casting
+# method, no interpretation of signs for a querent, and no prescriptions. The glosses in chapter
+# 2 are Dennett's 1910 seasonal readings, labelled as his, not meanings to divine by. Order of
+# the sixteen varies by region and lineage; the order used here is the southwestern one Dennett
+# printed from his babalawo informant, and the variation is noted.
+# Format: IFAODU C:V, C = section, V = 0 bracketed heading, V >= 1 one sentence or short passage
+# per row. Bracketed rows are editorial notes.
+IFAODU 1:0 [What the Odu Ifa is]
+IFAODU 1:1 Ifa is at once an orisha, Orunmila, witness of destiny and keeper of wisdom; a priesthood, the babalawos; and a library carried in memory. In Cuba the orisha is Orula, and his priests work alongside, and sometimes in tension with, the priests and priestesses of the orishas.
+IFAODU 1:2 The corpus is organised in odu, signs or chapters. There are 256 odu: sixteen principal odu, each doubled, and 240 combinations of two different principal signs. Each odu carries many verses, and each verse typically joins a proverb-like opening, a story of a named person or orisha who once faced a situation, and the outcome that followed.
+IFAODU 1:3 Dennett, quoting Bishop Johnson's early account, reports the scale as it was stated to him: behind each of the sixteen principal odu stand sixteen more, making 256, and tradition multiplies further still; and each odu was said to have a great number of traditional stories, each called a road, connected with it. The exact counts are conventional numbers, but the point they make is real: no babalawo carries a pamphlet. He carries a corpus.
+IFAODU 1:4 Because the corpus is oral, a verse is not a fixed text with one correct wording. Babalawos learn the verses of their lineage, recite them in Yoruba or, in Cuba, in Lucumi, and explain them in the language of the person who has come. Two houses may tell the same road with different details and both be faithful.
+IFAODU 1:5 That is also why this pack does not print verses. The ese belong to the lineages that memorised them and to the modern editors who collected them under copyright. What can be shelved freely is the shape of the system, its early printed witnesses, and its Cuban history, and that is what follows.
+IFAODU 1:6 [Note: Diloggun, divination with cowrie shells by priests and priestesses of the orishas, is a related but distinct system with its own signs and stories. It is named here so the two are not confused; its verses are likewise not reproduced.]
+IFAODU 2:0 [The sixteen principal odu — names, and Dennett's glosses]
+IFAODU 2:1 [Note: Names only, in the order Dennett printed in 1910 from the babalawo Oliyitan, checked with him again three months later and found unchanged. Ellis's coastal list of 1894 differs in several names and in order, and modern lists differ again by region; Bascom found the names standard across Yorubaland, Cuba and Brazil but the order variable. Meji means two, a pair: these are the odu whose two halves match. The glosses are Dennett's seasonal interpretation, his own theory, not divinatory meanings.]
+IFAODU 2:2 1. Eji Ogbe — the first and senior odu in every list Ellis, Dennett and their informants give; Dennett's gloss for its doubled form is the one that succours.
+IFAODU 2:3 2. Oyeku Meji — second in Dennett's list; his gloss is the one that heralds.
+IFAODU 2:4 3. Iwori Meji — third; Dennett's gloss is the one that sets, as the sun sets.
+IFAODU 2:5 4. Odi Meji — fourth. Ellis's coastal list gives this sign a different name and place, an early sign that order and naming were never uniform.
+IFAODU 2:6 5. Irosun Meji — fifth; Dennett reads the name as filtration, water passing through.
+IFAODU 2:7 6. Owonrin Meji — sixth; Dennett reads it as that which drizzles. In Cuba this odu is widely known as Ojuani.
+IFAODU 2:8 7. Obara Meji — seventh; Dennett reads it as that which bears the oil seed.
+IFAODU 2:9 8. Okanran Meji — eighth; Dennett reads it as the dry bed of a river.
+IFAODU 2:10 9. Ogunda Meji — ninth; Dennett reads it as that which pounds and creates.
+IFAODU 2:11 10. Osa Meji — tenth; Dennett reads it as that which dries and evaporates.
+IFAODU 2:12 11. Ika Meji — eleventh; Dennett reads it as he who reaps, the harvest.
+IFAODU 2:13 12. Oturupon Meji — twelfth; Dennett reads it as he who gathers.
+IFAODU 2:14 13. Otura Meji — thirteenth; Dennett groups it with the three that follow as a season of ease and fruitfulness.
+IFAODU 2:15 14. Irete Meji — fourteenth.
+IFAODU 2:16 15. Ose Meji — fifteenth; Dennett reads the closing group as emission, the time of pregnancy and happiness.
+IFAODU 2:17 16. Ofun Meji — sixteenth and last of the principal odu in this order; Ellis's list calls it Fu, the alternate pair.
+IFAODU 2:18 From the sixteen principal odu the other 240 are formed by combination, and are named from their two halves, as Ogbe-Oyeku joins the first sign to the second. Sixteen doubled signs and 240 combinations make the 256 odu of the corpus.
+IFAODU 2:19 Dennett arranged his whole book by the order of the odu as Oliyitan gave it, reading the sequence as a calendar of seasons, farming, marriage and birth. That reading is Dennett's, offered by a colonial official trying to find a system, and later scholarship has not followed him in it. It is kept here only as a labelled witness to how the list was received in 1910.
+IFAODU 3:0 [The breaking of the calabash of Ife — Dennett, 1910]
+IFAODU 3:1 [Source: Dennett, Nigerian Studies, chapter XV, summarising a story from J. O. George's Historical Notes of the Yoruba People. Dennett says Ifa's sayings generally open with an aphoristic verse that explains the whole object of the piece. This is his summary of such a piece, retold in new words; it is the closest this pack comes to an ese, and it is labelled a summary, not a verse.]
+IFAODU 3:2 The whole world met in the king's courtyard at Ife to discuss the cause of the breaking of the world-renowned igba, the calabash of Ife, the closed vessel of heaven and earth.
+IFAODU 3:3 They called Awlawta to come and put it together again, but he could not. Others were called from Ife and from Otu, and Ogun was sent for, which Dennett glosses as war being declared over the breakage. None of them could put the calabash together again.
+IFAODU 3:4 People farmed and waited for rain, and none came. Hunger came, and man and beast mourned for their dead.
+IFAODU 3:5 More were called: the Obalufon from Iyin, Laberinjo from Ido, Jigure from Otun Moba, Esegba the Egba, Asadu from Ijesa, Akoda from Ife, and Aseda Araba, the law-giving cotton tree, their father. All these could not put the calabash together again. The pigeon weakened in the bush and the snail in the bamboo, and still it lay broken.
+IFAODU 3:6 Olumo was called, and Ogun of Alara, and Ogbon of Ijero, and others besides. All could do nothing.
+IFAODU 3:7 Then the people called Akonilogbon and Afonahanni, and they advised calling Ototo Enia, the truthful one, and asked him to summon Olofin. He refused, until the people reminded him that from the beginning of the creation of the world this duty had been laid on him.
+IFAODU 3:8 Then he blew his trumpet, and the elephant went quickly to the bush, the wild ox to its place, the bird to the ale plant, the rat to its hole, the beans to the brook, the dog to the land of meditation, the sheep to the country of stupidity; beasts went to beastland and beings to the land of beings, as when the Oro society is sounded and non-members fly to their homes.
+IFAODU 3:9 Three strivers came: Ajalaiye, who strives with earthly affairs; Ajalorun, who strives with heavenly affairs; and Ajirilogbon, who strives with matters of sight and wisdom. The people confessed their filth and prayed that the broken calabash be patched.
+IFAODU 3:10 Ajirilogbon told them to find the leaf of a tree called Ewe-Alashuwalu, said to be capable of remodelling a person's evil character. They could not find it. Then he took it out of the bag of Egede, the bag of deep mystery, and mended the broken igba of Ife, and rain fell, and so healed all the people and stopped the calamity from doing further harm.
+IFAODU 3:11 Dennett's own comment was that the story reminded him of Humpty Dumpty. A reader may instead notice its shape: every power in the land is summoned and fails, and the repair comes from wisdom, confession and a leaf that changes character. That shape, a named failure, a right adviser, a remedy, is the shape of an Ifa verse.
+IFAODU 4:0 [Orunmila leaves, and the world is remade — Ellis, 1894]
+IFAODU 4:1 [Source: Ellis, chapter II, retold briefly here because it is the charter story of why Ifa is consulted at all. The fuller telling is in the pataki selections.]
+IFAODU 4:2 Ifa came first to Ife and tried to teach the people to foretell events, but they would not listen, so he wandered the world teaching mankind and settled at Ado, where a palm nut planted on a rock grew into sixteen palm trees at once.
+IFAODU 4:3 In time he tired of the world and withdrew to the firmament. Without his counsel people could not interpret the wishes of the orishas, the orishas grew angry, and Olokun flooded the world, until Obatala drew the survivors up to the sky on an iron chain.
+IFAODU 4:4 Ifa came down again and with Oduduwa made the muddy world habitable. The story's teaching is plain: a world that will not listen to wisdom floods; wisdom returns, and the land is made again.
+IFAODU 4:5 Ellis also records the proverb of the priesthood: the priest who is more shrewd than another adopts the worship of Ifa. And of Elegua, Ifa's partner in the bargain of the sixteen palm nuts, the proverb that because Eshu has a malicious disposition his house is made for him in the street, instead of indoors. Ellis's moralising is his own; the proverbs are the tradition's.
+IFAODU 5:0 [Ifa in Cuba — a Holy Shelf history summary]
+IFAODU 5:1 [Note: Original summary of historical facts in the Holy Shelf's own words. No verse, sign meaning or procedure is given.]
+IFAODU 5:2 Ifa crossed to Cuba with Yoruba-speaking captives and was rebuilt there, as the orisha cults were, inside cabildos and then house-temples. Cuban tradition traces its Ifa lineages to named African-born babalawos of the nineteenth century, among them Remigio Herrera, Adeshina, of the Cabildo de Yemaya in Regla, and Carlos Ade Bi, whose descendants and godchildren carried the corpus through the twentieth century.
+IFAODU 5:3 In Cuba the babalawo's corpus is recited in Lucumi and explained in Spanish. The odu names are recognisably the same sixteen and their combinations, pronounced in Cuban Spanish: Ejiogbe, Oyekun, Iwori, Odi, Iroso, Ojuani, Obara, Okana, Ogunda, Osa, Ika, Otrupon, Otura, Irete, Oshe and Ofun. The correspondence of names across the Atlantic is itself evidence of how carefully the corpus was carried.
+IFAODU 5:4 Authority in Cuban religion is divided, and the division has been argued over for a century. Babalawos hold Ifa; priests and priestesses of the orishas hold the orisha initiations and diloggun. Houses differ on where the boundary lies, and the argument is jurisdictional, about who may do what, not about whether Ifa is true. This pack takes no side.
+IFAODU 5:5 Women's place in Ifa is likewise debated between houses and between Cuba and Yorubaland, where some lineages initiate women as Iyanifa. In Cuba the apetebi, often the babalawo's wife, holds a recognised and necessary role. The debate is recorded here as a fact of the tradition's life, not settled from outside.
+IFAODU 5:6 After the Cuban revolution the religion was officially discouraged and practised largely in private; in recent decades it has been publicly recognised, and the Asociacion Cultural Yoruba de Cuba, founded in 1991, gave babalawos a state-recognised body, while independent houses kept their own authority. From Cuba, Ifa and Ocha spread with the diaspora to the United States, Venezuela, Mexico, Spain and beyond, and now also travel back, as Cuban and Nigerian practitioners meet and compare lineages.
+IFAODU 6:0 [What is not on this shelf, and where to read it]
+IFAODU 6:1 The ese themselves are not here, for the rights reasons stated in the header. A reader who wants the verses in English should look in a library for William Bascom, Ifa Divination: Communication between Gods and Men in West Africa (1969), and Wande Abimbola, Sixteen Great Poems of Ifa (1975) and Ifa: An Exposition of Ifa Literary Corpus (1976).
+IFAODU 6:2 For Cuba, Lydia Cabrera's El Monte (1954) and her later collections record the speech of Afro-Cuban elders, including pataki, in Spanish; Fernando Ortiz's long series of studies, beginning with Los negros brujos in 1906 and changing profoundly over his life, documents the cabildos. Both are in copyright. Both are worth a library visit, read critically: Ortiz began as a criminologist of what he called the Afro-Cuban underworld and ended as the tradition's great documentarian and a denouncer of racism.
+IFAODU 6:3 The public-domain witnesses used here can be read free: Ellis (1894), Dennett (1910) and Frobenius (1913) are on the Internet Archive. Read them as witnesses of their time, strong on story, weak on judgement.
+IFAODU 6:4 And the corpus itself is not finally a book at all. It is recited, in houses, by people who spent years learning it. This shelf can point to that door. It does not open it, and it does not pretend that a summary is the thing itself.

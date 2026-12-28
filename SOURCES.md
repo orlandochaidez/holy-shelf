@@ -1462,3 +1462,6 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   al-Buni (d.1225) PD, printed greater compilation largely 17th c.;
   no complete PD English translation; modern translations not used;
   no summoning/talismanic procedure.
+
+## Caribbean pack (2026-12-28, v238)
+Haiti Vodou: Moreau de Saint-Méry 1797 via St. John 1884/89 PD rendering; Priyè Ginen brief selections (PD prayers/traditional phrases, own translations); Lwa profiles original summary; Bois Caïman earliest accounts Dalmas 1814/Métral 1818/Dumesle 1824 PD. Cuba: Orisha patakí retold from Ellis 1894/Dennett 1910/Frobenius 1913 PD; Ifá/Odù and Palo/Abakuá original summaries (Cabrera/Bascom in copyright, not reproduced; no ese Ifá verses — no PD English corpus). Jamaica summary from Beckwith 1929/Jekyll 1907/Dallas 1803 PD. Dominican 21 Divisiones, Trinidad, Espiritismo, Garifuna original summaries. Quimbois + Hearn 1890 PD quotes; Winti + Stedman 1796 PD quotes. No ritual procedure reproduced anywhere. Dominican Spanish draft held (unaccented) pending accent pass.
