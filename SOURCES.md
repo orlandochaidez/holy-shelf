@@ -1509,3 +1509,16 @@ AI-assisted) of public teaching and history. Spanish stubs only.
 
 ## Pacific / Polynesian pack (2026-12-28, v242)
 8 works, original Holy Shelf summaries (AI-assisted) of public myths/history; no restricted ceremonial detail; colonial sources flagged in file headers: Kumulipo (Liliʻuokalani 1897 PD translation history; Beckwith 1951 noted, not reproduced), Pele & gods of Hawaiʻi, Tagaloa Samoa/Tonga, Māori Rangi/Papa/Māui, Taʻaroa Tahiti, Rapa Nui moai/rongorongo, John Frum Vanuatu, Melanesia ancestors/exchange. Spanish stubs only.
+
+## Egermeier's Bible Story Book EN+ES (2026-12-28, v243)
+Elsie E. Egermeier, Bible-Story Book (Gospel Trumpet Company,
+Anderson, Indiana, 1922). Public domain in the USA (published
+1922); later revised editions (1923 onward, copyright renewed)
+are NOT used. Source: Internet Archive biblestorybook00eger OCR,
+cleaned — preface/contents/picture captions/page numbers/running
+heads removed; 233 stories in book order (Old Testament Parts
+1-6, New Testament Parts 1-2), chapter = story, verse 0 =
+[title — scripture reference], paragraph rows, 3,561 rows /
+~211k words EN. OCR errors may remain. Spanish: Holy Shelf
+in-house AI-assisted translation, clean Mexican Spanish,
+kid-simple, row-parallel 3,561 rows / ~209k words.
