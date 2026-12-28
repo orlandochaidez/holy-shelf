@@ -1,0 +1,39 @@
+# Valentinus — Fragments. Quoted, usually to refute him, by Clement of Alexandria (Stromata, trans. William Wilson, Ante-Nicene Fathers vol. II, 1885, public domain) and Hippolytus (Refutation VI.37-42, ANF vol. V, public domain, for the psalm in Mead's rendering). Valentinus (c.100-c.160/180) taught in Alexandria and Rome; his own books are lost. HOSTILE-SOURCE NOTE: every fragment survives inside an opponent's argument; Clement's framing and refutation are marked as his, not Valentinus's. Chapter = fragment, verse = sentence unit.
+VALENT 1:0 [Fragment 1 — Letter: terror at Adam (Clement, Stromata II.8)]
+VALENT 1:1 [Clement:] And Valentinus appears also in an epistle to have adopted such views. For he writes in these very words:
+VALENT 1:2 And as terror fell on the angels at this creature, because he uttered things greater than proceeded from his formation, by reason of the being in him who had invisibly communicated a germ of the supernal essence, and who spoke with free utterance;
+VALENT 1:3 so also among the tribes of men in the world, the works of men became terrors to those who made them — as, for example, images and statues.
+VALENT 1:4 And the hands of all fashion things to bear the name of God: for Adam formed into the name of man inspired the dread attaching to the pre-existent man, as having his being in him; and they were terror-stricken, and speedily marred the work.
+VALENT 2:0 [Fragment 2 — Letter on the appendages: the heart as an inn (Stromata II.20)]
+VALENT 2:1 [Clement:] Valentinus too, in a letter to certain people, writes in these very words respecting the appendages:
+VALENT 2:2 There is one good, by whose presence is the manifestation, which is by the Son, and by Him alone can the heart become pure, by the expulsion of every evil spirit from the heart.
+VALENT 2:3 For the multitude of spirits dwelling in it do not suffer it to be pure; but each of them performs his own deeds, insulting it oft with unseemly lusts.
+VALENT 2:4 And the heart seems to be treated somewhat like a caravanserai. For the latter has holes and ruts made in it, and is often filled with dung; men living filthily in it, and taking no care for the place as belonging to others.
+VALENT 2:5 So fares it with the heart as long as there is no thought taken for it, being unclean, and the abode of many demons.
+VALENT 2:6 But when the only good Father visits it, it is sanctified, and gleams with light. And he who possesses such a heart is so blessed, that he shall see God.
+VALENT 3:0 [Fragment 3 — Homily: originally immortal (Stromata III.13; IV.13)]
+VALENT 3:1 [Clement:] Valentinus, in a homily, writes in these words:
+VALENT 3:2 You are originally immortal, and children of eternal life, and you would have death distributed to you, that you may spend and lavish it, and that death may die in you and by you.
+VALENT 3:3 For when we dissolve the world, and are not yourselves dissolved, you have dominion over creation and all corruption.
+VALENT 4:0 [Fragment 4 — The image and the living face (Stromata IV.13, following the homily)]
+VALENT 4:1 As much as the image is inferior to the living face, so much is the world inferior to the living Aeon.
+VALENT 4:2 What is, then, the cause of the image? The majesty of the face, which exhibits the figure to the painter, to be honoured by his name.
+VALENT 4:3 For the form is not found exactly to the life, but the name supplies what is wanting in the effigy.
+VALENT 4:4 The invisibility of God co-operates also in order to the faith of that which has been fashioned.
+VALENT 4:5 [Clement's gloss:] For the Creator, called God and Father, he designated as Painter, and Wisdom, whose image that which is formed is, to the glory of the invisible One; since the things which proceed from a pair are complements, and those which proceed from one are images.
+VALENT 5:0 [Fragment 5 — On the intercourse of friends: the law in the heart (Stromata V.6)]
+VALENT 5:1 [Clement:] Now also Valentinus, the Coryphaeus of those who herald community, in his book on The Intercourse of Friends, writes in these words:
+VALENT 5:2 Many of the things that are written, though in common books, are found written in the church of God.
+VALENT 5:3 For those sayings which proceed from the heart are vain [so the ANF text; the sense is disputed].
+VALENT 5:4 For the law written in the heart is the People of the Beloved — loved and loving Him.
+VALENT 6:0 [Fragment 6 — Letter to Agathopus: the body of Jesus (Clement, Stromata III.7, via Mead 1900)]
+VALENT 6:1 [Mead's rendering, Fragments of a Faith Forgotten (1900), public domain:] He was continent, enduring all things.
+VALENT 6:2 Jesus digested divinity: he ate and drank in a special way, without excreting his solids.
+VALENT 7:0 [Fragment 7 — Psalm: Summer Harvest (Hippolytus, Refutation VI.37, via Mead 1900)]
+VALENT 7:1 [Hippolytus quotes this psalm of Valentinus to refute the system built on it; Mead's rendering:]
+VALENT 7:2 In the spirit I see all suspended, in the spirit I know everything held:
+VALENT 7:3 The flesh hanging from the soul, the soul held aloft by the air, the air suspended from the ether,
+VALENT 7:4 Fruits manifest themselves out of the Depth, a child emerges from the womb.
+VALENT 8:0 [Testimonium — Theudas (Clement, Stromata VI.17 / VII.17)]
+VALENT 8:1 [Clement, reporting the Valentinians' claim, not endorsing it:] Likewise they allege that Valentinus was a hearer of Theudas. And he was the pupil of Paul.
+VALENT 8:2 [Note: the developed aeon-system in Irenaeus, Against Heresies I.1-8, and Hippolytus VI.29-36 is the teaching of Valentinus's school, especially Ptolemy, as reported by opponents — it is not shelved here as Valentinus's own words. See Ptolemy and Heracleon.]

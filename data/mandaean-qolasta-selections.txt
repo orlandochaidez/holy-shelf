@@ -1,0 +1,249 @@
+# The Qolasta (Qulasta, the Mandaean Canonical Prayerbook) — lawful selections, with one hymn from the Oxford Collection.
+# Source/translation: Mark Lidzbarski, Mandäische Liturgien (Berlin: Weidmann, 1920), Part I, Das Qolasta (103 prayers). The English here is a NEW translation made for this shelf from Lidzbarski's German translation (AI-assisted, labeled as such), except the final hymn (OXFORD 56), which is G. R. S. Mead's 1924 English rendering (see below). Prayer numbers are Lidzbarski's.
+# Rights basis: Lidzbarski 1920 is public domain (published 1920; Lidzbarski died 1928); Mead 1924 is public domain in the United States (Mead died 1933). E. S. Drower's English Canonical Prayerbook (1959) and the Gelbert & Lofts Qulasta (2025) are in copyright and were NOT used; no wording was taken from them.
+# Completeness: SELECTIONS only — 18 of Lidzbarski's 103 Qolasta prayers, each complete as printed (opening invocation and Prayer I, the headband prayer, from the baptism liturgy; the introduction and baptism hymns 79-90 of Part IV, omitting 81, a short duplicate of 80; death-mass hymns 91-95), plus Mead's Song of the Poor's Exaltation from the Oxford Collection (Book I, No. LVI in Mead's citation), which Lidzbarski prints in Part II of the Liturgien. Hymn 91 is defective in the source (a verb is missing, as Lidzbarski notes); the bracketed words mark the gap. Rubrics (ritual directions) are kept, marked [Rubric:]. The placeholder NN in the German (the worshipper's name to be inserted) is rendered [name].
+# Encoding: UTF-8. Format: QOLASTA C:V text — C = Lidzbarski prayer number, V = paragraph (Prayer I) or couplet (hymns, lines joined with " / "); chapter titles at C:0. OXFORD 56:V likewise, couplets as Mead prints them line by line.
+# Names are given in standard modern spellings (Manda d-Hayyi, Yawar-Ziwa, Hibil-Ziwa, Simat-Hayyi); kusta, skina, Tibil, uthra and mana are kept as technical terms.
+QOLASTA 1:0 [Prayer for the Headband (Opening Invocation and Prayer I) — Prayer 1]
+QOLASTA 1:1 Praised be my Lord.
+QOLASTA 1:2 In the name of the great, first, alien Life from the worlds of Light, the exalted Life that stands above all works, may healing and victory, strength and firmness, speech and hearing, joy of heart and a forgiver of sins be granted to me, [name], through the power of Yawar-Ziwa and of Simat-Hayyi.
+QOLASTA 1:3 In the name of Life, in the name of Manda d-Hayyi, and in the name of that first Man, who is older than water, radiance, light and glory — the Man who called with his voice and spoke with his speech. Through his voice and his speech vines sprouted up and came into being, and the first Life was established in its skina (celestial dwelling). He spoke and said: “The first Life is older than the second Life by six thousand myriads of years. The second Life is older than the third Life by six thousand myriads of years. The third Life is older than any uthra by six thousand myriads of years. An uthra is older than the whole Tibil (the material world) and the seven lords of the house by seven hundred and seventy thousand myriads of years. There is that which is endless.”
+QOLASTA 1:4 At that time there was as yet no earth of condensation, and there were as yet no inhabitants in whom is black water. From them and from that black water there formed and came forth a wickedness, from which a thousand times a thousand mysteries and ten thousand times ten thousand planets with their own mysteries arose.
+QOLASTA 1:5 The Seven were angry with me, in wrath, and said: “The man who betook himself to us and came has not bound the wreath about his head.”
+QOLASTA 1:6 Then I lifted my face to the Creator who created me, the Lord of the higher greatness, and said to him: “O Creator who created me, Lord of the higher greatness! I went forth, and the Seven were angry with me, in wrath, and said: ‘The man who betook himself to us and came has not bound the wreath about his head.’”
+QOLASTA 1:7 Then that Lord of the higher greatness took a wreath of radiance, of light and of glory, set it upright on my head, laid on me his hand of kusta (truth; the handclasp of brotherly fidelity) and his great right hand of healings, and said: “May there rest upon you something of the image of Sam-Gufan, Sam-Gufaian and Sam, the white Fruit whose radiance shines and whose form gleams, who are righteous, believing men at the place of Light and in the shining dwelling.”
+QOLASTA 1:8 Manda d-Hayyi, the well-equipped uthra, taught, revealed and said: “Every Nasoraean who is true and believing, when he rises from sleep, let him take a white band, like the great mystery of radiance, light and glory. Let him speak this prayer over it, wind it, and lay it about his head. Then his prayer will remain in secret, and his praise in the great, high Father's house. All the worlds that behold him will be held down before him. His persecutors and those who anger him will stand before him in anxiety, fear, terror, trembling and chattering.” And I too, [name], shall be victorious in all my words.
+QOLASTA 1:9 And Life is victorious.
+QOLASTA 1:10 [Rubric:] This is the prayer for the headband.
+QOLASTA 78:0 [Introduction to the Songs and Hymns — Prayer 78]
+QOLASTA 78:1 In the name of the great Life, may my mind, my knowledge and my understanding, [name]'s, shine forth through these songs and hymns for the baptism and the death-mass.
+QOLASTA 79:0 [When the Myrtle Blossomed — Prayer 79]
+QOLASTA 79:1 In the name of the great Life.
+QOLASTA 79:2 When the myrtle, the myrtle blossomed in the gardens of Hibil, / when the origanum stood in the quarters of Manda,
+QOLASTA 79:3 they gave me two branches of the myrtle / and wound from them a wreath for the Jordan,
+QOLASTA 79:4 which is wondrous, and whose fragrance is lovely.
+QOLASTA 79:5 [Rubric:] Read this song and wind the myrtle wreath for your olive staff; then read the song for the Jordan, “Hear me, my Father, hear me.”
+QOLASTA 80:0 [Hear Me, My Father — Prayer 80]
+QOLASTA 80:1 In the name of the great Life.
+QOLASTA 80:2 Hear me, my Father, hear me; / raise me up, Great One, son of the mighty Life,
+QOLASTA 80:3 our Father, son of Life; / Silmai and Nidbai, the lords of the Jordan.
+QOLASTA 80:4 Hear me, Jordan and your two banks. / Hear me, hear me, Hibil-Ziwa,
+QOLASTA 80:5 whose power rests over the uthras, his brothers. / Hear me, Yawar-Ziwa,
+QOLASTA 80:6 whose creations rest over the Jordan. / Hear me, great, mighty Mana,
+QOLASTA 80:7 and establish your planting. / Hear me, hear me,
+QOLASTA 80:8 Sunday and the kanna of almsgiving. / Hear me, hear me, high Abathur,
+QOLASTA 80:9 whose power rests over the scales. / Hear me, great Bihram,
+QOLASTA 80:10 and raise me up, Yozataq Manda d-Hayyi. / Hear me, you seven mysteries
+QOLASTA 80:11 who rest in the great spring. / Hear me, you three springs
+QOLASTA 80:12 that pour out radiance, light and brightness. / Hear me, you three Manas
+QOLASTA 80:13 whose treasures rest over the Jordan. / Hear me, Anosh-Uthra,
+QOLASTA 80:14 whose power rests upon us.
+QOLASTA 82:0 [At the Head of the Waters I Went Forth — Prayer 82]
+QOLASTA 82:1 In the name of the great Life.
+QOLASTA 82:2 At the head of the waters I went forth; / at the head of the springs of Life I came here.
+QOLASTA 82:3 I founded three skinas / and set watchers over them.
+QOLASTA 82:4 The watchers whom I set over them / are wondrous, blessed and steadfast
+QOLASTA 82:5 beyond measure.
+QOLASTA 82:6 [Rubric:] Recite this song when you perform the baptism and take the drink from the Jordan into the flask. Recite the song “At the head of the waters I went forth,” then read “Blessed be you, outer gate” (= Prayer XX).
+QOLASTA 83:0 [How Beautiful Are the Plants — Prayer 83]
+QOLASTA 83:1 In the name of the great Life.
+QOLASTA 83:2 How beautiful are the plants / that the Jordan planted and set up.
+QOLASTA 83:3 They bore pure fruits, / and he set shining wreaths upon their heads.
+QOLASTA 83:4 Yawar rejoices in the good plants / that the Jordan planted and set up.
+QOLASTA 83:5 The plants rejoice and shine / in the fragrance of Manda d-Hayyi,
+QOLASTA 83:6 which rests upon them.
+QOLASTA 84:0 [Rightly My Baptizer Baptized Me — Prayer 84]
+QOLASTA 84:1 Rightly my baptizer baptized me; / my baptizer baptized me rightly.
+QOLASTA 84:2 Rightly my baptizer baptized me; / may your baptism too succeed in the best way.
+QOLASTA 85:0 [Silmai Baptized Us — Prayer 85]
+QOLASTA 85:1 Silmai baptized us with the baptism; / Nidbai signed us with the pure sign;
+QOLASTA 85:2 Anosh, the great uthra, / set the shining wreath upon our heads.
+QOLASTA 86:0 [The Jordan in Which We Were Baptized — Prayer 86]
+QOLASTA 86:1 The Jordan in which we were baptized / will be a witness for us
+QOLASTA 86:2 that we did not turn away from our sign / and did not alter the pure speech.
+QOLASTA 87:0 [I Rejoice in My Disciples — Prayer 87]
+QOLASTA 87:1 I rejoice in my disciples / and in the Nasoraeans who heard my speech.
+QOLASTA 87:2 I rejoice in you, that you did not alter / my pure speech.
+QOLASTA 88:0 [Urgently I Warn You — Prayer 88]
+QOLASTA 88:1 In the name of the great Life / may the exalted Light be glorified.
+QOLASTA 88:2 Urgently I warn you, my chosen ones, / who have gone up with me to the Jordan:
+QOLASTA 88:3 Do not twist and do not change me; / do not change me with the hand.
+QOLASTA 88:4 Do not twist and do not change me, / you men who have heard the call of Life.
+QOLASTA 88:5 Whoever hears the call of Life / is built up.
+QOLASTA 88:6 He is built up and armed, / and his power is doubled.
+QOLASTA 88:7 Again: whoever hears the speech of Life / receives rich gain.
+QOLASTA 88:8 He gains and does not lose; / he is united with the Great One.
+QOLASTA 88:9 With the Great One he is united; / he ascends and beholds the place of Light. —
+QOLASTA 88:10 Life is upheld and is victorious, / and victorious is the man who has come here.
+QOLASTA 89:0 [To You I Call and Declare — Prayer 89]
+QOLASTA 89:1 In the name of the great Life / may the exalted Light be glorified.
+QOLASTA 89:2 To you I call and declare, / men who have received the sign:
+QOLASTA 89:3 Do not listen to the speech of all the peoples; / do not stumble at their stumbling-blocks.
+QOLASTA 89:4 At their stumbling-blocks do not stumble; / do not let yourselves be entered at their judgment.
+QOLASTA 89:5 Do not let yourselves be examined at their judgment; / receive the truth.
+QOLASTA 89:6 Receive the truth / with which I have taught you.
+QOLASTA 89:7 I call to my chosen ones: / Do not turn your mind away from me.
+QOLASTA 89:8 For whoever does not remain firm, / his mind turns away from me.
+QOLASTA 89:9 His mind turns away from me; / then his chastisement is great, not small.
+QOLASTA 89:10 If you are equal to me, / then bear me.
+QOLASTA 89:11 If you bear me, / then stand firm with me in perfect manner.
+QOLASTA 89:12 If you are not equal to me, / depart from me and do not draw near.
+QOLASTA 89:13 For whoever enters into me and bears me, / his garment is set up in the house of perfection.
+QOLASTA 89:14 Whoever bears me and is not perfect, / he dies and his spirit is extinguished.
+QOLASTA 89:15 He dies, his spirit is extinguished, / and he becomes a portion of the world.
+QOLASTA 89:16 You were victorious, Manda d-Hayyi, / Good One, who establish your friends. —
+QOLASTA 89:17 Life is upheld and is victorious, / and victorious is the man who has come here.
+QOLASTA 90:0 [A Disciple Am I, a New One — Prayer 90]
+QOLASTA 90:1 In the name of the great Life / may the exalted Light be glorified.
+QOLASTA 90:2 A disciple am I, a new one, / who went to the bank of the Jordan.
+QOLASTA 90:3 My name I took upon my head; / into my heart I took my sign.
+QOLASTA 90:4 My sign was not the fire, / not that which Christ anointed.
+QOLASTA 90:5 My sign is the Jordan of living water, / whom no one is equal to.
+QOLASTA 90:6 He chooses one out of a thousand; / out of two thousand he chooses two.
+QOLASTA 90:7 He makes them merchants / who trade in the Tibil.
+QOLASTA 90:8 They trade with wages and alms; / therefore they shine more than sun and moon.
+QOLASTA 90:9 I came to the tribe of souls; / they sent me and dispatched me.
+QOLASTA 90:10 Many a one bought my ware; / many a one wrapped himself up and lay down.
+QOLASTA 90:11 Many a one bought my ware; / then his eyes were filled with light.
+QOLASTA 90:12 His eyes were filled with light, / and he beholds the Great One in the house of perfection.
+QOLASTA 90:13 Many a one did not buy my ware, / but went, wrapped himself up and lay down.
+QOLASTA 90:14 They were blind and did not see; / their ears were stopped for them, and they did not hear.
+QOLASTA 90:15 Their heart was not awakened for them / to behold the Great One in the house of perfection.
+QOLASTA 90:16 When they were called and did not answer, / who shall answer them when they call?
+QOLASTA 90:17 When it was given to them and they did not receive it, / who shall give to them when they ask for it?
+QOLASTA 90:18 They hated the way of Life / and loved the dwelling, the seat of the wicked.
+QOLASTA 90:19 They loved the dwelling, the seat of the wicked; / yes, now they shall be bound in the seat of the wicked.
+QOLASTA 90:20 Their goods, their possessions / they wrapped for themselves in the pocket of their garment.
+QOLASTA 90:21 When they wish to lift up their head, / they are cast down to the gates of darkness.
+QOLASTA 90:22 I call to my chosen ones, / my plants that set themselves up at the Jordan.
+QOLASTA 90:23 I speak to them: “My sons, walk on my way; / do not stray from the dam.
+QOLASTA 90:24 Whoever strays from the dam, / let him lean on the waystone.
+QOLASTA 90:25 Whoever strays from both, / he sinks into the end of the world.”
+QOLASTA 90:26 You were victorious, Manda d-Hayyi, / Good One, who establish your friends.
+QOLASTA 90:27 To us who praise our Lord / you will forgive our sins and transgressions. —
+QOLASTA 90:28 Life is upheld and is victorious, / and victorious is the man who has come here.
+QOLASTA 90:29 [Rubric:] Thus far reach the songs and hymns for the baptism; from here downward are the songs and hymns for the death-mass.
+QOLASTA 91:0 [My Enlightenment and My Praise — Prayer 91]
+QOLASTA 91:1 My enlightenment and my praise lead me across. / You who lead through the watch, lead me across,
+QOLASTA 91:2 [the light-cloud, and let it ascend] / victorious to the place of Light.
+QOLASTA 92:0 [Go in Peace, Chosen, Pure One — Prayer 92]
+QOLASTA 92:1 In the name of Life.
+QOLASTA 92:2 (Go in peace, chosen, pure one,) / sinless, without fault.
+QOLASTA 92:3 You have chosen your place out of the Tibil, / and your lot has sprung out of the aeons.
+QOLASTA 92:4 Sprung out of the aeons is your lot; / above all the world you stand.
+QOLASTA 92:5 You said, chosen, pure one: / I am a seeress, a discerner.
+QOLASTA 92:6 A seeress am I, a discerner, / and the worlds gather for judgment.
+QOLASTA 92:7 For judgment the worlds gather, / and judgment is spoken over them.
+QOLASTA 92:8 Judgment is spoken over them, / who have not done the works of a true man.
+QOLASTA 92:9 You alone, chosen, pure one, / you bright-shining Mana,
+QOLASTA 92:10 you will not go to the court of judgment; / judgment will not be spoken over you.
+QOLASTA 92:11 Judgment will not be spoken over you, / because you have done the works of a true man.
+QOLASTA 92:12 What they endure and suffer here, / you, chosen one, will not find before you.
+QOLASTA 92:13 Escape the power / of the planets, the rulers of this world.
+QOLASTA 92:14 Take, put on your garment of radiance, / and set your shining wreath upon you.
+QOLASTA 92:15 Bow your body, incline yourself and stretch yourself out, / and praise the mighty Life.
+QOLASTA 92:16 Praise the place of Life / to which your fathers go.
+QOLASTA 92:17 You, chosen one, did not come from here, / and not from here is your planting planted.
+QOLASTA 92:18 Your place is the place of Life; / your dwelling is the shining dwelling.
+QOLASTA 92:19 A throne of rest is set up for you, / at which there is no glow and no wrath.
+QOLASTA 92:20 A girdle is kept for you / in which there is no blemish and no fault.
+QOLASTA 92:21 Good one, ascend to the house of Life; / go to the shining dwelling.
+QOLASTA 92:22 Among the lamps of Light / shall your lamps be raised up and shine.
+QOLASTA 92:23 At your time and your term ascend / and behold the place of Light. —
+QOLASTA 92:24 Life is upheld and is victorious, / and victorious is the man who has come here.
+QOLASTA 93:0 [The Mana Rejoices — Prayer 93]
+QOLASTA 93:1 The Mana rejoices in the treasures / and in the enlightenment of Life that rests upon him.
+QOLASTA 93:2 I confessed you, you of proven righteousness, / for you freed my soul from the transitory.
+QOLASTA 94:0 [Hail to You, Soul — Prayer 94]
+QOLASTA 94:1 Hail to you, hail to you, soul, / that you have left the world.
+QOLASTA 94:2 You have left corruption / and the stinking body in which you dwelt,
+QOLASTA 94:3 the dwelling, the dwelling of the wicked, / the place that is nothing but sinners,
+QOLASTA 94:4 the world of darkness, / of hatred, jealousy and discord,
+QOLASTA 94:5 the dwelling in which the planets dwell, / who bring pains and afflictions.
+QOLASTA 94:6 Pains they bring and afflictions, / and daily they cause trembling.
+QOLASTA 94:7 Arise, arise, soul; / ascend to your former land.
+QOLASTA 94:8 To your former land ascend, / to the place from which you were planted,
+QOLASTA 94:9 to the place from which you were planted, / to your good dwelling of the uthras.
+QOLASTA 94:10 Stir yourself, put on your garment of radiance, / and lay on your shining wreath.
+QOLASTA 94:11 Sit upon your throne of radiance, / which Life has set up at the place of Light.
+QOLASTA 94:12 Ascend, dwell in the skinas, / among the uthras, your brothers!
+QOLASTA 94:13 As you are accustomed, bless / your primal home,
+QOLASTA 94:14 and curse this place, / the house of your keepers.
+QOLASTA 94:15 For the years in which you dwelt in it, / the Seven were your adversaries.
+QOLASTA 94:16 Your adversaries were the Seven, / and the Twelve were your persecutors. —
+QOLASTA 94:17 Life is upheld and is victorious, / and victorious is the man who has come here.
+QOLASTA 95:0 [Provided, Well Provided Am I — Prayer 95]
+QOLASTA 95:1 Sunday, kusta and almsgiving, / be witnesses of the soul,
+QOLASTA 95:2 be her witnesses / and bring her past the toll-house.
+QOLASTA 95:3 Provided, well provided am I; / the uthras of Light have provided for me.
+QOLASTA 95:4 I am provided; Life has provided for me. / I am well provided; the uthras of Light have provided for me.
+QOLASTA 95:5 They provided me with the travelling provision of kusta; / they equipped me with all their wisdom.
+QOLASTA 95:6 Why was Ptahil, / why did he create the world?
+QOLASTA 95:7 Why did the plan arise, / and why did they bring me out of my place?
+QOLASTA 95:8 They sent me into the world / that is wholly full of knots and seals.
+QOLASTA 95:9 It is wholly full of fire, / sown with thorns and thistles.
+QOLASTA 95:10 It is wholly full of delusion, / wholly full of deceit and lies.
+QOLASTA 95:11 The planets who dwell in it / daily devise evil against me.
+QOLASTA 95:12 Evil they devise against me / and say: We will make his mind divided.
+QOLASTA 95:13 Of my heart, which is filled with kusta, / they say: we will make it stumble away from us.
+QOLASTA 95:14 Of my eyes, which look up to the Light, / they say: they shall give (unchaste) winks.
+QOLASTA 95:15 Of my mouth, which praises Life, / they say: it shall speak lies.
+QOLASTA 95:16 Of my hands, which give alms (and offer kusta), / they say: they shall murder.
+QOLASTA 95:17 Of my knees, which bow before Life, / they say: they shall bow before the Seven.
+QOLASTA 95:18 Of my feet, which walk the paths of kusta (and of faith), / they say: they shall go barefoot.
+QOLASTA 95:19 I lifted my eyes to the height; / with my soul I hoped for the house of Life.
+QOLASTA 95:20 When Life heard my call, / it sent a guide to meet me.
+QOLASTA 95:21 The guide who came to meet me / brought me a splendid garment.
+QOLASTA 95:22 He revealed radiance and showed it to me, / and I laid aside the stinking body.
+QOLASTA 95:23 He took me by the palm of my right hand / and led me over the streams of water.
+QOLASTA 95:24 Over the streams of water he led me; / he guided me and supported me on the image of Life.
+QOLASTA 95:25 Life supported Life; / Life found its own.
+QOLASTA 95:26 Its own Life found, / and my soul found what it hoped for. —
+QOLASTA 95:27 Life is upheld and is victorious, / and victorious is the man who has come here.
+OXFORD 56:0 [The Song of the Poor's Exaltation — Oxford Collection, Book I, No. LVI, trans. Mead 1924]
+OXFORD 56:1 In the name of Great Life may hallowed Light be glorified.
+OXFORD 56:2 A POOR MAN am I, who comes out of the [celestial] Fruits, / a Stranger to the world, who comes out of the Distance.
+OXFORD 56:3 A Poor man am I, to whom Great Life gave ear, / a Stranger to this world, whom the Light-treasures made world-strange.
+OXFORD 56:4 They brought me out of the abode of the good ones; / ah me! in the wicked ones' dwelling they made me to dwell.
+OXFORD 56:5 Ah me! they made me to dwell in the wicked ones' dwelling, / which is filled full of nothing but evil.
+OXFORD 56:6 It is filled full of nothing but evil, / filled full of the fire which consumes.
+OXFORD 56:7 I would not and will not / dwell in the dwelling of naughtness.
+OXFORD 56:8 With my power and with my enlightening / I dwelt in the dwelling of naughtness.
+OXFORD 56:9 With my enlightening and my praise-giving / I kept myself stranger to this world.
+OXFORD 56:10 I stood among them / as a child who has not a father,
+OXFORD 56:11 As a child who has not a father, / as a fruit who has not a tender.
+OXFORD 56:12 I hear the voice of the Seven, / who whisper in secret and say:
+OXFORD 56:13 "Whence is this Stranger man, / whose discourse is not like to our discourse?
+OXFORD 56:14 I listened not to their discourse; / then were they full of wicked anger against me.
+OXFORD 56:15 Life, who gave ear to my call, / a Messenger sent forth to meet me.
+OXFORD 56:16 He sent me a gentle Treasure, / an armoured, well-armoured Man.
+OXFORD 56:17 With his pure voice he makes proclamation, / as the Treasures make in the House of Perfection.
+OXFORD 56:18 He speaks: / "Poor one, from anguish and fear be thou free!
+OXFORD 56:19 Say not: I stand here alone. / For thy sake, O Poor,
+OXFORD 56:20 this firmament was outspread, / Was this firmament spread out,
+OXFORD 56:21 and stars were pictured upon it. / For thy sake, O Poor,
+OXFORD 56:22 this firm land came into existence, / Came into existence this firm land,
+OXFORD 56:23 the condensing took form, fell into the water. / For thy sake came the sun,
+OXFORD 56:24 for thy sake the moon was revealèd. / For thy sake, O Poor, came the Seven,
+OXFORD 56:25 and the Twelve are hither descended. / Thou Poor one! On thy right rests glory,
+OXFORD 56:26 on thy left rest [light-] lamps. / Hold steadfast in thy security,
+OXFORD 56:27 until thy measure has been completed. / When thy measure has been completed,
+OXFORD 56:28 I will myself come to thee. / I will bring thee vestures of glory,
+OXFORD 56:29 so that the worlds will long for them, desireful. / I will bring the a pure, excellent head-dress,
+OXFORD 56:30 abundant in infinite light. / I will set thee free from the wicked,
+OXFORD 56:31 from the sinners will I deliver thee. / I will make thee dwell in thy shekīnah
+OXFORD 56:32 free thee into the region unsullied." / I hear the voice of the Seven,
+OXFORD 56:33 who whisper in secret and speak: / "Blessed is he who is to the Poor one a father,
+OXFORD 56:34 who is unto the Fruit a tender. / Hail to him whom Great Life knows,
+OXFORD 56:35 woe to him whom Great Life knows not." / Hail to him whom Great Life knew,
+OXFORD 56:36 who has kept himself stranger to this world, / The world of the defect,
+OXFORD 56:37 in which the Planets are seated. / They sit on thrones of rebellion
+OXFORD 56:38 and drill their works with the scourge. / For gold and for silver are they disquiet,
+OXFORD 56:39 and strife they cast into the world. / Disquiet are they and therein cast strife;
+OXFORD 56:40 therefore will they go hence and seethe in the fire. / The wicked shall seethe, and their pomp
+OXFORD 56:41 shall vanish and come to an end. / But I with my offspring and kindred
+OXFORD 56:42 shall ascend and see the Light's region, / The region whose sun never sets,
+OXFORD 56:43 and whose light-lamps never darken / That region, the state [of the Blessed],
+OXFORD 56:44 whereto your souls are called and invited. / And so are our good brothers' souls,
+OXFORD 56:45 and the souls of our faithful sisters.
+OXFORD 56:46 Life is exalted and is victorious, and victorious is the Man who has come hither.
