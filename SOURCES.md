@@ -1427,3 +1427,22 @@ Marcus Aurelius already shelved (Stoicism), Presocratics fragments.
   own rendering (AI-assisted, new wording) from published
   translations (Littmann 1913 PD); no modern translation reproduced;
   not a fresh translation direct from Greek/Ge'ez.
+
+## Rastafari pack (2026-12-28, app.js v236)
+- Garvey, Philosophy and Opinions selections: 19 complete pieces,
+  vols. I (1923) + II (1925), ed. Amy Jacques Garvey, PD USA
+  (pre-1930). "Look to Africa" coronation saying not in either
+  volume; not fabricated, noted in header/blurb.
+- UNIA Declaration of Rights of the Negro Peoples of the World
+  (1920) complete as printed in vol. II (1925), PD USA.
+- Haile Selassie speeches: selections + own summary only (1936
+  League appeal, 1963 UN address, 1972 Addis Ababa UNSC).
+  Selassie d.1975, speeches in copyright in many jurisdictions;
+  brief famous excerpts only, no wholesale text.
+- Pettersburg, Royal Parchment Scroll of Black Supremacy (1926)
+  complete, PD USA (pre-1930).
+- Howell, The Promised Key (c.1935, Howell d.1981, in copyright):
+  own-words section summary only, brief quoted phrases; text not
+  shelved.
+- Ethiopianism scripture roots: KJV passages exact from shelf KJV
+  (PD USA; UK Crown rights noted) + neutral bracketed notes.
