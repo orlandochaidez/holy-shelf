@@ -1,0 +1,44 @@
+# Inscriptions of King Ezana of Aksum (reigned c. AD 330-356).
+# Holy Shelf rendering (AI-assisted, new wording) of two ancient
+# royal inscriptions, made from published translations of the
+# Greek and Ge'ez texts (first published by Littmann, Deutsche
+# Aksum-Expedition IV, 1913, public domain; the inscriptions
+# themselves are ancient and in the public domain). No modern
+# translation is reproduced. Chapter 1 is the Greek Beja-campaign
+# inscription of the Ezana Stone at Aksum, from Ezana's
+# pre-Christian period, naming him son of the god Ares; a
+# near-duplicate copy found in 1981 reads some numbers differently
+# (e.g. 3,102 cattle, 6,424 sheep, 22,400 loaves), and the closing
+# statues are partly illegible in the Greek. Chapter 2 is the
+# Ge'ez Noba-campaign inscription, invoking the Lord of Heaven.
+# The two are separate inscriptions, shelved together; verse rows
+# are editorial, one per sentence or clause group, with bracketed
+# headings at 1:0 and 2:0. Names marked (?) are uncertain readings.
+# Complete as published, apart from the illegible words noted.
+EZANA 1:0 [The Greek inscription of Ezana: the Beja campaign]
+EZANA 1:1 Ezana, son of Ella Amida, king of the Aksumites, the Himyarites, Raeidan, the Ethiopians, the Sabaeans, Silei (Salhen), Tiyamo, the Beja and Kasou, king of kings, son of the unconquered god Ares.
+EZANA 1:2 When the people of the Beja rose in revolt, we sent our brothers Saiazana and Adefan to make war on them.
+EZANA 1:3 They took up arms against the enemy, subdued them, and brought them to us with their dependents, together with 3,112 head of cattle, 6,224 sheep, and beasts of burden.
+EZANA 1:4 My brothers gave them meat and wheat to eat, and beer, wine, and water to drink, to their full satisfaction, whatever their number.
+EZANA 1:5 There were six chiefs with their peoples, 4,400 in all, and for four months they received each day 22,000 loaves of wheat bread and wine, until my brothers had brought them to me.
+EZANA 1:6 After we had given them all means of sustenance and clothed them, we settled these prisoners by force in a place in our land called Matlia.
+EZANA 1:7 And we commanded that supplies still be given them, and we granted to each chief 25,140 head of cattle.
+EZANA 1:8 I have consecrated this stele and dedicated it to Heaven, to Earth, and to the invincible Ares who begat me.
+EZANA 1:9 If anyone wishes to damage it, may the god of Heaven and Earth bring him to ruin, and may his name cease from the land of the living.
+EZANA 1:10 In gratitude this has been consecrated for well-being; and furthermore we have consecrated to the invincible Ares [statues of gold, of silver, and of bronze, the words being partly illegible].
+EZANA 2:0 [The Ge'ez inscription of Ezana: the Noba campaign]
+EZANA 2:1 By the might of the Lord of Heaven, who in sky and on earth holds power over all beings: Ezana, son of Ella Amida, Bisi Halen, king of Aksum, Himyar, Raydan, Saba, Salhin, Tsiyamo, Beja and Kasu, king of kings, son of Ella Amida, never defeated by the enemy.
+EZANA 2:2 May the might of the Lord of Heaven, who has made me king and reigns for all eternity, invincible, grant that no enemy can resist me and no enemy pursue me.
+EZANA 2:3 By the might of the Lord of All I campaigned against the Noba, when the Noba peoples revolted and boasted, saying, 'They will not dare to cross the Takaze.'
+EZANA 2:4 They had oppressed the Mangurto, Hasa and Barya peoples; the blacks fought the red people, broke their word a second and a third time, put their neighbours to death without mercy, and plundered our messengers and the envoys I sent to admonish them, taking even their lances.
+EZANA 2:5 When at last I sent new messengers and they would not listen, but answered with refusals, scorn and evil deeds, then I took the field.
+EZANA 2:6 I set out by the might of the Lord of the Land and fought at the Takaze and the ford of Kemalke; there I put them to flight and, not resting, pursued those who fled for twenty-three days, killing some wherever they halted, making prisoners of others, and taking booty from them; and my people who were in the field likewise brought back captives and booty.
+EZANA 2:7 At the same time I burned their villages, those with walls of stone and those of straw; my people took their cereals, bronze, iron and copper, overthrew the idols in their dwellings, and cast their corn and cotton, and the people themselves, into the river Seda; many lost their lives in the river, no one knows the number.
+EZANA 2:8 At the same time my people pierced and sank their boats, which carried a crowd of men and women; and I captured two notables who had come as spies on camels, named Yesaka and Butala, and the chief Angabene.
+EZANA 2:9 The following nobles were put to death: Danoko, Dagale, Anako and Haware; the soldiers had wounded Karkara, their priest, and taken from him a necklace of silver and a golden box; thus five nobles and a priest fell.
+EZANA 2:10 I arrived at the Kasu, fought them, and took prisoners at the confluence of the rivers Seda and Takaze; and the day after my arrival I sent out the columns Mahaza, Hara, Damawa (?), Falha (?) and Sera (?) up the Seda toward their towns of stone and straw, whose stone-walled towns are Alwa and Daro.
+EZANA 2:11 My troops killed, took prisoners, and threw them into the water, and returned home safe and sound, having terrified their enemies and vanquished them by the power of the Lord of the Land.
+EZANA 2:12 Next I sent the columns of Halen, Laken (?), Sabarat, Falha and Sera down the Seda toward the four straw towns of the Noba and the town of Negus; the stone-walled towns of the Kasu which the Noba had taken were Tabito (?) and Fertoti, and the troops penetrated to the territory of the Red Noba, and my peoples returned safely after taking prisoners and booty and killing, by the might of the Lord of Heaven.
+EZANA 2:13 And I erected a throne at the confluence of the rivers Seda and Takaze, opposite the stone-walled town that rises on this peninsula; and behold what the Lord of Heaven has given me: prisoners, 214 men and 415 women, 629 in all; killed, 602 men and 156 women and children, 758 in all; prisoners and killed together, 1,387; and the booty came to 10,560 head of cattle and 51,050 sheep.
+EZANA 2:14 And I set up a throne here in Shado by the might of the Lord of Heaven, who has helped me and given me supremacy; may the Lord of Heaven strengthen my reign, and as he has now defeated my enemies for me, so may he continue to do wherever I go; and as he has conquered for me and subjected my enemies to me, I wish to reign in justice and equity, doing no injustice to my peoples.
+EZANA 2:15 And I have placed this throne which I have raised under the protection of the Lord of Heaven, who has made me king, and of the Earth (Meder) which bears it; and if anyone is found to root it up, deface it or displace it, let him and his race be rooted up and extirpated, and cast out of the country; and I have raised this throne by the power of the Lord of Heaven.
