@@ -1,0 +1,158 @@
+# Ethiopianism Scripture Roots — the King James Bible passages at the centre of Ethiopianist and Rastafari reading, from Psalm 68:31 to the Lion of Judah. Ethiopianism, the older movement from which Rastafari grew in 1930s Jamaica, read these verses as promises about Africa and Ethiopia; the bracketed notes summarise that reading in neutral, editorial words.
+# Rights: King James Version text is public domain in the United States (the KJV remains under Crown rights in the United Kingdom; the wording here is taken from the Holy Shelf's own bible-kjv.txt). The bracketed notes are original to the Holy Shelf.
+# Source: verse wording copied exactly, character for character, from ~/workspace/holy-shelf/data/bible-kjv.txt on the shelf, including its bracketed supplied words and paragraph marks removed only where they began a verse. Each scripture row is labelled with its reference so the passage can be checked in any KJV.
+# Neutrality note: the notes describe how these passages are read in Ethiopianist and Rastafari teaching; they neither endorse nor dispute that reading, and other traditions read the same verses differently.
+# Format: ETHROOTS C:V, C = passage/theme in the order below, V = 0 bracketed heading, V = 1 bracketed note on the Ethiopianist/Rastafari reading, V >= 2 KJV verses in order, each prefixed with its reference in brackets.
+ETHROOTS 1:0 [Psalm 68:31 — Ethiopia stretches out her hands]
+ETHROOTS 1:1 [Note: The single most quoted Ethiopianist verse. In the KJV wording, Ethiopia (Hebrew Cush) will soon stretch out her hands to God; Ethiopianist and Rastafari reading takes this as a prophecy of Africa's redemption and return to God, often paired with Marcus Garvey's preaching and with the 1930 coronation in Ethiopia.]
+ETHROOTS 1:2 [Psalm 68:30 KJV] Rebuke the company of spearmen, the multitude of the bulls, with the calves of the people, [till every one] submit himself with pieces of silver: scatter thou the people [that] delight in war.
+ETHROOTS 1:3 [Psalm 68:31 KJV] Princes shall come out of Egypt; Ethiopia shall soon stretch out her hands unto God.
+ETHROOTS 1:4 [Psalm 68:32 KJV] Sing unto God, ye kingdoms of the earth; O sing praises unto the Lord; Selah:
+ETHROOTS 2:0 [Psalm 87:4 — Born in Zion: Ethiopia named]
+ETHROOTS 2:1 [Note: Zion's register of nations names Ethiopia among those born there. Ethiopianist reading treats the verse as scripture itself placing Ethiopia inside God's city, not outside it.]
+ETHROOTS 2:2 [Psalm 87:4 KJV] I will make mention of Rahab and Babylon to them that know me: behold Philistia, and Tyre, with Ethiopia; this [man] was born there.
+ETHROOTS 2:3 [Psalm 87:5 KJV] And of Zion it shall be said, This and that man was born in her: and the highest himself shall establish her.
+ETHROOTS 2:4 [Psalm 87:6 KJV] The LORD shall count, when he writeth up the people, [that] this [man] was born there. Selah.
+ETHROOTS 3:0 [Acts 8:26-39 — The Ethiopian eunuch]
+ETHROOTS 3:1 [Note: An Ethiopian court official of Queen Candace, reading Isaiah on the road from Jerusalem, asks Philip to explain the text and is baptised. Rastafari and Ethiopianist reading honours him as an early African believer who sought understanding for himself; Pettersburg cites him as the model for river baptism.]
+ETHROOTS 3:2 [Acts 8:26 KJV] And the angel of the Lord spake unto Philip, saying, Arise, and go toward the south unto the way that goeth down from Jerusalem unto Gaza, which is desert.
+ETHROOTS 3:3 [Acts 8:27 KJV] And he arose and went: and, behold, a man of Ethiopia, an eunuch of great authority under Candace queen of the Ethiopians, who had the charge of all her treasure, and had come to Jerusalem for to worship,
+ETHROOTS 3:4 [Acts 8:28 KJV] Was returning, and sitting in his chariot read Esaias the prophet.
+ETHROOTS 3:5 [Acts 8:29 KJV] Then the Spirit said unto Philip, Go near, and join thyself to this chariot.
+ETHROOTS 3:6 [Acts 8:30 KJV] And Philip ran thither to [him], and heard him read the prophet Esaias, and said, Understandest thou what thou readest?
+ETHROOTS 3:7 [Acts 8:31 KJV] And he said, How can I, except some man should guide me? And he desired Philip that he would come up and sit with him.
+ETHROOTS 3:8 [Acts 8:32 KJV] The place of the scripture which he read was this, He was led as a sheep to the slaughter; and like a lamb dumb before his shearer, so opened he not his mouth:
+ETHROOTS 3:9 [Acts 8:33 KJV] In his humiliation his judgment was taken away: and who shall declare his generation? for his life is taken from the earth.
+ETHROOTS 3:10 [Acts 8:34 KJV] And the eunuch answered Philip, and said, I pray thee, of whom speaketh the prophet this? of himself, or of some other man?
+ETHROOTS 3:11 [Acts 8:35 KJV] Then Philip opened his mouth, and began at the same scripture, and preached unto him Jesus.
+ETHROOTS 3:12 [Acts 8:36 KJV] And as they went on [their] way, they came unto a certain water: and the eunuch said, See, [here is] water; what doth hinder me to be baptized?
+ETHROOTS 3:13 [Acts 8:37 KJV] And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God.
+ETHROOTS 3:14 [Acts 8:38 KJV] And he commanded the chariot to stand still: and they went down both into the water, both Philip and the eunuch; and he baptized him.
+ETHROOTS 3:15 [Acts 8:39 KJV] And when they were come up out of the water, the Spirit of the Lord caught away Philip, that the eunuch saw him no more: and he went on his way rejoicing.
+ETHROOTS 4:0 [Isaiah 18 — The land beyond the rivers of Ethiopia]
+ETHROOTS 4:1 [Note: A prophecy addressed to the land shadowing with wings beyond the rivers of Ethiopia, whose tall people bring a present to Mount Zion. Ethiopianist reading hears in it a promise that Ethiopia, though scattered and trodden down, will be gathered and honoured.]
+ETHROOTS 4:2 [Isaiah 18:1 KJV] Woe to the land shadowing with wings, which [is] beyond the rivers of Ethiopia:
+ETHROOTS 4:3 [Isaiah 18:2 KJV] That sendeth ambassadors by the sea, even in vessels of bulrushes upon the waters, [saying], Go, ye swift messengers, to a nation scattered and peeled, to a people terrible from their beginning hitherto; a nation meted out and trodden down, whose land the rivers have spoiled!
+ETHROOTS 4:4 [Isaiah 18:3 KJV] All ye inhabitants of the world, and dwellers on the earth, see ye, when he lifteth up an ensign on the mountains; and when he bloweth a trumpet, hear ye.
+ETHROOTS 4:5 [Isaiah 18:4 KJV] For so the LORD said unto me, I will take my rest, and I will consider in my dwelling place like a clear heat upon herbs, [and] like a cloud of dew in the heat of harvest.
+ETHROOTS 4:6 [Isaiah 18:5 KJV] For afore the harvest, when the bud is perfect, and the sour grape is ripening in the flower, he shall both cut off the sprigs with pruning hooks, and take away [and] cut down the branches.
+ETHROOTS 4:7 [Isaiah 18:6 KJV] They shall be left together unto the fowls of the mountains, and to the beasts of the earth: and the fowls shall summer upon them, and all the beasts of the earth shall winter upon them.
+ETHROOTS 4:8 [Isaiah 18:7 KJV] In that time shall the present be brought unto the LORD of hosts of a people scattered and peeled, and from a people terrible from their beginning hitherto; a nation meted out and trodden under foot, whose land the rivers have spoiled, to the place of the name of the LORD of hosts, the mount Zion.
+ETHROOTS 5:0 [Jeremiah 13:23 — Can the Ethiopian change his skin?]
+ETHROOTS 5:1 [Note: Read in Ethiopianist and Rastafari teaching as a statement that Black identity is God-given and unchangeable, not a curse to be escaped; the verse is quoted against any teaching that Africans must become something else to be acceptable to God.]
+ETHROOTS 5:2 [Jeremiah 13:23 KJV] Can the Ethiopian change his skin, or the leopard his spots? [then] may ye also do good, that are accustomed to do evil.
+ETHROOTS 6:0 [Amos 9:7 — As the children of the Ethiopians unto me]
+ETHROOTS 6:1 [Note: God tells Israel that the Ethiopians stand in the same relation to him as Israel, and that he also brought up other peoples. Ethiopianist reading takes this as scriptural equality of Ethiopia with Israel before God.]
+ETHROOTS 6:2 [Amos 9:7 KJV] [Are] ye not as children of the Ethiopians unto me, O children of Israel? saith the LORD. Have not I brought up Israel out of the land of Egypt? and the Philistines from Caphtor, and the Syrians from Kir?
+ETHROOTS 7:0 [Zephaniah 3:9-10 — From beyond the rivers of Ethiopia]
+ETHROOTS 7:1 [Note: The dispersed daughter brings God's offering from beyond the rivers of Ethiopia, and the peoples receive a pure language. Read alongside Psalm 68:31 as a promise of return and worship from Africa.]
+ETHROOTS 7:2 [Zephaniah 3:9 KJV] For then will I turn to the people a pure language, that they may all call upon the name of the LORD, to serve him with one consent.
+ETHROOTS 7:3 [Zephaniah 3:10 KJV] From beyond the rivers of Ethiopia my suppliants, [even] the daughter of my dispersed, shall bring mine offering.
+ETHROOTS 8:0 [Genesis 49:8-12 — The sceptre shall not depart from Judah]
+ETHROOTS 8:1 [Note: Jacob's blessing of Judah: the sceptre and lawgiver remain until Shiloh comes. Howell cites Genesis 49:10 for the sceptre presented at the 1930 coronation, reading Haile Selassie, of the Solomonic line of Judah, as its fulfilment.]
+ETHROOTS 8:2 [Genesis 49:8 KJV] Judah, thou [art he] whom thy brethren shall praise: thy hand [shall be] in the neck of thine enemies; thy father’s children shall bow down before thee.
+ETHROOTS 8:3 [Genesis 49:9 KJV] Judah [is] a lion’s whelp: from the prey, my son, thou art gone up: he stooped down, he couched as a lion, and as an old lion; who shall rouse him up?
+ETHROOTS 8:4 [Genesis 49:10 KJV] The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him [shall] the gathering of the people [be].
+ETHROOTS 8:5 [Genesis 49:11 KJV] Binding his foal unto the vine, and his ass’s colt unto the choice vine; he washed his garments in wine, and his clothes in the blood of grapes:
+ETHROOTS 8:6 [Genesis 49:12 KJV] His eyes [shall be] red with wine, and his teeth white with milk.
+ETHROOTS 9:0 [Psalm 72 — The king's son: kings shall fall down before him]
+ETHROOTS 9:1 [Note: A royal psalm for the king's son, whose dominion reaches to the ends of the earth and before whom kings bring presents. Howell cites Psalm 72:9-11 for the homage of foreign royalty at the coronation; the psalm is also read as a charter of righteous rule defending the poor.]
+ETHROOTS 9:2 [Psalm 72:1 KJV] [A Psalm] for Solomon. Give the king thy judgments, O God, and thy righteousness unto the king’s son.
+ETHROOTS 9:3 [Psalm 72:2 KJV] He shall judge thy people with righteousness, and thy poor with judgment.
+ETHROOTS 9:4 [Psalm 72:3 KJV] The mountains shall bring peace to the people, and the little hills, by righteousness.
+ETHROOTS 9:5 [Psalm 72:4 KJV] He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor.
+ETHROOTS 9:6 [Psalm 72:5 KJV] They shall fear thee as long as the sun and moon endure, throughout all generations.
+ETHROOTS 9:7 [Psalm 72:6 KJV] He shall come down like rain upon the mown grass: as showers [that] water the earth.
+ETHROOTS 9:8 [Psalm 72:7 KJV] In his days shall the righteous flourish; and abundance of peace so long as the moon endureth.
+ETHROOTS 9:9 [Psalm 72:8 KJV] He shall have dominion also from sea to sea, and from the river unto the ends of the earth.
+ETHROOTS 9:10 [Psalm 72:9 KJV] They that dwell in the wilderness shall bow before him; and his enemies shall lick the dust.
+ETHROOTS 9:11 [Psalm 72:10 KJV] The kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts.
+ETHROOTS 9:12 [Psalm 72:11 KJV] Yea, all kings shall fall down before him: all nations shall serve him.
+ETHROOTS 9:13 [Psalm 72:12 KJV] For he shall deliver the needy when he crieth; the poor also, and [him] that hath no helper.
+ETHROOTS 9:14 [Psalm 72:13 KJV] He shall spare the poor and needy, and shall save the souls of the needy.
+ETHROOTS 9:15 [Psalm 72:14 KJV] He shall redeem their soul from deceit and violence: and precious shall their blood be in his sight.
+ETHROOTS 9:16 [Psalm 72:15 KJV] And he shall live, and to him shall be given of the gold of Sheba: prayer also shall be made for him continually; [and] daily shall he be praised.
+ETHROOTS 9:17 [Psalm 72:16 KJV] There shall be an handful of corn in the earth upon the top of the mountains; the fruit thereof shall shake like Lebanon: and [they] of the city shall flourish like grass of the earth.
+ETHROOTS 9:18 [Psalm 72:17 KJV] His name shall endure for ever: his name shall be continued as long as the sun: and [men] shall be blessed in him: all nations shall call him blessed.
+ETHROOTS 9:19 [Psalm 72:18 KJV] Blessed [be] the LORD God, the God of Israel, who only doeth wondrous things.
+ETHROOTS 9:20 [Psalm 72:19 KJV] And blessed [be] his glorious name for ever: and let the whole earth be filled [with] his glory; Amen, and Amen.
+ETHROOTS 9:21 [Psalm 72:20 KJV] The prayers of David the son of Jesse are ended.
+ETHROOTS 10:0 [Isaiah 11 — The rod out of the stem of Jesse]
+ETHROOTS 10:1 [Note: The shoot from Jesse's stem, on whom the Spirit rests, gathers the outcasts and the dispersed from the four corners of the earth. Rastafari reading joins this root-of-Jesse king to the Lion of Judah and to the gathering of scattered Black people.]
+ETHROOTS 10:2 [Isaiah 11:1 KJV] And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots:
+ETHROOTS 10:3 [Isaiah 11:2 KJV] And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD;
+ETHROOTS 10:4 [Isaiah 11:3 KJV] And shall make him of quick understanding in the fear of the LORD: and he shall not judge after the sight of his eyes, neither reprove after the hearing of his ears:
+ETHROOTS 10:5 [Isaiah 11:4 KJV] But with righteousness shall he judge the poor, and reprove with equity for the meek of the earth: and he shall smite the earth with the rod of his mouth, and with the breath of his lips shall he slay the wicked.
+ETHROOTS 10:6 [Isaiah 11:5 KJV] And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins.
+ETHROOTS 10:7 [Isaiah 11:6 KJV] The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.
+ETHROOTS 10:8 [Isaiah 11:7 KJV] And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox.
+ETHROOTS 10:9 [Isaiah 11:8 KJV] And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the cockatrice’ den.
+ETHROOTS 10:10 [Isaiah 11:9 KJV] They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.
+ETHROOTS 10:11 [Isaiah 11:10 KJV] And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
+ETHROOTS 10:12 [Isaiah 11:11 KJV] And it shall come to pass in that day, [that] the Lord shall set his hand again the second time to recover the remnant of his people, which shall be left, from Assyria, and from Egypt, and from Pathros, and from Cush, and from Elam, and from Shinar, and from Hamath, and from the islands of the sea.
+ETHROOTS 10:13 [Isaiah 11:12 KJV] And he shall set up an ensign for the nations, and shall assemble the outcasts of Israel, and gather together the dispersed of Judah from the four corners of the earth.
+ETHROOTS 11:0 [Revelation 5:5 — The Lion of the tribe of Juda]
+ETHROOTS 11:1 [Note: The elder announces the Lion of the tribe of Judah, the Root of David, who has prevailed to open the book. 'Conquering Lion of Judah' was among Haile Selassie's coronation titles, and the phrase became a central Rastafari name for him.]
+ETHROOTS 11:2 [Revelation 5:1 KJV] And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals.
+ETHROOTS 11:3 [Revelation 5:2 KJV] And I saw a strong angel proclaiming with a loud voice, Who is worthy to open the book, and to loose the seals thereof?
+ETHROOTS 11:4 [Revelation 5:3 KJV] And no man in heaven, nor in earth, neither under the earth, was able to open the book, neither to look thereon.
+ETHROOTS 11:5 [Revelation 5:4 KJV] And I wept much, because no man was found worthy to open and to read the book, neither to look thereon.
+ETHROOTS 11:6 [Revelation 5:5 KJV] And one of the elders saith unto me, Weep not: behold, the Lion of the tribe of Juda, the Root of David, hath prevailed to open the book, and to loose the seven seals thereof.
+ETHROOTS 12:0 [Revelation 19:11-16 — King of Kings, and Lord of Lords]
+ETHROOTS 12:1 [Note: The rider on the white horse bears the name King of Kings and Lord of Lords. Rastafari reading applies the title to Haile Selassie, crowned with that title in 1930; Howell builds the close of The Promised Key on it.]
+ETHROOTS 12:2 [Revelation 19:11 KJV] And I saw heaven opened, and behold a white horse; and he that sat upon him [was] called Faithful and True, and in righteousness he doth judge and make war.
+ETHROOTS 12:3 [Revelation 19:12 KJV] His eyes [were] as a flame of fire, and on his head [were] many crowns; and he had a name written, that no man knew, but he himself.
+ETHROOTS 12:4 [Revelation 19:13 KJV] And he [was] clothed with a vesture dipped in blood: and his name is called The Word of God.
+ETHROOTS 12:5 [Revelation 19:14 KJV] And the armies [which were] in heaven followed him upon white horses, clothed in fine linen, white and clean.
+ETHROOTS 12:6 [Revelation 19:15 KJV] And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron: and he treadeth the winepress of the fierceness and wrath of Almighty God.
+ETHROOTS 12:7 [Revelation 19:16 KJV] And he hath on [his] vesture and on his thigh a name written, KING OF KINGS, AND LORD OF LORDS.
+ETHROOTS 13:0 [Revelation 22:12-13 — Alpha and Omega]
+ETHROOTS 13:1 [Note: I am Alpha and Omega, the beginning and the end. Pettersburg takes King Alpha and Queen Omega from this verse for himself and his wife; Howell transfers the pair to Haile Selassie and Empress Menen. The verse is the seed of both books.]
+ETHROOTS 13:2 [Revelation 22:12 KJV] And, behold, I come quickly; and my reward [is] with me, to give every man according as his work shall be.
+ETHROOTS 13:3 [Revelation 22:13 KJV] I am Alpha and Omega, the beginning and the end, the first and the last.
+ETHROOTS 14:0 [1 Kings 10:1-10 — The Queen of Sheba and Solomon]
+ETHROOTS 14:1 [Note: The queen of Sheba visits Solomon with gifts and hard questions. Ethiopian tradition, told at length in the Kebra Nagast, identifies her with Ethiopia's Queen Makeda and traces the Solomonic dynasty of Ethiopian emperors, including Haile Selassie, to her son by Solomon.]
+ETHROOTS 14:2 [1 Kings 10:1 KJV] And when the queen of Sheba heard of the fame of Solomon concerning the name of the LORD, she came to prove him with hard questions.
+ETHROOTS 14:3 [1 Kings 10:2 KJV] And she came to Jerusalem with a very great train, with camels that bare spices, and very much gold, and precious stones: and when she was come to Solomon, she communed with him of all that was in her heart.
+ETHROOTS 14:4 [1 Kings 10:3 KJV] And Solomon told her all her questions: there was not [any] thing hid from the king, which he told her not.
+ETHROOTS 14:5 [1 Kings 10:4 KJV] And when the queen of Sheba had seen all Solomon’s wisdom, and the house that he had built,
+ETHROOTS 14:6 [1 Kings 10:5 KJV] And the meat of his table, and the sitting of his servants, and the attendance of his ministers, and their apparel, and his cupbearers, and his ascent by which he went up unto the house of the LORD; there was no more spirit in her.
+ETHROOTS 14:7 [1 Kings 10:6 KJV] And she said to the king, It was a true report that I heard in mine own land of thy acts and of thy wisdom.
+ETHROOTS 14:8 [1 Kings 10:7 KJV] Howbeit I believed not the words, until I came, and mine eyes had seen [it:] and, behold, the half was not told me: thy wisdom and prosperity exceedeth the fame which I heard.
+ETHROOTS 14:9 [1 Kings 10:8 KJV] Happy [are] thy men, happy [are] these thy servants, which stand continually before thee, [and] that hear thy wisdom.
+ETHROOTS 14:10 [1 Kings 10:9 KJV] Blessed be the LORD thy God, which delighted in thee, to set thee on the throne of Israel: because the LORD loved Israel for ever, therefore made he thee king, to do judgment and justice.
+ETHROOTS 14:11 [1 Kings 10:10 KJV] And she gave the king an hundred and twenty talents of gold, and of spices very great store, and precious stones: there came no more such abundance of spices as these which the queen of Sheba gave to king Solomon.
+ETHROOTS 15:0 [Song of Solomon 1:5 — I am black, but comely]
+ETHROOTS 15:1 [Note: The bride's self-description is quoted in Ethiopianist and Rastafari teaching as scripture's own affirmation of Black beauty, against readings that treat blackness as a mark of shame.]
+ETHROOTS 15:2 [Song of Solomon 1:5 KJV] I [am] black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
+ETHROOTS 15:3 [Song of Solomon 1:6 KJV] Look not upon me, because I [am] black, because the sun hath looked upon me: my mother’s children were angry with me; they made me the keeper of the vineyards; [but] mine own vineyard have I not kept.
+ETHROOTS 16:0 [Numbers 6:5 and Leviticus 21:5 — The locks of the Nazirite]
+ETHROOTS 16:1 [Note: The Nazirite vow forbids cutting the hair, letting the locks grow. Many Rastafari read these verses, with Samson's uncut hair in Judges 13-16, as the scriptural root of wearing dreadlocks as a vow and sign of separation.]
+ETHROOTS 16:2 [Numbers 6:5 KJV] All the days of the vow of his separation there shall no razor come upon his head: until the days be fulfilled, in the which he separateth [himself] unto the LORD, he shall be holy, [and] shall let the locks of the hair of his head grow.
+ETHROOTS 16:3 [Leviticus 21:5 KJV] They shall not make baldness upon their head, neither shall they shave off the corner of their beard, nor make any cuttings in their flesh.
+ETHROOTS 16:4 [Judges 13:5 KJV] For, lo, thou shalt conceive, and bear a son; and no razor shall come on his head: for the child shall be a Nazarite unto God from the womb: and he shall begin to deliver Israel out of the hand of the Philistines.
+ETHROOTS 17:0 [Genesis 1:29, Psalm 104:14, Revelation 22:2 — Herb for the service of man]
+ETHROOTS 17:1 [Note: Every herb bearing seed is given for food; God causes herb to grow for the service of man; the leaves of the tree of life are for the healing of the nations. These three verses are the usual scriptural warrant cited in Rastafari reasoning for the sacramental use of cannabis, called the herb or ganja.]
+ETHROOTS 17:2 [Genesis 1:29 KJV] And God said, Behold, I have given you every herb bearing seed, which [is] upon the face of all the earth, and every tree, in the which [is] the fruit of a tree yielding seed; to you it shall be for meat.
+ETHROOTS 17:3 [Psalm 104:14 KJV] He causeth the grass to grow for the cattle, and herb for the service of man: that he may bring forth food out of the earth;
+ETHROOTS 17:4 [Revelation 22:2 KJV] In the midst of the street of it, and on either side of the river, [was there] the tree of life, which bare twelve [manner of] fruits, [and] yielded her fruit every month: and the leaves of the tree [were] for the healing of the nations.
+ETHROOTS 18:0 [Jeremiah 38:7-13 — Ebed-melech the Ethiopian]
+ETHROOTS 18:1 [Note: Ebed-melech, an Ethiopian in King Zedekiah's house, speaks up for Jeremiah in the dungeon and pulls him out with cords and rags. He is remembered in Ethiopianist reading as an African who acted righteously when the court would not.]
+ETHROOTS 18:2 [Jeremiah 38:7 KJV] Now when Ebed-melech the Ethiopian, one of the eunuchs which was in the king’s house, heard that they had put Jeremiah in the dungeon; the king then sitting in the gate of Benjamin;
+ETHROOTS 18:3 [Jeremiah 38:8 KJV] Ebed-melech went forth out of the king’s house, and spake to the king, saying,
+ETHROOTS 18:4 [Jeremiah 38:9 KJV] My lord the king, these men have done evil in all that they have done to Jeremiah the prophet, whom they have cast into the dungeon; and he is like to die for hunger in the place where he is: for [there is] no more bread in the city.
+ETHROOTS 18:5 [Jeremiah 38:10 KJV] Then the king commanded Ebed-melech the Ethiopian, saying, Take from hence thirty men with thee, and take up Jeremiah the prophet out of the dungeon, before he die.
+ETHROOTS 18:6 [Jeremiah 38:11 KJV] So Ebed-melech took the men with him, and went into the house of the king under the treasury, and took thence old cast clouts and old rotten rags, and let them down by cords into the dungeon to Jeremiah.
+ETHROOTS 18:7 [Jeremiah 38:12 KJV] And Ebed-melech the Ethiopian said unto Jeremiah, Put now [these] old cast clouts and rotten rags under thine armholes under the cords. And Jeremiah did so.
+ETHROOTS 18:8 [Jeremiah 38:13 KJV] So they drew up Jeremiah with cords, and took him up out of the dungeon: and Jeremiah remained in the court of the prison.
+ETHROOTS 19:0 [Isaiah 47 — Come down, and sit in the dust]
+ETHROOTS 19:1 [Note: The fall of Babylon's daughter, told to sit in the dust without a throne. Howell cites Isaiah 47 against the Anglo-Saxon rulers; in wider Rastafari usage Babylon names the oppressive colonial and commercial system, and Zion its opposite.]
+ETHROOTS 19:2 [Isaiah 47:1 KJV] Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: [there is] no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
+ETHROOTS 19:3 [Isaiah 47:2 KJV] Take the millstones, and grind meal: uncover thy locks, make bare the leg, uncover the thigh, pass over the rivers.
+ETHROOTS 19:4 [Isaiah 47:3 KJV] Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet [thee as] a man.
+ETHROOTS 20:0 [Psalm 137:1-4 — By the rivers of Babylon]
+ETHROOTS 20:1 [Note: The exiles weep by Babylon's rivers and cannot sing the Lord's song in a strange land. In Rastafari usage the psalm voices the condition of Africans scattered by slavery, longing for Zion; it is widely sung in reggae.]
+ETHROOTS 20:2 [Psalm 137:1 KJV] By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
+ETHROOTS 20:3 [Psalm 137:2 KJV] We hanged our harps upon the willows in the midst thereof.
+ETHROOTS 20:4 [Psalm 137:3 KJV] For there they that carried us away captive required of us a song; and they that wasted us [required of us] mirth, [saying], Sing us [one] of the songs of Zion.
+ETHROOTS 20:5 [Psalm 137:4 KJV] How shall we sing the LORD’s song in a strange land?

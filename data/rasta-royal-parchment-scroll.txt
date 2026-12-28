@@ -1,0 +1,728 @@
+# The Royal Parchment Scroll of Black Supremacy by Fitz Balintine Pettersburg (also spelled Pettersburgh), Kingston, Jamaica, June 1926. A proto-Rastafari / Ethiopianist text: with Robert Athlyi Rogers' Holy Piby (1924) it is one of the root documents of Rastafari, and Leonard Howell's Promised Key (c.1935) was largely adapted from it. The author presents himself and his wife Lula May as King Alpha and Queen Omega.
+# Rights: published 1926, public domain in the United States (pre-1930). No modern edition's editorial matter is reproduced.
+# Source: 2011 transcription by James Bridle (kobek.com) from images of the 1926 edition, as reproduced by the Good Works Library (lab.tianmu.org), cross-checked against the Internet Sacred Text Archive transcription (archive.sacred-texts.com/afr/rps/), which gives the same chapter order and titles. Original spelling, capitalization and punctuation preserved; wrapped lines joined.
+# Completeness: complete text of the 1926 volume as transcribed (Introduction, Ethiopia's Preface, Fly Leaf, Chapters 1-50, with 47a folded into 47 and 48a into 48 under bracketed subheadings). Title-page matter and the 1927 Daily Gleaner appendix in the source are omitted. The author himself notes (Ch. 47a) that 70 further chapters were left out of the volume.
+# Format: PARCHMENT C:V, C = author's chapter (0 = Introduction/Preface/Fly Leaf), V = 0 bracketed heading, V >= 1 paragraphs in order.
+PARCHMENT 0:0 [Introduction]
+PARCHMENT 0:1 My dear inhabitants of this world, we are the foundation stones of the resurrection of the Kingdom of Ethiopia.
+PARCHMENT 0:2 Our prayers and labour for your resurrection is past finding out. No Library in this world is able to contain the work of our hands for you.
+PARCHMENT 0:3 For we work day and night for your Deliverance.
+PARCHMENT 0:4 As for this generation of the 20th Century, you have no knowledge how worlds are built.
+PARCHMENT 0:5 And upon what trigger Kingdoms are set.
+PARCHMENT 0:6 In my Encyclopedia I will explain to you all, how worlds are being built and what triggers Kingdoms are set on.
+PARCHMENT 0:7 I will also explain to you, the Capacities of generations.
+PARCHMENT 0:8 Speaking for the Universe, and the Womanhood of Man, I the Ethiopian woman, is the Crown woman of the world.
+PARCHMENT 0:9 Without any apology, to any mortal that was ever created by King Alpha and Omega.
+PARCHMENT 0:10 I hand you my Rule Book for the poles of Supreme Authority.
+PARCHMENT 0:11 I AM THE CANON MISTRESS OF CREATION.
+PARCHMENT 0:12 Kingston, Jamaica, B.W.I. Tropic of Cancer, July 15th 1925, A.D.
+PARCHMENT 0:13 Rev Fitz Balintine Pettersburgh, King of Kings, Creator of Theocracy, and Biblical Sovereign. The Crown Head of Holy Time, A.B.C.S.J.W.
+PARCHMENT 0:14 [Ethiopia's Preface] The Preface of this Rule Book, is the Finger Post, into the kingdom of Ethiopia.
+PARCHMENT 0:15 Ethiopia is the Succeeding Kingdom of the Anglo Saxon kingdom.
+PARCHMENT 0:16 Our philosopher is The Anglo Saxon Philosopher's (Successor), a wide awake Universal Master Mind.
+PARCHMENT 0:17 A man of greater learning is not found on the face of the Globe.
+PARCHMENT 0:18 A swifter thinker is God Almighty.
+PARCHMENT 0:19 A better Christian Soul and King Alpha and Omega.
+PARCHMENT 0:20 Women must be proud of good men, when they are right on the job.
+PARCHMENT 0:21 Men must be proud of us Women when we can deliver able Sons and Daughters to the Four Poles of the Globe.
+PARCHMENT 0:22 And make the Nations Hearts rejoice with raging joy.
+PARCHMENT 0:23 We give God the Glory.
+PARCHMENT 0:24 THE CROWN MISTRESS THE THRONE LAW-GIVER.
+PARCHMENT 0:25 His & Her Majesty King Alpha and Queen Omega. COPYRIGHT.
+PARCHMENT 0:26 His & Her Dynasty Queen Lula May Fitz Ballintine Pettersburgh, S.J.W., A.B.C., Ph. D., L.L.D., K.O.K.
+PARCHMENT 0:27 [Ethiopia's Fly Leaf] ROYAL AIR MOUNT.—I am going to teach the Princess to fly around the Poles.
+PARCHMENT 0:28 PHILOSOPHERS.—Brother Pettersburgh and Sister Lula May Butler.
+PARCHMENT 0:29 CLERGYMEN.—Bible Owner, Lexium, and Money Mint.
+PARCHMENT 0:30 My Perfect Air Mount is Black Supremacy, The Church Triumphant.
+PARCHMENT 0:31 My Dynasty is the Triumphant Dynasty.
+PARCHMENT 0:32 We are King Alpha and Queen Omega, THE PAYMASTERS of the World.
+PARCHMENT 0:33 Do not forget we are Black Supremacy. A.B.C. POST GRADUATES S.J.W.K.A.Q.O.K.O.K.
+PARCHMENT 1:0 [Chapter 1. The Ethiopian Western Philosophy]
+PARCHMENT 1:1 Now, this is the morning of our resurrection therefore, we the Royal Tree, are very busy, cleaning up our Ancient and Modern Royal right away from Pole to Pole.
+PARCHMENT 1:2 And the preparing of Guests for the Coronation.
+PARCHMENT 1:3 THE CORONATION.—The Coronation of Ethiopia's Postarities are as sure as the purity of pure gold.
+PARCHMENT 1:4 THE CROWN MISTRESS.—I Mrs. Indiana Combs, being the Crown Mrs. of our Ethiopian Repository, for the Tropic of Cancer, I move the Crownship of the world right as this yard limit of time.
+PARCHMENT 1:5 And present this generation of the 20th Century my supreme Book of Royal Rules from the Ethiopian Royal Repository.
+PARCHMENT 1:6 ILLUSTRATION. Owing to the Universal Rend of our Ancient and Modern Kingdoms, we are at this junction of our history scattered over the Globe into little Sectional groups commonly called Bands.
+PARCHMENT 1:7 Ethiopian's Western Repository, is a strictly Christian Museum.
+PARCHMENT 1:8 All our local bands throughout the globe, are bent towards this Royal Repository.
+PARCHMENT 1:9 THE ROYAL AUTHORITY.—This Official Bill of Royal Authority, is to admit all Bands, Missions, Camps, Denominations, into this Supreme Royal Repository.
+PARCHMENT 1:10 THE BALMING MISTRESS.—I being the Balming Mistress of many worlds I charge the Power House right now.
+PARCHMENT 1:11 THE RULE BOOK. The Rule Book leads you into different department of the Kingdom.
+PARCHMENT 1:12 The Records of the Kingdom are with us, unto this day.
+PARCHMENT 1:13 The regulations, points you to the basises of the Kingdom.
+PARCHMENT 2:0 [Chapter 2. The Royal Move]
+PARCHMENT 2:1 THE ROYAL MOVE. We move at the Signal of the Trumpet by Degrees call Bands.
+PARCHMENT 2:2 The Names of the Bands all over the Globe are too numerous to be named.
+PARCHMENT 2:3 The Supreme Band, is Officially called the Royal Angel Band.
+PARCHMENT 2:4 The Royal Angel Band is the Crown Band of the World.
+PARCHMENT 2:5 THE SEAL OF THE BAND.—The seal of the Royal Angel Band, is the SAMARITAN Woman that needed the pity of Jesus (the well of Samaria).
+PARCHMENT 2:6 The Order and degree of this Fighting Line is after the Baptism of Jesus, into the Kingdom, by John the Baptist in the Royal River Jordan.
+PARCHMENT 2:7 THE SUPREME SIGNAL.—The Supreme Signal is the Official Signal of the (Holy Dove), as she moved from the Mercy Seat and Rested upon King Jesu's Head at His Baptism in the Great River Jordan.
+PARCHMENT 2:8 See Matthew 3:13.
+PARCHMENT 2:9 THE WELL OF SAMARIA.—The woman at first refused to obey the request of Our Lord because she was spiritually blind.
+PARCHMENT 2:10 But when the Great physician opened up her eyes and HEALED her of her infirmities, concerning her many husbands in the City of Samaria, she found out that her five husbands were the five false teachers or denominations throughout the State or Country of Samaria.
+PARCHMENT 2:11 Then She cried aloud unto the inhabitance of the city and said "Come see a man that told me all ever I did," and is not a Native of Samaria but an Hebrew, is not this man the very Christ?
+PARCHMENT 2:12 OUR CITIES OF TO-DAY.—Our cities of to-day are inhabited with the self same qualities of people, as it was in the case of Jesus and the woman of Samaria.
+PARCHMENT 3:0 [Chapter 3. The Healing Plough of Creation]
+PARCHMENT 3:1 The healing plough of the Repository Transplanted and rebuild your very soul and body without fail.
+PARCHMENT 3:2 THE MISERY OF THE LAND IS HEALED BY FASTING.
+PARCHMENT 3:3 We pick you up from out of the midst of the raging mystery of the land and HIDE you from the raging Wolves of the land into our Balm Yard.
+PARCHMENT 3:4 What is a Balm Yard?
+PARCHMENT 3:5 A Balm Yard is a Holy place that is wholly consecrated to God Almighty for the cleansing and healing of the Nations.
+PARCHMENT 3:6 Where the Holy Spirit of God ALONE is ALLOWED to do the Royal Work of Healing.
+PARCHMENT 3:7 (Ques.) Who does the Balming work?
+PARCHMENT 3:8 (Ans.) Consecrated men and women that the Holy Spirit moves, upon the Blazing Altar of their Souls, and endowed them with power that they command and handle the infirmities of the Nations.
+PARCHMENT 3:9 (Q.) Have they any authority from God?
+PARCHMENT 3:10 (A.) Yes, we are vessels of the Divine Honour!
+PARCHMENT 3:11 (Q.) Have you any authority from the world?
+PARCHMENT 3:12 (A.) ASSUREDLY YES INDEED. The Copyright of Theocracy signs for Our destiny and gave us His supreme Affidavit for a Trillion centuries after the end of Eternal Life.
+PARCHMENT 3:13 ADMISSION TO THE BALM YARD. First and last every Soul for the admission must believe in the power of the Living God.
+PARCHMENT 3:14 Second an admission fee must be paid in advance, from one dollar up.
+PARCHMENT 3:15 According to the power and DURATION of the MISERABLE infirmities whereof one is afflicted.
+PARCHMENT 3:16 SPECIAL NOTICE. Sometimes I have to perform special medication attention.
+PARCHMENT 3:17 THE REPOSITORY's PROPER BODY. According to the order of the Melchisedec the Ethiopian Chief High Priest, we raise the Royal Banner on the top mass of the foul poles of Creation, King Alpha and Queen Omega.
+PARCHMENT 4:0 [Chapter 4. Her Royal Banquet]
+PARCHMENT 4:1 She brought me to her Banqueting House, and her Royal Banner over me, in her Royal Banquet Chamber is love.
+PARCHMENT 4:2 THE WORKING OF THE BAND. The Band is a royal encircling Band.
+PARCHMENT 4:3 The Degree of this distinguished Band is a Royal Degree.
+PARCHMENT 4:4 The (Incircling) "Staff Officers" are men and women of high spiritual ranks.
+PARCHMENT 4:5 A member of six (Incircling), "Stax Officials" are sufficient for any one band of one hundred members.
+PARCHMENT 4:6 Twenty-five members is one group.
+PARCHMENT 4:7 That is one circle.
+PARCHMENT 4:8 One circle, only needs one (incircling) Staff Officer on the parade.
+PARCHMENT 4:9 Along with the ORDAINED Circle Mother or Father by Law, as many is are in the Banquet O.K.
+PARCHMENT 4:10 ROYAL NOTICE. Bands are not runned by Ministers. They are runned by the Priesthood, not after the Order of Aaron but strictly after the Royal Order of Melchisedec THE KING OF SALEM.
+PARCHMENT 4:11 REVIVALISTS are not common people, if some individuals of The lower Order in the dung heap happen to get into the fold by mistake he or she will soon go out and hang him or herself.
+PARCHMENT 4:12 The reason why, Revivalists World has not been lightened up with RADIANCE before now, we were waiting for the Delegates of The Resurrection of the Kingdom of Ethiopia.
+PARCHMENT 5:0 [Chapter 5. The Book's Compound Limped Cover]
+PARCHMENT 5:1 The Book's cover is limpid.
+PARCHMENT 5:2 The compound impression is the Heart's Block impression.
+PARCHMENT 5:3 The Name of the Book is: Ethiopia's Bible-Text and Rule Book, No. 1.
+PARCHMENT 5:4 a. Black Supremacy, by His Majesty The King of Kings.
+PARCHMENT 5:5 b. Special Notice. I am His and Her Majesty King Alpha and Queen Omega, Our Work is strictly PERFECT.
+PARCHMENT 5:6 c. We are not business with Anglo-Militant Nakedness.
+PARCHMENT 5:7 d. His and Her Triumphant Denasty, Queen Lula May Fitz Balintine Pettersburgh, Owner of Black Supremacy, K.A.Q.O.K.O.K.A.B.C.S.J.W.
+PARCHMENT 6:0 [Chapter 6. Obeah]
+PARCHMENT 6:1 A Balm Yard is not a hospital.
+PARCHMENT 6:2 Neither is it an OBEAH Shop.
+PARCHMENT 6:3 Peoples that is guilty of Obeah must not visit a Balm Yard.
+PARCHMENT 6:4 Nor in the assembly of Black Supremacy.
+PARCHMENT 6:5 No admittance for Obeah dogs.
+PARCHMENT 6:6 No admittance for FORTUNE-TELLERS and Witch and Old Hige.
+PARCHMENT 6:7 None whatever, no admittance for GHOST, WITCH, Lizzards.
+PARCHMENT 6:8 No admittance for Alligators, Snakes, PUSS, Crabs, Flies, Ants, Rats, and Mice, and LODESTONES, and Pins and Needles.
+PARCHMENT 6:9 Jan-Crows The Raven, and Candles, and Fast Cups, and Rum Bottles, and GRAVE Yards are not REQUIRED.
+PARCHMENT 6:10 People's Clothes a beast, HAIR and FOWLS and Grave Dirt not wanted.
+PARCHMENT 6:11 Chapter Eleven, the Woman's Baby will strive in HER BELLY, and your Snake and Lizzard will not be able to hurt HER.
+PARCHMENT 6:12 For your Ghost will come right Back to yourself.
+PARCHMENT 6:13 For this is Ethiopia Balm Yard, and we do not have no Leprosy.
+PARCHMENT 6:14 For Ghost only visit the Lepers Home.
+PARCHMENT 6:15 This poison is for ALL Bad Spirits, it is No. 666 it is good for the Pope of Rome and The Monarch of Hell's Bottom.
+PARCHMENT 7:0 [Chapter 7. Ethiopia's Balm Yard Poison No. 666]
+PARCHMENT 7:1 You will not plant your Obeah self, with no Man or Woman, so that they cannot get RID of you until the Obeah ROTTEN.
+PARCHMENT 7:2 SCIENCE, My Dear Obeah King, your Black and white heart. Obeah factory, is up-side-down.
+PARCHMENT 7:3 Take, this RANKIN Dose of Fatal Deadly Poison and leave for God Sake; do it quickly. (Supreme Law), K.A.Q.O.K.O.K.
+PARCHMENT 7:4 You will not Bline, give big foot or sore, or turn any more child ACROSS the Woman's Belly, or Kill Her Baby when it is born, or any time after.
+PARCHMENT 7:5 You will not be here, to GRUDGE or OBEAH or rob the people.
+PARCHMENT 7:6 Nor BREED up the young girls, and treat them like dogs.
+PARCHMENT 7:7 Every good looking man's Wife you see, you want to cohabit with her, you rotten GUT SNAKE.
+PARCHMENT 7:8 Anywhere a man put a Business, you go there to Kill and Drive Him away, you DEAD COLD HORSE.
+PARCHMENT 7:9 This pole is Black Supremacy, King Alpha and Queen Omega.
+PARCHMENT 8:0 [Chapter 8. Perfect Baptism Under Water]
+PARCHMENT 8:1 Black Supremacy, the Church Triumphant is Perfect Baptism, K.A.Q.O.
+PARCHMENT 8:2 We fully appreciate the Baptism of Black Supremacy, Our Triumph over White Supremacy, Our SLAVE MASTER.
+PARCHMENT 8:3 His and Her Majesty KING ALPHA and QUEEN OMEGA The King of Kings, KNEW The Perfect Value of Holy Baptism UNDER Water, and they taught us how to appreciate The Power of Holy Baptism.
+PARCHMENT 8:4 Now Ethiopia and Africa and Egypt and Vast Creation of Black Supremacy will plant their seeds on the Soil of Black Supremacy.
+PARCHMENT 8:5 And we have no Pardon to beg white supremacy, no favors to ask her, for She is an ACKNOWLEDGE Deceiver.
+PARCHMENT 8:6 From B.C. 4004 to A.D. Second Score, She faked all Christianity.
+PARCHMENT 8:7 Black Supremacy The Church Triumphant have Denounced Her openly.
+PARCHMENT 8:8 Baptism is a very important Subject to Black Supremacy.
+PARCHMENT 8:9 Ethiopia is a Baptized Dynasty.
+PARCHMENT 8:10 Every Black Man and Woman is Black Supremacy, and must Rush his and her BAPTISM.
+PARCHMENT 8:11 His and Her Biblical Sovereign Queen Lula May Fitz Balintine Pettersburgh, King of Kings.
+PARCHMENT 9:0 [Chapter 9. Perfect Baptism Under Water]
+PARCHMENT 9:1 Ethiopia is The Dynasty that we have RESURRECTED and baptized INTO Her Own Legal and Divine Body.
+PARCHMENT 9:2 According to the Ancient Order, His Majesty King Milchiedec and Her Majesty Queen BEULAH—That is to-day, Queen Lula May Fitz Balintine Pettersburgh Equinoctial Equinox.
+PARCHMENT 9:3 The owner of The Land of Corn and Wine.
+PARCHMENT 9:4 Sacred Songs and Solos, No. 277. The Monarch Songs Book of the World.
+PARCHMENT 9:5 Having on The Heart, and my Egyptian Crown and Royal Wrap SAME way A. A1. COPYWRIGHT.
+PARCHMENT 9:6 So Ethiopia must find The Virgin Mary and Joseph and Jesus Christ and John the Baptism, my wife and Children, of my Own Bodily Loins.
+PARCHMENT 9:7 They are all Black Peoples, I, Myself, is His Majesty King Melchisedec, The Said Alpha and Omega, The King of Kings.
+PARCHMENT 9:8 To be baptized, in the River NILE, or MY Powerful RIVED JORDON. Like as unto Lady Beulah in the Nile, and Lawyer Jesus in the Jordon, is King Alpha and Queen Omega.
+PARCHMENT 9:9 RIVERS BAPTISM, means the Control of The City, as a City, must be Built on a RIVER, Like Egypt The NILE RIVER.
+PARCHMENT 10:0 [Chapter 10. Perfect Baptism Under Water]
+PARCHMENT 10:1 Palestine My ROYAL JORDON.
+PARCHMENT 10:2 Notice the Cities and Rivers of the New World.
+PARCHMENT 10:3 (To wait at, and on, "POOLS Baptism" in CHURCH BUILDINGS. That is White Peoples Leprosy.)
+PARCHMENT 10:4 Anglo-Militant-Adam-Abraham-Anglo-Saxon The Leper.
+PARCHMENT 10:5 To be Baptized into any of my furious Oceans, ANYWHERE about the Bar of LADY CREATION, is Black Supremacy.
+PARCHMENT 10:6 Therefore, all Adamic Abrahamic and Anglo-Saxon "Baptist Churches" has to WASH Their Hands and Souls, Minds and Hearts from Adam-Abraham-AngloSaxon, the LEPROUS-PREACHER.
+PARCHMENT 10:7 Ch. In Countries where it is sometimes COLD, peoples must not be foolish, Jesus Christ WALKED over Sixty Miles to River Jordan to John The Baptist.
+PARCHMENT 10:8 When the Ethiopian EUNOCH The BANK MASTER, got to The River, He ASKED "Philip" to Baptize Him.
+PARCHMENT 10:9 Dump up those Hell-Holes is Churches Called Pools, and Baptize in the River or The Ocean. The Church Triumphant Black Supremacy.
+PARCHMENT 10:10 WORLD's CAPITAL.
+PARCHMENT 11:0 [Chapter 11. His and Her Majesty King Alpha and Queen Omega, Marriage Diploma]
+PARCHMENT 11:1 The Church Triumphant is Black Supremacy.
+PARCHMENT 11:2 Affidavit, Our Live Eternal Creator, Creator and Almighty God, Crown Arch-Creator of Life.
+PARCHMENT 11:3 TERRESTRIAL AFFIDAVIT. His and Her Arch-Supremacy of Holy Time, Lover's Firmament and Penetrating, Renovator, Controller. Head and Pillow-Monarch—Groom and LionHearted Virgin Bride.
+PARCHMENT 11:4 The Lion and His Lioness, The Greatest Majestic Tri-Virgin Queen Lula May Fitz Balintine Pettersburgh Equinoctial-Equinoxes.
+PARCHMENT 11:5 Holy Marriage Finger, is Lady Petterburgh's Right Monarch finger.
+PARCHMENT 11:6 Head and Pillow Copyright, I can't hurt her, and She cannot hurt me, for we are The Equinoctial-Equinoxes, the Biblical Equator.
+PARCHMENT 11:7 Our Professions are, We are The Owner of Communication and Money Mint, Owner of The Human Race, and Operator of Dynasties and Bible House, and Dictionaries.
+PARCHMENT 11:8 Mediator, and Crown Head of the Church Triumphant and Black Supremacy.
+PARCHMENT 12:0 [Chapter 12. The Holy Ceremony of the Mortals]
+PARCHMENT 12:1 This Triumphant Ceremony, is the Perfect Copy of His and Her Arch Majesty King Alpha and Black Omega.
+PARCHMENT 12:2 The Perfect Owner of Black Supremacy and Matrimony.
+PARCHMENT 12:3 ETHIOPIA's PERFECT WEDLOCK.
+PARCHMENT 12:4 His and Her Dynasty, Queen Lula May Fitz Balintine Pettersburgh King of Kings, is the Copyright and FOUNDER of the Ethiopian Virgin Dynasty, YOUR WEDLOCK.
+PARCHMENT 12:5 She cannot hurt him and He cannot hurt her. She can have him, and He can have her on The Train of Time, for they are HEAD and Pillow, heart and SOUL Companion for life.
+PARCHMENT 12:6 The Church Triumphant, and Black Supremacy, has nothing at all to do with White Supremacy, and the church militant, MARRIAD DEASED talk.
+PARCHMENT 12:7 Adam, The Lepor, and Abraham the Lunatic, are the Directors of the Marriage Proclamation of the Church Militant and White Supremacy.
+PARCHMENT 12:8 RICHER for POORER, BETTER for WORST, UNTIL DEATH.
+PARCHMENT 12:9 That is White Supremacy's Marriage Solemnization.
+PARCHMENT 12:10 Adam The Lepor, and Abraham The Indomitable.
+PARCHMENT 13:0 [Chapter 13. Ceremony of the Mortals]
+PARCHMENT 13:1 MORTALS, you follow me, I will show you where The Marriage Office is. Perfect Ceremony, is Black Supremacy.
+PARCHMENT 13:2 "The Monarch Finger" on your (Right Limb is, Holy Union's finger).
+PARCHMENT 13:3 Both (Male and Female), will Stand-facing Each other at The Matrimonial Tribunal, and The Marriage Officer will (Read) to them My (Perfect Crown Document).
+PARCHMENT 13:4 And say to my Guest, According to the Perfect Copy, of His and Her Arch Majesty King Alpha.
+PARCHMENT 13:5 You are now equal, HEAD and Pillow—Heart and SOUL Life—HOLD COMPANION.
+PARCHMENT 13:6 She cannot hurt you, and you cannot hurt her, she cannot leave you on Earth, and you cannot get to Heaven without Her.
+PARCHMENT 13:7 Your ring is an emblem of Loyalty, To The Perfect Tree of Life.
+PARCHMENT 13:8 Thus saith Our Creator The Living God.
+PARCHMENT 13:9 By Perfect Ceremony, The Church Triumphant and Black Supremacy.
+PARCHMENT 13:10 A Royal Child Christmas Gift. (9. O. C. NIGHT) FROM THE CIRCLE THRONE THE KINK OF KINGS.
+PARCHMENT 14:0 [Chapter 14. Fasting—How to Fast]
+PARCHMENT 14:1 FASTING—HOW TO FAST. I am His Majesty King Alpha, The King of Kings, the Copyright of Creation, The First and The Last.
+PARCHMENT 14:2 Blessed are they that SEARCHETH, the DEEP THINGS ON THE TREE OF LIFE for my Wisdom is DEEP and past finding Out.
+PARCHMENT 14:3 Thus Saith the Living God, Owner of Life.
+PARCHMENT 14:4 To Over Come White Bondage and filth and Black Hypocrisy, amongst your Own Black Skin, you HAVE TO FAST HARD.
+PARCHMENT 14:5 For the White Man is very Filthy, and The Black Man is an Hypocrite.
+PARCHMENT 14:6 An hypocrite means a Crook, a filthy man is that class of White Folks that Cuts with the Crook.
+PARCHMENT 14:7 They are called Black White.
+PARCHMENT 14:8 Ye are the Light and Salt of This and Other Worlds.
+PARCHMENT 14:9 Always have a BASIN of FINE OR COARSE SALT on your Fast TABLE as long as God is your RULER.
+PARCHMENT 14:10 When you break your fast do not THROW the WATER over your heads, the trouble will FALL on you.
+PARCHMENT 14:11 When you are all ready, with your Cup in your hand, the ELDER WILL ASK is it ALL WELL!
+PARCHMENT 14:12 Every Body shall say together, all is well with me.
+PARCHMENT 14:13 Then The Elder shall ask again, who will bear a true Witness for the Tree of Life?
+PARCHMENT 14:14 All shall say by The Living God I will, God Helping Me, for Life.
+PARCHMENT 14:15 And The Leader, Shall say follow me with your Cup of Troubles, to the BURRYING PLACE of sin and Shame.
+PARCHMENT 14:16 Then Every Body walk quietly and RESPECTFULLY throw away the Water.
+PARCHMENT 14:17 Then come in and wash your hands and face in a Basin of SALT AND WATER.
+PARCHMENT 14:18 Then Break your real fast and be happy, feeling SATISFIED and REVIVED and Lovely.
+PARCHMENT 14:19 House to House Fasting is very Powerful, it lifts the Work and REMOVES Devils from the Homes of those in DISTRESS.
+PARCHMENT 14:20 Once per week for the General Assembly is alright.
+PARCHMENT 14:21 A LOVE Feast (Fast) every 3 or 6 months is NEEDED.
+PARCHMENT 15:0 [Chapter 15. The Egyptian Copyright Department]
+PARCHMENT 15:1 His and Her Dynasty Queen Lula May Fitz Balintine Pettersburgh, K.A.Q.O., are Egyptians, The Ethiopian Kingdom Master.
+PARCHMENT 15:2 And the Shepherd and Mrs. Habakkuk and Lady Indiana his Mother, are Ethiopians, the former Owner of the State of Indiana United STATES OF AMERICA.
+PARCHMENT 15:3 And His Majesty King Noah The Owner of Mt. Newark, New Jersey.
+PARCHMENT 15:4 And Ellen Park Johnson. The Mrs. of New Orleans.
+PARCHMENT 15:5 And Mt. Africa, The World's Capital, the New Bible land. The Triumphant Lot is my Own Lot until This Day.
+PARCHMENT 15:6 Slave Traders, CALLED the WORLD's CAPITAL, Jamaica, British West Indies.
+PARCHMENT 15:7 His Majesty King Joseph is Owner of the Great Sea, and Lady Pettersburgh, The Atlantic Ocean until This day.
+PARCHMENT 15:8 Canada and the furious Mississippi I have no intention to give away.
+PARCHMENT 15:9 Neither my PEACEFUL Pacific OCEAN PLAINS as long as God Almighty Lives.
+PARCHMENT 15:10 Great ARTIC and Atlantic Swellings belongs to LAWYER JESUS.
+PARCHMENT 15:11 KING ALPHA AND QUEEN OMEGA Copyright of Holy Time, January 8th 1926.
+PARCHMENT 15:12 BLACK SUPREMACY OF KINGS.
+PARCHMENT 16:0 [Chapter 16. Speaking in Divers Tongue]
+PARCHMENT 16:1 Before the Adamic DEADLY DISEASES poisoned The Human family with FALLEN ANGELS Blue MURDER.
+PARCHMENT 16:2 There has been only one PERFECT language on the FACE of The Globe.
+PARCHMENT 16:3 Therefore, the Anglo-Militant fallen Angels' tongues, are not appreciated by His Majesty the Monarch of Life.
+PARCHMENT 16:4 Thus saith the Living God to Creation VAST.
+PARCHMENT 16:5 For they have deceived the Race om man.
+PARCHMENT 16:6 And have killed the Mortal SUPREME Monarch.
+PARCHMENT 16:7 Heaven is no GUESSOR, long before this World was, Heaven has BEEN Running Co-TRILLIONS of CENTURIES ago.
+PARCHMENT 16:8 Ethiopia's Repository will Change and qualify the fallen Angels Deadly POISONOUS INDOMITABLE Lying tongues.
+PARCHMENT 16:9 STUPIDITY is the most they get out of the Various tongues spoken by the majority.
+PARCHMENT 16:10 Ninety five out of every HUNDRED do not know what they say or do.
+PARCHMENT 16:11 Any Ghost can fool them at any corner.
+PARCHMENT 16:12 (Ruth and Lillian) said they knew what they are talking about.
+PARCHMENT 17:0 [Chapter 17. Speaking in Tongues]
+PARCHMENT 17:1 Professor Rodgers The House of Athlyi.
+PARCHMENT 17:2 One fallen Angel, told, Professor Rodgers, that his name is (Douglas).
+PARCHMENT 17:3 And Poor Rodgers did not know, he was "The Principle of Hell."
+PARCHMENT 17:4 Judge Lucifer The Devil is no Common Theologian.
+PARCHMENT 17:5 He has got PASTOR RUSSEL and Judge Rutherford Dead. FOOLED with His Doctrine. Called Millions Living Now, under Adam-Abraham-Anglo-Saxon The Leper, SHALL NEVER DIE.
+PARCHMENT 17:6 Note: (Millions Living now Shall Never Die).
+PARCHMENT 17:7 In Nineteen Twenty-Two I told Judge Rutherford he must stop preaching Lies.
+PARCHMENT 17:8 The Apostle PAUL CALLED them Principality.
+PARCHMENT 17:9 The Pilot Marcus Garvey.
+PARCHMENT 17:10 The fallen Angel, whose name is Lady Astonishment.
+PARCHMENT 17:11 She Told Pilot Garvey, That Her Big Universal Name is The Universal Negro Improvement Association and African Communities League.
+PARCHMENT 17:12 The Pilot Believed The Anglo-Militant Upside Down Queen.
+PARCHMENT 17:13 Special notice. I am ready to tell you, That Lady Creation Vast is BLACK SUPREMACY.
+PARCHMENT 17:14 His and Her Majesty King Alpha and Queen Omega, are Black Dignitary.
+PARCHMENT 17:15 By Lady Pettersburgh Equinoctial-Equinox Founder of Mortal Speech.
+PARCHMENT 17:16 Speak with MORTALS, not Angels, King Alpha and Queen Omega K.O.K.
+PARCHMENT 18:0 [Chapter 18. My Rain Bow Circle Throne]
+PARCHMENT 18:1 His and Her Arch Sovereign of Holy Time Queen Lula May Fitz Balintine Pettersburgh. Equinoctial-Equinox, Owner of the Rain-Bow. Our UNIVERSAL THRONE must be DECKED right to The Cannopy, from my Equator, to The CIRCLE BRIDGE.
+PARCHMENT 18:2 Heaven is not guessing The Eternal Government Business.
+PARCHMENT 18:3 I am Philosopher, Copyright, Lawgiver, and Clergyman. Bible Owner, Lexicographer, Surveyor General of Creation and Owner of Money Mint.
+PARCHMENT 18:4 The Rain-Bow will not speak in this Port, She has Her CHAMBERLOIN.
+PARCHMENT 18:5 His Tri-Divinity and Her Tri-Virginity, K.A.Q.O.
+PARCHMENT 18:6 THE LAWS OF PERFECT RESURRECTION. The Ethiopian Crown Mrs. at Canon Port, is a Noble Philanthropist.
+PARCHMENT 18:7 A Virgin must always be look for at every Resurrection.
+PARCHMENT 18:8 Wherever a King is, there must be a VIRGIN QUEEN.
+PARCHMENT 18:9 Kings are not allowed to MARRY any one but a VIRGIN QUEEN in Order of Perfect Dynasty, a PERFECT STANDARD.
+PARCHMENT 19:0 [Chapter 19. Ethiopia's Triumphant Proclamation]
+PARCHMENT 19:1 The Bible Owner, of Holy Time, DENOUNCED The Bible Militant.
+PARCHMENT 19:2 Also the Militant Dictionary.
+PARCHMENT 19:3 And take off the Black Man and his Posterities from of the Anglo-Militant SLAVE-TRAIN at Nationality.
+PARCHMENT 19:4 And Planted the Church Triumphant, The Black Supremacy on the Triumphant Soil of the World's Capital, The New Bible Land, The Isles of Spring.
+PARCHMENT 19:5 The same Country, That The Anarchy called, Jamaica, British West Indies.
+PARCHMENT 19:6 Black Supremacy's Greatest Men and Women are Sub-Ways and AIRMASTERS of every SHADE.
+PARCHMENT 19:7 They Sleep in BED and Eat WITH you, and you do not KNOW what TRIGGER your LIFE and destiny is ON.
+PARCHMENT 19:8 The God of Laws are my Students.
+PARCHMENT 19:9 The Air you are breathing This Minute is Mine.
+PARCHMENT 19:10 The BABWIRE Eternity is Mine.
+PARCHMENT 19:11 The Brim-Stone and Fire, Vulcannon is Mine.
+PARCHMENT 19:12 Every Thunder and Lightening is Mine.
+PARCHMENT 19:13 I want you to know that the (indomitable firmament is Mine.)
+PARCHMENT 19:14 When I speak to her she OBEY MY ROYAL VOICE.
+PARCHMENT 19:15 His and Her Majesty King Alpha and Queen Omega and Lady Pettersburgh, King of Kings.
+PARCHMENT 20:0 [Chapter 20. The Royal Swaddling of Jesus and John the Baptist]
+PARCHMENT 20:1 John the Baptist wears The Monarch's GIRDLE about his loins.
+PARCHMENT 20:2 And Jesus Christ wore the Supreme Swaddling, Both loins and head.
+PARCHMENT 20:3 And we, Black Supremacy, wears them The Three ways.
+PARCHMENT 20:4 a. First on Our heads The Royal Wrap, (12 yards) King of Kings.
+PARCHMENT 20:5 b. The MONARCH's GIRDLE, the first to the Skin, Through the Rectum on both legs, closely fitted and all around the waist. Both MALE and FEMALE for life, DAY AND NIGHT.
+PARCHMENT 20:6 c. Ethiopia must do the Same for Life, and Safe-Guard your Dynasty, and Black Supremacy, The Church Triumphant, K.A.Q.O.K.O.K.
+PARCHMENT 20:7 d. I AND MY CREATOR ARE ONE in PURPOSE, as My Boy Jesus said he and I are one, the True Vine, and I the Husband-MAN His Tri-Divinity and Queen Lula Pettersburgh, Her Tri-Virginity My Head and Pillow companion, K.A.Q.O.K.O.K.
+PARCHMENT 20:8 e. This is Officially called the MONARCH CROWN WRAP.
+PARCHMENT 20:9 Place of Writing, From The THRONE World's Capital The Bible House in The Furnace ROOM.
+PARCHMENT 20:10 January 10, 1926. A.D. 2000. (4 O. C. P. M.)
+PARCHMENT 21:0 [Chapter 21. The Load-Stone Lepor]
+PARCHMENT 21:1 The Load-Stone Lepor from Nationality, is running towards my dynasty.
+PARCHMENT 21:2 Just give him Ethiopia's Balm Yard No. 666 instantly, K.A.Q.O.
+PARCHMENT 21:3 Give his business to the Monarch of Disgrace.
+PARCHMENT 21:4 A Load-Stone God, left me Standing, Outside the Door, just after he draw out the last £10 in my pocket with his Load-Stone.
+PARCHMENT 21:5 No pardon for you Rev. Load Stone Jesus at the Cross.
+PARCHMENT 21:6 Get off this Train and Wash your SOUL is the Vengeance of God's Eternal Wrath.
+PARCHMENT 21:7 They uses Load-Stone into the Militant Bible House, for that is a House of Science, The Chief Obeah Shop on Militant Precipice.
+PARCHMENT 21:8 They Called Themselves Scientist to Obeah-Pinnacle.
+PARCHMENT 21:9 Rev. Bishop Load-Stone, Honourable and Medical Robber, Dogs can be your WIFE and puss can be your Self.
+PARCHMENT 21:10 You said you deal with puss, for puss has nine lives, but I am the Keeper of The Tree of Life.
+PARCHMENT 21:11 And all puss gutts, belongs to me.
+PARCHMENT 21:12 Lepors do not dictate to me.
+PARCHMENT 21:13 His and Her Monarch King Alpha and Queen Omega. King of Kings.
+PARCHMENT 22:0 [Chapter 22. The Law of Resurrection]
+PARCHMENT 22:1 According to the Rule of Resurrections (one Race) of peoples must go down to dishonour, and The Other to Honour.
+PARCHMENT 22:2 CAUTION. Make your INDIVIDUAL way Straight, when you are at THE head of AFFAIRS with GOD for HEAVEN DO NOT PAY, every WEEK.
+PARCHMENT 22:3 But your Due-Bill is SURE for every minute of your life.
+PARCHMENT 22:4 I am His and Her Majesty King Alpha and Queen Omega the Pay Master for the Terrestrial Bar.
+PARCHMENT 22:5 Black Supremacy is the Queen of Ethiopia's Triumphant Resurrection.
+PARCHMENT 22:6 Africa's DESIRE is to Rebuild Solomon's Temple, but Solomon, is not BIG ENOUGH, nor his FATHER DAVID to dictate to the Monarch of Dread Creation:
+PARCHMENT 22:7 I am Building a World's Super Capital for The Church Triumphant, The Black Supremacy at the World's Dam-Head.
+PARCHMENT 22:8 I am the Master Builder of Continents, and Countries, DYNASTIES and Kingdoms on this Earth PLAIN.
+PARCHMENT 22:9 I am the Perfect Royal Head of This World, The Root of Creation. King Alpha and Queen Omega, The First and the Last.
+PARCHMENT 23:0 [Chapter 23. Ethiopia's Banqueting Chamber]
+PARCHMENT 23:1 Lady Black Supremacy, The Church Triumphant INVITED Me into her Royal Banqueting Universe.
+PARCHMENT 23:2 May Be, you might find a Royal Lover for your Own Heart, in This Banquet, at this LOVE SEARCHING Battle GROUND.
+PARCHMENT 23:3 If you do, let us know, when it is ripe.
+PARCHMENT 23:4 At the Banquet in Egypt, King Solomon, The Black Man, made Love, with King Pharaoh, The Black Man's Virgin princess.
+PARCHMENT 23:5 a. A BANQUETING CHAMBER, HAS MANY ROYAL SECTIONS
+PARCHMENT 23:6 b. You may have a Thanks-Giving Banquet for Marriage Life.
+PARCHMENT 23:7 c. A Memorial Banquet for a Member gone to REST.
+PARCHMENT 23:8 d. You will also have a Banquet of Black Supremacy.
+PARCHMENT 23:9 e. A Banquet for CHILD's BIRTH.
+PARCHMENT 23:10 f. A New Home or Business, or for Sick Recovery.
+PARCHMENT 23:11 g. For a Friend, or, An Assembly.
+PARCHMENT 23:12 h. For Souls Having Peace with GOD.
+PARCHMENT 23:13 i. For New Year, Xmas and HOLIDAYS.
+PARCHMENT 23:14 j. For Business Properties. For Advertising your Business.
+PARCHMENT 23:15 k. For King Alpha and Queen Omega.
+PARCHMENT 23:16 l. A Love Banquet to The Glory of God.
+PARCHMENT 24:0 [Chapter 24. Government]
+PARCHMENT 24:1 Black Supremacy has taken Charge of White Supremacy, K.A.Q.O.
+PARCHMENT 24:2 Instead of Our Saying, Civilization, hereafter we (all) shall say Black Supremacy.
+PARCHMENT 24:3 Just take this Drench of INDOMITABLE Fury and Move for the Church Triumphant right from The Bridge.
+PARCHMENT 24:4 Black Supremacy is the Church Triumphant.
+PARCHMENT 24:5 Black Supremacy will promote the Mortals of every SHADE according to YOUR power to go.
+PARCHMENT 24:6 The Black MUSEUM will open Day and Night, for Life.
+PARCHMENT 24:7 Education will be free, and Compulsory, to all Mortals Being. You may go to SCHOOL UNTIL YOU DIE, if you are not an Enemy to Black Supremacy and The Church Triumphant.
+PARCHMENT 24:8 Men and Women can Marry Right in School if you are of a RESPECTABLE proportion of Dignity, BLACK MUST NOT MARRY WHITE NOR WHITE BLACK. "RACE ENMITY."
+PARCHMENT 24:9 Always be a RESPECTFUL DIPLOMAT.
+PARCHMENT 24:10 Always give an intelligent reply to every person that Approach, or write you on any subject.
+PARCHMENT 24:11 Always ask for the full value, INSIDE NATURE, of any Written Subject.
+PARCHMENT 24:12 Do not put your quick Judgement on any person.
+PARCHMENT 24:13 Confidence is not quick to move.
+PARCHMENT 24:14 Just what a people are, that is just the State of your Government.
+PARCHMENT 24:15 Do not follow Court House and Doctors, they will fake you to Death.
+PARCHMENT 24:16 Do not marry any Divorce person, it is a Curse to you.
+PARCHMENT 24:17 Stick to your own Wife or Husband.
+PARCHMENT 24:18 Do not WATCH and PEEP your WIFE or HUSBAND, you are only diging a grave for your self.
+PARCHMENT 24:19 Do not try to let your wife, or husband, or family feel small, because you got more College filth in your HEAD.
+PARCHMENT 24:20 Hold Them up, they are the cause of you being what you are.
+PARCHMENT 24:21 I KNOW thousands of College hogs, and dogs and PROFESSIONAL Swines! Also some very FINE peoples.
+PARCHMENT 24:22 WHO ARE THOU? STEP ON YOUR SIDE.
+PARCHMENT 24:23 His Majesty King Alpha and Queen Omega and Lady Pettersburgh, THE GOVERNMENT.
+PARCHMENT 25:0 [Chapter 25. The Owner of Most Holy Theocracy, K.A.Q.O.]
+PARCHMENT 25:1 His and Her Arch-Sovereign of Perfect Time, King Alpha and Queen Omega.
+PARCHMENT 25:2 The Perfect Husband and Wife Theocracy, His and Her Biblical Equinox.
+PARCHMENT 25:3 Her Monarch, Queen Lula May Fitz Balintine Pettersburgh, The Crown Head of Holy TIME and Pay Master of Holy Theocracy, The Owner of Money Mint, and Keeper of The Perfect Tree of Life.
+PARCHMENT 25:4 The Right Master of Terrestrial Bequest, King Alpha and Queen Omega.
+PARCHMENT 25:5 The Royal Copy Queen Lula May Fitz Balintine Pettersburgh, K.A.Q.O.K.O.K.C.L.C. Surveyor, and Patten Master of BEQUEST, Ph. D., L.L.D., A.B.C.S.J.W. Post Graduate, "The Will" MASTER of CREATION.
+PARCHMENT 25:6 AND OWNER of COMMUNICATION, AND ROYAL FOUNDER.
+PARCHMENT 25:7 World's Capital, New Bible Land, the Triumphant Lot The Isles of Spring.
+PARCHMENT 25:8 January 11. 7.15. A.M. 1926. A.D. 2000 IN THE FURNACE ROOM.
+PARCHMENT 26:0 [Chapter 26. World's Building]
+PARCHMENT 26:1 The Root and Foundation of World's Buildings is by Communication.
+PARCHMENT 26:2 Heaven is Runned by Communication.
+PARCHMENT 26:3 The Wisdom of GOD DEPENDS on Communication.
+PARCHMENT 26:4 January 10, 1926, A.D. 2000, His Monarch, Victor, Communication is Lady Pettersburgh's First born.
+PARCHMENT 26:5 And Lady Triumph the Second.
+PARCHMENT 26:6 Must not be seen before, The 12. Tri-Virgin Equinoctial Equinox.
+PARCHMENT 26:7 CELESTIAL LAW A.B.C. S.J.W. K.O.K. K.A.Q.O.
+PARCHMENT 26:8 January 12 (9. O. C. A. M.). WORLD's CAPITAL COPYRIGHT OF HOLY TIME.
+PARCHMENT 26:9 TO HIS MONARCH, VICTOR, COMMUNICATION AND HIS SISTER LADY TRIUMPH.
+PARCHMENT 26:10 I am the Monarch of Creation, Your Perfect Father, I am writing to you to-day before you are being CONCEIVED in The WORLD in your Mother's Belly.
+PARCHMENT 26:11 Lady Pettersburgh The Perfect Mrs. of BLACK SUPREMACY is my Wife, Your Mother, is a perfect Lady.
+PARCHMENT 26:12 I married Her, through Communication in The Copyright Department at The World's Capital, and could not TELL what part of The Globe, she was at the time.
+PARCHMENT 26:13 And Seal Her Married Diploma behind her Back, because she is Queen Omega and I am His Majesty King Alpha the King of Kings.
+PARCHMENT 27:0 [Chapter 27. World's Building]
+PARCHMENT 27:1 And up to the Hour, January 12, your Birth Day, I have not had a line from her, for the Anarchy, the Anglo-Militant-Supremacy, at Nationality will not allow her to Communicate with me.
+PARCHMENT 27:2 For they was ruling the Port of Communication, and they will not allow her to CROSS the Anglo-Militant Gulf.
+PARCHMENT 27:3 Plant that as you go, from Generation to Generation, as Long as God Lives.
+PARCHMENT 27:4 And She and I, are The Keepers of The Tree of Life and Creation's Wisdom and Power House, and Money Mint is Ours, for Life.
+PARCHMENT 27:5 And children must INHERIT their PARENTS WEALTH.
+PARCHMENT 27:6 That is why they Tries to Kill you in your Mother's Belly.
+PARCHMENT 27:7 Have nothing to do with The Anarchy: Do not allow Black Supremacy to marry any one from White Supremacy, for there is a Rock BOTTOM OFFENCE, CALLED SLAVERY in The Heart of White Folks that will come up in one NIGHT.
+PARCHMENT 27:8 He will put you and his own WIFE to sleep in his bed, and let you cohablet with her all you want just to get you in.
+PARCHMENT 27:9 He will worship you, just to get on top of your Belly.
+PARCHMENT 27:10 Emily MCGHIE (said), White Peoples Mind is the Snake's Mind.
+PARCHMENT 27:11 Before I trust a White Person, I trust a Snake.
+PARCHMENT 27:12 They take your LIFE with their PRIVATE INTO YOUR PRIVATE. (Last Warning)
+PARCHMENT 28:0 [Chapter 28. General Marcus Garvey and Bishop Rogers]
+PARCHMENT 28:1 Pilot Marcus Garvey, warrants The Black Supremacy at Nationality to leave for The Ethiopian's Yard Limit.
+PARCHMENT 28:2 Through the instrument of (Lady Astonishment). PHILOSOPHICAL COMMON SWITCH.
+PARCHMENT 28:3 The EUROPEAN LONG-DISTANCE ITILIAN-JEWISH-ANGLOTORPEDO.
+PARCHMENT 28:4 Called the Universal Negro Improvement Association and African League.
+PARCHMENT 28:5 His Holiness Pope Rodgers. The House of Athlyi, The Athlician's Piby, a good LITTLE MESSENGER.
+PARCHMENT 28:6 Lady G.J. Garrison and Professor W.D. Davis, met me at The World's Capital with the "Little Piby".
+PARCHMENT 28:7 Rev. and Mrs. Charles Goodridge is gone with the Message.
+PARCHMENT 28:8 Rev. W.R. Carter and His Sister ADDE is also on the ROUTE.
+PARCHMENT 28:9 Professor John Wilson Bell Doctor of Anglo-Militant-Theology, was Master of Ceremony at No. 7 Bond Street, Kingston Jamaica, A.D. (1924). I was Ordained by Him for MILITANT BATTLE-FIELD.
+PARCHMENT 28:10 But I leaped the Militant Biblical Gulf, K.A.Q.O.K.O.K.
+PARCHMENT 28:11 I poled white supremacy, That Said Year.
+PARCHMENT 28:12 I promoted Doctor Bell to the Rank of Kings for the Mistake he made.
+PARCHMENT 29:0 [Chapter 29. The Eternal Law Office]
+PARCHMENT 29:1 HIS AND HER MAJESTY KING ALPHA AND QUEEN OMEGA's WEDDING, K.A.Q.O.K.O.K.
+PARCHMENT 29:2 St. Matthews 25 Chapter (ten) 10th Verse, left words, for Me to Lock Out Adam-Abraham-Anglo-Saxon the Lepor from my Wedding's Banquet.
+PARCHMENT 29:3 I do not Call Ministers for they are not working for me, they are following Adam-Abraham-Anglo-Saxon The Lepor.
+PARCHMENT 29:4 Legislators said one Man CANNOT serve two Masters.
+PARCHMENT 29:5 Adam-Abraham The Lepor, are Ministers and Lawyers Boss.
+PARCHMENT 29:6 For all they teach and Preach about is Adam and Eve and Abraham the Lepor.
+PARCHMENT 29:7 For they do not see not (even) one Book in The Bible, written by Adam and Eve, or the Book of Abraham, or Book of Isaac.
+PARCHMENT 29:8 According to the (CLEARNESS) of This Case, there is nobody name Adam and Eve and Abraham The Lepor, if you want to get away with RED HOT MURDER.
+PARCHMENT 29:9 If you ever toach the Slave papers they catch you as sure as God Lives.
+PARCHMENT 29:10 S. J. W. K .A. Q. O. K. O. K.
+PARCHMENT 30:0 [Chapter 30. The Soldiers at Camp and Police Dept.]
+PARCHMENT 30:1 The Officers and Soldiers at Camp that has power and influence are WELL POSTED.
+PARCHMENT 30:2 Their names you will not know.
+PARCHMENT 30:3 Every Police Department is out there. K.A.Q.O.K.O.K.
+PARCHMENT 30:4 LEGISLATORS SAID, ONE MAN CANNOT SERVE TWO MASTERS.
+PARCHMENT 30:5 Ministers says they can't work with Adam and Eve, and work for His and Her Majesty King Alpha and Queen Omega the same time.
+PARCHMENT 30:6 Abraham the Historian SAID DISPISE the both of them and follow him.
+PARCHMENT 30:7 Lawyers said, you have got to find a fault with them.
+PARCHMENT 30:8 The Judge said, LEAVE the Alpha and Omega out because they are Black, and SKIN FOR SKIN.
+PARCHMENT 31:0 [Chapter 31. Black Supremacy's Infant's Diploma]
+PARCHMENT 31:1 Lady Pettersburgh's infant's Triumphant Diploma.
+PARCHMENT 31:2 By His and Her Majesty King Alpha and Queen Omega, for Black Supremacy.
+PARCHMENT 31:3 Name., Date., Month, Year, Address., Mothers., Age., Father., Age., Profession., Race., Continent., Clergyman., Name of Monarch.
+PARCHMENT 31:4 Name of Chief Lady.
+PARCHMENT 31:5 Name of Chief Physician.
+PARCHMENT 31:6 Name of The Arch Bishop of Creation (Not Nation.)
+PARCHMENT 31:7 Name of the Chief of Education.
+PARCHMENT 31:8 Name of the Owner of Communication.
+PARCHMENT 31:9 Name of the Owner of Bible House and Money Mint.
+PARCHMENT 31:10 HEAVEN's LAW BOOK.
+PARCHMENT 32:0 [Chapter 32. His and Her Monarch the African Potentate]
+PARCHMENT 32:1 The Lesson learnt by Slave Traders through Black Histories is well PRESERVED.
+PARCHMENT 32:2 We have given Our Blood, Souls, Bodies, and Spirits to REDEEM AdamAbraham-Anglo-Saxon the white man from his DREADFUL downfall and Leprosy, but from 4004 B.C. to A.D. SECOND SCORE at his astonishing stop.
+PARCHMENT 32:3 He is STILL INFESTED with the indomitable INCURABLE accursed Deadly Diseases.
+PARCHMENT 32:4 We have given him access to the Tree of Life, we gave him the Garden of Even, we gave him Egypt, Palestine, Africa.
+PARCHMENT 32:5 We gave him The Life, Soul, and Body of Jesus Christ, at the Request of The Lepor, Ciaphas, their Chief Priest.
+PARCHMENT 32:6 We gave them Daniel and The Body of the Black Virgin, the Mother of Jesus, and they took Joseph also.
+PARCHMENT 32:7 We gave Ourselves to be Slaves for Hundreds of Years.
+PARCHMENT 32:8 WE GAVE UP KING ALPHA AND QUEEN OMEGA, THE FIRST AND THE LAST.
+PARCHMENT 32:9 Now we are Perfectly DISGUSSED OF THEM.
+PARCHMENT 32:10 We wash our hands of THEM, for life.
+PARCHMENT 32:11 THE POTENTATE.
+PARCHMENT 33:0 [Chapter 33. Ethiopia's School, College & University]
+PARCHMENT 33:1 Crown Law for Schools, Colleges, and Universities on Earth.
+PARCHMENT 33:2 His and Her Creative and Majestic Arch-Sovereigns King Alpha and Queen Omega, the Pay Master of Creation. Revelation 22. C. 12-13 Verses.
+PARCHMENT 33:3 This Lesson, and These Lessons, are written by my own hand from my Circle Throne, at the Judgment Pole, December 12th 1925 A.D. 2000.
+PARCHMENT 33:4 Special Explanation. His Majesty Alpha and Queen Omega are not Our Creator HIMSELF.
+PARCHMENT 33:5 They are Our Creator's PAY MASTER and BOOK-KEEPER on the Train of Holy Time, and Keeper of The Most Holy Tree of Life.
+PARCHMENT 33:6 Our Live Creator is, the Creator of Life, and Master of All. S.S.S.S.
+PARCHMENT 33:7 Our Eternal Creator, is Creator and Owner of The Perfect Tree of Life.
+PARCHMENT 33:8 The Tri-Divinity, and Her Tri-Virginity King Alpha and Queen Omega, are Man and Wife, (Commonly) called "Alpha and Omega" (we are Black Peoples.)
+PARCHMENT 33:9 God called The First Man Alpha, and the Second Alphabet, and told us that we are (Omega). So The Trinity was IMMEDIATELY Created.
+PARCHMENT 33:10 So WE USED, The Holy ALPHABET as Our Medium of Communication, that is why we are the Owner of Education, and First and Last, Communicator.
+PARCHMENT 33:11 S.S.S.S. 9.A.B.C.—X.Y.Z.
+PARCHMENT 33:12 Now Our First Names Alpha, and Her Alphabet, or Alpha and Omega is (Victory).
+PARCHMENT 33:13 "Our Last Names, are on Our Pay-Roll." Revelation 22. C. 12-13 Verses.
+PARCHMENT 33:14 His and Her Triumphant Virgin Dynasty. Queen Lula May Fitz Balintine Pettersburgh, Owner of Money Mint and Bible House and The Human Family.
+PARCHMENT 33:15 Supreme Judge of Creation, and Arch Bishop of Holy Time.
+PARCHMENT 33:16 Copyright Philosopher, Clergyman, Law-Giver. S.S.S.S.
+PARCHMENT 33:17 Form of Christian Worship. The Black Peoples Triumphant Baptist Assembly. No. 1. S.S.S.S. (Certified Married Officers).
+PARCHMENT 33:18 The White Peoples Baptist Brotherhood. No. 2. S.S.S.S.
+PARCHMENT 34:0 [Chapter 34. Black Supremacy's Patten Officer]
+PARCHMENT 34:1 His and Her Arch Monarch Sovereign of Holy Time, King Alpha and Queen Omega.
+PARCHMENT 34:2 His and Her Black Supremacy, Omega Lula May Fitz Balintine Pettersburgh, Arch Bishop and Supreme Judge (Virginity and Divinity of Holy Time.
+PARCHMENT 34:3 Owner of COMMUNICATIONS and all Creations OLD AND NEW.
+PARCHMENT 34:4 CREATOR of HOLY GENEALOGY, Owner of THEOCRACY LEXICOGRAPHY and MONEY MINT.
+PARCHMENT 34:5 Creator of Furious Dynasties and Kingdoms, OPPERATOR and RUNNER.
+PARCHMENT 34:6 The Crown Head of Most Holy Time and Keeper of The Tree of Life and Perfect Majestic Matrimonial Sovereignty.
+PARCHMENT 34:7 Mediator of Celestial and Terrestrial PERFECT CORDIAL.
+PARCHMENT 34:8 REGISTRATION LAW BLACK SUPREMACY, KING ALPHA & QUEEN OMEGA.
+PARCHMENT 34:9 All Governments and "PROFESSIONS" must be REGISTERED in The Royal OFFICE of Black Supremacy.
+PARCHMENT 34:10 Starting from The World's Capital throughout, Lady Creation.
+PARCHMENT 34:11 All Professionals Pattern of Pure Nature, can be moved for 21 years before a New Registration is REQUIRED.
+PARCHMENT 34:12 HIS & HER MONARCH BLACK SUPREMACY, Lady Pettersburgh, K.A.Q.O., KING OF KINGS.
+PARCHMENT 35:0 [Chapter 35. Eve, the Mother of Evil]
+PARCHMENT 35:1 The Adamic Tree of Knowledge and Eve The Mother of Evil.
+PARCHMENT 35:2 Genesis 2nd Chapter.
+PARCHMENT 35:3 The Adamic Apple Tree.
+PARCHMENT 35:4 My dear Lepor, your name is Adam-Abraham-Anglo-Saxon, Apple Tree.
+PARCHMENT 35:5 That looks pretty and respectable to your eyes. Don't it?
+PARCHMENT 35:6 Why: Yes Indeed—GROSS. Beauty, is The QUEEN IN HELL; and the Royal Lepor.
+PARCHMENT 35:7 Adam and Eve, and Abraham, Anglo-Saxon peoples are all White. S.S.S.S.
+PARCHMENT 35:8 I am his and her Arch Sovereign of Most Holy Time, His and Her Perfect Virginity, King Alpha and Queen Omega, His and Her Dynasty Queen Lula May Fitz Balintine Pettersburgh, Owner of Creation.
+PARCHMENT 35:9 We are Black Supremacy Crown Head of Most Holy Time, The Pay Master and Keeper of the Perfect Tree of Life.
+PARCHMENT 35:10 We are Creators of Creation. Dynasties and Kingdoms, Holy Genealogy and Holy Theocracy, and Celestial and Terrestrial Mediator if you wish to know Our Professions.
+PARCHMENT 36:0 [Chapter 36. The Eternal Come Back]
+PARCHMENT 36:1 King Alpha and Queen Omega's Eternal Come Back.
+PARCHMENT 36:2 His Majesty and His Wife, Queen "Bulah" May Fitz Balintine Pettersburgh. King of Kings. "Egyptian Chestnut" Winner.
+PARCHMENT 36:3 My Dear Creation, I am His Monarch Sovereign, Pay Master and Owner of this World.
+PARCHMENT 36:4 Just make one Eternal Come Back at My Pay Office.
+PARCHMENT 36:5 Mrs. Lula May Fitz Balintine (Bulah Pettersburgh, K.A.Q.O.)
+PARCHMENT 36:6 Please "Madam." Your Vehement Venerable Pay Mrs., "My Friend Omega," of Old Alpha the Lion of Creation.
+PARCHMENT 36:7 Please hand me, The "Pay Roll" and The Militant Balance Sheet.
+PARCHMENT 36:8 And Your "Majesty" will mount my Exceeding Great Circle Throne, and throw Old Theocracy above the Wheel of Holy Time, right into Holy Eternity, to The Lion of Alpha and Omega. King Affidavit "O.F." "O.F. of Forevermore."
+PARCHMENT 36:9 The Militant Pay Cheque is, King Alpha and His Wife's Eternal Come Back.
+PARCHMENT 36:10 The Militant Abraham is guilty of Eternal-Leze-Majesty, S.S.S.S., A.D. 1925.
+PARCHMENT 37:0 [Chapter 37. None Matrimonial Prosecution]
+PARCHMENT 37:1 Verse.—CRIME OF NONE, MATRIOMONIAL LEZE MAJESTY (MATRIMONIAL PROSECUTION.)
+PARCHMENT 37:2 (Act.) 7377. SPANISH TOWN, English Jamaica (Record Office)
+PARCHMENT 37:3 Adam-Abraham-Anglo-Saxon, The Indomitable Lepor and his Harlot, Eve and Sarai, and Keturah, was driven out of my (Virtuous) Dynasty by myself, since B.C. 4004, for fornication and THEFT.
+PARCHMENT 37:4 My SACRED Chronicle, dated B.C. 4004 and my Great Chronological Fifty Horse's Power-Printing Press. I am that said Man that Adam-Abraham and his boy CAIN & ABLE CUT to pieces and took My Royal Printing Fifty Horse Power Press, and Pattern it and call it The Chronicle Printing Press.
+PARCHMENT 37:5 His "Whoredome" is Recorded in the First Chronicle, 1st C. 32, etc.
+PARCHMENT 37:6 And more than that, Adam-Abraham-Anglo-Saxon, was never MARRIED, nor and that followed That Lepor.
+PARCHMENT 37:7 For up to October 17, 1925, I requested the General Register Office in Spanish Town, Kingston, Jamaica, for Adam-Abraham-Anglo-Saxon "Certified Marriage Officer's Diploma" (this World's Strongest Document).
+PARCHMENT 37:8 Reply. October 21st, 1925 (Letter Number 7477).
+PARCHMENT 37:9 Sir you requested me to send you (Certified Marriage Officer's Diploma.)
+PARCHMENT 37:10 In reply to say, Adam-Abraham-Anglo-Saxon-Office does not supply such documents.
+PARCHMENT 37:11 To The Rev. Fitz Ballintine Pettersburgh, Ph. D., L.L.D., October 21st, 1925.
+PARCHMENT 37:12 A.D., Post Script. The Slave Owners Children, they has a little SLIP OF PAPER into the Office of Slave City Official TROUSERS Pockets in the FARMS.
+PARCHMENT 37:13 That is all we think of their Official Names and Denominations, O.K.
+PARCHMENT 37:14 Notice. That is called Non-Matrimonial Leze Majesty.
+PARCHMENT 37:15 Supreme Action.
+PARCHMENT 37:16 His and Her Triumphant Dynasty, His and Her Monarch Black Supremacy, Crown Marriage Dynasty, of Lady Creation, King Alpha and Queen Omega.
+PARCHMENT 38:0 [Chapter 38. His and Her Majesty King Melchiszedek's Affidavit]
+PARCHMENT 38:1 The Egyptian Supreme Lady, Lady Bulah. The Royal Chestnut Winner, Creation's Greatest Songstress, The Lioness of Alpha and Queen Omega, is my Head and Pillow. Heart and Soul, Wife, if you please.
+PARCHMENT 38:2 We are Black Peoples, if you please; we are only called the Exodus, if you please: (The Book of Exodus) is mine, if you PLEASE.
+PARCHMENT 38:3 Notice if you see Moses and Aron and Abraham, gave any (Strong) report of me in their fake Bible, if you please.
+PARCHMENT 38:4 I, Personally, am His Majesty King Alpha. The King of Kings, if you please; the World's PAY MASTER, if you please.
+PARCHMENT 38:5 I am only an Eternal Government Employee, I got REWARD for Her Majesty Queen Omega, Wife of His Majesty King Alpha, the King of Kings, for Her TriVirginity, Creation's Womb-Carrier.
+PARCHMENT 38:6 January 3rd (5 O.C. P.M.), His Work of Six thousand years, from B.C. 4004 to 5 O.C. P.M. January 3rd, 1926.
+PARCHMENT 38:7 The Old Testament has no Book in Abraham's name, not even one like (Obadiah). The Man with the one (Tallent).
+PARCHMENT 38:8 Obadiah was a SLAVE in King Ahab's House, yet he could make the efforts to write one Chapter called the Book of Obadiah.
+PARCHMENT 38:9 SPECIAL NOTICE. So therefore, as far as Old Testament Books are concerned from Genesis to Malachi, are (39) Work—Men and Women.
+PARCHMENT 38:10 (Ruth and Queen Estha) among the men on gospel journey.
+PARCHMENT 38:11 Well SINCE a man has right to pay without Work, this World can also work with pay.
+PARCHMENT 39:0 [Chapter 39. New Testament Port]
+PARCHMENT 39:1 There is no Book of Isaac, nor his Father Abraham in the New Testament.
+PARCHMENT 39:2 Father, most sacred and Ever Living God, Heaven and Earth's Creator.
+PARCHMENT 39:3 And there's no "Book" in the Bible for the Anglo-Saxon Creation, Most Living and Eternal and Ever Living Sovereign, Owner of Life.
+PARCHMENT 39:4 Adam-Abraham-Anglo-Saxon, is not entitled to any ETERNAL REWARD, according to God the Father's SCHEDULE.
+PARCHMENT 39:5 Revelation 22, 12-13.
+PARCHMENT 39:6 I am your Eternal Pay Master on the Train of Holy Time YOUR JOINT AIR and Keeper of The Tree of Life. Your FRIEND.
+PARCHMENT 39:7 His Majesty King Alpha and Queen Omega, His and Her Dynasty of Melchiszedek, of Her Monarch Queen Lula May Fitz Balintine Pettersburgh, King of Kings.
+PARCHMENT 39:8 The Book of His and Her Biblical Sovereign Queen Lula May Fitz Pettersburgh, Pay Master of Holy Time.
+PARCHMENT 39:9 His Majesty King MELCHISEDEC's AFFIDAVIT.
+PARCHMENT 40:0 [Chapter 40. The Ethiopian People's Ordination]
+PARCHMENT 40:1 My dear Ethiopia, Creation Vast, is now Ethiopian Triumphant Dynasty.
+PARCHMENT 40:2 The Ethiopian is The CROWN HEAD of this Earth Field since Heaven and Earth has been BUILT by The Living God.
+PARCHMENT 40:3 Thank and Praise the Ever Living God, as long as Eternal Ages Roll.
+PARCHMENT 40:4 We are your Parents, His and Her Triumphant Dynasty, King Alpha and Queen Omega, The Keepers of The TREE OF LIFE.
+PARCHMENT 40:5 We are not any Family at all, to Adam and Eve and Abraham and Isaac, and the Anglo-Saxon Slave-Owners.
+PARCHMENT 40:6 For that is exactly how His Majesty King Noah the Black Monarch was DROWN at Antediluvia by Adam-Abraham, THE ANARCHY.
+PARCHMENT 40:7 Judge Samson lost his TRIBUNAL and his life by marrying the Philistine White Woman. See Judges 14, 15 & 16 Chapters.
+PARCHMENT 40:8 See the Philistines Judges plotting out RIDDLES with the Woman how to get him.
+PARCHMENT 41:0 [Chapter 41. No. 1. The Bible Editor]
+PARCHMENT 41:1 HIS & HER BLESSED PSALMS OF KING ALPHA AND QUEEN OMEGA.
+PARCHMENT 41:2 His & Her Holy Theocracy. His & Her Psalmist, The Head of the World.
+PARCHMENT 41:3 His Tri-Divinity & Her Tri-Virginity Queen Lula May Fitz Balintine Pettersburgh of Holy Theocracy.
+PARCHMENT 41:4 MY DEAR TREE OF LIFE, DEAR HEART, My True-Hearted Wife. I am just Ready to put Out David the Chalf, Psalm 1st Ver. 4.
+PARCHMENT 41:5 The Owner of the Psalms, is The Blessed Virgin Mary of Alpha and Omega and MY TWO LAWFUL BLACK BOYS MY LIFE.
+PARCHMENT 41:6 JOHN THE LAWGIVER & His Brother Prince Emanuel The World's Swiftest Clergyman if you please my LOVE.
+PARCHMENT 41:7 PSALMS NO. 2.
+PARCHMENT 41:8 MY DEAR MONARCH, My Love Will you Darling, be PLEASED to have (all) My Love-Letters, Business & OTHER OFFICIAL DOCUMENTS, (Set-up) in SOLID WORK in EIGHT POINT TYPES.
+PARCHMENT 41:9 AND I WILL PLACE Them in my PSALMS MAKING DEPARTMENT AGAIN FOR YOU THE NEW BIBLE LAND (APRIL 27, 1926) A.D. 2000.
+PARCHMENT 42:0 [Chapter 42. The Head Biblical Interpreter, of Creation]
+PARCHMENT 42:1 The American "Rapers" Klu-Kluk-Klan and "Mob Lynching Policy."
+PARCHMENT 42:2 The (interpretation) these unfortunate ones, are the Outcome of the "Advance-Rate" on the Anglo-Saxon Slave Train.
+PARCHMENT 42:3 "The ADVANCE-RATE" means, in the time of Slavery, The White SlaveMasters, committed BOISTEROUS FORNICATION with THE BLACK WOMEN that were TAKEN for Slaves.
+PARCHMENT 42:4 In those Days, THE BLACK MEN had no opportunity to (RATE) that is to Lie, with White Women.
+PARCHMENT 42:5 Therefore, while the BLACK MEN's BLOOD was BURNING UP IN THEIR Bodies for the (Sectual) Support of their Own WOMEN, the White Slave Masters TOOK away all the BEST BLACK WOMEN, and COMMITED Boisterous Fornication with them.
+PARCHMENT 42:6 And called it the Advance-Rate.
+PARCHMENT 42:7 That is how the 3rd Class peoples come in to the Human Veins.
+PARCHMENT 42:8 IN THOSE DAYS this Act was called THE Advance-Rate of White Supremacy.
+PARCHMENT 42:9 It is the UNIVERSAL SPIRIT OF ABUSE that manifest ITSELF that the Common-Class Black MEN are NOW Raping the Common-Class white women.
+PARCHMENT 42:10 Both Rapers, Mob-Lynchers, and Klu Kluk Klangs are to be, SHOT down from off the Face of GOD Almighty's Beautiful Earth.
+PARCHMENT 42:11 His & Her Biblical Copyright, His & Her Majesty Queen Lula May Fitz Balintine Pettersburgh, Head Biblical Interpreter of Creation.
+PARCHMENT 43:0 [Chapter 43. The Man Before Adam Was]
+PARCHMENT 43:1 I am His Majesty King Alpha The King Of Kings, alone with my Own BONA FIDE Lion-Hearted Wife Queen Omega, THE BIBLICAL SOVEREIGN OF THIS WORLD.
+PARCHMENT 43:2 We are Black Peoples if you please.
+PARCHMENT 43:3 The Copyright of this World if you Please!!!
+PARCHMENT 43:4 Race & Nations, Languages & Tongues & other peoples, will come and go, from off the FACE of this EARTH BUT His Majesty King Alpha and His Wife Queen Omega We be here always if you please.
+PARCHMENT 43:5 Alpha & Omega, The Black man & his wife was, here on Earth before Adam and Eve & ABRAHAM & Anglo-Saxon if you please.
+PARCHMENT 43:6 And we, that is Our SEEDS will be here, in gross PROSPERITY as SOON AS THE ANGLO-SAXON PEOPLES ALL DIE OUT IF YOU PLEASE.
+PARCHMENT 43:7 We, are the Type-Setters for Time and Eternity, if you please.
+PARCHMENT 43:8 Our appointment is an Eternal Appointment if you please.
+PARCHMENT 43:9 We are THE Keeper of the Tree of Life if you please.
+PARCHMENT 43:10 We are the Owner of the Zodiac if you please.
+PARCHMENT 43:11 We are The Ethiopian Kingdom Owner if you please.
+PARCHMENT 43:12 We are His & Her Register General of Black Supremacy if you please.
+PARCHMENT 43:13 Adam-Abraham-Anglo-Saxon The Lepor, has no PLACE in this World, if you please.
+PARCHMENT 43:14 Sign the Copyright of Creation. The Monarch F.B. Pettersburgh A.B.C. M.A.
+PARCHMENT 44:0 [Chapter 44. My Royal Mother]
+PARCHMENT 44:1 My Mother Mrs. Ellen (Park) Johnson of Pettersburgh, is my Virgin Mother; "this is to-day. . .
+PARCHMENT 44:2 She is that Royal Woman, that Landed me, The Monarch of Creation, on the SOIL of The Worlds Capital, Mt. Africa The Isles of Radiant Spring, The Triumphant Lot the New BIBLE Land.
+PARCHMENT 44:3 Gross CREDIT IS DUE to the Black Peoples for such an indomitable Supreme drive.
+PARCHMENT 44:4 Run to the Head of the World and STOP THE GIRL that can do IT right, and drench HER from the Eternal Power-House of Human Gravity.
+PARCHMENT 44:5 I GUARANTEE This WORLD that my Wife, Lady Pettersburgh, will Land Greater Men and Women than My Mother.
+PARCHMENT 44:6 Because she has gotten a FIERCER DRENCH and Rapider POWER on the Wheel of Time.
+PARCHMENT 44:7 I have just given my wife a FURIOUS Drench of BOISTEROUS RAGING Life: because we are the Eqinoctial Equinox.
+PARCHMENT 44:8 This Drench is called Genealogical Bottom.
+PARCHMENT 44:9 HIS & HER COPYRIGHT MOTHER-HOOD the Monarch Fitz Balintine Pettersburgh King of Kings.
+PARCHMENT 44:10 BRIDEL YOUR CHILDREN BEFORE YOU ARE MARRIED.
+PARCHMENT 45:0 [Chapter 45. The Founder's Support Funds]
+PARCHMENT 45:1 The Register General Office of Terresterial Bequest. K.A.Q.O.K.O.K.A.B.C.S.J.W.
+PARCHMENT 45:2 His & Her Terrestrial Bequest Queen Lula, May, Fitz Balintine Pettersburgh, Owner of the Holy Terretrial bar (Wills) & all Legal Bequests.
+PARCHMENT 45:3 A.B.C.K.A.D.O.K.O.S.G.C. Ph. D. L.L.D.S.J.W.C.D. P.M. O.H.T. K.O.T.T.L. Phol. C.L.C.
+PARCHMENT 45:4 The Registered General Law Courts of Black Supremacy. The Church Triumphant, .K.A.Q.O.K.O.K. A.B.C., S.J.W., Ph. D. L.L.D.S.G.C. P.G.P.M.O.H.T. Copyright, Lawgiver, Clergyman.
+PARCHMENT 45:5 By His & Her Arch Monarch of Holy Time, Queen Lula May Fitz Balintine Pettersburgh Equinoctial Equinox, S.J.W., K.A.Q.O.K.O.K. A.B.C. HEAD OF THIS WORLD & OWNER of MONEY MINT. HOLY THEOCRACY COMMUNCATION and DREAD LEXIUM the FIRST & THE LAST.
+PARCHMENT 45:6 THE REGISTERED GENERAL DEPARTMENT of THE FOUNDER's SUPPORT FUND K.O.K.
+PARCHMENT 45:7 It is just that Black Supremacy The Church Triumphant SUPPORT. The Foundationer from each Department, Whenever possible. His & Her Foundationer Queen Lula May Fitz Balintine Pettersburgh, K.A.Q.O.
+PARCHMENT 46:0 [Chapter 46. Registered Library]
+PARCHMENT 46:1 Librarian's Register General Office of Black Supremacy, A.B.C.S.J.W.
+PARCHMENT 46:2 Our Creative Sovereign of Mortal Libraries of Holy Time, The Lion & His Lioness of Alpha and Omega Queen Lula May Fitz BALINTINE PETTERSBURGH OWNER OF MORTAL LIBRARIES BLACK FOLKS. The Royal Head of the Church Triumphant & The Eternal Angelic Hosts.
+PARCHMENT 46:3 The Register General's Office of Communication by Black Supremacy the Great Triumphant Church K.A.Q.O.K.O.K., A.B.C., S.J.W., S.G.C. P.M. O.H. T.K.O., T.T.L. C.L.C.
+PARCHMENT 46:4 The Registered Business & Authorityship, of Black Supremacy. This instrument protect the two sides of Authorityship, height and depth. The preference is always thrown over to the Church Triumphant. K.A.Q.O.S.J.W.K.O.K.
+PARCHMENT 46:5 The Denouncement of The Militant Bible-Lands and Military Dynasty. Any one found with any History, Record, of Books, or Bible from ADAM to AngloSaxon is guilty of Leze-Majesty, and is DEALT WITH AS SUCH. By The Dread Order of The Church Triumphant. ETERNAL AFFADAVIT.
+PARCHMENT 46:6 The Register General Office, of the Triumphant Dynasty Great Black Supremacy.
+PARCHMENT 46:7 By His & Her Copyright Queen Lula May Fitz Balintine Pettersburgh Owner of the Triumphant Dynasty & Great Black Supremacy. K.A.Q.O.K.O.K.C.L.C.
+PARCHMENT 47:0 [Chapter 47. The African Question]
+PARCHMENT 47:1 The African Question is this. The Continent of Africa Proper is a National Woman.
+PARCHMENT 47:2 She is that Rich National Woman that has Charmed the Men of Nations, to Lie with Her.
+PARCHMENT 47:3 AND AFTER A TIME WHEN THEY ALL HAVE LIVED CHOBITED WITH HER THEY ALL BROKE HER DOWN & LEAVE HER & PERSECUTE HER.
+PARCHMENT 47:4 That is just how all Nations manage to SOKE through the AFRICAN WOMANHOOD of Prosperity.
+PARCHMENT 47:5 She had too much Sympathy for the perishing Nations, whose Lives are Riotously Lived until this day.
+PARCHMENT 47:6 SLAVE TRADERS WENT INTO AFRICA AND DAMAGED her Seeds, beyond any EARTHLY CURE.
+PARCHMENT 47:7 BECAUSE SHE HAD TOO MUCH SYMPATHY FOR WILFULL IDLERS of Various Nations.
+PARCHMENT 47:8 So THEY WENT INTO HER AND ROBBED her Lands, Money, and took her seeds, to be slaves.
+PARCHMENT 47:9 That to-day she and her children have no Power in Her Own Land, nor ABROAD.
+PARCHMENT 47:10 AFRICAN CIVILIZATION. All The African is to do now, Build a New. Get out a New Dictionary & a New Bible & a New Board of Education, & a New Money Mint.
+PARCHMENT 47:11 AND THE NEW OUTFIT SHALL BE CALLED BLACK SUPREMACY.
+PARCHMENT 47:12 Signed by His & Her Majesty Queen Lula May Fitz Balintine Pettersburgh HEAD OF THIS WORLD.
+PARCHMENT 47:13 [Chapter 47a. Atlas Survayor] Owing to the Long Delay, of my BIBLE ATLAS SURVAYOR, and other DIFFICULTIES with the Engraving Department on this side of the Globe!!!
+PARCHMENT 47:14 I had to alter the ENTIRE CONSTRUCTION of the CANON.
+PARCHMENT 47:15 Therefore 70, Seventy Chapters are left out of this Volume.
+PARCHMENT 47:16 Those you will get in One Full volume, as soon as Our Survayor & Atlas Engravers, can get through their work.
+PARCHMENT 47:17 Has the Royal Honour to be, your Biblical Architect.
+PARCHMENT 47:18 His & Her ARCHITECT Queen Lula May Fitz Balintine Pettersburgh, A.B.C., S.J.W.K.O.K.K.A.Q.O. ATLAS SURVAYORS. June 1st 1926. ETHIOPIAN BIBLE PIONEER.
+PARCHMENT 47:19 P.S. - The entire Bible Scroll of Black Supremacy The Church Triumphant, and all the ROYAL DOCUMENTS along with 76 Chapters of The New Canon was destroyed by a MAD BRAINED REVIVAL man CALLED ALEXANDER HABAKKUK COOMBS and his Wife.
+PARCHMENT 47:20 It is impossible for such a man to ESCAPE punishment because his acts are WILFULL.
+PARCHMENT 47:21 The Rev. Fitz Balintine Pettersburgh (Lawgiver) and Clergyman.
+PARCHMENT 48:0 [Chapter 48. The Map-Making and Bible Atlas Survayor]
+PARCHMENT 48:1 Owing to The Militant Objections to the Rise of the Church Triumphant, We had to have DETAINED Map-Making & Atlas Work, for much more important Reasons.
+PARCHMENT 48:2 The ENGRAVING Department, and The Atlas & Map-Making Philosopher, had much difficulties with the Militant Power in the New Bible Land.
+PARCHMENT 48:3 I, being The Triumphant Architect of the Church Triumphant I had UNTOLD Difficulties with the GENERATION of the 20th Century.
+PARCHMENT 48:4 They were all, being Stung with the Sting of Death. & SHAME and were not ABLE to APPRECIATE THE POWER OF LIFE.
+PARCHMENT 48:5 Several groups of Books have been destroyed by the Militant Dreadnought in Different Continents of the Globe.
+PARCHMENT 48:6 A great deal of Money has been lost, by TRUSTING it into the Hands of dishonest peoples.
+PARCHMENT 48:7 THIS CODE is CALLED the Register Office of Black Supremacy.
+PARCHMENT 48:8 Educated Men of ALL SHADES of Learning, are WANTED with money and without money.
+PARCHMENT 48:9 The same is applied to Women and Young people.
+PARCHMENT 48:10 THE VEHEMENT VENERABLE FITZ BALINTINE PETTERSBURGH REGISTER GENERAL, of BLACK SUPREMACY. K.A.Q.O.K.O.K.S.J.W. A.B.C., L.L.D.
+PARCHMENT 48:11 [Chapter 48a. Owner of the Zodiac] No. 9. THE REGISTER GENERAL OFFICE OF ASTROLOGY, BY THE KING OF KINGS, OWNER OF THE ZODIAC.
+PARCHMENT 48:12 No. 10. His & Her Monarch of Renown Queen Lula May Fitz Balintine Pettersburgh King of Kings, Equinoctial Equinox, Head of This World, Owner of the Zodiac K.A.Q.O.K.O.K. Ph. D. L.L.D., A.B.C.S.J.W.P.M.O.H.T.K.O.T.T.O.L.P.C.C.L.
+PARCHMENT 48:13 No. 11. All Astrologers by Compulsory Must be Registered at the Register Office of Astrology, by Order of the Owner of the Zodiac.
+PARCHMENT 48:14 No. 12. All Astrologers are all guilty of the Crime of Genealogical, Sectual, Mortal Suicide.
+PARCHMENT 48:15 No. 13. They have read the Signs of The Zodiac to suite White Supremacy, the Grand Whore of this World.
+PARCHMENT 48:16 No. 14. They have Transfigured the Adamic-Serpent into a tip-top Astrological Master Scorpion and planted the Beast right into the ROOT of the PRIVATE OF THE ZODIAC.
+PARCHMENT 48:17 No. 15. We The Head of This Earth and other Worlds, are not (responsible) for Astrological Stupidity and White Rulers ignorance.
+PARCHMENT 48:18 No 16. God Almighty is INSULTED by ASTROLOGERS.
+PARCHMENT 48:19 Also all soundly thinking Human Beings on the Train of Time.
+PARCHMENT 49:0 [Chapter 49. Psalm 50 by the Monarch Pettersburgh]
+PARCHMENT 49:1 Psalms are the Music of the TREE of Life.
+PARCHMENT 49:2 THE TREE of the Zodiac was much DISHONOURED by AngloMILITANT Astrologers.
+PARCHMENT 49:3 His & Her Supreme Registered Crown Manuscript of the Great Zodiac of His Majesty King Alpha and his Wife, Queen Omega, the Lion and his Lioness, Pettersburgh and his Wife Lula: Owner of the Canopy.
+PARCHMENT 49:4 Their Superior Registered Manuscript of all Anglo-Militant Works.
+PARCHMENT 49:5 Planted a CROWNED CAPITAL of MOST HOLY CREATION, CALLED MT. AFRICA.
+PARCHMENT 49:6 THE CAPOPY OF THE MOST HOLY & LIVING GOD OF BOISTEROUS LOVE.
+PARCHMENT 49:7 Deeper and Sounder than the Anglo-Saxon (Slave) Manuscript at the Monastery of St. Augustine at English Canterbury, since A.D. 1000.
+PARCHMENT 49:8 SWEET HEART, GREAT BLACK SUPREMACY YOUR TRUE LOVER TOOK DOWN The Anglo-Militant Slaves, the Twentieth Century, A.D. 2000.
+PARCHMENT 49:9 I am The Supreme Judge of Holy Time, Anglo-Militant Crime Against The TRUE and Most Holy Creator, is Eternal Leze Majesty.
+PARCHMENT 49:10 MY SON, THE PSALMIST DAVID ASK ME TO CLOSE UP THE PIT FOR HIM.
+PARCHMENT 49:11 I am YOUR Vehement Venerable Psalmist and Bible Editor of the TREE of Life, PETTERSBURGH THE MONARCH of Creation (from the Throne) June 2, 1926.
+PARCHMENT 50:0 [Chapter 50. The Theological Lawgiver of Creation]
+PARCHMENT 50:1 TO THE BAR OF MOST HOLY THEOLOGY.
+PARCHMENT 50:2 MY DEAR THEOLOGY, I AM YOUR PAST EXCEEDING BREAD CREATOR AND BIBLICAL SOVEREIGN.
+PARCHMENT 50:3 I am the Man before Adam and Eve and Abraham the Anglo-Saxon.
+PARCHMENT 50:4 I am His Arch Sovereign of Most Holy Time, King Alpha, and the King of Kings.
+PARCHMENT 50:5 My wife, your Arch Sovereign Queen Omega, Her Tri-Virginity and Myself His Tri-Divinity, We have given Our Names according to Bible Law.
+PARCHMENT 50:6 FROM THE NEW TESTAMENT CODE, The Revelation of John the Divine.
+PARCHMENT 50:7 We came down on the Anglo-Saxon Slave Train, in Order that we could get to have crossed the Militant Gulf at the GateWay of Nationality.
+PARCHMENT 50:8 Now nations time is up, for National Rulership, they must give way to the POWER HOUSE of The Great Black Supremacy. The Church Triumphant.
+PARCHMENT 50:9 Therefore, all Theological PLANTS, must be RENOVATED, TO BE ABLE TO FACE THE VULCAN, of The Church Triumphant.
+PARCHMENT 50:10 Theology, My Love, call or WRITE to the Registered Office of Holy Theology at The World's Capital For your New THEOLOGICAL Diploma.
+PARCHMENT 50:11 His and Her Arch-Groom and Bride Queen Lula May Fitz Balintine Pettersburgh: Biblical Arch-Sovereign, Equinoctial Equinox, Owner of the Zodiac and Communication.
+PARCHMENT 50:12 Black Supremacy Perfect Parchment Scroll, Holy Theocracy Most Dread Copy Number K.A.Q.O.K.O.K.
+PARCHMENT 50:13 This Powerful Canon is the Narrative of His and Her Dynasty Queen Lula May Fitz Balintine Pettersburgh, A.B.C.S.J.W. KING OF KINGS.
+PARCHMENT 50:14 We are not RELATED to Militant Genesis Pentateuch Apocrypha, Romanic or Scientific Blue-Murder.
+PARCHMENT 50:15 The Perfect Diploma. Number ONE IS OUR LIVE LINE TWIXT TIME AND ETERNITY: ETHIOPIAN PARCHMENT SCROLL.
+PARCHMENT 50:16 --1. DIPLOMA-2. The Bible Owner is the Black Man.
+PARCHMENT 50:17 The Bible's Supreme Names is Holy Theocracy and Lady Deity. Creation's SUPREMACY.
+PARCHMENT 50:18 Copyright of Creation, Creator of Dynasties and Governments, Marriage Officer, Supreme Judge, Lawgiver, and Paymaster of Holy Time.
+PARCHMENT 50:19 Pen and Power Master and Founder of Holy Communication and Owner of the Human Family.
+PARCHMENT 50:20 The Monarch Finger on the Right Limb, is Holy Union's Perfect finger.
+PARCHMENT 50:21 "My Diploma," is the Human Race, Theocracy, and Dictionary in One.
+PARCHMENT 50:22 The Twelve months of the year are my (12) Degrees, "Celestial Diploma."
+PARCHMENT 50:23 I am the Holy Bible's Owner, therefore, I have taken away the Adamic, imperfect (Version) that is (dated) 4004 B.C. and closed A.D. 96.
+PARCHMENT 50:24 And give to Creation, my perfect Husband and Wife's Theocracy (dated) A.D. 1925 AND 26.
+PARCHMENT 50:25 a. Clear God the Father's Perfect Reputation and The Tree of Life.
+PARCHMENT 50:26 b. Equinoctial Equinox.
+PARCHMENT 50:27 c. To Her Arch-Majesty, the Lioness, Her Ethiopian Tri-Virginity, of Alpha and Omega Queen Lula May Fitz Balintine Pettersburgh Equinoctial Equinox, K.A.Q.O.
+PARCHMENT 50:28 d. My Equator.
+PARCHMENT 50:29 e. My dear Wife, I am your Husband King Alpha the Lion of Man.
+PARCHMENT 50:30 f. December 1st 1925 A.D. I gave to His Majesty The Great Hector Joseph My Chief Copyright Attorney at "The World's Capital" Our Matrimonial Affidavit, K.A.Q.O.
+PARCHMENT 50:31 g. The Virgin Equinoctial Equinox.
+PARCHMENT 50:32 h. Now my Dear Honourable Virgin, Your Arch Majesty, Mrs. Lula May Fitz Balintine Pettersburgh Equinoctial Equinox.
+PARCHMENT 50:33 i. Now Sweet Heart my dear wonder, just take this Drench of Perfect Wonders and Live with me for Life.
+PARCHMENT 50:34 j. We being the Keeper of the TREE OF LIFE.
+PARCHMENT 50:35 k. The Terrestrial Guest Chamber.
+PARCHMENT 50:36 l. Now Dear Heart, before we take charge of the Guest Chamber of Creation, we have to clear God the Father's Perfect Reputation and the Tree of Life.
+PARCHMENT 50:37 n. We Being the Keeper of The TREE of Life, we are requested to call up the Mental Power House of this world, and have THEIR BEST Physician to (Loose) YOUR VIRGIN matrix and give us a Crown Diploma of our Dignity.
+PARCHMENT 50:38 o. A.B.C. K.A.Q.O.K.O.K.C.L.C.S.J.W., Ph. D. L.L.D., P.M.O.H.T.
+PARCHMENT 50:39 December 27 1925 A.D. From the Judgment Throne by The King of Kings.
+PARCHMENT 50:40 The Chief Virgin of the Tree of Life. By Order of the Copyright of Creation.
+PARCHMENT 50:41 To Creation Vast The Medical Board of creation.
+PARCHMENT 50:42 His and Her Majesty King Alpha and Queen Omega Medical Practitioners, S.S.S.S., December 27 1925, 9 O.C. A.M. A.D. 2000. World's Capital.
+PARCHMENT 50:43 Perfect Law.--The Holy Physician. My dear Perfect Physician, you are (Requested) by His and Her Ethiopian Triumphant Dynasty (To Loose) the Virgin Matri Her Tri-Virginity Her Ethiopian Triumphant Dynasty, Queen Lula May Fitz Balintine Pettersburgh before she enter Her Husbnad's Guest Chamber.
+PARCHMENT 50:44 The Copyright Department of Holy Time and give to the Perfect Bar of Holy Theocracy this World's Medical Affidavit.
+PARCHMENT 50:45 The Most Holy Ground of Perfect Living Truth, also his Tri-Divinity.
+PARCHMENT 50:46 By His and Her Dynasty, the Tri-Monarch, Lady Lula May Fitz Balintine Pettersburgh, copyright Philosopher, Physician, Clergyman and Lawgiver. S.S.S.S.
+PARCHMENT 50:47 ETHIOPIA's DYNASTY DIPLOMA, ORDINATION, PROCLAMATION AND ROYAL DOCUMENT.
+PARCHMENT 50:48 His and Her Arch-Sovereign King Alpha and Queen Omega Supreme Crown Lawgiver.
+PARCHMENT 50:49 Crown DOCUMENT. The Royal name of this ETHIOPIAN DYNASTY is called "Black Supremacy."
+PARCHMENT 50:50 Denouncement. The Anglo-Saxon Slave Dynasty is called White Supremacy, Denounce Him.
+PARCHMENT 50:51 Official Order. By the Sacred Order of His Majesty, Our Live Creator the Living God, Heaven and Earth Superior.
+PARCHMENT 50:52 Black Supremacy starts December 23, 7. O.C. P.M. A.D. 1925. We Cross White Supremacy that Sacred Hour—for Eternal Life.
+PARCHMENT 50:53 And take off the Black Man from off the Anglo-Saxon Slave Train that Hour. Christianity and Civilisation is now Black Supremacy.

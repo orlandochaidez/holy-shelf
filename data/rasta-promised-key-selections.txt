@@ -1,0 +1,60 @@
+# The Promised Key by Leonard Percival Howell (1898-1981), published under the pen name G. G. Maragh, Kingston, Jamaica, c.1935. The earliest surviving Rastafari tract: Howell, often called the first Rasta preacher, proclaims the crowned Ethiopian emperor Haile Selassie (Ras Tafari) as divine king. Much of the pamphlet adapts Fitz Balintine Pettersburg's Royal Parchment Scroll of Black Supremacy (1926), reassigning its King Alpha and Queen Omega from Pettersburg and his wife to Haile Selassie and Empress Menen.
+# Rights: Howell died in 1981, so the work remains in copyright in life-plus-70 jurisdictions. This file is therefore NOT the text: it is a section-by-section summary in the Holy Shelf's own words, with only brief quoted phrases (each under 90 characters) for identification, plus the section titles. Readers who want the pamphlet itself should consult a library or licensed edition.
+# Source consulted for the summary: the transcription reproduced by the Good Works Library (lab.tianmu.org) and the Internet Sacred Text Archive edition; contents order follows the pamphlet's own contents list (The Mystery Country through Forward to the King of Kings).
+# Neutrality note: claims below are Howell's, reported as his teaching; they are not endorsed or disputed here. Language about churches, the papacy, race and marriage is his and is summarised, not softened away.
+# Format: PROMISEDKEY C:V, C = section in pamphlet order, V = 0 bracketed section title, V >= 1 summary rows in the editor's own words; short quotations are marked with quotation marks.
+PROMISEDKEY 1:0 [The Mystery Country]
+PROMISEDKEY 1:1 [Summary] Howell opens by presenting Ethiopia as an ancient, largely unexplored Christian country whose Black people, he says, have kept their own customs unchanged for six thousand years and stand apart from Western civilisation.
+PROMISEDKEY 1:2 [Summary] He then retells the coronation of Ras Tafari on 2 November 1930 as a ten-day ceremony at which foreign royalty did homage: the Duke of Gloucester, representing the British king, is said to have knelt and presented a solid-gold sceptre, and a gold-and-ivory sceptre is said to have been given to the Empress.
+PROMISEDKEY 1:3 [Summary] Howell reads the coronation through scripture, citing Psalm 72:9-11 (kings bringing gifts and falling down before the king) and Genesis 49:10 (the sceptre of Judah) as prophecies fulfilled in Addis Ababa, and describes the procession, robes, lion's-mane hats, orb, spurs and spears in detail.
+PROMISEDKEY 2:0 [The False Religion]
+PROMISEDKEY 2:1 [Summary] The established churches are denounced as a false, hypocritical system — in Howell's words commercial, political and ecclesiastical at once — that keeps people in ignorance; he identifies the Pope of Rome with Satan and calls church teachers agents of deception.
+PROMISEDKEY 2:2 [Summary] Citing Isaiah 47, he declares that there is no lasting throne for the Anglo-Saxon rulers and that sudden judgement will fall on them for the suffering inflicted on Black people during what he reckons as 2,520 years of dispossession.
+PROMISEDKEY 3:0 [The Promised Key]
+PROMISEDKEY 3:1 [Summary] The title section proclaims that Solomon's glory reigns again, greater, in Ethiopia, and that the kings of the earth surrender their crowns to Ras Tafari as earth's rightful ruler for ever.
+PROMISEDKEY 3:2 [Summary] Howell states his central claim plainly: Ras Tafari is head over all humanity and, in his phrase, "the Supreme God"; readers are called to rally with the cry "Forward to the King of Kings".
+PROMISEDKEY 3:3 [Summary] The moral programme attached to that loyalty is a code of, in his words, "Love, Purity, Honesty, and Truthfulness", meant to purify social standards, rebuild character, and teach the worth of manhood and womanhood.
+PROMISEDKEY 4:0 [Ethiopia's Kingdom]
+PROMISEDKEY 4:1 [Summary] Adapting Pettersburg's introduction, Howell presents King Alpha (Ras Tafari) and Queen Omega (Empress Menen) as the foundation stones of the resurrection of the Kingdom of Ethiopia, working day and night for the deliverance of Black people scattered in small bands across the globe.
+PROMISEDKEY 4:2 [Summary] Ethiopia is named the succeeding kingdom after the Anglo-Saxon kingdom; the scattered bands are to be gathered into a supreme Royal Repository, and the queen, as balming mistress, charges its powerhouse.
+PROMISEDKEY 4:3 [Summary] The woman of Samaria (John 4; Howell cites Matthew 3:13) is used as a parable of spiritual blindness: her five husbands are read as false denominations, and modern cities are said to be in the same condition.
+PROMISEDKEY 5:0 [The Healing — Balm Yard]
+PROMISEDKEY 5:1 [Summary] The balm yard, taken over from Pettersburg, is a holy place of cleansing and healing where only the Holy Spirit works, through consecrated men and women; the misery of the land, Howell says, is healed by fasting.
+PROMISEDKEY 5:2 [Summary] Admission requires belief in Ras Tafari as the living God and a fee paid in advance, from four shillings upward according to the affliction; special medical attention by the king himself is mentioned.
+PROMISEDKEY 6:0 [Royal Notice]
+PROMISEDKEY 6:1 [Summary] The bands are to be run not by ministers but by a priesthood after the royal order of Ras Tafari; revivalists who fall away are dismissed in harsh terms borrowed from Pettersburg.
+PROMISEDKEY 6:2 [Summary] A long exclusion list bars obeah, fortune-tellers, ghosts, lodestones, candles, rum bottles and grave dirt from the balm yard, and a "poison No. 666" for bad spirits is directed against the Pope and the monarch of hell.
+PROMISEDKEY 6:3 [Summary] Baptism under water, in river or ocean rather than church pools, is upheld as the true baptism, and Black people are told they have no pardon to beg from white supremacy, which Howell says faked Christianity from the beginning.
+PROMISEDKEY 7:0 [How to Fast]
+PROMISEDKEY 7:1 [Summary] Fasting hard is prescribed to overcome white bondage and hypocrisy among Black people themselves; a basin of salt is to stand on the fast table.
+PROMISEDKEY 7:2 [Summary] The rite is described step by step: each person holds a cup, answers the elder that all is well, pledges witness to the Tree of Life, carries the cup of troubles to a burying place, throws the water away respectfully, and washes hands and face before breaking the fast.
+PROMISEDKEY 7:3 [Summary] House-to-house fasting is praised for lifting distress from homes; a weekly assembly fast and a love feast every three or six months are recommended.
+PROMISEDKEY 8:0 [Department — Government]
+PROMISEDKEY 8:1 [Summary] Mount Africa, Jamaica, is named the world's capital and new Bible land; before fallen angels poisoned the human family there was, Howell says, one perfect language, and the repository will correct the lying tongues of the present age.
+PROMISEDKEY 8:2 [Summary] Black Supremacy is declared to have taken charge from white supremacy, and the word civilisation itself is to be replaced; education is to be free and compulsory, a Black museum open day and night, and marriage within the race is commanded while interracial marriage is forbidden in the pamphlet's terms.
+PROMISEDKEY 8:3 [Summary] A code of conduct follows: be a respectful diplomat, answer intelligently, judge slowly, distrust courthouse and doctors, do not marry a divorced person, do not spy on a spouse, and do not belittle family for having less schooling.
+PROMISEDKEY 9:0 [Eternal Law Office]
+PROMISEDKEY 9:1 [Summary] Ministers and lawyers are said to serve Adam-Abraham the leper rather than the king, since no one can serve two masters; Howell argues that neither Adam, Eve, Abraham nor Isaac has a book in the Bible, and warns readers against touching the slave papers.
+PROMISEDKEY 9:2 [Summary] Officers, soldiers, legislators and judges are pictured conspiring to leave Alpha and Omega out, in his phrase, "because they are black".
+PROMISEDKEY 10:0 [Eve the Mother of Evil]
+PROMISEDKEY 10:1 [Summary] Following Pettersburg, Eve and the Adamic tree of knowledge (Genesis 2) are blamed for evil, and Adam, Eve, Abraham and the Anglo-Saxons are identified as white people outside the Ethiopian dynasty.
+PROMISEDKEY 10:2 [Summary] King Alpha and Queen Omega are presented as Black sovereigns, paymasters and keepers of the Tree of Life, present on earth before Adam; Exodus is claimed as their book, and Samson's fall through marriage to a Philistine woman (Judges 14-16) is cited as a warning.
+PROMISEDKEY 11:0 [The Rapers]
+PROMISEDKEY 11:1 [Summary] Howell condemns the Ku Klux Klan and mob lynching in the United States and traces them, in Pettersburg's "advance-rate" argument, to the sexual exploitation of enslaved Black women by white slave masters.
+PROMISEDKEY 11:2 [Summary] He concludes that rapists, mob lynchers and Klansmen alike should be, in his words, "shot down" from the earth — the pamphlet's own violent verdict, reported here as written.
+PROMISEDKEY 12:0 [Ethiopian Question]
+PROMISEDKEY 12:1 [Summary] Africa, called Ethiopia, is pictured as a rich national woman charmed, used, broken down and persecuted by the nations; slave traders robbed her lands and took her children, leaving her people powerless at home and abroad.
+PROMISEDKEY 12:2 [Summary] The remedy proposed is to build anew — a new dictionary, a new Bible, a new board of education and a new money mint — under the name Black Supremacy.
+PROMISEDKEY 12:3 [Summary] A lament follows over all Black people have given — blood, Egypt, Eden, Daniel, the Virgin and Jesus himself, and centuries of slavery — ending in a washing of hands of the white world.
+PROMISEDKEY 13:0 [The First and the Last]
+PROMISEDKEY 13:1 [Summary] Ras Tafari and Queen Omega are proclaimed the biblical sovereigns of the world who have taken Black people off the Anglo-Saxon slave train and planted the Church Triumphant in Jamaica, the isles of spring.
+PROMISEDKEY 13:2 [Summary] Air, barbed wire, brimstone and firmament are declared the king's, and Black people, as the seed of Alpha and Omega, are promised prosperity when the Anglo-Saxon peoples die out.
+PROMISEDKEY 14:0 [Matrimonial Affidavit]
+PROMISEDKEY 14:1 [Summary] Drawing on Pettersburg's marriage diploma, the king and queen as keepers of the Tree of Life are said to clear God's reputation before taking charge of the guest chamber of creation, with a crown diploma of dignity.
+PROMISEDKEY 14:2 [Summary] The section closes by naming Ras Tafari and Queen Omega King of Kings and Lord of Lords, the conquering Lion of Judah, the elect of God and light of the world, the first and the last.
+PROMISEDKEY 15:0 [Black People Arise and Shine]
+PROMISEDKEY 15:1 [Summary] Black readers are called to arise and shine and not to let white preachers turn them from Ras Tafari, whom Howell here calls the Lord God of Israel; the white man's doctrine is accused of making Black people forsake earthly wealth for a heaven after death as a trick to keep them weak.
+PROMISEDKEY 15:2 [Summary] Speaking in his own pen name, Howell urges diligent knowledge of the king's truth, calls the Pope and his preachers the king's great opponents, and pronounces woe on those who forsake Ras Tafari as God Almighty.
+PROMISEDKEY 16:0 [Forward to the King of Kings]
+PROMISEDKEY 16:1 [Summary] The pamphlet ends with a litany: Ras Tafari is head over all and supreme God, and "Forward to the King of Kings" must be the cry of social hope — to purify standards and living, rebuild character, and learn the worth of manhood and womanhood.
+PROMISEDKEY 16:2 [Editor's note] Howell's later Pinnacle community in St Catherine, Jamaica, put parts of this programme into practice; the pamphlet's vocabulary — Babylon, Zion, repatriation, King Alpha and Queen Omega — passed into wider Rastafari usage.

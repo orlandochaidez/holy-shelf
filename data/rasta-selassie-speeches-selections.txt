@@ -1,0 +1,76 @@
+# Haile Selassie I — Speeches: SELECTIONS AND SUMMARY (not the full speeches)
+# Holy Shelf Rastafari pack. Book code SELASSIE. Chapter 1 = Appeal to the
+# League of Nations, Geneva, 30 June 1936. Chapter 2 = Address to the United
+# Nations General Assembly, New York, 4 October 1963. Chapter 3 = Address to
+# the United Nations Security Council, Africa Hall, Addis Ababa, 28 January
+# 1972. Verse 0 of each chapter is a heading. Rows beginning [Summary: ...]
+# are Holy Shelf's own words, written for this file. All other rows are brief
+# quoted excerpts, shown in quotation marks. Nothing here is a complete speech.
+# Rights: Haile Selassie I died in 1975, and his speeches remain in copyright
+# in many jurisdictions. They are therefore NOT reproduced wholesale. Only
+# short, famous passages are quoted, at fair-use / fair-dealing length, for
+# study and commentary, framed by original summary. Readers who want the full
+# texts should consult the sources below.
+# Sources and wording: chapter 1 excerpts follow the transcript at BlackPast,
+# "(1936) Emperor Haile Selassie of Ethiopia, Appeal to the League of Nations",
+# https://blackpast.org/global-african-history/1936-emperor-haile-selassie-ethiopia-appeal-league-nations/
+# Chapter 2 excerpts follow the Wikisource transcription of the 1963 address,
+# http://en.wikisource.org/wiki/Selassie's_Address_to_the_United_Nations ,
+# cross-checked against the United Nations official record, General Assembly
+# 18th session, 1229th plenary meeting (A/PV.1229), UN Digital Library:
+# https://digitallibrary.un.org/nanna/record/731800/files/A_PV-1229-EN.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1
+# Chapter 3 excerpts follow the wording of the 28 January 1972 Security
+# Council address (official record S/PV.1627,
+# https://digitallibrary.un.org/record/488686/files/S_PV.1627-EN.pdf?version=1 )
+# as transcribed at https://En.Wikisource.org/wiki/Selassie%27s_speech_on_Inaction
+# and as quoted back to the General Assembly later in 1972. The 1936 and 1963
+# addresses were delivered in Amharic; the English quoted here is the
+# contemporary English version of each address, so wording can differ slightly
+# between transcripts. Spelling follows the transcript named for each chapter.
+# Presentation is neutral and descriptive. In Rastafari traditions Haile
+# Selassie I is held in central reverence, though understandings of his status
+# vary; this file records what he said on three public occasions and does not
+# settle questions of doctrine.
+SELASSIE 1:0 [Appeal to the League of Nations, Geneva, 30 June 1936 — selections and summary]
+SELASSIE 1:1 [Summary: Italy invaded Ethiopia on 3 October 1935. After Ethiopian forces were defeated and the capital occupied, Emperor Haile Selassie I went into exile and travelled to Geneva to address the Assembly of the League of Nations in person, an unusual step for a head of state. Ethiopia and Italy were both League members, and the League had already found that Italy had committed aggression in violation of the League Covenant. He opened by stating plainly why he had come.]
+SELASSIE 1:2 "I, Haile Selassie I, Emperor of Ethiopia, am here today to claim that justice which is due to my people, and the assistance promised to it eight months ago, when fifty nations asserted that aggression had been committed in violation of international treaties."
+SELASSIE 1:3 [Summary: He stressed that his presence itself showed the gravity of the moment, and that he had come as a witness after fighting alongside his own armies. Much of the first part of the address described the conduct of the war, above all the Italian use of poison gas, including mustard gas sprayed from aircraft over soldiers and civilians alike, in breach of international prohibitions on chemical weapons.]
+SELASSIE 1:4 "There is no precedent for a Head of State himself speaking in this assembly."
+SELASSIE 1:5 "It was thus that, as from the end of January, 1936, soldiers, women, children, cattle, rivers, lakes and pastures were drenched continually with this deadly rain."
+SELASSIE 1:6 [Summary: He then reviewed the history of the dispute: the 1928 treaty of friendship with Italy, the border incident at Wal-Wal in December 1934, Ethiopia's appeals for conciliation and arbitration, and the finding that Ethiopia bore no responsibility for that incident. In his telling, Ethiopia had sought a peaceful settlement at every stage, while Italy had prepared for conquest and other governments had obstructed or delayed an effective response.]
+SELASSIE 1:7 [Summary: He described the help Ethiopia actually received as inadequate. Sanctions were limited and unevenly applied, requests for financial assistance to buy arms were refused, and Ethiopia was placed under an arms embargo while Italian troops and supplies moved freely, including through the Suez Canal. He asked what collective security could mean in practice if a member state attacked by another member was left to face the aggressor largely alone.]
+SELASSIE 1:8 [Summary: The argument then widened beyond Ethiopia. If promises made to a small state could be set aside once a stronger state had seized its territory, he argued, then no small state's independence was safe and the League's own reason for existing was in question. The issue, as he framed it, was not only the fate of one country but whether international undertakings meant anything when keeping them became costly.]
+SELASSIE 1:9 "It is collective security: it is the very existence of the League of Nations."
+SELASSIE 1:10 "In a word, it is international morality that is at stake."
+SELASSIE 1:11 [Summary: Near the close he appealed directly to the equality of states, large and small, and warned the delegates that their decision would be judged beyond the chamber. These are among the most frequently quoted lines of the address.]
+SELASSIE 1:12 "Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other."
+SELASSIE 1:13 "Should it happen that a strong Government finds it may with impunity destroy a weak people, then the hour strikes for that weak people to appeal to the League of Nations to give its judgment in all freedom. God and history will remember your judgment."
+SELASSIE 1:14 [Summary: He rejected the idea that sanctions had failed because they could not work, arguing instead that sanctions designed and applied half-heartedly could not be expected to stop an aggressor. He protested against the proposed lifting of sanctions, said Ethiopia would not bow to force, and asked the fifty-two nations that had promised help what they now intended to do. The address ended with a direct question to the Assembly.]
+SELASSIE 1:15 "What reply shall I have to take back to my people?"
+SELASSIE 1:16 [Summary: The League did not restore Ethiopian independence, sanctions were lifted soon afterwards, and Ethiopia remained under Italian occupation until 1941. The speech is remembered as a warning about the collapse of collective security in the years before the Second World War. The sentence "It is us today. It will be you tomorrow" is widely associated with this occasion, but it does not appear in the transcript used for the excerpts above, so it is noted here rather than quoted as part of the address.]
+SELASSIE 2:0 [Address to the United Nations General Assembly, New York, 4 October 1963 — selections and summary]
+SELASSIE 2:1 [Summary: Twenty-seven years after Geneva, Haile Selassie I addressed the General Assembly of the United Nations, the organisation that had succeeded the League. He began by looking back to 1936, drawing a deliberate parallel between the two occasions and between the League Covenant and the United Nations Charter.]
+SELASSIE 2:2 "Twenty-seven years ago, as Emperor of Ethiopia, I mounted the rostrum in Geneva, Switzerland, to address the League of Nations and to appeal for relief from the destruction which had been unleashed against my defenseless nation, by the Fascist invader."
+SELASSIE 2:3 "I spoke then both to and for the conscience of the world. My words went unheeded, but history testifies to the accuracy of the warning that I gave in 1936."
+SELASSIE 2:4 "In 1936, I declared that it was not the Covenant of the League that was at stake, but international morality."
+SELASSIE 2:5 [Summary: He praised the Charter's stated aims, including the renunciation of force, human rights without distinction, and the safeguarding of peace, while insisting that written words have value only if member states honour them. He credited the United Nations with acting where the League had not, and with giving smaller nations a forum, but he also criticised member states for ignoring its decisions and weakening its authority. Peace, in his account, is not a fixed condition that can be declared once and for all, but something continually made and maintained.]
+SELASSIE 2:6 "Peace is not an \"is\", it is a \"becoming.\""
+SELASSIE 2:7 [Summary: He then turned to two issues he singled out for the Assembly: disarmament, in an age of nuclear weapons, and the establishment of true equality among peoples. On disarmament he welcomed the atmospheric nuclear test ban treaty as a partial step and argued that resources spent on arms could instead be turned to human welfare. On equality he spoke against exploitation and colonial rule, noted the emergence of independent African states, and referred to the meeting of African heads of state and government held in Addis Ababa in May 1963, which founded the Organisation of African Unity.]
+SELASSIE 2:8 [Summary: The best-known passage of the address follows. Framing it as a lesson of the Addis Ababa conference on racial discrimination, he set out a series of conditions that must be met before lasting peace could be more than an illusion. Bob Marley later adapted phrases from this passage in the 1976 song "War"; the song's lyrics are not reproduced here. The excerpt is given in its original clause-by-clause form.]
+SELASSIE 2:9 "that until the philosophy which holds one race superior and another inferior is finally and permanently discredited and abandoned;"
+SELASSIE 2:10 "that until there are no longer first class and second class citizens of any nation;"
+SELASSIE 2:11 "that until the color of a man's skin is of no more significance than the color of his eyes;"
+SELASSIE 2:12 "that until the basic human rights are equally guaranteed to all without regard to race;"
+SELASSIE 2:13 "that until that day, the dream of lasting peace and world citizenship and the rule of international morality will remain but a fleeting illusion, to be pursued but never attained."
+SELASSIE 2:14 [Summary: He continued in the same form, naming Angola, Mozambique and South Africa as places where, in his words, people were still held in subhuman bondage, and arguing that bigotry, prejudice and self-interest had to give way to understanding, tolerance and goodwill before the continent could be at peace.]
+SELASSIE 2:15 "until that day, the African continent will not know peace."
+SELASSIE 2:16 [Summary: He argued that racial discrimination and colonialism had an economic basis and could be countered with economic measures, and he asked member states to adopt the measures agreed at Addis Ababa. He then pressed the larger question of whether the United Nations had the authority and the will to enforce the rule of law, to protect the small and weak against the strong, and to admit all qualifying nations to membership and equal representation.]
+SELASSIE 2:17 [Summary: The address closed on a reflective note. Noting that he alone had addressed both the League of Nations and the United Nations as a head of state, he said the answers to the problems of the age required looking to God and examining human motives, and he ended with a call to overcome prejudice in favour of a shared human community.]
+SELASSIE 2:18 "We must look, first, to Almighty God, Who has raised man above the animals and endowed him with intelligence and reason."
+SELASSIE 2:19 "We must become members of a new race, overcoming petty prejudice, owing our ultimate allegiance not to nations but to our fellow men within the human community."
+SELASSIE 3:0 [Address to the United Nations Security Council, Addis Ababa, 28 January 1972 — selections and summary]
+SELASSIE 3:1 [Summary: In January 1972 the Security Council held meetings in Africa for the first time, at Africa Hall in Addis Ababa, with colonialism and racial oppression in southern Africa among the matters before it. Haile Selassie I welcomed the Council to Ethiopia and urged it to take effective and timely action rather than allow the situation to deepen. The closing sentences of his address, quoted here, are often misattributed to the 1963 speech in chapter 2; they belong to this 1972 occasion.]
+SELASSIE 3:2 "Throughout history, it has been the inaction of those who could have acted, the indifference of those who should have known better, the silence of the voice of justice when it mattered most, that has made it possible for evil to triumph."
+SELASSIE 3:3 "The glorious pages of human history have been written only in those moments when men have been able to act in concert to prevent impending tragedies."
+SELASSIE 3:4 "By the actions you take, you can also illuminate the pages of history."
+SELASSIE 3:5 [Summary: Read together, the three addresses trace one recurring theme across thirty-six years: that international promises, whether in the League Covenant or the United Nations Charter, protect small nations and oppressed peoples only when the states that made them are willing to act on them. The 1936 appeal made that argument from defeat and exile, the 1963 address from a restored throne in a decolonising world, and the 1972 address as an elder statesman hosting the Security Council on African soil.]
