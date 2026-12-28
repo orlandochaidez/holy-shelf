@@ -1478,3 +1478,17 @@ outlines, Torres Strait Tagai: original Holy Shelf summaries
 Tribes of Central Australia (1899) PD brief quotes + summary.
 Early myths retold from Parker, Australian Legendary Tales
 (1896) PD, Howitt, Mathews. Spanish stubs only.
+
+## Canadian Indigenous pack (2026-12-28, v240)
+Public myths/history only; no restricted ceremonial detail
+reproduced (Midewiwin, Hamatsa/Wolf Ritual, angakkuq practice
+named in public outline only, no procedure). Colonial sources
+flagged as colonial. Haudenosaunee Sky Woman/Thanksgiving
+Address and Great Law of Peace, Anishinaabe Seven Fires/
+Nanabozho, Inuit Sedna/Raven (Rasmussen 1921/1929 paraphrase
+only, Boas 1888 PD flagged), Haida Raven/crests/potlatch
+(Swanton/Boas PD flagged), Northwest Coast Kwakwaka'wakw/
+Nuu-chah-nulth/Tsimshian, Cree/Blackfoot Napi/Dene, Métis
+stories, Wendigo northern outline: original Holy Shelf
+summaries (2026, AI-assisted) of public teaching and history.
+Spanish stubs only.
