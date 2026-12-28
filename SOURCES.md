@@ -1492,3 +1492,17 @@ Nuu-chah-nulth/Tsimshian, Cree/Blackfoot Napi/Dene, Métis
 stories, Wendigo northern outline: original Holy Shelf
 summaries (2026, AI-assisted) of public teaching and history.
 Spanish stubs only.
+
+## Native American pack (2026-12-28, v241)
+Public myths/history only; no restricted ceremonial detail
+reproduced (Diné winter-season telling noted, Hopi/Pueblo kiva,
+Lakota Seven Sacred Rites, Kuksu, Native American Church
+roadman role named in public outline only, no procedure, no
+peyote dosage/preparation). Colonial sources flagged.
+Diné emergence/Changing Woman, Hopi/Pueblo/Zuni emergence,
+Lakota White Buffalo Calf Woman/Black Elk, Ghost Dance/
+Wovoka (Mooney 1896 PD flagged), Handsome Lake Code
+(Parker 1913 PD, mediated, flagged), Cherokee/Apache,
+California tribes (Chumash/Maidu/Miwok/Pomo/Modoc), Peyote &
+Native American Church: original Holy Shelf summaries (2026,
+AI-assisted) of public teaching and history. Spanish stubs only.
