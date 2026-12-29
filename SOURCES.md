@@ -1636,3 +1636,13 @@ translations in copyright, described not reproduced), Geser &
 Jangar, Bali Hindu & Nyepi, Wayang & Kejawen, Toraja & Dayak,
 Wali Songo, Bathala/Anito/Babaylan, Aswang folklore, Black
 Nazarene & Filipino Catholicism, Lam-ang/Hudhud/Darangen epics.
+
+## Cambodian pack (2026-12-28, v251)
+6 works under new Cambodian tradition (ES Camboyano), Spanish stubs
+only, 432 rows/~16.5k words, original Holy Shelf summaries
+(AI-assisted) of public myths/history; no restricted ritual
+procedure; colonial/French sources flagged in file headers:
+Angkor Wat & the Bayon (incl. Churning of the Ocean of Milk),
+Reamker — Khmer Ramayana/Lakhon Khol, Theravada & Pchum Ben,
+Neak Ta/Apsara/Naga, Khmer New Year & Bon Om Touk,
+Maha Ghosananda & Dhammayietra peace walks.
