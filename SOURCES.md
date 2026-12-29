@@ -1686,3 +1686,24 @@ Gregory, Dialogues Book II selections (P. W. 1608/Gardner 1911
 PD-US; Prologue + 13 of 38 chapters);
 Carmina Burana selections (Symonds 1884 PD, Gutenberg #18044;
 18 of 60 songs, Latin incipits, full O Fortuna; Orff noted).
+
+## African traditional pack (2026-12-29, v254)
+9 works under new African Traditional tradition (ES Tradicional
+africano), Spanish title/blurb stubs only, 648 rows/~26.8k words,
+original Holy Shelf summaries (AI-assisted) of public myths/history;
+no restricted ritual or divination procedure; colonial/missionary
+sources flagged in file headers; no sensationalism:
+Yoruba Orisha (Olodumare, Ile-Ife, Eshu, Ogun, Shango, Oshun,
+Yemoja, Obatala, iwa), Ifa public outline (16 principal odu/256
+signs, no procedure, no ese verses invented; Yorubaland-proper
+framing beside the Caribbean Ifa/Odu summary), Fon Vodun roots in
+Benin (Mawu-Lisa, Dan, Sakpata, Hevioso, Gu, Dahomey/Ouidah,
+Vodun Day), Igbo Odinani (Chukwu, chi, Ala, Nri/Eri, Achebe
+described), Akan & Anansi (Nyame, Golden Stool, Anansi tales
+retold in own words, adinkra, Caribbean Anancy), Dogon (Amma,
+Nommo, Hogon, Sigui public outline; Sirius claim reported with
+scholarly dispute, not as proven ancient astronomy), Zulu
+(uNkulunkulu, amadlozi, izangoma outline, Shembe/Zionist, ubuntu),
+San peoples (/Kaggen, eland, rock art, Bleek/Lloyd archive
+flagged, trance dance public outline only), Maasai (Enkai,
+gift of cattle, laibon, age-sets/moran, land pressure).
