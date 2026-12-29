@@ -1,0 +1,188 @@
+# Title: Latin Hymns - Dies Irae, Stabat Mater, Pange Lingua, Te Deum, Veni Creator, Salve Regina, Ave Maria
+# Rights/source: Latin originals medieval/early Church, public domain. English: Dies Irae by William Josiah Irons (1848, d. 1883); Stabat Mater and Veni Creator by Edward Caswall, Lyra Catholica (1849, d. 1878), Stabat text via Wikisource; Pange Lingua Caswall/John Mason Neale version (19th c., both d. before 1880); Te Deum Book of Common Prayer (1662); Salve Regina and Ave Maria traditional English forms. All public domain.
+# Completeness/scheme: Each hymn complete in its standard liturgical form, one chapter per hymn. Verses alternate: Latin stanza, then the same stanza in English marked [English]. Lines within a stanza are separated by /. Te Deum, Salve Regina and Ave Maria are prose, paired line/sentence by line/sentence. Obvious typos in web transcriptions of the Dies Irae corrected to the standard text (dicturus, causa, tamquam, mourning).
+LATINHYMNS 1:0 [Dies Irae - Day of Wrath (attr. Thomas of Celano, 13th c.; English W. J. Irons, 1848)]
+LATINHYMNS 1:1 Dies irae, dies illa, / solvet saeclum in favilla, / teste David cum Sibylla.
+LATINHYMNS 1:2 [English] Day of wrath and doom impending, / David's word with Sibyl's blending! / Heaven and earth in ashes ending!
+LATINHYMNS 1:3 Quantus tremor est futurus, / quando iudex est venturus, / cuncta stricte discussurus!
+LATINHYMNS 1:4 [English] O what fear man's bosom rendeth / when from heaven the Judge descendeth, / on whose sentence all dependeth!
+LATINHYMNS 1:5 Tuba mirum spargens sonum / per sepulcra regionum / coget omnes ante thronum.
+LATINHYMNS 1:6 [English] Wondrous sound the trumpet flingeth, / through earth's sepulchers it ringeth, / all before the throne it bringeth.
+LATINHYMNS 1:7 Mors stupebit et natura, / cum resurget creatura, / iudicanti responsura.
+LATINHYMNS 1:8 [English] Death is struck, and nature quaking, / all creation is awaking, / to its Judge an answer making.
+LATINHYMNS 1:9 Liber scriptus proferetur, / in quo totum continetur, / unde mundus iudicetur.
+LATINHYMNS 1:10 [English] Lo! the book, exactly worded, / wherein all hath been recorded: / thence shall judgment be awarded.
+LATINHYMNS 1:11 Iudex ergo cum sedebit, / quidquid latet apparebit: / nil inultum remanebit.
+LATINHYMNS 1:12 [English] When the Judge his seat attaineth, / and each hidden deed arraigneth, / nothing unavenged remaineth.
+LATINHYMNS 1:13 Quid sum miser tunc dicturus? / Quem patronum rogaturus, / cum vix iustus sit securus?
+LATINHYMNS 1:14 [English] What shall I, frail man, be pleading? / Who for me be interceding, / when the just are mercy needing?
+LATINHYMNS 1:15 Rex tremendae maiestatis, / qui salvandos salvas gratis, / salva me, fons pietatis.
+LATINHYMNS 1:16 [English] King of majesty tremendous, / who dost free salvation send us, / fount of pity, then befriend us!
+LATINHYMNS 1:17 Recordare, Iesu pie, / quod sum causa tuae viae: / ne me perdas illa die.
+LATINHYMNS 1:18 [English] Think, kind Jesu, my salvation / caused thy wondrous incarnation; / leave me not to reprobation.
+LATINHYMNS 1:19 Quaerens me, sedisti lassus: / redemisti crucem passus: / tantus labor non sit cassus.
+LATINHYMNS 1:20 [English] Faint and weary thou hast sought me, / on the cross of suffering bought me; / shall such grace be vainly brought me?
+LATINHYMNS 1:21 Iuste iudex ultionis, / donum fac remissionis / ante diem rationis.
+LATINHYMNS 1:22 [English] Righteous Judge! for sin's pollution / grant thy gift of absolution, / ere that day of retribution.
+LATINHYMNS 1:23 Ingemisco tamquam reus: / culpa rubet vultus meus: / supplicanti parce, Deus.
+LATINHYMNS 1:24 [English] Guilty, now I pour my moaning, / all my shame with anguish owning; / spare, O God, thy suppliant groaning!
+LATINHYMNS 1:25 Qui Mariam absolvisti, / et latronem exaudisti, / mihi quoque spem dedisti.
+LATINHYMNS 1:26 [English] Through the sinful woman shriven, / through the dying thief forgiven, / thou to me a hope hast given.
+LATINHYMNS 1:27 Preces meae non sunt dignae: / sed tu bonus fac benigne, / ne perenni cremer igne.
+LATINHYMNS 1:28 [English] Worthless are my prayers and sighing, / yet, good Lord, in grace complying, / rescue me from fires undying.
+LATINHYMNS 1:29 Inter oves locum praesta, / et ab haedis me sequestra, / statuens in parte dextra.
+LATINHYMNS 1:30 [English] With thy favored sheep O place me, / nor among the goats abase me, / but to thy right hand upraise me.
+LATINHYMNS 1:31 Confutatis maledictis, / flammis acribus addictis, / voca me cum benedictis.
+LATINHYMNS 1:32 [English] While the wicked are confounded, / doomed to flames of woe unbounded, / call me with thy saints surrounded.
+LATINHYMNS 1:33 Ora supplex et acclinis, / cor contritum quasi cinis: / gere curam mei finis.
+LATINHYMNS 1:34 [English] Low I kneel, with heart submission, / crushed to ashes in contrition; / help me in my last condition!
+LATINHYMNS 1:35 Lacrimosa dies illa, / qua resurget ex favilla / iudicandus homo reus:
+LATINHYMNS 1:36 [English] Ah! that day of tears and mourning! / From the dust of earth returning, / man for judgment must prepare him;
+LATINHYMNS 1:37 Huic ergo parce, Deus. / Pie Iesu Domine, / dona eis requiem. Amen.
+LATINHYMNS 1:38 [English] Spare, O God, in mercy spare him! / Lord all-pitying, Jesu blest, / grant them thine eternal rest. Amen.
+LATINHYMNS 2:0 [Stabat Mater Dolorosa (attr. Jacopone da Todi, 13th c.; English Edward Caswall, 1849)]
+LATINHYMNS 2:1 Stabat mater dolorosa / iuxta Crucem lacrimosa, / dum pendebat Filius.
+LATINHYMNS 2:2 [English] At the Cross her station keeping, / stood the mournful Mother weeping, / close to Jesus to the last.
+LATINHYMNS 2:3 Cuius animam gementem, / contristatam et dolentem / pertransivit gladius.
+LATINHYMNS 2:4 [English] Through her heart, His sorrow sharing, / all His bitter anguish bearing, / now at length the sword has passed.
+LATINHYMNS 2:5 O quam tristis et afflicta / fuit illa benedicta, / mater Unigeniti!
+LATINHYMNS 2:6 [English] O how sad and sore distressed / was that Mother, highly blest, / of the sole-begotten One.
+LATINHYMNS 2:7 Quae maerebat et dolebat, / pia Mater, dum videbat / nati poenas inclyti.
+LATINHYMNS 2:8 [English] Christ above in torment hangs, / she beneath beholds the pangs / of her dying glorious Son.
+LATINHYMNS 2:9 Quis est homo qui non fleret, / matrem Christi si videret / in tanto supplicio?
+LATINHYMNS 2:10 [English] Is there one who would not weep, / whelmed in miseries so deep, / Christ's dear Mother to behold?
+LATINHYMNS 2:11 Quis non posset contristari / Christi Matrem contemplari / dolentem cum Filio?
+LATINHYMNS 2:12 [English] Can the human heart refrain / from partaking in her pain, / in that Mother's pain untold?
+LATINHYMNS 2:13 Pro peccatis suae gentis / vidit Iesum in tormentis, / et flagellis subditum.
+LATINHYMNS 2:14 [English] Bruised, derided, cursed, defiled, / she beheld her tender Child / All with scourges rent:
+LATINHYMNS 2:15 Vidit suum dulcem Natum / moriendo desolatum, / dum emisit spiritum.
+LATINHYMNS 2:16 [English] For the sins of His own nation, / saw Him hang in desolation, / Till His spirit forth He sent.
+LATINHYMNS 2:17 Eia, Mater, fons amoris / me sentire vim doloris / fac, ut tecum lugeam.
+LATINHYMNS 2:18 [English] O thou Mother! fount of love! / Touch my spirit from above, / make my heart with thine accord:
+LATINHYMNS 2:19 Fac, ut ardeat cor meum / in amando Christum Deum / ut sibi complaceam.
+LATINHYMNS 2:20 [English] Make me feel as thou hast felt; / make my soul to glow and melt / with the love of Christ my Lord.
+LATINHYMNS 2:21 Sancta Mater, istud agas, / crucifixi fige plagas / cordi meo valide.
+LATINHYMNS 2:22 [English] Holy Mother! pierce me through, / in my heart each wound renew / of my Savior crucified:
+LATINHYMNS 2:23 Tui Nati vulnerati, / tam dignati pro me pati, / poenas mecum divide.
+LATINHYMNS 2:24 [English] Let me share with thee His pain, / who for all my sins was slain, / who for me in torments died.
+LATINHYMNS 2:25 Fac me tecum pie flere, / crucifixo condolere, / donec ego vixero.
+LATINHYMNS 2:26 [English] Let me mingle tears with thee, / mourning Him who mourned for me, / all the days that I may live:
+LATINHYMNS 2:27 Iuxta Crucem tecum stare, / et me tibi sociare / in planctu desidero.
+LATINHYMNS 2:28 [English] By the Cross with thee to stay, / there with thee to weep and pray, / is all I ask of thee to give.
+LATINHYMNS 2:29 Virgo virginum praeclara, / mihi iam non sis amara, / fac me tecum plangere.
+LATINHYMNS 2:30 [English] Virgin of all virgins blest!, / Listen to my fond request: / let me share thy grief divine;
+LATINHYMNS 2:31 Fac, ut portem Christi mortem, / passionis fac consortem, / et plagas recolere.
+LATINHYMNS 2:32 [English] Let me, to my latest breath, / in my body bear the death / of that dying Son of thine.
+LATINHYMNS 2:33 Fac me plagis vulnerari, / fac me Cruce inebriari, / et cruore Filii.
+LATINHYMNS 2:34 [English] Wounded with His every wound, / steep my soul till it hath swooned, / in His very Blood away;
+LATINHYMNS 2:35 Flammis ne urar succensus, / per te, Virgo, sim defensus / in die iudicii.
+LATINHYMNS 2:36 [English] Be to me, O Virgin, nigh, / lest in flames I burn and die, / in His awful Judgment Day.
+LATINHYMNS 2:37 Christe, cum sit hinc exire, / da per Matrem me venire / ad palmam victoriae.
+LATINHYMNS 2:38 [English] Christ, when Thou shalt call me hence, / by Thy Mother my defense, / by Thy Cross my victory;
+LATINHYMNS 2:39 Quando corpus morietur, / fac, ut animae donetur / paradisi gloria. Amen.
+LATINHYMNS 2:40 [English] While my body here decays, / May my soul Thy goodness praise, / Safe in Paradise with Thee. Amen.
+LATINHYMNS 3:0 [Pange Lingua Gloriosi (Thomas Aquinas, 13th c.; English Caswall/Neale)]
+LATINHYMNS 3:1 Pange, lingua, gloriosi / corporis mysterium, / sanguinisque pretiosi, / quem in mundi pretium / fructus ventris generosi / rex effudit gentium.
+LATINHYMNS 3:2 [English] Now, my tongue, the mystery telling / of the glorious body sing, / and the blood, all price excelling, / which the Gentiles' Lord and King, / in a virgin's womb once dwelling, / shed for this world's ransoming.
+LATINHYMNS 3:3 Nobis datus, nobis natus / ex intacta Virgine, / et in mundo conversatus, / sparso verbi semine, / sui moras incolatus / miro clausit ordine.
+LATINHYMNS 3:4 [English] Given for us, for us descending / of a virgin to proceed, / he, with us in converse blending, / scattered here the gospel seed, / till his sojourn drew to ending, / which he closed with wondrous deed.
+LATINHYMNS 3:5 In supremae nocte cenae / recumbens cum fratribus, / observata lege plene / cibis in legalibus, / cibum turbae duodenae / se dat suis manibus.
+LATINHYMNS 3:6 [English] At the last great supper lying, / circled by his chosen hand, / meekly with the law complying, / first he finished its command. / Then, immortal food supplying, / gave himself with his own hand.
+LATINHYMNS 3:7 Verbum caro, panem verum / verbo carnem efficit: / fitque sanguis Christi merum, / et si sensus deficit, / ad firmandum cor sincerum / sola fides sufficit.
+LATINHYMNS 3:8 [English] Word made flesh, by word he maketh / very bread his flesh to be; / we in wine, Christ's blood partaketh, / and if senses fail to see, / faith alone the true heart taketh, / to behold the mystery.
+LATINHYMNS 3:9 Tantum ergo sacramentum / veneremur cernui: / et antiquum documentum / novo cedat ritui: / praestet fides supplementum / sensuum defectui.
+LATINHYMNS 3:10 [English] Therefore we, before him bending, / this great sacrament revere: / types and shadows have their ending, / for the newer rite is here; / faith, our outward sense befriending, / makes our inward vision clear.
+LATINHYMNS 3:11 Genitori, Genitoque / laus et iubilatio, / salus, honor, virtus quoque / sit et benedictio: / procedenti ab utroque / compar sit laudatio. Amen.
+LATINHYMNS 3:12 [English] Glory let us give and blessing / to the Father and the Son, / honour, might and praise addressing, / while eternal ages run; / ever too his love confessing, / who, from both, with both is One. Amen.
+LATINHYMNS 4:0 [Te Deum Laudamus (early Church, attr. Ambrose; English Book of Common Prayer)]
+LATINHYMNS 4:1 Te Deum laudamus: te Dominum confitemur.
+LATINHYMNS 4:2 [English] We praise thee, O God: we acknowledge thee to be the Lord.
+LATINHYMNS 4:3 Te aeternum Patrem omnis terra veneratur.
+LATINHYMNS 4:4 [English] All the earth doth worship thee, the Father everlasting.
+LATINHYMNS 4:5 Tibi omnes angeli, tibi caeli et universae potestates:
+LATINHYMNS 4:6 [English] To thee all angels cry aloud: the heavens and all the powers therein:
+LATINHYMNS 4:7 tibi cherubim et seraphim incessabili voce proclamant:
+LATINHYMNS 4:8 [English] to thee cherubin and seraphin continually do cry,
+LATINHYMNS 4:9 Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth.
+LATINHYMNS 4:10 [English] Holy, Holy, Holy, Lord God of Sabaoth;
+LATINHYMNS 4:11 Pleni sunt caeli et terra maiestatis gloriae tuae.
+LATINHYMNS 4:12 [English] heaven and earth are full of the majesty of thy glory.
+LATINHYMNS 4:13 Te gloriosus apostolorum chorus,
+LATINHYMNS 4:14 [English] The glorious company of the apostles praise thee.
+LATINHYMNS 4:15 te prophetarum laudabilis numerus,
+LATINHYMNS 4:16 [English] The goodly fellowship of the prophets praise thee.
+LATINHYMNS 4:17 te martyrum candidatus laudat exercitus.
+LATINHYMNS 4:18 [English] The noble army of martyrs praise thee.
+LATINHYMNS 4:19 Te per orbem terrarum sancta confitetur Ecclesia,
+LATINHYMNS 4:20 [English] The holy Church throughout all the world doth acknowledge thee;
+LATINHYMNS 4:21 Patrem immensae maiestatis;
+LATINHYMNS 4:22 [English] the Father of an infinite majesty;
+LATINHYMNS 4:23 venerandum tuum verum et unicum Filium;
+LATINHYMNS 4:24 [English] thine honourable, true, and only Son;
+LATINHYMNS 4:25 Sanctum quoque Paraclitum Spiritum.
+LATINHYMNS 4:26 [English] also the Holy Ghost, the Comforter.
+LATINHYMNS 4:27 Tu rex gloriae, Christe.
+LATINHYMNS 4:28 [English] Thou art the King of glory, O Christ.
+LATINHYMNS 4:29 Tu Patris sempiternus es Filius.
+LATINHYMNS 4:30 [English] Thou art the everlasting Son of the Father.
+LATINHYMNS 4:31 Tu ad liberandum suscepturus hominem, non horruisti Virginis uterum.
+LATINHYMNS 4:32 [English] When thou tookest upon thee to deliver man, thou didst not abhor the Virgin's womb.
+LATINHYMNS 4:33 Tu, devicto mortis aculeo, aperuisti credentibus regna caelorum.
+LATINHYMNS 4:34 [English] When thou hadst overcome the sharpness of death, thou didst open the kingdom of heaven to all believers.
+LATINHYMNS 4:35 Tu ad dexteram Dei sedes, in gloria Patris.
+LATINHYMNS 4:36 [English] Thou sittest at the right hand of God, in the glory of the Father.
+LATINHYMNS 4:37 Iudex crederis esse venturus.
+LATINHYMNS 4:38 [English] We believe that thou shalt come to be our Judge.
+LATINHYMNS 4:39 Te ergo quaesumus, tuis famulis subveni, quos pretioso sanguine redemisti.
+LATINHYMNS 4:40 [English] We therefore pray thee, help thy servants, whom thou hast redeemed with thy precious blood.
+LATINHYMNS 4:41 Aeterna fac cum sanctis tuis in gloria numerari.
+LATINHYMNS 4:42 [English] Make them to be numbered with thy saints, in glory everlasting.
+LATINHYMNS 4:43 Salvum fac populum tuum, Domine, et benedic hereditati tuae.
+LATINHYMNS 4:44 [English] O Lord, save thy people, and bless thine heritage.
+LATINHYMNS 4:45 Et rege eos, et extolle illos usque in aeternum.
+LATINHYMNS 4:46 [English] Govern them, and lift them up for ever.
+LATINHYMNS 4:47 Per singulos dies benedicimus te;
+LATINHYMNS 4:48 [English] Day by day we magnify thee;
+LATINHYMNS 4:49 et laudamus nomen tuum in saeculum, et in saeculum saeculi.
+LATINHYMNS 4:50 [English] and we worship thy name, ever world without end.
+LATINHYMNS 4:51 Dignare, Domine, die isto sine peccato nos custodire.
+LATINHYMNS 4:52 [English] Vouchsafe, O Lord, to keep us this day without sin.
+LATINHYMNS 4:53 Miserere nostri, Domine, miserere nostri.
+LATINHYMNS 4:54 [English] O Lord, have mercy upon us, have mercy upon us.
+LATINHYMNS 4:55 Fiat misericordia tua, Domine, super nos, quemadmodum speravimus in te.
+LATINHYMNS 4:56 [English] O Lord, let thy mercy lighten upon us, as our trust is in thee.
+LATINHYMNS 4:57 In te, Domine, speravi: non confundar in aeternum.
+LATINHYMNS 4:58 [English] O Lord, in thee have I trusted: let me never be confounded.
+LATINHYMNS 5:0 [Veni Creator Spiritus (attr. Rabanus Maurus, 9th c.; English Edward Caswall, 1849)]
+LATINHYMNS 5:1 Veni, Creator Spiritus, / mentes tuorum visita, / imple superna gratia / quae tu creasti pectora.
+LATINHYMNS 5:2 [English] Come, O Creator Spirit blest! / And in our souls take up thy rest; / come, with thy grace and heavenly aid, / to fill the hearts which thou hast made.
+LATINHYMNS 5:3 Qui diceris Paraclitus, / altissimi donum Dei, / fons vivus, ignis, caritas, / et spiritalis unctio.
+LATINHYMNS 5:4 [English] Great Paraclete! to thee we cry: / O highest gift of God most high! / O fount of life! O fire of love! / And sweet anointing from above!
+LATINHYMNS 5:5 Tu septiformis munere, / digitus paternae dexterae, / tu rite promissum Patris, / sermone ditans guttura.
+LATINHYMNS 5:6 [English] Thou in thy sevenfold gifts art known; / thee finger of God's hand we own; / the promise of the Father thou! / Who dost the tongue with power endow.
+LATINHYMNS 5:7 Accende lumen sensibus, / infunde amorem cordibus, / infirma nostri corporis / virtute firmans perpeti.
+LATINHYMNS 5:8 [English] Kindle our senses from above, / and make our hearts overflow with love; / with patience firm, and virtue high, / the weakness of our flesh supply.
+LATINHYMNS 5:9 Hostem repellas longius / pacemque dones protinus; / ductore sic te praevio / vitemus omne noxium.
+LATINHYMNS 5:10 [English] Far from us drive the foe we dread, / and grant us thy true peace instead; / so shall we not, with thee for guide, / turn from the path of life aside.
+LATINHYMNS 5:11 Per te sciamus da Patrem / noscamus atque Filium, / teque utriusque Spiritum / credamus omni tempore.
+LATINHYMNS 5:12 [English] Oh, may thy grace on us bestow / the Father and the Son to know, / and thee through endless times confess'd / of both th' eternal Spirit blest.
+LATINHYMNS 5:13 Deo Patri sit gloria, / et Filio, qui a mortuis / surrexit, ac Paraclito, / in saeculorum saecula. Amen.
+LATINHYMNS 5:14 [English] All glory while the ages run / be to the Father, and the Son / who rose from death; the same to thee, / O Holy Ghost, eternally. Amen.
+LATINHYMNS 6:0 [Salve Regina (medieval Marian antiphon; traditional English)]
+LATINHYMNS 6:1 Salve, Regina, mater misericordiae, vita, dulcedo et spes nostra, salve.
+LATINHYMNS 6:2 [English] Hail, holy Queen, mother of mercy, our life, our sweetness and our hope, hail.
+LATINHYMNS 6:3 Ad te clamamus, exsules filii Evae; ad te suspiramus, gementes et flentes in hac lacrimarum valle.
+LATINHYMNS 6:4 [English] To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears.
+LATINHYMNS 6:5 Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte;
+LATINHYMNS 6:6 [English] Turn then, most gracious advocate, thine eyes of mercy toward us;
+LATINHYMNS 6:7 et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.
+LATINHYMNS 6:8 [English] and after this our exile show unto us the blessed fruit of thy womb, Jesus.
+LATINHYMNS 6:9 O clemens, o pia, o dulcis Virgo Maria.
+LATINHYMNS 6:10 [English] O clement, O loving, O sweet Virgin Mary.
+LATINHYMNS 7:0 [Ave Maria - Hail Mary (traditional English)]
+LATINHYMNS 7:1 Ave Maria, gratia plena, Dominus tecum.
+LATINHYMNS 7:2 [English] Hail Mary, full of grace, the Lord is with thee.
+LATINHYMNS 7:3 Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus.
+LATINHYMNS 7:4 [English] Blessed art thou among women, and blessed is the fruit of thy womb, Jesus.
+LATINHYMNS 7:5 Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.
+LATINHYMNS 7:6 [English] Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.
