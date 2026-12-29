@@ -1646,3 +1646,19 @@ Angkor Wat & the Bayon (incl. Churning of the Ocean of Milk),
 Reamker — Khmer Ramayana/Lakhon Khol, Theravada & Pchum Ben,
 Neak Ta/Apsara/Naga, Khmer New Year & Bon Om Touk,
 Maha Ghosananda & Dhammayietra peace walks.
+
+## Latin American Catholic pack (2026-12-28, v252)
+8 works under new Latin American Catholic tradition (ES Católico
+latinoamericano), Spanish title/blurb stubs, 571 rows/~29k words:
+Our Lady of Guadalupe & Juan Diego (Nican Mopohua 1649 PD source
+retold in own words; modern translations in copyright not copied;
+contested claims labelled), Las Posadas, Semana Santa, Día de
+Muertos deep dive, Santa Muerte history (neutral, descriptive, no
+ritual instructions), Bartolomé de las Casas selections (1552 PD;
+brief quotes from early English translation via Project Gutenberg
+#20321, rest labelled summary; Black Legend debate neutral),
+Óscar Romero & Liberation Theology (Gutiérrez 1971 summarized in
+own words), Sor Juana poems (Spanish originals PD from Inundación
+castálida 1689: Hombres necios complete + five sonnets; English
+intro/glosses labelled summary). Other works original Holy Shelf
+summaries (AI-assisted), neutral honest labels.

@@ -1,0 +1,70 @@
+# Title: Sor Juana Inés de la Cruz — Poems (Spanish Selections with English Introduction)
+# Rights: Public domain. Sor Juana Inés de la Cruz (1648/51–1695); poems first published in Inundación castálida (Madrid, 1689) and other seventeenth-century editions. Spanish texts verified against university transcriptions of the public-domain poems (College of the Holy Cross, C. Stone 2011; University of Pennsylvania). Orthography follows those transcriptions. English introduction, glosses and the Respuesta chapter are original summary written for this shelf.
+# Neutrality: Poems are given in the original Spanish, complete for the redondillas and the four sonnets included. Editorial glosses from the 1689 edition are noted as such. Interpretive glosses are labelled [English gloss — summary] and are not translations offered as the poems themselves.
+# Format: CODE C:V text. Verse 0 of each chapter is [Title]. In poem chapters each verse is one stanza, with its lines separated by slashes. Chapter 1 and Chapter 7 are English summary.
+SORJUANA 1:0 [Introduction — Summary in English]
+SORJUANA 1:1 [Summary] Sor Juana Inés de la Cruz, born Juana Inés de Asbaje in New Spain, in present-day Mexico, in 1648 or 1651, was a Hieronymite nun in Mexico City and the most celebrated poet of the Spanish-speaking Baroque in the Americas.
+SORJUANA 1:2 [Summary] A child prodigy who taught herself to read and studied Latin, she served for a time at the viceregal court, where her learning and wit were famous, before entering the convent of San Jerónimo in 1669.
+SORJUANA 1:3 [Summary] The convent gave her a cell, a library and relative freedom to write, though never freedom from scrutiny. From it she produced lyric poems, sonnets, plays, religious verse and prose that circulated in manuscript and print on both sides of the Atlantic.
+SORJUANA 1:4 [Summary] Her first book, Inundación castálida, was published in Madrid in 1689. The editorial headings printed with the poems in that edition are part of their history and are noted in this selection where they help a reader.
+SORJUANA 1:5 [Summary] Her themes include love and its illusions, the vanity of beauty and portraits, reason against appetite, and — most famously — the double standard by which men condemned in women what men themselves caused.
+SORJUANA 1:6 [Summary] In 1691 her Respuesta a Sor Filotea, summarised in Chapter 8, defended a woman's right to study. In her last years she gave up her library and writing under pressure, devoted herself to convent duties, and died in 1695 while nursing sisters during an epidemic.
+SORJUANA 1:7 [Summary] She is known in Spanish as the Décima Musa, the Tenth Muse. The poems that follow are in her own Spanish; read them aloud if you can, since their argument moves by rhyme, antithesis and wordplay that summary cannot carry.
+SORJUANA 2:0 [Redondillas — Hombres necios que acusáis]
+SORJUANA 2:1 Hombres necios que acusáis / a la mujer sin razón, / sin ver que sois la ocasión / de lo mismo que culpáis:
+SORJUANA 2:2 si con ansia sin igual / solicitáis su desdén, / ¿por qué queréis que obren bien / si las incitáis al mal?
+SORJUANA 2:3 Combatís su resistencia / y luego, con gravedad, / decís que fue liviandad / lo que hizo la diligencia.
+SORJUANA 2:4 Parecer quiere el denuedo / de vuestro parecer loco, / al niño que pone el coco / y luego le tiene miedo.
+SORJUANA 2:5 Queréis, con presunción necia, / hallar a la que buscáis, / para pretendida, Thais, / y en la posesión, Lucrecia.
+SORJUANA 2:6 ¿Qué humor puede ser más raro / que el que, falto de consejo, / él mismo empaña el espejo, / y siente que no esté claro?
+SORJUANA 2:7 Con el favor y el desdén / tenéis condición igual, / quejándoos, si os tratan mal, / burlándoos, si os quieren bien.
+SORJUANA 2:8 Opinión, ninguna gana; / pues la que más se recata, / si no os admite, es ingrata, / y si os admite, es liviana.
+SORJUANA 2:9 Siempre tan necios andáis / que, con desigual nivel, / a una culpáis por crüel / y a otra por fácil culpáis.
+SORJUANA 2:10 ¿Pues cómo ha de estar templada / la que vuestro amor pretende, / si la que es ingrata, ofende, / y la que es fácil, enfada?
+SORJUANA 2:11 Mas, entre el enfado y pena / que vuestro gusto refiere, / bien haya la que no os quiere / y quejaos en hora buena.
+SORJUANA 2:12 Dan vuestras amantes penas / a sus libertades alas, / y después de hacerlas malas / las queréis hallar muy buenas.
+SORJUANA 2:13 ¿Cuál mayor culpa ha tenido / en una pasión errada: / la que cae de rogada, / o el que ruega de caído?
+SORJUANA 2:14 ¿O cuál es más de culpar, / aunque cualquiera mal haga: / la que peca por la paga, / o el que paga por pecar?
+SORJUANA 2:15 Pues ¿para qué os espantáis / de la culpa que tenéis? / Queredlas cual las hacéis / o hacedlas cual las buscáis.
+SORJUANA 2:16 Dejad de solicitar, / y después, con más razón, / acusaréis la afición / de la que os fuere a rogar.
+SORJUANA 2:17 Bien con muchas armas fundo / que lidia vuestra arrogancia, / pues en promesa e instancia / juntáis diablo, carne y mundo.
+SORJUANA 2:18 [English gloss — summary] The 1689 heading says the poem argues that men's taste and censure are inconsistent, accusing in women what men cause. Foolish men, she says, pursue women, overcome their resistance, then call them loose; want a Thais when courting and a Lucrecia when possessed; fog the mirror and complain it is not clear. Who is more to blame, she asks: she who falls when begged, or he who begs her to fall; she who sins for payment, or he who pays to sin? Love them as you make them, or make them as you seek them.
+SORJUANA 3:0 [Soneto — Este que ves, engaño colorido]
+SORJUANA 3:1 Este, que ves, engaño colorido, / que del arte ostentando los primores, / con falsos silogismos de colores / es cauteloso engaño del sentido;
+SORJUANA 3:2 éste, en quien la lisonja ha pretendido / excusar de los años los horrores, / y venciendo del tiempo los rigores / triunfar de la vejez y del olvido,
+SORJUANA 3:3 es un vano artificio del cuidado, / es una flor al viento delicada, / es un resguardo inútil para el hado:
+SORJUANA 3:4 es una necia diligencia errada, / es un afán caduco y, bien mirado, / es cadáver, es polvo, es sombra, es nada.
+SORJUANA 3:5 [English gloss — summary] Written on a portrait of herself, whose praises the 1689 heading says she sets out to refute. This coloured deception, she says, flatters her out of age and time, but it is a vain artifice, a flower to the wind, a useless guard against fate: well considered, it is corpse, dust, shadow, nothing.
+SORJUANA 4:0 [Soneto — Detente, sombra de mi bien esquivo]
+SORJUANA 4:1 Detente, sombra de mi bien esquivo, / imagen del hechizo que más quiero, / bella ilusión por quien alegre muero, / dulce ficción por quien penosa vivo.
+SORJUANA 4:2 Si al imán de tus gracias, atractivo, / sirve mi pecho de obediente acero, / ¿para qué me enamoras lisonjero / si has de burlarme luego fugitivo?
+SORJUANA 4:3 Mas blasonar no puedes, satisfecho, / de que triunfa de mí tu tiranía: / que aunque dejas burlado el lazo estrecho
+SORJUANA 4:4 que tu forma fantástica ceñía, / poco importa burlar brazos y pecho / si te labra prisión mi fantasía.
+SORJUANA 4:5 [English gloss — summary] The 1689 heading calls it a fantasy content with a decent love. Stay, shadow of my elusive good, she pleads: if my breast is steel drawn to your magnet, why woo me only to flee? Yet you cannot boast of triumph: though you slip my arms, my fantasy builds you a prison.
+SORJUANA 5:0 [Soneto — Rosa divina que en gentil cultura]
+SORJUANA 5:1 Rosa divina que en gentil cultura / eres, con tu fragante sutileza, / magisterio purpúreo en la belleza, / enseñanza nevada a la hermosura.
+SORJUANA 5:2 Amago de la humana arquitectura, / ejemplo de la vana gentileza, / en cuyo ser unió naturaleza / la cuna alegre y triste sepultura.
+SORJUANA 5:3 ¡Cuán altiva en tu pompa, presumida, / soberbia, el riesgo de morir desdeñas, / y luego desmayada y encogida
+SORJUANA 5:4 de tu caduco ser das mustias señas, / con que con docta muerte y necia vida, / viviendo engañas y muriendo enseñas!
+SORJUANA 5:5 [English gloss — summary] A moral censure of a rose, and in it of her kind, says the 1689 heading. The rose, proud in its pomp, disdains the risk of dying, then fades; so, with a learned death and a foolish life, living you deceive and dying you teach.
+SORJUANA 6:0 [Soneto — En perseguirme, Mundo, ¿qué interesas?]
+SORJUANA 6:1 En perseguirme, Mundo, ¿qué interesas? / ¿En qué te ofendo, cuando sólo intento / poner bellezas en mi entendimiento / y no mi entendimiento en las bellezas?
+SORJUANA 6:2 Yo no estimo tesoros ni riquezas; / y así, siempre me causa más contento / poner riquezas en mi pensamiento / que no mi pensamiento en las riquezas.
+SORJUANA 6:3 Y no estimo hermosura que, vencida, / es despojo civil de las edades, / ni riqueza me agrada fementida,
+SORJUANA 6:4 teniendo por mejor, en mis verdades, / consumir vanidades de la vida / que consumir la vida en vanidades.
+SORJUANA 6:5 [English gloss — summary] She complains of fortune and justifies her diversion to the Muses, says the 1689 heading. World, what do you gain by persecuting me? I only try to put beauties in my understanding, not my understanding in beauties; to spend life's vanities rather than spend my life on vanities.
+SORJUANA 7:0 [Soneto — Al que ingrato me deja, busco amante]
+SORJUANA 7:1 Al que ingrato me deja, busco amante; / al que amante me sigue, dejo ingrata; / constante adoro a quien mi amor maltrata; / maltrato a quien mi amor busca constante.
+SORJUANA 7:2 Al que trato de amor, hallo diamante, / y soy diamante al que de amor me trata; / triunfante quiero ver al que me mata, / y mato al que me quiere ver triunfante.
+SORJUANA 7:3 Si a éste pago, padece mi deseo; / si ruego a aquél, mi pundonor enojo: / de entrambos modos infeliz me veo.
+SORJUANA 7:4 Pero yo, por mejor partido, escojo / de quien no quiero, ser violento empleo, / que, de quien no me quiere, vil despojo.
+SORJUANA 7:5 [English gloss — summary] She pursues the ungrateful one who leaves her and leaves the lover who pursues her; either way she is unhappy, and she chooses, as the better part, to be the unwilling object of one she does not want rather than the vile spoil of one who does not want her.
+SORJUANA 8:0 [Respuesta a Sor Filotea — Summary in English]
+SORJUANA 8:1 [Summary] In 1690 a critique Sor Juana had written of a famous sermon was published, without her arranging it, with a prefatory letter from Sor Filotea de la Cruz — in fact the bishop of Puebla writing under a nun's name — praising her learning while urging her to turn from secular letters to sacred study.
+SORJUANA 8:2 [Summary] Her reply, the Respuesta a Sor Filotea de la Cruz, dated 1 March 1691, is at once humble in form and firm in argument, and is now read as a landmark defence of women's intellectual life.
+SORJUANA 8:3 [Summary] She recounts her own history: learning to read as a small child, begging to be sent to university in disguise, studying Latin, and entering the convent partly to be free for study rather than for marriage.
+SORJUANA 8:4 [Summary] She argues that her inclination to letters is a gift she did not choose and cannot simply suppress, that study has not kept her from her religious duties, and that secular learning serves sacred learning, since Scripture and theology require grammar, rhetoric, history and the sciences.
+SORJUANA 8:5 [Summary] She marshals examples of learned women from antiquity and the Bible, and asks, in effect, who has forbidden women to study privately what harms no one, when the Church has honoured women who taught and wrote.
+SORJUANA 8:6 [Summary] She also describes the obstacles placed before her — the expectation that a woman, and a nun, should not be seen to know — and the envy and scrutiny her reputation brought.
+SORJUANA 8:7 [Summary] The letter ends in formal submission to correction, as its genre required. Within a few years she had surrendered her books and instruments and signed acts of renunciation; historians debate how much was pressure and how much her own religious resolve.
+SORJUANA 8:8 [Summary] Read with the redondillas, the Respuesta completes the picture: the same mind that turned men's double standard into rhyme turned a bishop's admonition into a reasoned case that a woman's understanding, like a man's, is given to be used.
