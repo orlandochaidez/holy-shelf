@@ -1,0 +1,61 @@
+# Title: Hogmanay — Scotland's New Year, with Auld Lang Syne
+# Code: HOGMANAY
+# Rights/method: Chapters 1-4 and 6 are an original neutral summary written for Holy Shelf. Chapter 5 gives Robert Burns's Auld Lang Syne in its 1788 Scots version, a public-domain text, reproduced in full with its chorus. Chapter 6 adds original meaning and translation notes.
+HOGMANAY 1:0 [Hogmanay in Scotland]
+HOGMANAY 1:1 Hogmanay is the Scots name for the last day of the year, December 31, and for the celebrations that carry into New Year's Day.
+HOGMANAY 1:2 In Scotland the New Year has long been celebrated with particular warmth, in part because Christmas was for centuries kept quietly.
+HOGMANAY 1:3 After the Reformation, the Church of Scotland discouraged Christmas festivities, and the midwinter celebration gathered instead around Hogmanay.
+HOGMANAY 1:4 Christmas Day only became a public holiday in Scotland in 1958, while January 1 and 2 remain holidays there still.
+HOGMANAY 1:5 The word Hogmanay itself is of uncertain origin, with proposed roots in Scots, French, and Norse winter greetings.
+HOGMANAY 1:6 Its heart is hospitality: homes are cleaned, food and drink are laid in, and neighbors visit one another past midnight.
+HOGMANAY 1:7 Edinburgh's Hogmanay is now famous worldwide, with a torchlight procession, street party, and fireworks over the castle.
+HOGMANAY 1:8 In villages and homes alike, the older customs of first-footing, fire, and song still shape the night.
+HOGMANAY 2:0 [First-Footing]
+HOGMANAY 2:1 First-footing is the custom of visiting neighbors' homes just after midnight to be the first person across their threshold in the new year.
+HOGMANAY 2:2 The first-footer was traditionally expected to bring gifts that symbolized good fortune for the household.
+HOGMANAY 2:3 A lump of coal stood for warmth, bread or shortbread for food, salt for flavor and preservation, and whisky for good cheer.
+HOGMANAY 2:4 In some districts a tall, dark-haired man was considered the luckiest first-footer, a belief sometimes linked to older memories of Norse visitors.
+HOGMANAY 2:5 Customs varied by place, and in many homes today anyone welcome may first-foot, carrying whatever gift is at hand.
+HOGMANAY 2:6 Before midnight the house would be cleaned and ashes cleared, so the year began fresh and nothing old was carried over.
+HOGMANAY 2:7 Debts were settled where possible, and borrowed things returned, so the new year did not start under an obligation.
+HOGMANAY 2:8 The first-footer's greeting, a handshake, and a shared dram turned a superstition about luck into an act of neighborliness.
+HOGMANAY 3:0 [Fire Festivals]
+HOGMANAY 3:1 Fire has long belonged to Hogmanay, from bonfires and torches to the fireworks that now mark midnight in cities.
+HOGMANAY 3:2 In Stonehaven, on the northeast coast, the Fireballs ceremony sees marchers swing blazing balls of wire and fuel around their heads.
+HOGMANAY 3:3 The fireballs are swung through the old town at midnight and finally cast into the harbor, a spectacle drawing large crowds.
+HOGMANAY 3:4 The custom is popularly explained as burning away the old year and cleansing the town for the new, though its exact origins are debated.
+HOGMANAY 3:5 In Biggar, a great bonfire is lit in the town center on Hogmanay night, a tradition kept by local families for generations.
+HOGMANAY 3:6 Torchlight processions, as in Edinburgh, let thousands carry flame through the streets together on December 30.
+HOGMANAY 3:7 Across Scotland, candles in windows, lit hearths, and bonfires answered the deepest dark of the year with shared light.
+HOGMANAY 4:0 [Up Helly Aa and the Northern Isles]
+HOGMANAY 4:1 A related but distinct fire festival is Up Helly Aa, held in Shetland in late January rather than on Hogmanay itself.
+HOGMANAY 4:2 It celebrates Shetland's Norse heritage with a torchlight procession of squads in costume, led by the Guizer Jarl in Viking dress.
+HOGMANAY 4:3 The procession ends with torches thrown into a replica Viking longship, which burns as songs are sung.
+HOGMANAY 4:4 Up Helly Aa grew in the nineteenth century from older Yule and New Year customs of the Northern Isles.
+HOGMANAY 4:5 It is included here as a note, not as Hogmanay proper, because the two festivals share fire, procession, and midwinter fellowship.
+HOGMANAY 4:6 Together they show how Scotland's New Year season stretches beyond a single night, especially in the far north.
+HOGMANAY 5:0 [Auld Lang Syne — Robert Burns, 1788]
+HOGMANAY 5:1 Should auld acquaintance be forgot, / and never brought to mind? / Should auld acquaintance be forgot, / and auld lang syne?
+HOGMANAY 5:2 Chorus: For auld lang syne, my jo, / for auld lang syne, / we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 5:3 And surely ye'll be your pint-stoup! / and surely I'll be mine! / And we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 5:4 Chorus: For auld lang syne, my jo, / for auld lang syne, / we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 5:5 We twa hae run about the braes, / and pou'd the gowans fine; / But we've wander'd mony a weary fit, / sin' auld lang syne.
+HOGMANAY 5:6 Chorus: For auld lang syne, my jo, / for auld lang syne, / we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 5:7 We twa hae paidl'd in the burn, / frae morning sun till dine; / But seas between us braid hae roar'd / sin' auld lang syne.
+HOGMANAY 5:8 Chorus: For auld lang syne, my jo, / for auld lang syne, / we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 5:9 And there's a hand, my trusty fiere! / and gie's a hand o' thine! / And we'll tak a right gude-willie waught, / for auld lang syne.
+HOGMANAY 5:10 Chorus: For auld lang syne, my jo, / for auld lang syne, / we'll tak a cup o' kindness yet, / for auld lang syne.
+HOGMANAY 6:0 [Meaning and Translation Notes]
+HOGMANAY 6:1 Robert Burns sent the song to the Scots Musical Museum in 1788, saying he had taken it down from an old man's singing.
+HOGMANAY 6:2 Burns reshaped older Scots material into the version now sung around the world at midnight on New Year's Eve.
+HOGMANAY 6:3 Auld lang syne means, roughly, old long since, or times long past, and the title phrase asks whether old friends should be forgotten.
+HOGMANAY 6:4 My jo means my dear or my sweetheart, and a cup o' kindness is a shared drink taken in friendship and remembrance.
+HOGMANAY 6:5 A pint-stoup is a pint cup or tankard, so the verse promises each friend will pay for a round in turn.
+HOGMANAY 6:6 Braes are hillsides, gowans are daisies, and pou'd means pulled or picked, recalling childhood roaming the hills.
+HOGMANAY 6:7 Mony a weary fit means many a weary foot, or step, wandered since those days of long ago.
+HOGMANAY 6:8 Paidl'd in the burn means paddled in the stream, from morning until dinner-time, before broad seas came between the friends.
+HOGMANAY 6:9 A trusty fiere is a trusted friend or companion, and gie's means give us, asking for a handshake.
+HOGMANAY 6:10 A right gude-willie waught is a hearty drink taken in goodwill, sealing the renewed friendship.
+HOGMANAY 6:11 In Scotland singers traditionally join hands in a circle, crossing arms at the final verse, though practice varies.
+HOGMANAY 6:12 The song has traveled far beyond Hogmanay, sung at farewells, graduations, and gatherings in many countries and languages.
+HOGMANAY 6:13 Its question is gentle rather than sad: old acquaintance should not be forgot, and kindness is the proper toast to time.

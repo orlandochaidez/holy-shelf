@@ -1,0 +1,67 @@
+# Title: Janus and the Roman New Year
+# Code: JANUS
+# Rights/method: Original neutral summary written for Holy Shelf from public-domain ancient history and general knowledge of Roman religion and calendar. Ovid's Fasti is described and paraphrased, not reproduced in any modern copyrighted translation.
+JANUS 1:0 [The Two-Faced God]
+JANUS 1:1 Janus was one of the oldest and most distinctive gods of ancient Rome, shown with two faces looking in opposite directions.
+JANUS 1:2 One face looked to the past and the other to the future, so Janus became a fitting guardian for the turning of the year.
+JANUS 1:3 He was a god of beginnings, endings, transitions, and passages, invoked at the start of undertakings great and small.
+JANUS 1:4 Roman prayers often named Janus first, before other gods, because every beginning was thought to pass through his door.
+JANUS 1:5 His two faces were not a sign of deceit, as the modern phrase two-faced suggests, but of watchfulness in both directions at once.
+JANUS 1:6 Statues and coins showed him bearded, holding a key in one hand and sometimes a staff or scepter in the other.
+JANUS 1:7 The key expressed his power to open and to close, to let a new season, a journey, or a year begin.
+JANUS 2:0 [Doors, Gates, and Thresholds]
+JANUS 2:1 The Latin word ianua means a door, and Janus was the god of doors, gates, arches, and thresholds.
+JANUS 2:2 A threshold is neither fully inside nor outside, and Romans treated such in-between places as sacred and needing care.
+JANUS 2:3 In Rome a shrine of Janus, often described as a gated passage near the Forum, had doors that were opened in time of war.
+JANUS 2:4 When the doors stood open, it signified that the city was at war and its armies were abroad.
+JANUS 2:5 When they were closed, it proclaimed peace, an event rare enough that Roman writers recorded each closing with pride.
+JANUS 2:6 Tradition credited Numa, Rome's second king, with establishing the shrine and its custom.
+JANUS 2:7 Augustus later boasted of closing the doors of Janus three times during his reign, presenting peace as a mark of his rule.
+JANUS 2:8 At home, passing through a doorway at a wedding, a birth, or a new year could all fall under Janus's watch.
+JANUS 3:0 [January and the Kalends]
+JANUS 3:1 The month of January, Ianuarius in Latin, took its name from Janus, the god of beginnings.
+JANUS 3:2 In the earliest Roman calendar the year is thought to have begun in March, with winter left partly uncounted.
+JANUS 3:3 Over time January and February were added, and January 1 gradually became the start of the civic year.
+JANUS 3:4 The first day of each Roman month was called the Kalends, from a word for calling out, when dates were proclaimed.
+JANUS 3:5 The Kalends of January therefore opened the year, and Romans greeted it as a day of good omens.
+JANUS 3:6 People wished one another well, avoided quarrels and ill-omened words, and tried to begin the year in good humor.
+JANUS 3:7 Officials taking up their posts and public vows for the safety of the state also gave the day a civic character.
+JANUS 3:8 What one did and said on the first day was popularly believed to set the pattern for the year to come.
+JANUS 4:0 [Strenae: New Year Gifts]
+JANUS 4:1 Romans exchanged small gifts at the New Year called strenae, a word that survives in some later European New Year customs.
+JANUS 4:2 Early strenae could be simple and symbolic, such as branches of laurel or other greenery for good luck.
+JANUS 4:3 Dates, figs, and honey were given with the wish that the coming year would be sweet.
+JANUS 4:4 Coins, especially new or shining ones, were also given, carrying wishes for prosperity.
+JANUS 4:5 In time the gifts grew more elaborate, and emperors received strenae from citizens and gave gifts in return.
+JANUS 4:6 Moralists sometimes complained that a simple good-luck custom had turned into flattery and expense.
+JANUS 4:7 The custom is an early ancestor of New Year gift-giving, greeting cards, and good-luck presents in later centuries.
+JANUS 4:8 Its heart was a spoken wish made tangible, a small object to carry good fortune across the threshold of the year.
+JANUS 5:0 [Saturnalia Next Door]
+JANUS 5:1 The Roman New Year sat close beside Saturnalia, the great midwinter festival of Saturn held in December.
+JANUS 5:2 Saturnalia was a season of feasting, gift-giving, candles, and a temporary loosening of ordinary social rank.
+JANUS 5:3 Masters might serve slaves at table, a mock king might rule the party, and schools and courts took holiday.
+JANUS 5:4 Gifts of small figures, candles, and treats were exchanged, and the greeting Io Saturnalia rang through the streets.
+JANUS 5:5 As Saturnalia expanded over several days, its merrymaking ran up toward the Kalends of January.
+JANUS 5:6 The two festivals together made midwinter a long season of feasting, gifts, and looking toward the returning light.
+JANUS 5:7 Later New Year customs in Europe, from gift-giving to feasting and resolutions, drew on both traditions.
+JANUS 5:8 Janus's sober threshold and Saturn's joyful disorder thus stood side by side at the turning of the Roman year.
+JANUS 6:0 [Caesar Reforms the Calendar]
+JANUS 6:1 The older Roman calendar followed the moon imperfectly and depended on priests inserting extra months to stay in step with the seasons.
+JANUS 6:2 By the first century BCE the calendar had drifted badly, and festival dates no longer matched the seasons they belonged to.
+JANUS 6:3 In 46 BCE Julius Caesar, advised by the astronomer Sosigenes of Alexandria, reformed the calendar on a solar basis.
+JANUS 6:4 The reformed year had 365 days, with an extra leap day every four years, a system close to the one still in use.
+JANUS 6:5 To realign the seasons, the year 46 BCE was made exceptionally long, and later writers called it the year of confusion.
+JANUS 6:6 From 45 BCE the Julian calendar ran with January 1 firmly fixed as the first day of the year.
+JANUS 6:7 The month Quintilis was renamed July in Caesar's honor, and later Sextilis became August for Augustus.
+JANUS 6:8 The Julian calendar spread with Roman rule and, with the Gregorian correction of 1582, underlies the civil calendar used worldwide today.
+JANUS 6:9 January 1 as New Year's Day is therefore, in part, a lasting legacy of Janus and of Caesar's reform.
+JANUS 7:0 [Ovid's Fasti]
+JANUS 7:1 The poet Ovid wrote the Fasti, a long poem in elegiac couplets about the Roman calendar and its festivals.
+JANUS 7:2 It proceeds month by month, explaining the origins of holy days, star risings, and customs, often through myths and dialogues with gods.
+JANUS 7:3 The first book treats January and opens with an encounter with Janus himself, who explains his two faces and his care of doors.
+JANUS 7:4 In Ovid's telling, Janus describes being present at the ordering of the world and guarding every entrance and beginning.
+JANUS 7:5 Ovid also discusses the Kalends of January, the exchange of good wishes and gifts, and why sweet things are given.
+JANUS 7:6 The poem is playful and learned at once, mixing genuine antiquarian lore with invention, so historians use it with care.
+JANUS 7:7 Ovid completed only the first six books, January through June, before his exile from Rome interrupted the work.
+JANUS 7:8 Even unfinished, the Fasti remains one of the richest sources for how Romans understood their year and its festivals.
+JANUS 7:9 Through Ovid, Janus still stands at the doorway of the year, looking back at what has been and forward to what may come.

@@ -1578,3 +1578,13 @@ Sujato/SuttaCentral CC0 1.0 with attribution, 1,528/~47.4k;
 Woodward 1935 not relied on. Heart Sutra and Pure Land
 Sukhavati already shelved inside Buddhist Mahayana Texts
 (SBE XLIX) — not duplicated; mahayana blurb updated to name them.
+
+## New Year traditions pack (2026-12-28, v247)
+11 works, new "New Year" tradition, ES stubs, 682 rows/~21,953 words.
+Original Holy Shelf summaries (AI-assisted) of public history/practice:
+Rosh Hashanah/Yom Kippur, Nowruz, Lunar New Year/Tet/Seollal,
+Songkran/Thingyan, Diwali, Janus/Roman, Hogmanay, Watch Night,
+Kwanzaa, Junkanoo, Babylonian Akitu. Robert Burns Auld Lang Syne
+(1788) complete, public domain, inside Hogmanay. Kwanzaa: summary
+only — Maulana Karenga's writings (1966 onward) in copyright, not
+reproduced; Seven Principles named/glossed briefly.
