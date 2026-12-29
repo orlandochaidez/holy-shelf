@@ -1707,3 +1707,27 @@ scholarly dispute, not as proven ancient astronomy), Zulu
 San peoples (/Kaggen, eland, rock art, Bleek/Lloyd archive
 flagged, trance dance public outline only), Maasai (Enkai,
 gift of cattle, laibon, age-sets/moran, land pressure).
+
+## Celtic/Slavic/Baltic pack (2026-12-29, v255)
+9 works under new Celtic, Slavic and Baltic traditions (ES Celta,
+Eslavo, Baltico), Spanish title/blurb stubs only, 648 rows/
+~30.6k words, original Holy Shelf summaries
+(AI-assisted) retelling public myths/history in own words;
+public-domain translations (Guest Mabinogion, Dunn Tain, Malory)
+described, brief excerpts only where attributed in file headers;
+medieval chronicle, missionary and outsider sources (Caesar on
+druids, Primary Chronicle pantheon, Prussian god lists) flagged;
+modern revivals (druidry, Rodnovery, Romuva, Dievturiba) labelled
+modern reconstruction; no ritual procedure:
+Tain Bo Cuailnge (Medb, Brown Bull, Cu Chulainn, Fer Diad,
+Morrigan, manuscripts), Mabinogion Four Branches (Pwyll, Branwen,
+Manawydan, Math, Rhiannon, Blodeuwedd), Celtic saints/druids/
+folklore (Brigid, Patrick, Columba, selkies, fire festivals),
+Arthur/Merlin/Grail Celtic roots (Welsh sources, Geoffrey,
+Chretien, Malory, Tennyson), Slavic gods (Perun, Veles, Mokosh,
+980 pantheon, folk survival, Rodnovery), Slavic folklore
+(domovoi, leshy, rusalka, Baba Yaga, Kupala, Maslenitsa, bylina),
+Baltic gods (Dievas, Perkunas, Saule, Laima, sacred oaks,
+zalcai), Latvian dainas/Lithuanian songs (Barons Cabinet,
+sutartines, Singing Revolution), last pagan Europe (Lithuanian
+grand dukes, 1387 baptism, Samogitia 1413, Romuva/Dievturiba).
