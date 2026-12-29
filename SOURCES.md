@@ -1662,3 +1662,27 @@ own words), Sor Juana poems (Spanish originals PD from Inundación
 castálida 1689: Hombres necios complete + five sonnets; English
 intro/glosses labelled summary). Other works original Holy Shelf
 summaries (AI-assisted), neutral honest labels.
+
+## Latin Church pack (2026-12-28, v253)
+9 works under Catholic tradition, Spanish title/blurb stubs,
+7,489 rows/~607k words:
+Dante, Divine Comedy complete (Longfellow 1867 PD, Gutenberg #1004;
+100 cantos/14,233 lines; blank verse, tercets slash-joined;
+Purgatorio 26 Provençal kept as printed);
+Augustine, City of God complete 22 books (Dods ed. 1871 PD,
+Gutenberg #45304-45305; arguments/footnotes stripped);
+Latin Hymns (Dies Irae, Stabat Mater, Pange Lingua, Te Deum,
+Veni Creator, Salve Regina, Ave Maria; Latin PD + Irons 1848/
+Caswall 1849/Neale/BCP 1662 English, alternating stanzas);
+Hildegard, Scivias summary only (original summary, all 26 visions;
+Hart & Bishop 1990 in copyright not used);
+Anselm, Proslogion complete (Deane 1903 PD-US via CCEL;
+Gaunilo excluded);
+Abelard, Historia Calamitatum selections (Bellows 1922 PD-US,
+Gutenberg #14268; Foreword + 8 chapters);
+Bernard, On Loving God complete (1909 translation, van Allen,
+PD-US via CCEL);
+Gregory, Dialogues Book II selections (P. W. 1608/Gardner 1911
+PD-US; Prologue + 13 of 38 chapters);
+Carmina Burana selections (Symonds 1884 PD, Gutenberg #18044;
+18 of 60 songs, Latin incipits, full O Fortuna; Orff noted).
