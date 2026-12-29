@@ -1731,3 +1731,28 @@ Baltic gods (Dievas, Perkunas, Saule, Laima, sacred oaks,
 zalcai), Latvian dainas/Lithuanian songs (Barons Cabinet,
 sutartines, Singing Revolution), last pagan Europe (Lithuanian
 grand dukes, 1387 baptism, Samogitia 1413, Romuva/Dievturiba).
+
+## Japanese pack (2026-12-29, v256)
+9 works under Shinto, Buddhism, and new Japanese and Ainu
+traditions (ES Japones, Ainu, Sintoismo), Spanish title/blurb
+stubs only, 648 rows/~36.7k words,
+original Holy Shelf summaries (AI-assisted) retelling public
+myths/history in own words. Kojiki selections, full Nihongi,
+Lotus Sutra, Mumonkan and Dogen summary were already shelved
+and are described, not duplicated. Ainu material is public
+outline only; colonial and assimilation sources flagged, no
+restricted ceremonial detail; no ritual procedure:
+Shinto kami/Amaterasu/shrines (Izanagi, Izanami, cave myth,
+torii, Ise, State Shinto, 1945 disestablishment), Nichiren
+(Lotus, daimoku, Gohonzon, exiles, schools, Soka Gakkai
+even-handed), Pure Land (Amida, Genshin, Honen, Shinran,
+Tannisho, Jodo-shu/Jodo Shinshu), Japanese Zen masters (Eisai,
+Ikkyu, Hakuin, Ryokan, tea/gardens/haiku, war reckoning),
+Japanese festivals (Shogatsu, hanami, Gion Matsuri, Obon,
+Shichi-Go-San, Omisoka), yokai (kappa, tengu, kitsune, yurei,
+tsukumogami, Mizuki Shigeru), Ainu (kamuy, yukar, bear
+ceremony public outline, 1899 Act, 2019 recognition, Upopoy),
+Shugendo/Onmyodo (yamabushi, En no Gyoja, Dewa Sanzan, Kumano,
+Abe no Seimei, Inari, Jizo), new religions (Tenrikyo, Omoto,
+prewar suppression, Aum Shinrikyo honest history, secular
+Japan today).
