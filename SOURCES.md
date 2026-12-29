@@ -1538,3 +1538,14 @@ Shelf summary (AI-assisted), no ritual procedure/restricted
 detail, colonial sources flagged, 52 rows / ~3k words.
 New traditions Finnish and Sámi; sagas/Beowulf/Heimskringla
 under Norse.
+
+## South American pack (2026-12-28, v245)
+9 works under new South American tradition, Spanish stubs only,
+original Holy Shelf summaries (AI-assisted) of public myths/history;
+no ritual or ayahuasca procedure; colonial sources flagged in file
+headers: Andean Traditions (Inca/Quechua/Aymara), Huarochirí
+Manuscript & Garcilaso (modern translations incl. Salomon/Urioste
+in copyright, described not reproduced; Garcilaso 1609 PD
+described), Kogi/Arhuaco & Muisca, Mapuche, Guaraní, Amazonia,
+Candomblé in Brazil, Umbanda & Brazilian Spiritism, Folk Saints
+(Difunta Correa/Gauchito Gil/María Lionza). 621 rows / ~25.5k words.
