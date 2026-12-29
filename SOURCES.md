@@ -1624,3 +1624,15 @@ spurious labelled, Democritus ethical fragments not included,
 752/~51.7k. Eleusinian and Dionysian Mysteries: original Holy Shelf
 public-history summaries (AI-assisted), inner rites secret/unknown,
 no ritual detail reconstructed, 42/~2.5k + 48/~2.8k.
+
+## Korean/Mongolian/Southeast Asian pack (2026-12-28, v250)
+14 works under new Korean, Mongolian, Indonesian, and Filipino
+traditions, Spanish stubs only, original Holy Shelf summaries
+(AI-assisted) of public myths/history; no restricted ritual
+procedure; colonial/missionary sources flagged in file headers:
+Korean Origins (Dangun/Samguk Yusa), Mudang, Korean Buddhism/Won/
+Cheondogyo, Tengri, Secret History of the Mongols (modern
+translations in copyright, described not reproduced), Geser &
+Jangar, Bali Hindu & Nyepi, Wayang & Kejawen, Toraja & Dayak,
+Wali Songo, Bathala/Anito/Babaylan, Aswang folklore, Black
+Nazarene & Filipino Catholicism, Lam-ang/Hudhud/Darangen epics.
