@@ -1756,3 +1756,21 @@ Shugendo/Onmyodo (yamabushi, En no Gyoja, Dewa Sanzan, Kumano,
 Abe no Seimei, Inari, Jizo), new religions (Tenrikyo, Omoto,
 prewar suppression, Aum Shinrikyo honest history, secular
 Japan today).
+
+## Nation of Islam pack (2026-12-29, v257)
+8 works under new Black American tradition (ES Afroamericano),
+Spanish title/blurb stubs only, 576 rows/~32.7k words,
+original Holy Shelf summaries (AI-assisted) of public history in
+own words; in-copyright texts described, not reproduced.
+Teachings attributed to adherents/leaders, criticisms to
+critics/scholars; neutral, no preaching for or against:
+NOI founding (Fard, Elijah Muhammad, Detroit/Chicago), Malcolm X
+(prison, Harlem, 1964 break, Hajj, assassination), Farrakhan
+(rebuilding, Million Man March, controversies attributed), NOI
+teachings attributed (Yakub, Mother Plane, FOI/MGT, diet/bean
+pie, Final Call), Moorish Science Temple (Noble Drew Ali, Circle
+Seven Koran described), Five Percent Nation (Clarence 13X,
+Supreme Mathematics described, hip-hop), Black Hebrew Israelites
+(Crowdy, Commandment Keepers, Twelve Tribes chart attributed,
+diversity), NOI after Elijah (Warith Deen Mohammed reforms,
+split, community today).
