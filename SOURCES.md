@@ -1588,3 +1588,21 @@ Kwanzaa, Junkanoo, Babylonian Akitu. Robert Burns Auld Lang Syne
 (1788) complete, public domain, inside Hogmanay. Kwanzaa: summary
 only — Maulana Karenga's writings (1966 onward) in copyright, not
 reproduced; Seven Principles named/glossed briefly.
+
+## More Chinese pack (2026-12-28, v248)
+9 works, new "Chinese" tradition, ES stubs, 1,910 rows/~113.6k words.
+Journey to the West selections: Timothy Richard, A Mission to Heaven
+(1913), PD USA, abridged/interpretive, labeled; Waley/Yu in copyright
+not used, 397/~36.7k. Fengshen Yanyi original summary (no PD English),
+71/~3.9k. Liaozhai selections: Herbert Giles, Strange Stories from a
+Chinese Studio vol. I (1880) PD via Gutenberg #43627, 16 complete
+tales incl. Painted Skin, 582/~30.0k. Liezi: Lionel Giles, Taoist
+Teachings from the Book of Lieh Tzu (1912) PD USA (d.1958 caveat),
+7 books entire, Yang Chu omitted by Giles, 217/~19.6k. Mozi/Xunzi/
+Han Feizi original summary, 83/~2.9k; Mei Yi-pao 1929 US PD but
+d.1997, only 2 brief attributed quotes; Liao/Watson in copyright.
+Book of Documents & Book of Rites selections: Legge Shu King (SBE 3,
+1879) + Li Ki (SBE 27-28, 1885) PD, 368/~14.0k, Four Books overlap
+noted. Folk gods, festivals/ancestor worship, Falun Gong history:
+original Holy Shelf summaries (AI-assisted), 64 rows each; Zhuan
+Falun in copyright, summarized not reproduced, neutral framing.
