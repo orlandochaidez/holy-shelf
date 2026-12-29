@@ -1522,3 +1522,19 @@ heads removed; 233 stories in book order (Old Testament Parts
 ~211k words EN. OCR errors may remain. Spanish: Holy Shelf
 in-house AI-assisted translation, clean Mexican Spanish,
 kid-simple, row-parallel 3,561 rows / ~209k words.
+
+## More Nordic pack (2026-12-28, v244)
+6 works, Spanish stubs only. Kalevala complete 50 runos,
+Crawford 1888 PD (Gutenberg #5186), 3,780 rows / ~143k words,
+2 files. Volsunga Saga complete chs. 1-43, Morris & Magnússon
+1870 PD (#1152), 860 rows / ~35k words. Hervarar Saga complete
+chs. 1-16 + appendix, Kershaw 1921 PD USA (#33471), 372 rows /
+~17k words. Beowulf complete Prelude + Fitts I-XLI, Gummere
+1909 PD (#981), 602 rows / ~26k words. Heimskringla selections
+only: 63 complete chapters (Ynglinga opening, Harald Fairhair,
+Olaf Tryggvason, Olaf Haraldsson), Laing 1844 PD, 200 rows /
+~23k words. Sámi Noaidi public-history outline: original Holy
+Shelf summary (AI-assisted), no ritual procedure/restricted
+detail, colonial sources flagged, 52 rows / ~3k words.
+New traditions Finnish and Sámi; sagas/Beowulf/Heimskringla
+under Norse.
