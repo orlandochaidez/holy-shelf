@@ -1606,3 +1606,21 @@ Book of Documents & Book of Rites selections: Legge Shu King (SBE 3,
 noted. Folk gods, festivals/ancestor worship, Falun Gong history:
 original Holy Shelf summaries (AI-assisted), 64 rows each; Zhuan
 Falun in copyright, summarized not reproduced, neutral framing.
+
+## More Greek pack (2026-12-28, v249)
+7 works, Greek tradition, ES stubs, 7,665 rows/~563k words.
+Plato Laws/Phaedrus/Gorgias/Parmenides complete, Jowett PD via
+Gutenberg #1750/#1636/#1672/#1687, 4,666/~217.9k. Aristotle Politics
+complete (Jowett 1885 PD, cmadras text; MIT truncates, PG #6762 is
+Ellis) + Poetics complete (Butcher 1895 PD, PG #1974), 705/~102.6k.
+Proclus selections Taylor 1816 PD via PG #78800: Elements of Theology
+complete 211 propositions, On Providence and Fate complete, Ten Doubts
+and On the Subsistence of Evil extracts; Dodds 1933 in copyright not
+used, 594/~68.2k. Epictetus Discourses complete, Long 1877 PD via
+Standard Ebooks CC0, 95 discourses, Enchiridion not duplicated,
+558/~118.4k. Presocratics: Fairbanks 1898 PG #78670 + Burnet 1908
+PG #67097 for Leucippus/Democritus testimony; fragments/testimony/
+spurious labelled, Democritus ethical fragments not included,
+752/~51.7k. Eleusinian and Dionysian Mysteries: original Holy Shelf
+public-history summaries (AI-assisted), inner rites secret/unknown,
+no ritual detail reconstructed, 42/~2.5k + 48/~2.8k.
