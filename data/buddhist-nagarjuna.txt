@@ -1,0 +1,479 @@
+# Nagarjuna, Mulamadhyamakakarika (Root Verses on the Middle Way), chapters 1-27.
+# Source: Sanskrit verses (2nd-3rd c. CE, public domain), verse order checked against the GRETIL e-text of the Mulamadhyamakakarika.
+# Rights: English is an original AI-assisted translation made for Holy Shelf from the public-domain Sanskrit. It is NOT the Garfield or Siderits translation (both in copyright) and must not be presented as a scholarly edition. Wording may err; consult a published translation for study.
+# Chapter 3 verse 7 is included as in the GRETIL text; some editions omit it as a quotation.
+NAGARJUNA 1:0 [Examination of Conditions]
+NAGARJUNA 1:1 Nowhere and never are any things found that have arisen from themselves, from something else, from both, or without a cause.
+NAGARJUNA 1:2 There are four conditions: the causal condition, the object condition, the immediately preceding condition, and the dominant condition. There is no fifth condition.
+NAGARJUNA 1:3 The own-being of things is not found in their conditions and so on; and if own-being is not found, other-being is not found either.
+NAGARJUNA 1:4 Action does not have conditions, yet action is not without conditions; conditions are not without action, yet they are not with action either.
+NAGARJUNA 1:5 These are called conditions, it is said, because something arises in dependence on them; but as long as it has not arisen, why are they not non-conditions?
+NAGARJUNA 1:6 A condition is not fitting for a thing that does not exist, nor for one that exists: for a non-existent thing, a condition of what? For an existing thing, what use is a condition?
+NAGARJUNA 1:7 When a dharma that is neither existent, nor non-existent, nor both, is not produced, how can a producing cause be fitting in that case?
+NAGARJUNA 1:8 This existent dharma is taught to be without an object; but if the dharma has no object, where is there an object again?
+NAGARJUNA 1:9 If dharmas have not arisen, cessation is not possible; so the immediately preceding condition is not fitting. And if something has ceased, what is its condition?
+NAGARJUNA 1:10 Since things without own-being have no existence, the saying 'when this exists, that comes to be' is not possible.
+NAGARJUNA 1:11 The effect is not in the conditions taken separately or together; how then can what is not in the conditions come from the conditions?
+NAGARJUNA 1:12 If, though non-existent, the effect proceeds from those conditions, why does the effect not also proceed from non-conditions?
+NAGARJUNA 1:13 The effect is made of conditions, and the conditions are not made of themselves; how can an effect made of conditions come from things not made of themselves?
+NAGARJUNA 1:14 Therefore an effect made of conditions, and an effect not made of conditions, are not found; and if there is no effect, where are conditions and non-conditions?
+NAGARJUNA 2:0 [Examination of Motion]
+NAGARJUNA 2:1 What has been traversed is not being traversed; what has not been traversed is not being traversed; apart from traversed and untraversed, what is being traversed is not traversed.
+NAGARJUNA 2:2 Where there is movement, there is traversing; and movement is in what is being traversed, since there is no movement in what has been traversed or not traversed, and so traversing is in what is being traversed.
+NAGARJUNA 2:3 How can traversing belong to what is being traversed, when what is being traversed without traversing is not possible?
+NAGARJUNA 2:4 For one who holds that traversing belongs to what is being traversed, it follows that what is being traversed is without traversing, for what is being traversed is traversed.
+NAGARJUNA 2:5 If traversing belongs to what is being traversed, a double traversing follows: the one by which it is being traversed, and again the traversing in it.
+NAGARJUNA 2:6 If a double traversing followed, two traversers would follow, for traversing is not possible apart from a traverser.
+NAGARJUNA 2:7 If traversing is not possible apart from a traverser, then when there is no traversing, how will there be a traverser?
+NAGARJUNA 2:8 A traverser does not traverse; a non-traverser does not traverse; apart from traverser and non-traverser, what third thing traverses?
+NAGARJUNA 2:9 How can 'a traverser traverses' be possible, when a traverser without traversing is not possible?
+NAGARJUNA 2:10 For one who holds the view 'a traverser traverses,' it follows that there is a traverser without traversing, for he wants the traverser's traversing.
+NAGARJUNA 2:11 If a traverser traverses, two traversings follow: the one by which he is called a traverser, and the one by which, being a traverser, he traverses.
+NAGARJUNA 2:12 Traversing does not begin in what has been traversed, nor begin in what has not been traversed, nor begin in what is being traversed; where then does traversing begin?
+NAGARJUNA 2:13 Before the beginning of traversing, there is neither what is being traversed nor what has been traversed; where could traversing begin? How is traversing in what is untraversed?
+NAGARJUNA 2:14 When the beginning of traversing is nowhere seen, what is distinguished as traversed, being traversed, or untraversed?
+NAGARJUNA 2:15 A traverser does not stand still; a non-traverser does not stand still; apart from traverser and non-traverser, what third thing stands still?
+NAGARJUNA 2:16 How can 'a traverser stands still' be possible, when a traverser without traversing is not possible?
+NAGARJUNA 2:17 Standing still does not come from what is being traversed, nor from traversed, nor from untraversed; traversing, beginning, and ceasing are alike with respect to motion.
+NAGARJUNA 2:18 That the traversing itself is the traverser is not fitting; that the traverser is something other than the traversing is also not fitting.
+NAGARJUNA 2:19 If the traversing itself were the traverser, agent and action would be one and the same.
+NAGARJUNA 2:20 If the traverser is imagined as other than the traversing, traversing would be without a traverser and a traverser without traversing.
+NAGARJUNA 2:21 If neither identity nor difference establishes the two, how indeed are they established?
+NAGARJUNA 2:22 The traversing by which a traverser is designated, that traversing he does not traverse; for no one exists before traversing who traverses anything.
+NAGARJUNA 2:23 The traversing by which a traverser is designated, another traversing than that he does not traverse; for two traversings are not possible in a single traverser.
+NAGARJUNA 2:24 An existent traverser does not traverse in three ways; a non-existent traverser does not traverse in three ways either.
+NAGARJUNA 2:25 An existent-and-non-existent traverser does not traverse in three ways; therefore traversing, traverser, and what is to be traversed are not found.
+NAGARJUNA 3:0 [Examination of the Sense Faculties]
+NAGARJUNA 3:1 Seeing, hearing, smelling, tasting, touching, and mind are the six sense faculties; their range is the visible and so on.
+NAGARJUNA 3:2 Seeing does not see itself, that very seeing; if it does not see itself, how will it see others?
+NAGARJUNA 3:3 The example of fire is not sufficient to establish seeing; together with seeing, it is answered by what has been said about traversed, being traversed, and untraversed.
+NAGARJUNA 3:4 When there is no seeing that is not seeing something, how is it fitting to say 'seeing sees'?
+NAGARJUNA 3:5 Seeing does not see; non-seeing does not see either. The seer too should be understood as explained by seeing.
+NAGARJUNA 3:6 Apart from seeing, and not apart from seeing, there is no seer; if there is no seer, where are the visible and seeing?
+NAGARJUNA 3:7 As the birth of a child is said to depend on mother and father, so the arising of consciousness is said to depend on eye and form.
+NAGARJUNA 3:8 Since visible and seeing are absent, the fourfold group beginning with consciousness does not exist; how then will clinging and the rest come to be?
+NAGARJUNA 3:9 Hearing, smelling, tasting, touching, and mind should be known as explained by seeing alone, and likewise hearer, audible, and the rest.
+NAGARJUNA 4:0 [Examination of the Aggregates]
+NAGARJUNA 4:1 Form apart from the cause of form is not perceived; nor is the cause of form seen apart from form.
+NAGARJUNA 4:2 If form were apart from the cause of form, form would be without a cause; but nothing anywhere is without a cause.
+NAGARJUNA 4:3 If the cause of form were apart from form, the cause would be without an effect; but there is no cause without an effect.
+NAGARJUNA 4:4 If form exists, the cause of form is not possible; if form does not exist, the cause of form is not possible either.
+NAGARJUNA 4:5 Form without a cause is not possible at all; therefore one should not imagine any notions concerning form.
+NAGARJUNA 4:6 That an effect is like its cause is not possible; that an effect is unlike its cause is not possible either.
+NAGARJUNA 4:7 The same procedure as with form applies wholly to feeling, mind, perception, and formations, and indeed to all things.
+NAGARJUNA 4:8 Whoever, in a dispute, offers a refutation by emptiness, for him everything remains unrefuted, being the same as what is to be proved.
+NAGARJUNA 4:9 Whoever, in an explanation, offers a criticism by emptiness, for him everything remains uncriticized, being the same as what is to be proved.
+NAGARJUNA 5:0 [Examination of the Elements]
+NAGARJUNA 5:1 No space at all is found before the mark of space; if it were before its mark, it would follow that it has no mark.
+NAGARJUNA 5:2 No thing without a mark is found anywhere; if there is no unmarked thing, where would a mark apply?
+NAGARJUNA 5:3 A mark does not apply to the unmarked, nor to the marked; nor does it apply elsewhere than to marked and unmarked.
+NAGARJUNA 5:4 If a mark does not apply, the marked is not possible; and if the marked is not possible, a mark is impossible too.
+NAGARJUNA 5:5 Therefore neither marked nor mark is found; nor is a thing apart from marked and mark found.
+NAGARJUNA 5:6 If a thing does not exist, of what will there be non-existence? And who knows existence and non-existence, which differ in nature from thing and non-thing?
+NAGARJUNA 5:7 Therefore space is neither a thing nor a non-thing, neither marked nor mark; the other five elements are like space.
+NAGARJUNA 5:8 Those of little understanding who see existence and non-existence in things do not see the blessed stilling of what is to be seen.
+NAGARJUNA 6:0 [Examination of Desire and the Desiring One]
+NAGARJUNA 6:1 If desire existed before the desiring one, apart from desire, then desire would depend on him, and desire would exist when the desiring one exists.
+NAGARJUNA 6:2 If the desiring one does not exist, where will desire come from? And whether desire exists or not, the same procedure applies to the desiring one.
+NAGARJUNA 6:3 Nor is the arising of desire and the desiring one together fitting, for desire and the desiring one would then be independent of each other.
+NAGARJUNA 6:4 In identity there is no being-together, for a thing is not together with itself; in difference, how will being-together come about?
+NAGARJUNA 6:5 If there is being-together in identity, it would be without a companion; if there is being-together in difference, it would also be without a companion.
+NAGARJUNA 6:6 If there is being-together in difference, are desire and the desiring one established as separate, so that there is being-together of them?
+NAGARJUNA 6:7 Or if desire and the desiring one are established as separate, why do you imagine being-together of them?
+NAGARJUNA 6:8 Thinking 'they are not established separately,' you seek being-together; to establish being-together, you again seek separateness.
+NAGARJUNA 6:9 Since separateness is not established, being-together is not established; in what separateness do you want being-together?
+NAGARJUNA 6:10 Thus desire is not established with the desiring one, nor without him; and like desire, no dharmas are established together or apart.
+NAGARJUNA 7:0 [Examination of the Conditioned]
+NAGARJUNA 7:1 If arising is conditioned, the three marks apply to it; if arising is unconditioned, how is it a mark of the conditioned?
+NAGARJUNA 7:2 Arising, abiding, and ceasing taken separately are not able to do the work of marking the conditioned; taken together, how could they be in one place at one time?
+NAGARJUNA 7:3 If there is another mark of the conditioned besides arising, abiding, and ceasing, there is infinite regress; if there is not, they are not conditioned.
+NAGARJUNA 7:4 The arising of arising is the arising of the basic arising alone; the basic arising in turn produces the arising of arising.
+NAGARJUNA 7:5 If, for you, the arising of arising is produced by the basic arising, how will what is not produced by the basic produce it?
+NAGARJUNA 7:6 If, produced by the basic, it produces the basic, how does the basic, not produced by it, produce it?
+NAGARJUNA 7:7 This arising, being produced, could produce that, if this, unborn, were able to produce that.
+NAGARJUNA 7:8 As a lamp illuminates itself and others, so arising would produce both itself and others.
+NAGARJUNA 7:9 There is no darkness in a lamp, nor where it stands; what does the lamp illuminate? For illumination is the destruction of darkness.
+NAGARJUNA 7:10 How is darkness destroyed by a lamp that is arising, when an arising lamp does not reach darkness?
+NAGARJUNA 7:11 Or if darkness is destroyed by a lamp without reaching it, a lamp standing here would destroy darkness in the whole world.
+NAGARJUNA 7:12 If a lamp illuminates itself and others, darkness too will surely cover itself and others.
+NAGARJUNA 7:13 How will this unarisen arising produce itself? Or if arisen it produces, what is produced again in what is already born?
+NAGARJUNA 7:14 What is arising, what has arisen, and what has not arisen do not arise in any way; this has been declared by traversed, being traversed, and untraversed.
+NAGARJUNA 7:15 When what is arising does not proceed in arising, how is what is arising said to depend on arising?
+NAGARJUNA 7:16 Whatever arises in dependence on something, that is at peace in its own-being; therefore what is arising, and arising itself, are at peace.
+NAGARJUNA 7:17 If some unarisen thing were found anywhere, it would arise; but if that thing does not exist, what arises?
+NAGARJUNA 7:18 If this arising produces what is arising, what other arising produces that arising?
+NAGARJUNA 7:19 If another arising produces it, there is infinite regress; if arising arises without arising, let everything arise in that way.
+NAGARJUNA 7:20 The arising of what exists, and of what does not exist, is not fitting; nor of what both exists and does not exist, as shown before.
+NAGARJUNA 7:21 The arising of a thing that is ceasing is not possible; and a thing that is not ceasing is not possible either.
+NAGARJUNA 7:22 A thing that has not abided does not abide; a thing that has abided does not abide; what is abiding does not abide; and what unborn thing abides?
+NAGARJUNA 7:23 The abiding of a thing that is ceasing is not possible; and a thing that is not ceasing is not possible either.
+NAGARJUNA 7:24 When all things always have aging and death as their nature, what things abide apart from aging and death?
+NAGARJUNA 7:25 Abiding by another abiding, or by itself, is not fitting, just as the arising of arising is neither by itself nor by another.
+NAGARJUNA 7:26 What has not ceased does not cease; what has ceased does not cease; likewise what is ceasing: what unborn thing ceases?
+NAGARJUNA 7:27 The cessation of a thing that abides is not possible; the cessation of a thing that does not abide is not possible either.
+NAGARJUNA 7:28 A state does not cease by that same state; nor does a state cease by another state.
+NAGARJUNA 7:29 When the arising of all dharmas is not possible, then likewise the cessation of all dharmas is not possible.
+NAGARJUNA 7:30 The cessation of an existent thing is not possible, for in identity, thing and non-thing are not possible together.
+NAGARJUNA 7:31 The cessation of a non-existent thing is not possible either, just as there is no cutting off of a second head.
+NAGARJUNA 7:32 Cessation is not by itself, nor by another, just as the arising of arising is neither by itself nor by another.
+NAGARJUNA 7:33 Since arising, abiding, and ceasing are not established, the conditioned does not exist; and if the conditioned is not established, how will the unconditioned be established?
+NAGARJUNA 7:34 As an illusion, as a dream, as a city of the gandharvas, so arising, abiding, and ceasing are declared to be.
+NAGARJUNA 8:0 [Examination of Agent and Action]
+NAGARJUNA 8:1 An existent agent does not do an existent action; a non-existent agent does not do a non-existent action.
+NAGARJUNA 8:2 An existent agent has no action, and the action would be without an agent; an existent agent has no action, and the agent would be without action.
+NAGARJUNA 8:3 If a non-existent agent did a non-existent action, the action would be without a cause and the agent without a cause.
+NAGARJUNA 8:4 If there is no cause, effect and causal condition are not found; without them, action, agent, and causal condition are not found.
+NAGARJUNA 8:5 If action and the rest are impossible, dharma and adharma are not found; and if dharma and adharma do not exist, the fruit born of them is not found.
+NAGARJUNA 8:6 If there is no fruit, there is no path to liberation or to heaven; and it would follow that all actions are pointless.
+NAGARJUNA 8:7 An existent-and-non-existent agent does not do an existent-and-non-existent action, for existent and non-existent are mutually opposed; how could they be together?
+NAGARJUNA 8:8 An existent agent does not do a non-existent action; a non-existent agent does not do an existent action. In every case the same faults follow for the agent.
+NAGARJUNA 8:9 An existent agent does not do an action that is non-existent, existent, or both, for the reasons already stated.
+NAGARJUNA 8:10 A non-existent agent does not do an action that is existent or both, for the reasons already stated.
+NAGARJUNA 8:11 An existent-and-non-existent agent does not do an action that is existent or non-existent; this too should be understood for the reasons already stated.
+NAGARJUNA 8:12 In dependence on action there is an agent, and in dependence on that agent, action proceeds; we see no other ground of establishment.
+NAGARJUNA 8:13 In this way clinging should be known from the rejection of action; and from agent and action, the remaining things should be discerned.
+NAGARJUNA 9:0 [Examination of the Prior Entity]
+NAGARJUNA 9:1 Some say: the one to whom seeing, hearing, and the rest, and feeling and the rest, belong exists before them.
+NAGARJUNA 9:2 For how will seeing and the rest belong to a thing that does not exist? Therefore that thing is established as existing before them.
+NAGARJUNA 9:3 By what is that thing designated, which is established before seeing, hearing, and the rest, and feeling and the rest?
+NAGARJUNA 9:4 If it is established even without seeing and the rest, then those too will exist without it, no doubt.
+NAGARJUNA 9:5 Someone is designated by something; something is designated by someone. How is someone without something? How is something without someone?
+NAGARJUNA 9:6 No one is found before all seeing and the rest; at another time he is designated by another of seeing and the rest.
+NAGARJUNA 9:7 If no one is found before all seeing and the rest, how is he found before each one of seeing and the rest?
+NAGARJUNA 9:8 If the seer is the same as the hearer, and the same as the feeler, he would exist before each one; and this is not fitting.
+NAGARJUNA 9:9 If the seer is one, the hearer another, and the feeler yet another, then when a seer exists there would be a hearer, and selves would be many.
+NAGARJUNA 9:10 Seeing, hearing, and the rest, and feeling and the rest, belong to those in whom this one is not found either.
+NAGARJUNA 9:11 If seeing, hearing, and the rest, and feeling and the rest, do not exist for him, those do not exist either.
+NAGARJUNA 9:12 For one who is not found before, at the same time as, or after seeing and the rest, notions of 'exists' and 'does not exist' have ceased.
+NAGARJUNA 10:0 [Examination of Fire and Fuel]
+NAGARJUNA 10:1 If fire were the fuel, agent and action would be one; if fire were other than fuel, it would exist even without fuel.
+NAGARJUNA 10:2 It would be always burning, with no cause of kindling; beginning again would be pointless, and so it would be without action.
+NAGARJUNA 10:3 Because it does not depend on another, it has no cause of kindling; beginning again is pointless, and it follows that it is always burning.
+NAGARJUNA 10:4 Here it may be said: what is being burned is the fuel. But by what is that fuel to be burned, when it is just that much?
+NAGARJUNA 10:5 What is other does not reach; what has not reached does not burn; what does not burn does not go out; not gone out, it will stand with its own mark.
+NAGARJUNA 10:6 If fire, other than fuel, reached fuel, as a woman reaches a man and a man reaches a woman —
+NAGARJUNA 10:7 Fire, other than fuel, could reach fuel, if fire and fuel were apart from each other.
+NAGARJUNA 10:8 If fire depends on fuel, and fuel depends on fire, which is established first, on which fire depends for fuel?
+NAGARJUNA 10:9 If fire depends on fuel, it establishes what is already established as fire; and in that case fuel too will exist without fire.
+NAGARJUNA 10:10 A thing that is established in dependence on something, that something is established in dependence on it; if what is to be depended on is to be established, which depends on which?
+NAGARJUNA 10:11 A thing established in dependence on something, if not established, how does it depend? Or if established, its depending is not fitting.
+NAGARJUNA 10:12 Fire does not depend on fuel; fire is not without depending on fuel. Fuel does not depend on fire; fuel is not without depending on fire.
+NAGARJUNA 10:13 Fire does not come from elsewhere; fire is not found in fuel. The rest concerning fuel has been stated by traversed, being traversed, and untraversed.
+NAGARJUNA 10:14 Fuel is not fire; fire is not elsewhere than in fuel; fire does not possess fuel; fuel is not in fire, nor fire in fuel.
+NAGARJUNA 10:15 By fire and fuel, the procedure for self and clinging is explained wholly and without remainder, together with pot, cloth, and the rest.
+NAGARJUNA 10:16 Those who teach a selfhood of the self and of things, each separately, I do not regard as skilled in the meaning of the teaching.
+NAGARJUNA 11:0 [Examination of Prior and Posterior Limits]
+NAGARJUNA 11:1 The Great Sage said the prior limit is not discerned, for samsara is without beginning or end; it has no first point and no last.
+NAGARJUNA 11:2 What has neither beginning nor end, how will it have a middle? Therefore prior, posterior, and simultaneous order do not apply here.
+NAGARJUNA 11:3 If birth were first and aging-and-death later, birth would be without aging and death, and one would be born immortal.
+NAGARJUNA 11:4 If birth were later and aging-and-death first, how would aging-and-death of the unborn be without a cause?
+NAGARJUNA 11:5 Birth and aging-and-death together are not fitting: one being born would die, and both would be without a cause.
+NAGARJUNA 11:6 Where prior, posterior, and simultaneous order do not apply, why do you proliferate that birth and that aging-and-death?
+NAGARJUNA 11:7 Effect and cause, marked and mark, feeling and feeler — whatever things there are —
+NAGARJUNA 11:8 Not only is no prior limit of samsara found; no prior limit of any things is found.
+NAGARJUNA 12:0 [Examination of Suffering]
+NAGARJUNA 12:1 Some hold suffering is made by oneself, made by another, made by both, or without a cause; but as an effect it is not fitting.
+NAGARJUNA 12:2 If it were made by oneself, it would not be in dependence; for these aggregates arise in dependence on those aggregates.
+NAGARJUNA 12:3 If these were other than those, or those other than these, suffering would be made by another, these being made by those others.
+NAGARJUNA 12:4 If suffering is made by one's own person, who is that own person, apart from suffering, by whom suffering is made by oneself?
+NAGARJUNA 12:5 If suffering is born of another person and given to someone, where is he, apart from suffering, who made it and gave it?
+NAGARJUNA 12:6 If suffering is born of another person, who is the other person who, apart from suffering, makes it and sends it to another?
+NAGARJUNA 12:7 Since self-made is not established, where is suffering made by another? For the other who would make suffering, for him it would be self-made.
+NAGARJUNA 12:8 Suffering is not self-made, for it is not made by that very one; if the other is not self-made, how is suffering made by another?
+NAGARJUNA 12:9 Suffering would be made by both if it were made by each; suffering neither made by another nor by oneself — where is it without a cause?
+NAGARJUNA 12:10 Not only is the fourfold account of suffering not found; the fourfold account of external things is not found either.
+NAGARJUNA 13:0 [Examination of Formations]
+NAGARJUNA 13:1 The Blessed One said: whatever is deceptive in nature is false. All formations are deceptive in nature; therefore they are false.
+NAGARJUNA 13:2 If whatever is deceptive in nature is false, what is deceived there? This was spoken by the Blessed One to reveal emptiness.
+NAGARJUNA 13:3 Things have no own-being, because their becoming otherwise is seen; and there is no thing without own-being, because things are empty.
+NAGARJUNA 13:4 Of what will there be becoming-otherwise, if own-being is not found? Of what will there be becoming-otherwise, if own-being is found?
+NAGARJUNA 13:5 Becoming-otherwise of that very thing is not fitting, nor of another: a young man does not age, and an aged man does not age.
+NAGARJUNA 13:6 If there were becoming-otherwise of that very thing, milk itself would become curd; or something other than milk would become curd.
+NAGARJUNA 13:7 If something non-empty existed, something empty could exist; but nothing non-empty exists, so where will the empty come from?
+NAGARJUNA 13:8 The Conquerors proclaimed emptiness as the escape from all views; those who hold a view of emptiness, they declared incurable.
+NAGARJUNA 14:0 [Examination of Association]
+NAGARJUNA 14:1 The visible, seeing, and seer — these three do not come into association with one another in pairs or all together.
+NAGARJUNA 14:2 Likewise desire, the desiring one, and the desirable should be seen; and in threefold form, the remaining defilements and sense bases.
+NAGARJUNA 14:3 Association of one with another, and that otherness, are not found for the visible and the rest; therefore they do not come into association.
+NAGARJUNA 14:4 Not only is otherness of the visible and the rest not found; otherness of anything with anything is not possible.
+NAGARJUNA 14:5 One thing is other in dependence on another; it is not other apart from the other. That in dependence on which something is, that other is not possible.
+NAGARJUNA 14:6 If one thing were other than another apart from that other, it would be other apart from the other; but it is not, so it does not exist.
+NAGARJUNA 14:7 Otherness is not found in what is other, nor in what is not other; and if otherness is not found, there is neither other nor same.
+NAGARJUNA 14:8 Association of it with itself is not fitting, nor of another with another; what is associating, what is associated, and the associator are not found.
+NAGARJUNA 15:0 [Examination of Own-Being]
+NAGARJUNA 15:1 The arising of own-being through causes and conditions is not fitting; own-being arisen from causes and conditions would be made.
+NAGARJUNA 15:2 How will own-being be made? For own-being is unmade and does not depend on another.
+NAGARJUNA 15:3 If own-being is absent, where will other-being come from? For the own-being of other-being is called other-being.
+NAGARJUNA 15:4 Apart from own-being and other-being, where is a thing again? For a thing is established when own-being or other-being exists.
+NAGARJUNA 15:5 If a thing is not established, a non-thing is not established either; for people call the becoming-otherwise of a thing a non-thing.
+NAGARJUNA 15:6 Those who see own-being, other-being, thing, and non-thing do not see the truth in the Buddha's teaching.
+NAGARJUNA 15:7 In the Instruction to Katyayana, both 'it exists' and 'it does not exist' were denied by the Blessed One, who discerned thing and non-thing.
+NAGARJUNA 15:8 If existence were by nature, its non-existence would not occur; for a change of nature never occurs.
+NAGARJUNA 15:9 If nature does not exist, of what will there be becoming-otherwise? If nature exists, of what will there be becoming-otherwise?
+NAGARJUNA 15:10 'It exists' is grasping at permanence; 'it does not exist' is the view of annihilation; therefore the wise should not rely on existence or non-existence.
+NAGARJUNA 15:11 What exists by own-being, that does not not-exist: that is permanence. 'It does not exist now, but existed before' — annihilation follows.
+NAGARJUNA 16:0 [Examination of Bondage and Liberation]
+NAGARJUNA 16:1 If formations wander in samsara, they do not wander as permanent; they wander as impermanent. The same procedure applies to a being.
+NAGARJUNA 16:2 If a person wanders, sought in five ways among aggregates, sense bases, and elements he is not found; who will wander?
+NAGARJUNA 16:3 Wandering from clinging to clinging, he would be without existence; and without existence and without clinging, who is he, and what will wander?
+NAGARJUNA 16:4 Nirvana of formations is not possible in any way; nirvana of a being is not possible in any way either.
+NAGARJUNA 16:5 Formations, whose nature is arising and ceasing, are neither bound nor freed; as before, a being is neither bound nor freed.
+NAGARJUNA 16:6 If clinging is bondage, one with clinging is not bound, nor one without clinging; in what state, then, is he bound?
+NAGARJUNA 16:7 Bondage could bind if it existed before the bound one; but it does not. The rest has been stated by traversed, being traversed, and untraversed.
+NAGARJUNA 16:8 One who is bound is not freed; one who is not bound is not freed either. If one being freed were bound, bondage and liberation would be simultaneous.
+NAGARJUNA 16:9 'Without clinging I shall enter nirvana; nirvana will be mine' — for those who grasp thus, there is great grasping at clinging.
+NAGARJUNA 16:10 Where there is no imposing of nirvana and no removing of samsara, what samsara, what nirvana, is imagined there?
+NAGARJUNA 17:0 [Examination of Action and Fruit]
+NAGARJUNA 17:1 A mind that restrains itself and benefits others, loving-kindness: that is dharma, the seed of fruit here and hereafter.
+NAGARJUNA 17:2 Intention and what is done after intending were declared action by the Supreme Sage; many divisions of that action are proclaimed.
+NAGARJUNA 17:3 What is called intention there is remembered as mental action; what is done after intending is bodily and verbal action.
+NAGARJUNA 17:4 Speech movements, abstentions, and what are called non-informative acts, other non-informative acts, and abstentions likewise,
+NAGARJUNA 17:5 Merit arising from enjoyment, demerit of the same kind, and intention: these seven dharmas are remembered as staining action.
+NAGARJUNA 17:6 If action remained until the time of ripening, it would be permanent; if it ceased, how would what has ceased produce fruit?
+NAGARJUNA 17:7 The continuum that proceeds from a seed, beginning with a sprout, from that comes fruit; apart from the seed, it does not proceed.
+NAGARJUNA 17:8 Since the continuum comes from the seed and fruit arises from the continuum, fruit preceded by seed is neither annihilated nor permanent.
+NAGARJUNA 17:9 The continuum of mind that proceeds from mind, from that comes fruit; apart from mind, it does not proceed.
+NAGARJUNA 17:10 Since the continuum comes from mind and fruit arises from the continuum, fruit preceded by action is neither annihilated nor permanent.
+NAGARJUNA 17:11 The ten wholesome paths of action are means of accomplishing dharma; the five sense pleasures are its fruit here and hereafter.
+NAGARJUNA 17:12 If this were the imagining, many great faults would follow; therefore this imagining does not apply here.
+NAGARJUNA 17:13 I shall now declare the imagining that is applied here, praised by Buddhas, pratyekabuddhas, and disciples.
+NAGARJUNA 17:14 Like a promissory note, the non-perishing is like a debt for action; it is fourfold by element and naturally indeterminate.
+NAGARJUNA 17:15 It is not to be abandoned by abandoning, nor only by cultivation; therefore fruit of actions arises through non-perishing.
+NAGARJUNA 17:16 If it were to be abandoned by abandoning, or by transfer of action, faults such as destruction of action would follow there.
+NAGARJUNA 17:17 At rebirth, for all actions, dissimilar and similar, with their elements, one such non-perishing arises.
+NAGARJUNA 17:18 In this very life it arises from each action of the two kinds, all of them, and remains even when ripened.
+NAGARJUNA 17:19 It ceases by surpassing of fruit or by death; there the distinction of with-outflows and without-outflows should be noted.
+NAGARJUNA 17:20 Emptiness and not annihilation, samsara and not permanence, and the non-perishing of action were taught by the Buddha as dharma.
+NAGARJUNA 17:21 Why does action not arise? Because it has no own-being. And since it has not arisen, it does not perish.
+NAGARJUNA 17:22 If action existed by own-being, it would surely be permanent; and action would be unmade, for the permanent is not made.
+NAGARJUNA 17:23 If action were unmade, there would be fear of meeting what was not done, and the fault of not living the holy life would follow.
+NAGARJUNA 17:24 All conventions would be contradicted, no doubt; and the distinction of merit and demerit would not be fitting.
+NAGARJUNA 17:25 If action, being established, were by own-being, then fruit that has ripened would ripen again.
+NAGARJUNA 17:26 This action has defilement as its nature, and those defilements are not real; if they are not real defilements, how will action be real?
+NAGARJUNA 17:27 Action and defilements are declared conditions of bodies; if action and defilements are empty, what of bodies?
+NAGARJUNA 17:28 A being veiled by ignorance and fettered by craving is the enjoyer; he is neither other than the agent nor the same as him.
+NAGARJUNA 17:29 Since this action has neither arisen from conditions nor arisen without conditions, therefore the agent does not exist either.
+NAGARJUNA 17:30 If action and agent do not exist, where will fruit born of action come from? And if fruit does not exist, where will the enjoyer come from?
+NAGARJUNA 17:31 As a teacher might create a created being by power of supernormal ability, and that created being create another created being again,
+NAGARJUNA 17:32 So is the agent, like a created being, and the action he does; as one created by a created being is created, so is that.
+NAGARJUNA 17:33 Defilements, actions, bodies, agents, and fruits are like a city of the gandharvas, like mirage and dream.
+NAGARJUNA 18:0 [Examination of Self]
+NAGARJUNA 18:1 If the self were the aggregates, it would share in arising and ceasing; if it were other than the aggregates, it would have no mark of aggregates.
+NAGARJUNA 18:2 If there is no self, where will what is mine come from? From stilling self and mine, one is without 'mine' and without 'I'.
+NAGARJUNA 18:3 One who is without 'mine' and without 'I' is not found either; who sees one without 'mine' and without 'I' does not see.
+NAGARJUNA 18:4 When 'mine' and 'I' have faded, outwardly and inwardly, clinging ceases; from its fading, birth fades.
+NAGARJUNA 18:5 Liberation comes from fading of action and defilement; action and defilement come from conceptual thought; they come from proliferation; proliferation ceases in emptiness.
+NAGARJUNA 18:6 'Self' was designated by the Buddhas, and 'no-self' was taught; and neither self nor no-self at all was also taught.
+NAGARJUNA 18:7 What is to be spoken has ceased; the range of mind has ceased; for the nature of things, unarisen and unceased, is like nirvana.
+NAGARJUNA 18:8 All is true, or not true, both true and untrue, neither untrue nor true: this is the Buddhas' instruction.
+NAGARJUNA 18:9 Not depending on another, at peace, not proliferated by proliferations, without conceptual thought, without many meanings: this is the mark of truth.
+NAGARJUNA 18:10 Whatever arises in dependence on something, that is not just that, nor is it other than that; therefore it is neither annihilated nor permanent.
+NAGARJUNA 18:11 Not many meanings, not one meaning, not annihilation, not permanence: this is the nectar of the teaching of the Buddhas, protectors of the world.
+NAGARJUNA 18:12 When Buddhas do not arise and disciples have faded, the knowledge of pratyekabuddhas arises without association.
+NAGARJUNA 19:0 [Examination of Time]
+NAGARJUNA 19:1 If present and future depend on the past, present and future will exist in past time.
+NAGARJUNA 19:2 If present and future do not exist there, how will present and future depend on it?
+NAGARJUNA 19:3 Without depending on the past, the two are not established; therefore present and future time are not found.
+NAGARJUNA 19:4 By this same procedure the remaining two, in order, should be understood, and highest, lowest, middle, oneness, and the rest.
+NAGARJUNA 19:5 Time that does not abide is not grasped; abiding time is not found. How is time designated that is not grasped and is to be grasped?
+NAGARJUNA 19:6 If time depends on a thing, where is time apart from a thing? And no thing at all exists; where will time come from?
+NAGARJUNA 20:0 [Examination of Assemblage]
+NAGARJUNA 20:1 If fruit arises from the assemblage of cause and conditions, and fruit exists in the assemblage, how does it arise from the assemblage?
+NAGARJUNA 20:2 If fruit arises from the assemblage of cause and conditions, and fruit does not exist in the assemblage, how does it arise from the assemblage?
+NAGARJUNA 20:3 If fruit exists in the assemblage of cause and conditions, it would be grasped in the assemblage, but it is not grasped in the assemblage.
+NAGARJUNA 20:4 If fruit does not exist in the assemblage of cause and conditions, causes and conditions would be like non-causes and non-conditions.
+NAGARJUNA 20:5 If, having given a cause to the fruit, the cause ceases, the cause would have two selves: the one given and the one ceased.
+NAGARJUNA 20:6 If, without giving a cause to the fruit, the cause ceases, fruit born when the cause has ceased would be without a cause.
+NAGARJUNA 20:7 If fruit appeared together with the assemblage, producer and produced would be at the same time.
+NAGARJUNA 20:8 If fruit appeared before the assemblage, fruit apart from cause and conditions would be without a cause.
+NAGARJUNA 20:9 If fruit is in a ceased cause, there would be transfer of the cause, and rebirth of a cause already born would follow.
+NAGARJUNA 20:10 How will a cause that has ceased and vanished produce fruit that has arisen? And how will a cause that abides, enveloped by fruit, produce?
+NAGARJUNA 20:11 Or if it is not enveloped by fruit, what fruit will it produce? A cause does not produce fruit either without seeing it or having seen it.
+NAGARJUNA 20:12 A past fruit never meets a past cause, nor an unborn one, nor a born one.
+NAGARJUNA 20:13 A born fruit never meets an unborn cause, nor a past one, nor a born one.
+NAGARJUNA 20:14 An unborn fruit never meets a born cause, nor an unborn one, nor a destroyed one.
+NAGARJUNA 20:15 If there is no meeting, how does a cause produce fruit? Or if there is meeting, how does a cause produce fruit?
+NAGARJUNA 20:16 If a cause is empty of fruit, how does it produce fruit? If a cause is non-empty of fruit, how does it produce fruit?
+NAGARJUNA 20:17 Non-empty fruit will not arise; non-empty fruit will not cease; unceased and unarisen, it will be non-empty.
+NAGARJUNA 20:18 How will empty fruit arise? How will empty fruit cease? Empty too, it would follow, is unceased and unarisen.
+NAGARJUNA 20:19 Oneness of cause and fruit never applies; otherness of cause and fruit never applies either.
+NAGARJUNA 20:20 If fruit and cause were one, producer and produced would be one; if fruit and cause were separate, a cause would be like a non-cause.
+NAGARJUNA 20:21 Fruit existent by own-being, what cause will produce it? Fruit non-existent by own-being, what cause will produce it?
+NAGARJUNA 20:22 Being a cause does not apply to what does not produce; and if being a cause does not apply, whose fruit will it be?
+NAGARJUNA 20:23 This assemblage of conditions and causes does not produce itself by itself; how will it produce fruit?
+NAGARJUNA 20:24 Fruit is not made by an assemblage, nor made by a non-assemblage; if there is an assemblage of conditions, where is fruit apart from it?
+NAGARJUNA 21:0 [Examination of Becoming and Dissolution]
+NAGARJUNA 21:1 Dissolution does not exist without becoming or with becoming; becoming does not exist without dissolution or with dissolution.
+NAGARJUNA 21:2 How will dissolution exist without becoming? There is no death without birth, and dissolution is not without arising.
+NAGARJUNA 21:3 How will dissolution exist together with becoming? Birth and death are not found at the same time.
+NAGARJUNA 21:4 How will becoming exist without dissolution? Impermanence in things is never not found.
+NAGARJUNA 21:5 How will becoming exist together with dissolution? Birth and death are not found at the same time.
+NAGARJUNA 21:6 If the two are established together with each other, or without each other, they are not established; how indeed are they established?
+NAGARJUNA 21:7 There is no becoming of what is exhausted, nor becoming of what is unexhausted; there is no dissolution of what is exhausted, nor dissolution of what is unexhausted.
+NAGARJUNA 21:8 Becoming and dissolution are not found without a thing; a thing is not found without becoming and dissolution.
+NAGARJUNA 21:9 Becoming and dissolution do not apply to the empty; becoming and dissolution do not apply to the non-empty either.
+NAGARJUNA 21:10 Becoming and dissolution as one do not apply; becoming and dissolution as many do not apply either.
+NAGARJUNA 21:11 You will see becoming and dissolution; you see becoming and dissolution through delusion.
+NAGARJUNA 21:12 A thing is not born from a thing; a thing is not born from a non-thing; a non-thing is not born from a non-thing; a non-thing is not born from a thing.
+NAGARJUNA 21:13 A thing is not born from itself, nor born from another, nor from itself and another; from what is it born?
+NAGARJUNA 21:14 For one who accepts a thing, the view of permanence or annihilation follows, for that thing would be permanent or impermanent.
+NAGARJUNA 21:15 For one who accepts a thing, there is neither annihilation nor permanence; for becoming is the continuum of arising and ceasing of fruit and cause.
+NAGARJUNA 21:16 If becoming is the continuum of arising and ceasing of fruit and cause, since what has ceased does not arise again, annihilation of the cause follows.
+NAGARJUNA 21:17 Non-existence by own-being of an existent thing is not fitting; and at nirvana-time, annihilation would follow from stilling of the continuum of becoming.
+NAGARJUNA 21:18 If the last has ceased, the first becoming is not fitting; if the last has not ceased, the first becoming is not fitting either.
+NAGARJUNA 21:19 If, while the last is ceasing, the first is born, one would be ceasing and another being born.
+NAGARJUNA 21:20 Or if what is ceasing and what is being born together are not fitting, it is born among the aggregates among which it dies.
+NAGARJUNA 21:21 Thus in all three times the continuum of becoming is not fitting; what does not exist in the three times, how is it a continuum of becoming?
+NAGARJUNA 22:0 [Examination of the Tathagata]
+NAGARJUNA 22:1 The Tathagata is not the aggregates, not other than the aggregates, the aggregates are not in him, he is not in them, he does not possess aggregates: which one here is the Tathagata?
+NAGARJUNA 22:2 If the Buddha, depending on the aggregates, does not exist by own-being, how will one who does not exist by own-being exist by other-being?
+NAGARJUNA 22:3 Who depends on other-being, he is fittingly no-self; and who is no-self, how will he be the Tathagata?
+NAGARJUNA 22:4 If there is no own-being, how will there be other-being? Apart from own-being and other-being, who is that Tathagata?
+NAGARJUNA 22:5 If some Tathagata existed without depending on the aggregates, he would now depend on them, and depending on them would then exist.
+NAGARJUNA 22:6 Without depending on the aggregates, no Tathagata exists; and who does not exist without depending, how will he depend?
+NAGARJUNA 22:7 There is no clinging that is not clung to, nor any clinging at all; and there is no Tathagata without clinging in any way.
+NAGARJUNA 22:8 Who is not found as same or other when sought in five ways, how is he designated Tathagata through clinging?
+NAGARJUNA 22:9 Even this clinging is not found by own-being; and what is not found by own-being, where will it be by other-being?
+NAGARJUNA 22:10 Thus clinging is empty, and the one who clings wholly empty; how is an empty Tathagata designated by the empty?
+NAGARJUNA 22:11 'Empty' should not be said, nor 'non-empty', nor both, nor neither; it is spoken for the sake of designation.
+NAGARJUNA 22:12 Where, in the stilled one, is the fourfold 'permanent, impermanent' and so on? Where, in the stilled one, is the fourfold 'finite, infinite' and so on?
+NAGARJUNA 22:13 Who has grasped firmly 'the Tathagata exists' would imagine, imagining 'he does not exist', even of one who has entered nirvana.
+NAGARJUNA 22:14 Since this is empty by own-being, the thought 'after cessation the Buddha exists' or 'does not exist' does not apply.
+NAGARJUNA 22:15 Those who proliferate the Buddha, beyond proliferation and imperishable, all struck by proliferation, do not see the Tathagata.
+NAGARJUNA 22:16 Whatever is the own-being of the Tathagata, that is the own-being of this world; the Tathagata has no own-being, this world has no own-being.
+NAGARJUNA 23:0 [Examination of Errors]
+NAGARJUNA 23:1 Desire, hatred, and delusion are said to arise from conceptual thought; they arise in dependence on the beautiful, the ugly, and errors.
+NAGARJUNA 23:2 Those that arise in dependence on the beautiful, the ugly, and errors do not exist by own-being; therefore defilements are not real.
+NAGARJUNA 23:3 Existence and non-existence of a self are not established in any way; without it, how are existence and non-existence of defilements established?
+NAGARJUNA 23:4 These defilements belong to someone, but he is not established; apart from someone, there are no defilements belonging to no one.
+NAGARJUNA 23:5 Like the view of one's own body, defilements are not in the defiled one in five ways; like the view of one's own body, the defiled one is not in defilements in five ways.
+NAGARJUNA 23:6 The beautiful, ugly, and errors do not exist by own-being; in dependence on which beautiful, ugly, and errors are defilements?
+NAGARJUNA 23:7 Form, sound, taste, touch, smell, and dharmas, sixfold, are imagined as the basis of desire, hatred, and delusion.
+NAGARJUNA 23:8 Form, sound, taste, touch, smell, and dharmas alone are like a city of the gandharvas, like mirage and dream.
+NAGARJUNA 23:9 Where will ugly or beautiful come from in things like illusory persons and reflections?
+NAGARJUNA 23:10 Without depending on the beautiful, we do not designate the ugly; that in dependence on which the beautiful is, therefore the beautiful is not possible.
+NAGARJUNA 23:11 Without depending on the ugly, we do not designate the beautiful; that in dependence on which the ugly is, therefore the ugly is not found.
+NAGARJUNA 23:12 If the beautiful does not exist, where will desire come from? If the ugly does not exist, where will hatred come from?
+NAGARJUNA 23:13 If grasping 'permanent' in the impermanent is an error, in the empty the impermanent is not found; where is grasping an error?
+NAGARJUNA 23:14 If grasping 'permanent' in the impermanent is an error, why is grasping 'impermanent' in the empty not an error?
+NAGARJUNA 23:15 That by which one grasps, the grasping, the grasper, and what is grasped are all stilled; therefore grasping is not found.
+NAGARJUNA 23:16 If grasping does not exist, whether wrong or right, whose error will it be, whose non-error will it be?
+NAGARJUNA 23:17 Errors do not arise for one who is in error; errors do not arise for one who is not in error either.
+NAGARJUNA 23:18 Errors do not arise for one who is erring; examine yourself: for whom do errors arise?
+NAGARJUNA 23:19 How will unarisen errors come to be? If errors are unborn, where is one who has gone into error?
+NAGARJUNA 23:20 A thing is not born from itself, nor born from another, nor from itself and another; where is one who has gone into error?
+NAGARJUNA 23:21 If self, purity, permanence, and happiness exist, self, purity, permanence, and happiness are not errors.
+NAGARJUNA 23:22 If self, purity, permanence, and happiness do not exist, no-self, impurity, impermanence, and suffering are not found either.
+NAGARJUNA 23:23 Thus ignorance ceases through cessation of errors; when ignorance has ceased, formations and the rest cease.
+NAGARJUNA 23:24 If someone's defilements existed by own-being, how would they be abandoned? Who will abandon own-being?
+NAGARJUNA 23:25 If someone's defilements did not exist by own-being, how would they be abandoned? Who will abandon non-existence?
+NAGARJUNA 24:0 [Examination of the Noble Truths]
+NAGARJUNA 24:1 If all this is empty, there is no arising and no ceasing; for you, the non-existence of the four noble truths follows.
+NAGARJUNA 24:2 Full knowledge, abandoning, cultivation, and realizing, in the absence of the four noble truths, are not possible.
+NAGARJUNA 24:3 In their absence, the four fruits of the noble ones are not found; without fruit, there are no abiders in fruit, no enterers.
+NAGARJUNA 24:4 If those eight persons do not exist, there is no sangha; and from absence of the noble truths, true dharma is not found either.
+NAGARJUNA 24:5 If dharma and sangha do not exist, how will there be a Buddha? Speaking thus, you contradict even the Three Jewels.
+NAGARJUNA 24:6 You contradict emptiness, the existence of fruit, dharma and adharma, and all worldly conventions.
+NAGARJUNA 24:7 Here we say: you do not know the purpose of emptiness, emptiness, and the meaning of emptiness; therefore you are harmed in this way.
+NAGARJUNA 24:8 The Buddhas' teaching of dharma rests on two truths: worldly conventional truth and truth in the ultimate sense.
+NAGARJUNA 24:9 Those who do not know the distinction of these two truths do not know the profound truth in the Buddha's teaching.
+NAGARJUNA 24:10 Without relying on convention, the ultimate is not taught; without arriving at the ultimate, nirvana is not attained.
+NAGARJUNA 24:11 Emptiness wrongly seen destroys one of little intelligence, like a snake wrongly grasped or knowledge wrongly accomplished.
+NAGARJUNA 24:12 Therefore the Sage's mind turned back from teaching dharma, thinking this dharma hard for the dull to fathom.
+NAGARJUNA 24:13 The objection you raise against emptiness does not apply to us, for it is not possible in the empty.
+NAGARJUNA 24:14 For whom emptiness is fitting, everything is fitting; for whom the empty is not fitting, everything is not fitting.
+NAGARJUNA 24:15 You cast your own faults upon us, like one mounted on a horse who has forgotten the horse itself.
+NAGARJUNA 24:16 If you see things existing by own-being, in that case you see things without causes and conditions.
+NAGARJUNA 24:17 You contradict effect and cause, agent, instrument and action, arising and cessation, and fruit.
+NAGARJUNA 24:18 Whatever is dependent arising, that we call emptiness; that is designation in dependence, that itself is the middle path.
+NAGARJUNA 24:19 No dharma is found that has arisen without dependence; therefore no dharma is found that is non-empty.
+NAGARJUNA 24:20 If all this were non-empty, there would be no arising and no ceasing; for you, the non-existence of the four noble truths would follow.
+NAGARJUNA 24:21 How will suffering that has arisen without dependence come to be? Suffering is said to be impermanent, and that is not found in own-being.
+NAGARJUNA 24:22 What exists by own-being, what will arise again? Therefore there is no origin of suffering for one who contradicts emptiness.
+NAGARJUNA 24:23 Cessation of suffering existent by own-being is not found; by insisting on own-being, you contradict cessation.
+NAGARJUNA 24:24 If the path has own-being, cultivation of the path is not possible; or if this path is cultivated, own-being does not exist for you.
+NAGARJUNA 24:25 When suffering, origin, and cessation are not found, what path, as cessation of suffering, will lead to attainment?
+NAGARJUNA 24:26 If full knowledge is by own-being, how will there be full knowledge again? For own-being, surely, is said to abide.
+NAGARJUNA 24:27 Likewise abandoning, realizing, cultivation, and full knowledge, and the four fruits, are not fitting for you.
+NAGARJUNA 24:28 Fruit not attained by own-being, how could it be attained by one who grasps own-being?
+NAGARJUNA 24:29 Without fruit, there are no abiders in fruit, no enterers; if those eight persons do not exist, there is no sangha.
+NAGARJUNA 24:30 And from absence of the noble truths, true dharma is not found; if dharma and sangha do not exist, how will there be a Buddha?
+NAGARJUNA 24:31 For you, a Buddha would follow even without depending on awakening, and awakening even without depending on a Buddha.
+NAGARJUNA 24:32 And who by own-being is not a Buddha, even striving for awakening in bodhisattva practice, will not attain awakening for you.
+NAGARJUNA 24:33 No one will ever do dharma or adharma; what is to be done by the non-empty? Own-being is not made.
+NAGARJUNA 24:34 For you, fruit exists even without dharma and adharma; and fruit with dharma and adharma as cause does not exist for you.
+NAGARJUNA 24:35 Or if fruit with dharma and adharma as cause exists for you, how is fruit arisen from dharma and adharma non-empty for you?
+NAGARJUNA 24:36 You contradict all worldly conventions, you who contradict dependent arising and emptiness.
+NAGARJUNA 24:37 Nothing would be to be done, action would be unbegun, an agent would be one who does not act, for one who contradicts emptiness.
+NAGARJUNA 24:38 The world, apart from own-being, would be unborn, unceased, and fixed, without varied states.
+NAGARJUNA 24:39 Attainment of the unattained, ending of suffering, and abandoning of all defilements would not exist if it were non-empty.
+NAGARJUNA 24:40 Who sees dependent arising, this one sees suffering, origin, cessation, and path.
+NAGARJUNA 25:0 [Examination of Nirvana]
+NAGARJUNA 25:1 If all this is empty, there is no arising and no ceasing; by abandoning or cessation of what is nirvana sought?
+NAGARJUNA 25:2 If all this is non-empty, there is no arising and no ceasing; by abandoning or cessation of what is nirvana sought?
+NAGARJUNA 25:3 Not abandoned, not attained, not annihilated, not permanent, unceased, unarisen: this is called nirvana.
+NAGARJUNA 25:4 First, nirvana is not a thing, for it would have aging and death as its mark; for a thing exists not without aging and death.
+NAGARJUNA 25:5 And if nirvana were a thing, nirvana would be conditioned; for no unconditioned thing is found anywhere.
+NAGARJUNA 25:6 And if nirvana were a thing, how would it be without clinging? For no thing is found without clinging.
+NAGARJUNA 25:7 If a thing is not nirvana, will a non-thing be nirvana? Where a thing is not, a non-thing is not found there.
+NAGARJUNA 25:8 And if nirvana were a non-thing, how would it be without clinging? For there is no non-thing found without clinging.
+NAGARJUNA 25:9 The coming-and-going that depends on clinging or dependence, that, without dependence and without clinging, is taught as nirvana.
+NAGARJUNA 25:10 The Teacher spoke of abandoning becoming and dissolution; therefore nirvana as thing or non-thing is not fitting.
+NAGARJUNA 25:11 If nirvana were both thing and non-thing, liberation would be thing and non-thing, and that is not fitting.
+NAGARJUNA 25:12 If nirvana were both thing and non-thing, nirvana would not be without clinging, for both are with clinging.
+NAGARJUNA 25:13 How will nirvana be both thing and non-thing? For nirvana is unconditioned, and thing and non-thing are conditioned.
+NAGARJUNA 25:14 How will nirvana be both thing and non-thing? For the two do not exist in one place, like light and darkness.
+NAGARJUNA 25:15 The statement 'nirvana is neither non-thing nor thing' is established only if non-thing and thing are established.
+NAGARJUNA 25:16 If nirvana is found as neither non-thing nor thing, by what is 'neither non-thing nor thing' designated?
+NAGARJUNA 25:17 'After cessation the Blessed One exists' is not designated, nor 'does not exist', nor both, nor neither.
+NAGARJUNA 25:18 'While abiding, the Blessed One exists' is not designated, nor 'does not exist', nor both, nor neither.
+NAGARJUNA 25:19 Samsara has no distinguishing mark at all from nirvana; nirvana has no distinguishing mark at all from samsara.
+NAGARJUNA 25:20 What is the limit of nirvana, that is the limit of samsara; between the two there is not even the subtlest difference.
+NAGARJUNA 25:21 Views of finite and infinite, permanent and the rest, after cessation, depend on nirvana, posterior limit, and prior limit.
+NAGARJUNA 25:22 When all dharmas are empty, what is infinite, what finite, what both infinite and finite, what neither infinite nor finite?
+NAGARJUNA 25:23 What is the same, what other, what permanent, what impermanent, what both impermanent and permanent, or neither?
+NAGARJUNA 25:24 The stilling of all grasping, the stilling of proliferation, is blessed; no dharma at all was taught by the Buddha to anyone anywhere.
+NAGARJUNA 26:0 [Examination of the Twelve Links]
+NAGARJUNA 26:1 Veiled by ignorance, one forms formations of three kinds for rebirth; by those actions one goes to a destiny.
+NAGARJUNA 26:2 Consciousness, conditioned by formations, settles in a destiny; when consciousness has settled, name-and-form is poured forth.
+NAGARJUNA 26:3 When name-and-form is poured forth, the six sense bases arise; reaching the six sense bases, contact proceeds.
+NAGARJUNA 26:4 Depending on eye, form, and attention, and depending on name-and-form, consciousness proceeds in this way.
+NAGARJUNA 26:5 The meeting of the three — form, consciousness, and eye — is contact; from that contact, feeling proceeds.
+NAGARJUNA 26:6 Craving is conditioned by feeling, for one craves for the sake of feeling; craving, one takes up clinging of four kinds.
+NAGARJUNA 26:7 When clinging exists, becoming of the one who clings proceeds; for if he were without clinging, he would be freed and becoming would not exist.
+NAGARJUNA 26:8 The five aggregates are that becoming; from becoming, birth proceeds; aging, death, suffering, and sorrows with lamentation,
+NAGARJUNA 26:9 dejection and distress proceed from birth; thus arises this whole mass of suffering alone.
+NAGARJUNA 26:10 Therefore the unknowing one forms formations, the root of samsara; the unknowing one is the agent, not the knowing one, because he sees the truth.
+NAGARJUNA 26:11 When ignorance has ceased, formations do not arise; cessation of ignorance comes through cultivation of this knowledge.
+NAGARJUNA 26:12 By cessation of each link, each next does not proceed; thus this whole mass of suffering alone rightly ceases.
+NAGARJUNA 27:0 [Examination of Views]
+NAGARJUNA 27:1 'I existed in past time', 'I did not exist' — views of a permanent world and the rest depend on the prior limit.
+NAGARJUNA 27:2 'I shall not exist in future time', 'I shall exist as another' — views of finite and the rest depend on the posterior limit.
+NAGARJUNA 27:3 'I existed in past time' does not apply, for who was in former births, this one is not the same as he.
+NAGARJUNA 27:4 If this were the same self, clinging would differ; apart from clinging, what is your self again?
+NAGARJUNA 27:5 If, apart from clinging, there is no self, clinging itself would be the self, and for you there is no self.
+NAGARJUNA 27:6 Nor is clinging itself the self, for it ceases and arises; how indeed will clinging be the one who clings?
+NAGARJUNA 27:7 A self other than clinging is not possible either; for if other, it would be grasped without clinging, but it is not grasped.
+NAGARJUNA 27:8 Thus the self is neither other than clinging nor clinging itself; there is no self without clinging, nor is it non-existent: this is certain.
+NAGARJUNA 27:9 'I did not exist in past time' does not apply, for who was in former births, this one is not other than he.
+NAGARJUNA 27:10 If this one were other, he would exist even apart from him; he would abide just so, and an immortal would be born there.
+NAGARJUNA 27:11 Annihilation, destruction of actions, action done by another, and another experiencing it would follow, and so on.
+NAGARJUNA 27:12 Nor, not having existed, has he arisen; for a fault follows here: the self would be made, or would arise without a cause.
+NAGARJUNA 27:13 Thus the view about the past — 'I did not exist', 'I existed', both, or neither — does not apply.
+NAGARJUNA 27:14 The view about future time, 'I shall exist' or 'I shall not exist', is the same as with past time.
+NAGARJUNA 27:15 If that god is this human, it becomes permanent; and the god would be unarisen, for the permanent is not born.
+NAGARJUNA 27:16 If the human is other than the god, it becomes impermanent; if the human is other than the god, the continuum is not possible.
+NAGARJUNA 27:17 If one part were divine and one part human, it would be both impermanent and permanent, and that is not fitting.
+NAGARJUNA 27:18 If both impermanent and permanent were established, then when established, neither permanent nor impermanent would be established either.
+NAGARJUNA 27:19 If someone came from somewhere and went again somewhere, samsara would be without beginning; but it is not so.
+NAGARJUNA 27:20 If nothing permanent exists, what will be impermanent, permanent-and-impermanent, or apart from both?
+NAGARJUNA 27:21 If the world were finite, how would there be another world? Or if the world were infinite, how would there be another world?
+NAGARJUNA 27:22 Since this continuum of aggregates is like a continuum of lamp flames, neither infinitude nor finitude is fitting.
+NAGARJUNA 27:23 If the former aggregates broke up and these did not arise in dependence on them, the world would be finite.
+NAGARJUNA 27:24 If the former aggregates did not break up and these did not arise in dependence on them, the world would be infinite.
+NAGARJUNA 27:25 If one part were finite and one part infinite, the world would be both finite and infinite, and that is not fitting.
+NAGARJUNA 27:26 How will one part of the one who clings be destroyed, and one part not be destroyed? This does not apply.
+NAGARJUNA 27:27 How will one part of clinging be destroyed, and one part not be destroyed? This does not apply either.
+NAGARJUNA 27:28 If both finite and infinite were established, then when established, neither finite nor infinite would be established either.
+NAGARJUNA 27:29 Or, since all things are empty, where, for whom, which, and from what will views of permanence and the rest arise?
+NAGARJUNA 27:30 I bow to Gautama, who out of compassion taught the true dharma for the abandoning of all views.

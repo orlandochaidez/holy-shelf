@@ -1,0 +1,598 @@
+# Therigatha (Psalms of the Sisters), translated from Pali by C. A. F. Rhys Davids (Pali Text Society, 1909). Public domain (published 1909; translator died 1942).
+# Source: Celebration of Women Writers HTML edition, University of Pennsylvania (digital.library.upenn.edu/women/davids/psalms/psalms.html), cross-checked against Internet Archive psalmsofearlybud01davi.
+# Primary poems only: introduction, Dhammapala commentary prose, footnotes and the Samyutta-Nikaya appendix stripped; sister names kept as [headings]. Chapter = poem (1-73, traditional order by length); verse = stanza within poem; traditional continuous gatha number in parentheses at start of each verse.
+THERIGATHA 1:0 [Verse uttered by a certain Sister, a Bhikkhunī of Name Unknown.]
+THERIGATHA 1:1 (1) Sleep softly, little Sturdy, take thy rest At ease, wrapt in the robe thyself hast made. Stilled are the passions that would rage within, Withered as potherbs in the oven dried.
+THERIGATHA 2:0 [Verse wherewith the Exalted One frequently exhorted Muttā while a Student.]
+THERIGATHA 2:1 (2) Get free, Liberta, free e'en as the Moon From out the Dragon's jaws sails clear on high. Wipe off the debts that hinder thee, and so, With heart at liberty, break thou thy fast.
+THERIGATHA 3:0 [Puṇṇā.]
+THERIGATHA 3:1 (3) Fill up, Puṇṇā, the orb of holy life, E'en as on fifteenth day the full-orb'd moon. Fill full the perfect knowledge of the Path, And scatter all the gloom of ignorance.
+THERIGATHA 4:0 [Tissā.]
+THERIGATHA 4:1 (4) O Tissā! train thyself in the trainings three. See that the great conjuncture now at hand Pass thee not by! Unloose all other yokes, And fare thou forth purged of the deadly Drugs.
+THERIGATHA 5:0 [Another Sister Tissā.]
+THERIGATHA 5:1 (5) Tissā! lay well upon thy heart the yoke Of noblest culture. See the moment come! Let it not pass thee by! for many they Who mourn in misery that moment past.
+THERIGATHA 6:0 [Dhīrā.]
+THERIGATHA 6:1 (6) Come, O Dhīrā, reach up and touch the goal Where all distractions cease, where sense is stilled, Where dwelleth bliss; win thou Nibbana, win That sure Salvation which hath no beyond.
+THERIGATHA 7:0 [Another Sister Dhīrā.]
+THERIGATHA 7:1 (7) Dhīrā, brave Sister! who hath valiantly Thy faculties in noblest culture trained, Bear to this end thy last incarnate frame, For thou hast conquered Māra and his host.
+THERIGATHA 8:0 [Mittā.]
+THERIGATHA 8:1 (8) Mittā, thou Sister friend! who camest forth Convinced in heart, love thou in thought and deed Friends worthy of thy love. So train thyself In ways of good to win the safe, sure Peace.
+THERIGATHA 9:0 [Bhadrā.]
+THERIGATHA 9:1 (9) Bhadrā, who camest forth convinced in heart, To sure felicity, O fortunate! That heart devote. Develop all that's good, Faring to uttermost Security.
+THERIGATHA 10:0 [Upasamā.]
+THERIGATHA 10:1 (10) Upasamā! cross thou serene and calm The raging difficult Flood where death doth reign. Bear to this end thy last incarnate frame, For thou hast vanquished Māra and his host.
+THERIGATHA 11:0 [Muttā]
+THERIGATHA 11:1 (11) O free, indeed! O gloriously free Am I in freedom from three crooked things:– From quern, from mortar, from my crookback'd lord! Ay, but I'm free from rebirth and from death, And all that dragged me back is hurled away.
+THERIGATHA 12:0 [Dhammadinnā.]
+THERIGATHA 12:1 (12) In whom desire to reach the final rest Is born suffusing all the mind of her, Whose heart by lure of sense-desire no more Is held– B OUND U PSTREAM :–so shall she be called.
+THERIGATHA 13:0 [Visākhā.]
+THERIGATHA 13:1 (13) The Buddha's will be done! See that ye do His will. An ye have done it, never more Need ye repent the deed. Wash, then, in haste Your feet and sit ye down aloof; alone.
+THERIGATHA 14:0 [Sumanā.]
+THERIGATHA 14:1 (14) Hast thou not seen sorrow and ill in all The springs of life? Come thou not back to birth! Cast out the passionate desire again to Be. So shalt thou go thy ways calm and serene.
+THERIGATHA 15:0 [Uttarā.]
+THERIGATHA 15:1 (15) Well have I disciplined myself in act, In speech and eke in thought, rapt and intent. Craving with root of craving is o'ercome; Cool am I now; I know Nibbana's peace.
+THERIGATHA 16:0 [Sumanā]
+THERIGATHA 16:1 (16) Happily rest, thou venerable dame! Rest thee, wrapt in the robe thyself hast made. Stilled are the passions that have raged within. Cool art thou now, knowing Nibbana's peace.
+THERIGATHA 17:0 [Dhammā.]
+THERIGATHA 17:1 (17) Far had I wandered for my daily food; Weary with shaking limbs I reached my rest, Leaning upon my staff, when even there I fell to earth.–Lo! all the misery Besetting this poor mortal frame lay bare To inward vision. Prone the body lay; The heart of me rose up in liberty.
+THERIGATHA 18:0 [Sanghā.]
+THERIGATHA 18:1 (18) Home have I left, for I have left my world! Child have I left, and all my cherish'd herds! Lust have I left, and Ill-will, too, is gone, And Ignorance have I put far from me; Craving and root of Craving overpowered, Cool am I now, knowing Nibbana's peace.
+THERIGATHA 19:0 [Abhirūpa-Nandā.]
+THERIGATHA 19:1 (19) Behold, Nandā, the foul compound, diseased, Impure! Compel thy heart to contemplate What is not fair to view. So steel thyself And concentrate the well-composèd mind.
+THERIGATHA 19:2 (20) That ponder where no Threefold Sign is seen. Cast out the baneful bias of conceit. Hath the mind mastered vain imaginings, Then mayst thou go thy ways, calm and serene.
+THERIGATHA 20:0 [Jentī (or Jentā).]
+THERIGATHA 20:1 (21) The Seven Factors of the awakened mind – Seven ways whereby we may Nibbana win– All, all have I developed and made ripe, Even according to the Buddha's word.
+THERIGATHA 20:2 (22) For I therein have seen as with mine eyes The Bless'd, the Exalted One. Last of all lives Is this that makes up Me. The round of births Is vanquishèd–Ne'er shall I be again!
+THERIGATHA 21:0 [Sumangala's Mother.]
+THERIGATHA 21:1 (23) O woman well set free! how free am I, How throughly free from kitchen drudgery! Me stained and squalid 'mong my cooking-pots My brutal husband ranked as even less Than the sunshades he sits and weaves alway.
+THERIGATHA 21:2 (24) Purged now of all my former lust and hate, I dwell, musing at ease beneath the shade Of spreading boughs–O, but 'tis well with me!
+THERIGATHA 22:0 [Aḍḍhakāsī.]
+THERIGATHA 22:1 (25) No less my fee was than the Kāsī realm Paid in revènue–this was based on that, Value for value,–so the sheriff fixed.
+THERIGATHA 22:2 (26) But irksome now is all my loveliness; I weary of it, disillusionized. Ne'er would I more, again and yet again, Run on the round of rebirth and of death! Now real and true for me the Triple Lore. Accomplished is the bidding of the Lord.
+THERIGATHA 23:0 [Cittā.]
+THERIGATHA 23:1 (27) Though I be suffering and weak, and all My youthful spring be gone, yet have I climbed, Leaning upon my staff, the mountain crest.
+THERIGATHA 23:2 (28) Thrown from my shoulder hangs my cloak, o'erturned My little bowl. So 'gainst the rock I lean And prop this self of me, and break away The wildering gloom that long had closed me in.
+THERIGATHA 24:0 [Mettikā.]
+THERIGATHA 24:1 (29) Though I be suffering and weak, and all My youthful spring be gone, yet have I come, Leaning upon my staff, and clomb aloft The mountain peak.
+THERIGATHA 24:2 (30) My cloak thrown off, My little bowl o'erturned: so sit I here Upon the rock. And o'er my spirit sweeps The breath of Liberty! I win, I win The Triple Lore! The Buddha's will is done!
+THERIGATHA 25:0 [Mittā.]
+THERIGATHA 25:1 (31) On full-moon day and on the fifteenth day, And eke the eighth of either half the month, I kept the feast; I kept the precepts eight, The extra fasts, enamoured of the gods, And fain to dwell in homes celestial.
+THERIGATHA 25:2 (32) To-day one meal, head shaved, a yellow robe– Enough for me. I want no heaven of gods. Heart's pain, heart's pining, have I trained away.
+THERIGATHA 26:0 [Abhayā's Mother.]
+THERIGATHA 26:1 (33) 'Upward from sole of foot, O mother dear, Downward from crown of hair this body see. Is't not impure, the evil-smelling thing?'
+THERIGATHA 26:2 (34) This have I pondered. meditating still, Till every throb of lust is rooted out. Expunged is all the fever of desire. Cool am I now and calm–Nibbana's peace.
+THERIGATHA 27:0 [Abhayā.]
+THERIGATHA 27:1 (35) Brittle, O Abhayā, the body is, Whereto the worldling's happiness is bound. For me I shall lay down this mortal frame, Mindful and self-possessed in all I do.
+THERIGATHA 27:2 (36) For all my heart was in the work whereby I struggled free from all that breedeth Ill. Craving have I destroyed, and brought to pass That which the Buddhas have revealed to men.
+THERIGATHA 28:0 [Sāmā.]
+THERIGATHA 28:1 (37) Four times, nay, five, I sallied from my cell, And roamed afield to find the peace of mind I sought in vain, and governance of thoughts I could not bring into captivity.
+THERIGATHA 28:2 (38) To me, even to me, on that eighth day It came: all craving ousted from my heart. 'Mid many sore afflictions, I had wrought With passionate endeavour, and had won! Craving was dead, and the Lord's will was done.
+THERIGATHA 29:0 [Another Sāmā.]
+THERIGATHA 29:1 (39) Full five-and-twenty years since I came forth! But in my troubled heart in no way yet Could I discern the calm of victory.
+THERIGATHA 29:2 (40) The peace of mind, the governance of thoughts Long sought, I found not; and with anguish thrilled I dwelt in memory on the Conqueror's word.
+THERIGATHA 29:3 (41) To free my path from all that breedeth Ill I strove with passionate ardour, and I won! Craving is dead, and the Lord's will is done. To-day is now the seventh day since first Was withered up within that ancient Thirst.
+THERIGATHA 30:0 [Uttamā.]
+THERIGATHA 30:1 (42) Four times, nay, five, I sallied from my cell, And roamed afield to find the peace of mind Long vainly sought, and governance of thoughts I could not bring into captivity.
+THERIGATHA 30:2 (43) To me she came, that noble Bhikkhunī, Who was my foster-mother in the faith– She taught to me the Norm, wherein I learnt The nature of this transitory self.
+THERIGATHA 30:3 (44) And well I minded all, e'en as she taught. For seven days I sat in Jhāna-joy And ease, cross-legged; on the eighth day at last I stretched my limbs, and went my way serene, For I had burst asunder the surrounding gloom.
+THERIGATHA 31:0 [Another Uttamā.]
+THERIGATHA 31:1 (45) The Seven Factors of the Awakened mind– Seven Ways whereby we may Nibbana win– All, all have I developed and made ripe, Even according to the Buddha's word.
+THERIGATHA 31:2 (46) Fulfilled is heart's desire: I win the Void, I win the Signless! Buddha's daughter I, Born of his mouth, his blessed word, I stand, Transported with Nibbana's bliss alway.
+THERIGATHA 31:3 (47) And all the sense-desires that fetter gods, That hinder men, are wholly riven off. Abolished is the infinite round of births. Becoming cometh ne'er again for me.
+THERIGATHA 32:0 [Dantikā.]
+THERIGATHA 32:1 (48) Coming from noonday-rest on Vulture's Peak, I saw an elephant, his bathe performed, Forth from the river issue. And a man,
+THERIGATHA 32:2 (49) Taking his goad, bade the great creature stretch His foot: 'Give me thy foot!' The elephant Obeyed, and to his neck the driver sprang.
+THERIGATHA 32:3 (50) I saw the untamed tamed, I saw him bent To master's will; and marking inwardly, I passed into the forest depths and there I' faith I trained and ordered all my heart.
+THERIGATHA 33:0 [Ubbirī.]
+THERIGATHA 33:1 (51) O Ubbirī, who wailest in the wood, Crying 'O Jīvā! O my daughter dear!' Come to thyself! Lo, in this burying-ground Are burnt full many a thousand daughters dear, And all of them were named like unto her. Now which of all those Jīvās dost thou mourn?
+THERIGATHA 33:2 (52) Lo! from my heart the hidden shaft is gone! The shaft that nestled there hath he removed. And that consuming grief for my dead child Which poisoned all the life of me is dead.
+THERIGATHA 33:3 (53) To-day my heart is healed, my yearning stayed, And all within is purity and peace. Lo! I for refuge to the Buddha go– The only wise–the Order and the Norm.
+THERIGATHA 34:0 [Sukkā.]
+THERIGATHA 34:1 (54) What would ye men of Rājagaha have? What have ye done? that mute and idle here Ye lie about, as if bemused with wine, Nor wait upon Sukkā, while she reveals The precious gospel by the Buddha taught.
+THERIGATHA 34:2 (55) The wise in heart, methinks, were fain to quaff That life's elixir, once won never lost, That welleth ever up in her sweet words, E'en as the wayfarer welcomes the rain.
+THERIGATHA 34:3 (56) O Child of light! by light of truth set free From cravings dire, firm, self-possessed, serene, Bear to this end thy last incarnate frame, For thou hast conquered Mara and his host.
+THERIGATHA 35:0 [Selā.]
+THERIGATHA 35:1 (57) Ne'er shalt thou find escape while in the world! What profiteth thee then thy loneliness? Take the good things of life while yet thou mayst. Repentance else too late awaiteth thee.
+THERIGATHA 35:2 (58) Like spears and javelins are the joys of sense That pierce and rend the mortal frames of us. These that thou callest 'the good things of life'– Good of that ilk to me is nothing worth.
+THERIGATHA 35:3 (59) On every hand the love of pleasure yields, And the thick gloom of ignorance is rent In twain. Know this, O Evil One, avaunt! Here, O Destroyer, shalt thou not prevail.
+THERIGATHA 36:0 [Somā.]
+THERIGATHA 36:1 (60) That vantage-ground the sages may attain is hard To reach. With her two-finger consciousness That is no woman competent to gain!
+THERIGATHA 36:2 (61) How should the woman's nature hinder us? Whose hearts are firmly set, who ever move With growing knowledge onward in the Path? What can that signify to one in whom Insight doth truly comprehend the Norm?
+THERIGATHA 36:3 (62) On every hand the love of pleasure yields, And the thick gloom of ignorance is rent In twain. Know this, O Evil One, avaunt! Here, O Destroyer! shalt thou not prevail.
+THERIGATHA 37:0 [Bhaddā of the Kapilas.]
+THERIGATHA 37:1 (63) Son of the Buddha and his heir is he, Great Kassapa, master of self, serene! The vision of far, bygone days is his, Ay, heaven and hell no secrets hold for him.
+THERIGATHA 37:2 (64) Death too of rebirth hath he won, and eke A seer is he of mystic lore profound. By these three arms of learning doth he stand Thrice-wise, 'mong gods and men elect, sublime.
+THERIGATHA 37:3 (65) She too, Bhaddā the Kapilan–thrice-wise And victor over death and birth is she– Bears to this end her last incarnate frame, For she hath conquered Mara and his host.
+THERIGATHA 37:4 (66) We both have seen, both he and I, the woe And pity of the world, and have gone forth. We both are Arahants with selves well tamed. Cool are we both, ours is Nibbana now!
+THERIGATHA 38:0 [An Anonymous Sister.]
+THERIGATHA 38:1 (67) For five-and-twenty years since I came forth, Not for one moment could my heart attain The blessedness of calm serenity.
+THERIGATHA 38:2 (68) No peace of mind I found. My every thought Was soaked in the fell drug of sense-desire. With outstretched arms and shedding futile tears I gat me, wretched woman, to my cell.
+THERIGATHA 38:3 (69) Then She to this poor Bhikkhunī drew near, Who was my foster-mother in the faith. She taught to me the Norm, wherein I learnt The factors, organs, bases of this self, Impermanent compound. Hearing her words,
+THERIGATHA 38:4 (70) Beside her I sat down to meditate. And now I know the days of the long past, And clearly shines the Eye Celestial,
+THERIGATHA 38:5 (71) I know the thoughts of other minds, and hear With sublimated sense the sound of things Ineffable. The mystic potencies I exercise; and all the deadly Drugs That poisoned every thought are purged away. A living truth for me this Sixfold Lore, And the commandment of the Lord is done.
+THERIGATHA 39:0 [Vimalā. (Formerly a Courtesan.)]
+THERIGATHA 39:1 (72) How was I once puff'd up, incens'd with the bloom of my beauty, Vain of my perfect form, my fame and success 'midst the people, Fill'd with the pride of my youth, unknowing the Truth and unheeding!
+THERIGATHA 39:2 (73) Lo! I made my body, bravely arrayed, deftly painted, Speak for me to the lads, whilst I at the door of the harlot Stood, like a crafty hunter, weaving his snares, ever watchful.
+THERIGATHA 39:3 (74) Yea, I bared without shame my body and wealth of adorning; Manifold wiles I wrought, devouring the virtue of many.
+THERIGATHA 39:4 (75) To-day with shaven head, wrapt in my robe, I go forth on my daily round for food; And 'neath the spreading boughs of forest tree I sit, and Second-Jhana's rapture win, Where reas'nings cease, and joy and ease remain.
+THERIGATHA 39:5 (76) Now all the evil bonds that fetter gods And men are wholly rent and cut away. Purg'd are the Āsavas that drugg'd my heart, Calm and content I know Nibbana's Peace.
+THERIGATHA 40:0 [Sīhā.]
+THERIGATHA 40:1 (77) Distracted, harassed by desires of sense, Unmindful of the 'what' and 'why' of things, Stung and inflated by the memories Of former days, o'er which I lacked control–
+THERIGATHA 40:2 (78) Corrupting canker spreading o'er my heart– I followed heedless dreams of happiness, And got no even tenour to my mind, All given o'er to dalliance with sense.
+THERIGATHA 40:3 (79) So did I fare for seven weary years, In lean and sallow mis'ry of unrest. I, wretched, found no ease by day or night,
+THERIGATHA 40:4 (80) So took a rope and plunged into the wood: 'Better for me a friendly gallows-tree! I'll live again the low life of the world.'
+THERIGATHA 40:5 (81) Strong was the noose I made; and on a bough I bound the rope and flung it round my neck, When see! . . . my heart was set at liberty!
+THERIGATHA 41:0 [Sundarī-Nandā.]
+THERIGATHA 41:1 (82) Behold, Nandā, the foul compound, diseased, Impure! Compel thy heart to contemplate What is not fair to view. So steel thyself And concentrate the well-composèd mind.
+THERIGATHA 41:2 (83) As with this body, so with thine; as with Thy beauty, so with this–thus shall it be With this malodorous, offensive shape, Wherein the foolish only take delight.
+THERIGATHA 41:3 (84) So look thou on it day and night with mind Unfalteringly steadfast, till alone, By thine own wit, delivered from the thrall Of beauty, thou dost gain vision serene.
+THERIGATHA 41:4 (85) I, even I, have seen, inside and out, This body as in truth it really is, Who sought to know the 'what' and 'why' of it, With zeal unfaltering and ardour fired.
+THERIGATHA 41:5 (86) Now for the body care I never more, And all my consciousness is passion-free. Keen with unfettered zeal, detached, Calm and serene I taste Nibbana's peace.
+THERIGATHA 42:0 [Nanduttarā.]
+THERIGATHA 42:1 (87) Fire and the moon, the sun and eke the gods I once was wont to worship and adore, Foregathering on the river-banks to go Down in the waters for the bathing rites.
+THERIGATHA 42:2 (88) Ay, manifold observances I laid Upon me, for I shaved one-half my head, Nor laid me down to rest save on the earth, Nor ever broke my fast at close of day.
+THERIGATHA 42:3 (89) I sought delight in decking out myself With gems and ornaments and tricks of art. By baths, unguents, massage, I ministered Unto this body, spurred by lusts of sense.
+THERIGATHA 42:4 (90) Then found I faith, and forth from home I went into the homeless life, for I Had seen the body as it really is, And nevermore could lusts of sense return.
+THERIGATHA 42:5 (91) All the long line of lives was snapt in twain, Ay, every wish and yearning for it gone. All that had tied me hand and foot was loosed, Peace had I won, peace thronèd in my heart.
+THERIGATHA 43:0 [Mittakālī.]
+THERIGATHA 43:1 (92) Leaving my home through call of faith, I sought The homeless life, and dwelt with eye intent On offerings from the faithful and the praise Of this one and the gratitude of that.
+THERIGATHA 43:2 (93) The path of insight I neglected, turned From highest good to follow baser ends. I lay enthralled to worldly vice, and naught To win the goal of my high calling wrought.
+THERIGATHA 43:3 (94) But anguish crept upon me, even me, Whenas I pondered in my little cell: Ah me! how have I come into this evil road! Into the power of Craving have I strayed!
+THERIGATHA 43:4 (95) Brief is the span of life yet left to me; Old age, disease, hang imminent to crush. Now, ere this body perish and dissolve, Swift let me be; no time have I for sloth.
+THERIGATHA 43:5 (96) And contemplating, as they really are, The Aggregates of life that come and go, I rose and stood with mind emancipate! For me the Buddha's word had come to pass.
+THERIGATHA 44:0 [Sakulā.]
+THERIGATHA 44:1 (97) While yet I dwelt as matron in the house, I heard a Brother setting forth the Norm. I SAW that Norm, the Pure, the Passionless, Track to Nibbana, past decease and birth.
+THERIGATHA 44:2 (98) Thereat I left my daughter, left my son, I left my treasures and my stores of grain; I called for robes and razors, cut my hair, And gat me forth into the homeless life.
+THERIGATHA 44:3 (99) And first as novice, virtuous and keen To cultivate the upward mounting Way, I cast out lust and with it all ill-will, And therewith, one by one, the deadly Drugs.
+THERIGATHA 44:4 (100) Then to the Bhikkhunī of ripening power Rose in a vision mem'ries of the past. Limpid and clear the mystic vistas grew, Expanding by persistent exercise.
+THERIGATHA 44:5 (101) Act, speech and thought I saw as not myself, Children of cause, fleeting, impermanent. And now, with every poisonous Drug cast out, Cool and serene I see Nibbana's peace.
+THERIGATHA 45:0 [Soṇā.]
+THERIGATHA 45:1 (102) Ten sons and daughters did I bear within This heap of visible decay. Then weak And old I drew near to a Bhhikkunī.
+THERIGATHA 45:2 (103) She taught to me the Norm, wherein I learnt The factors, organs, bases of this self, Impermanent compound. Hearing her words, And cutting off my hair, I left the world.
+THERIGATHA 45:3 (104) Then as I grappled with the threefold course, Clear shone for me the Eye Celestial. I know the 'how' and 'when' I came to birth Down the long past, and where it was I lived.
+THERIGATHA 45:4 (105) I cultivate the Signless, and my mind In uttermost composure concentrate. Mine is the ecstasy of freedom won As Path merges in Fruit, and Fruit in Path. Holding to nought, I in Nibbana live.
+THERIGATHA 45:5 (106) This five-grouped being have I understood. Cut from its root, all onward growth is stayed. I too am stayed, victor on basis sure, Immovable. Rebirth comes never more.
+THERIGATHA 46:0 [Bhaddā Kuṇḍalakesā, the ex-Jain.]
+THERIGATHA 46:1 (107) Hairless, dirt-laden and half-clad –so fared I formerly, deeming that harmless things Held harm, nor was I 'ware of harm In many things wherein, in sooth, harm lay.
+THERIGATHA 46:2 (108) Then forth I went from siesta in the shade Up to the Vulture's Peak, and there I saw The Buddha, the Immaculate, begirt And followed by the Bhikkhu-company.
+THERIGATHA 46:3 (109) Low on my knees I worshipped, with both hands Adoring. 'Come, Bhaddā!' the Master said! Thereby to me was ordination given.
+THERIGATHA 46:4 (110) Lo! fifty years have I a pilgrim been, In Anga, Magadha and in Vajjī, In Kāsī and the land of Kosala, Nought owing, living on the people's alms.
+THERIGATHA 46:5 (111) And great the merit by that layman gained, Sagacious man, who gave Bhaddā a robe– Bhaddā who now (captive once more to gear) Is wholly free from bondage of the mind.
+THERIGATHA 47:0 [Paṭācārā.]
+THERIGATHA 47:1 (112) With ploughshares ploughing up the fields, with seed Sown in the breast of earth, men win their crops, Enjoy their gains and nourish wife and child.
+THERIGATHA 47:2 (113) Why cannot I, whose life is pure, who seek To do the Master's will, no sluggard am, Nor puffèd up, win to Nibbana's bliss?
+THERIGATHA 47:3 (114) One day, bathing my feet, I sit and watch The water as it trickles down the slope. Thereby I set my heart in steadfastness, As one doth train a horse of noble breed.
+THERIGATHA 47:4 (115) Then going to my cell, I take my lamp, And seated on my couch I watch the flame.
+THERIGATHA 47:5 (116) Grasping the pin, I pull the wick right down Into the oil. . . . Lo! the Nibbana of the little lamp! Emancipation dawns! My heart is free!
+THERIGATHA 48:0 [Thirty Sisters under Paṭācārā declare their A ÑÑĀ .]
+THERIGATHA 48:1 (117) Men in their prime with pestle and with quern Are busied pounding rice and grinding corn. Men in their prime gather and heap up wealth, To have and nourish wife and children dear.
+THERIGATHA 48:2 (118) But ye, my sisters, see ye carry out The Buddha's will, which bringeth no remorse. Swiftly bathe ye your feet, then sit ye down Apart; your souls surrender utterly To spiritual calm–so do his will.
+THERIGATHA 48:3 (119) The will of her who spake–Paṭācārā– The thirty Sisters heard and swift obeyed. Bathing their feet, they sat them down apart, And gave their souls to spiritual calm, Fulfilling thus the bidding of the Lord.
+THERIGATHA 48:4 (120) While passed the first watch of the night, there rose Long memories of the bygone line of lives; While passed the second watch, the Heavenly Eye, Purview celestial, they clarified; While passed the last watch of the night, they burst And rent aside the gloom of ignorance.
+THERIGATHA 48:5 (121) Then rising to their feet they hailed her blest: 'Fulfillèd is thy will! and thee we take, And like to Sakka o'er the thrice ten gods, Chieftain unconquered in celestial wars, We place thee as our Chief, and so shall live. The threefold Wisdom have we gotten now. From deadly drugs our souls are purified.'
+THERIGATHA 49:0 [Candā.]
+THERIGATHA 49:1 (122) Fallen on evil days was I of yore. No husband had I, nor no child, no friends Or kin–whence could I food or raiment find?
+THERIGATHA 49:2 (123) As beggars go, I took my bowl and staff, And sought me alms, begging from house to house, Sunburnt, frost-bitten, seven weary years.
+THERIGATHA 49:3 (124) Then came I where a woman Mendicant Shared with me food, and drink, and welcomed me, And said: 'Come forth into our homeless life!'
+THERIGATHA 49:4 (125) In gracious pity did she let me come– P AṬĀCĀRĀ –and heard me take the vows. And thenceforth words of wisdom and of power She spake, and set before my face The way of going to the Crown of Life.
+THERIGATHA 49:5 (126) I heard her and I marked, and did her will. O wise and clear Our Lady's homily! The Threefold Wisdom have I gotten now. From deadly drugs my heart is purified.
+THERIGATHA 50:0 [Paṭācārā's Five Hundred.]
+THERIGATHA 50:1 (127) The way by which men come we cannot know; Nor can we see the path by which they go. Why mournest then for him who came to thee, Lamenting through thy tears: 'My son! my son!'
+THERIGATHA 50:2 (128) Seeing thou knowest not the way he came, Nor yet the manner of his leaving thee? Weep not, for such is here the life of man.
+THERIGATHA 50:3 (129) Unask'd he came, unbidden went he hence. Lo! ask thyself again whence came thy son To bide on earth this little breathing space?
+THERIGATHA 50:4 (130) By one way come and by another gone, As man to die, and pass to other births– So hither and so hence–why would ye weep?
+THERIGATHA 50:5 (131) Lo! from my heart the hidden shaft is gone, The shaft that nestled there she hath removed, And that consuming grief for my dead child Which poisoned all the life of me is dead.
+THERIGATHA 50:6 (132) To-day my heart is healed, my yearning stayed, Perfected the deliverance wrought in me. Lo! I for refuge to the Buddha go– The only wise–the Order and the Norm.
+THERIGATHA 51:0 [Vāsiṭṭhī.]
+THERIGATHA 51:1 (133) Now here, now there, lightheaded, crazed with grief, Mourning my child, I wandered up and down, Naked, unheeding, streaming hair unkempt,
+THERIGATHA 51:2 (134) Lodging in scourings of the streets, and where The dead lay still, and by the chariot-roads– So three years long I fared, starving, athirst.
+THERIGATHA 51:3 (135) And then at last I saw Him, as He went Within that blessed city Mithilā: Great Tamer of untamèd hearts, yea, Him, The Very Buddha, Banisher of fear.
+THERIGATHA 51:4 (136) Came back my heart to me, my errant mind; Forthwith to Him I went low worshipping, And there, e'en at His feet I heard the Norm. For of His great compassion on us all, 'Twas He who taught me, even G OTAMA .
+THERIGATHA 51:5 (137) I heeded all He said and left the world And all its cares behind, and gave myself To follow where He taught, and realize Life in the Path to great good fortune bound.
+THERIGATHA 51:6 (138) Now all my sorrows are hewn down, cast out, Uprooted, brought to utter end, In that I now can grasp and understand The base on which my miseries were built.
+THERIGATHA 52:0 [Khemā.]
+THERIGATHA 52:1 (139) Thou art fair, and life is young, beauteous Khemā! I am young, even I, too–Come, O fairest lady! While in our ear fivefold harmonies murmur melodious, Seek we our pleasure.'
+THERIGATHA 52:2 (140) 'Through this body vile, foul seat of disease and corruption, Loathing I feel, and oppression. Cravings of lust are uprooted.
+THERIGATHA 52:3 (141) Lusts of the body and sense-mind cut like daggers and javelins. Speak not to me of delighting in aught of sensuous pleasure! Verily all such vanities now no more may delight me.
+THERIGATHA 52:4 (142) Slain on all sides is the love of the world, the flesh, and the devil. Rent asunder the gloom of ignorance once that beset me. Know this, O Evil One! Destroyer, know thyself worsted!
+THERIGATHA 52:5 (143) Lo! ye who blindly worship constellations of heaven, Ye who fostering fire in cool grove, wait upon Agni, Ignorant are ye all, ye foolish and young, of the Real, Deeming ye thus might find purification from evil.
+THERIGATHA 52:6 (144) Lo! as for me I worship th' Enlightened, the Uttermost Human, Utterly free from all sorrow, doer of Buddha's commandments.'
+THERIGATHA 53:0 [Sujātā.]
+THERIGATHA 53:1 (145) Adorned in finery, in raiment fair, In garlands wreathed, powdered with sandalwood, Bedecked with all my jewelry, begirt
+THERIGATHA 53:2 (146) With troop of handmaidens, and well-supplied With food solid and soft, and drink enow, From home I drove me to the fair pleasaunce.
+THERIGATHA 53:3 (147) There did we sport and make a merry time, Then gat us once more on the homeward way. So entered we the grove called Añjana, Hard by Sāketa, where amidst the trees Stands the Vihāra [of the holy men].
+THERIGATHA 53:4 (148) Him saw I sitting there, Light of the World, And went into his presence worshipping. And of his great compassion for us all, He taught to me the Norm–the One who Sees!
+THERIGATHA 53:5 (149) Forthwith I, too, could pierce and penetrate, Hearing the truth taught by the mighty Seer, For there, e'en as I sat, my spirit touched The Norm Immaculate, th' Ambrosial Path.
+THERIGATHA 53:6 (150) Then first it was I left the life of home, When the blest Gospel I had come to know, And now the Threefold Wisdom have I won. O wise and sure the bidding of the Lord!
+THERIGATHA 54:0 [Anopamā.]
+THERIGATHA 54:1 (151) Daughter of Treas'rer Majjha's famous house, Rich, beautiful and prosperous, I was born To vast possessions and to lofty rank.
+THERIGATHA 54:2 (152) Nor lacked I suitors–many came and wooed; The sons of Kings and merchant princes came With costly gifts, all eager for my hand. And messengers were sent from many a land With promise to my father: 'Give to me
+THERIGATHA 54:3 (153) Anopamā, and look! whate'er she weighs, Anopamā thy daughter, I will give Eightfold that weight in gold and gems of price.'
+THERIGATHA 54:4 (154) But I had seen th' Enlightened, Chief o' the World, The One Supreme. In lowliness I sat And worshipped at his feet. He, Gotama,
+THERIGATHA 54:5 (155) Out of his pity taught to me the Norm. And seated even there I touched in heart The Anāgāmi-Fruit, Third of the Paths, And knew this world should see me ne'er return.
+THERIGATHA 54:6 (156) Then cutting off the glory of my hair, I entered on the homeless ways of life. 'Tis now the seventh night since first all sense Of craving drièd up within my heart.
+THERIGATHA 55:0 [Mahā-Pajāpatī the Gotamid.]
+THERIGATHA 55:1 (157) Buddha the Wake, the Hero, hail! all hail! Supreme o'er every being that hath life, Who from all ill and sorrow hast released Me and so many, many stricken folk.
+THERIGATHA 55:2 (158) Now have I understood how Ill doth come. Craving, the Cause, in me is drièd up. Have I not trod, have I not touched the End Of Ill–the Ariyan, the Eightfold Path?
+THERIGATHA 55:3 (159) Oh! but 'tis long I've wandered down all time. Living as mother, father, brother, son, And as grandparent in the ages past– Not knowing how and what things really are, And never finding what I needed sore.
+THERIGATHA 55:4 (160) But now mine eyes have seen th' Exalted One; And now I know this living frame's the last, And shattered is th' unending round of births. No more Pajāpatī shall come to be!
+THERIGATHA 55:5 (161) Behold the company who learn of him– In happy concord of fraternity, Of strenuous energy and resolute, From strength to strength advancing toward the Goal– The noblest homage this to Buddhas paid.
+THERIGATHA 55:6 (162) Oh! surely for the good of countless lives Did sister Māyā bring forth Gotama, Dispeller of the burden of our ill, Who lay o'erweighted with disease and death!
+THERIGATHA 56:0 [Guttā.]
+THERIGATHA 56:1 (163) Bethink thee, Guttā, of that high reward For which thou wast content to lose thy world, Renouncing hope of children, lure of wealth. To that direct and consecrate the mind, Nor give thyself to sway of truant thoughts.
+THERIGATHA 56:2 (164) Deceivers ever are the thoughts of men, Fain for the haunts where Māra finds his prey; And running ever on from birth to birth, To the dread circle bound–a witless world.
+THERIGATHA 56:3 (165) But thou, O Sister, bound to other goals, Thine is't to break those Fetters five: the lust Of sense, ill-will, delusion of the Self, The taint of rites and ritual, and doubt,
+THERIGATHA 56:4 (166) That drag thee backward to the hither shore. 'Tis not for thee to come again to this!
+THERIGATHA 56:5 (167) Get thee away from life-lust, from conceit, From ignorance, and from distraction's craze; Sunder the bonds; so only shalt thou come To utter end of Ill. Throw off the Chain
+THERIGATHA 56:6 (168) Of birth and death–thou knowest what they mean. So, free from craving, in this life on earth, Thou shalt go on thy way calm and serene.
+THERIGATHA 57:0 [Vijayā.]
+THERIGATHA 57:1 (169) Four times, nay five, I sallied from my cell, And roamed afield to find the peace of mind I lacked, and governance of thoughts I could not bring into captivity.
+THERIGATHA 57:2 (170) Then to a Bhikkhunī I came and asked Full many a question of my doubts. To me she taught the Norm: the elements,
+THERIGATHA 57:3 (171) Organ and object in the life of sense, [And then the factors of the Nobler life :] The Ariyan Truths, the Faculties, the Powers, The Seven Features of Awakening, The Eightfold Way, leading to utmost good.
+THERIGATHA 57:4 (172) I heard her words, her bidding I obeyed. While passed the first watch of the night there rose Long memories of the bygone line of lives.
+THERIGATHA 57:5 (173) While passed the second watch, the Heavenly Eye, Purview celestial, I clarified. While passed the last watch of the night, I burst And rent aside the gloom of ignorance.
+THERIGATHA 57:6 (174) Then, letting joy and blissful ease of mind Suffuse my body, seven days I sat, Ere stretching out cramped limbs I rose again. Was it not rent indeed, that muffling mist?
+THERIGATHA 58:0 [Uttarā.]
+THERIGATHA 58:1 (175) 'Men in their prime, with pestle and with quern Are busied pounding rice and grinding corn. Men in their prime gather and heap up wealth, To have and nourish wife and children dear.
+THERIGATHA 58:2 (176) Yours is the task to spend yourselves upon The Buddha's will which bringeth no remorse. Swiftly bathe ye your feet, then sit ye down
+THERIGATHA 58:3 (177) Apart. Planting your minds in Steadfastness, With concentrated effort well composed, Ponder how what ye do, and say, and think, Proceeds not from a Self, is not your Self.'
+THERIGATHA 58:4 (178) The will of her who spake–Paṭācārā– I heard and marked and forthwith carried out. Bathing my feet, I sat me down apart.
+THERIGATHA 58:5 (179) While passed the first watch of the night there rose Long memories of the bygone line of lives. While passed the second watch, the Heavenly Eye, Purview celestial, I clarified.
+THERIGATHA 58:6 (180) While passed the third watch of the night, I burst And rent aside the gloom of ignorance. Now rich in Threefold Wisdom I arose: 'O Lady! verily thy will is done.
+THERIGATHA 58:7 (181) And like to Sakka o'er the thrice ten gods, Chieftain unconquered in celestial wars, I place thee as my chief, and so shall live. The Threefold Wisdom have I gotten now. From deadly drugs my soul is purified.'
+THERIGATHA 59:0 [Cālā.]
+THERIGATHA 59:1 (182) Lo here! a Sister who the fivefold sense Of higher life hath trained and, self-possessed, Herself well held in hand, hath made her way Where lies the Holy Path, where dwells the Bliss Of mastery over action, speech and thought.
+THERIGATHA 59:2 (183) Why now and whereto art thou seen thus garbed And shaven like a nun, yet dost not join Ascetics of some sect, and share their rites? What, futile and infatuate, is thy quest?
+THERIGATHA 59:3 (184) 'Tis they that are without, caught in the net Of the vain shibboleths on which they lean– 'Tis they that have no knowledge of the Truth, 'Tis they that lack all competence therein.
+THERIGATHA 59:4 (185) Lo! in the princely Sākiya clan is born A Buddha, peerless 'mong the sons of men: 'Tis he hath shown the saving Truth to me Which vain opinions doth overpass.
+THERIGATHA 59:5 (186) Even the What and Why of I LL , and how Ill comes, and how Ill may be overpassed, E'en by the Ariyan, the Eightfold Path, That leadeth to th' abating of all Ill.
+THERIGATHA 59:6 (187) And I who heard his blessed words abide Fain only and alway to do his will. The Threefold Wisdom have I gotten now, And done the bidding of the Buddha blest.
+THERIGATHA 59:7 (188) On every hand the love of sense is slain. And the thick gloom of ignorance is rent In twain. Know this, thou Evil One, avaunt! Here, O Destroyer! shalt thou not prevail.
+THERIGATHA 60:0 [Upacālā.]
+THERIGATHA 60:1 (189) Lo! here a Sister who the fivefold sense Of higher life hath trained, with memory And power of inward vision perfected, And thus hath made her way into the Path Of Holiness, by noble spirits trod.
+THERIGATHA 60:2 (190) Why lovest thou not birth? since, being born, Thou canst enjoy what life of sense doth bring. Enjoy the sport of sense and take thy fill, Lest thou too late with bitter pangs regret.
+THERIGATHA 60:3 (191) Upacālā. To one that's born death cometh soon or late, And many perils at the hands of men: Scathe, torture, loss of limb, of liberty, Nay, life. So Ill-ward bound is the born child.
+THERIGATHA 60:4 (192) Lo! in the princely Sākiya clan is born He who is Wholly Wake, Invincible. 'Tis he hath shown the saving Truth to me By which the round of birth is overpassed,
+THERIGATHA 60:5 (193) Even the What and Why of I LL , and how Ill comes, and how Ill may be overpassed, E'en by the Ariyan, the Eightfold Path, That leadeth to th' abating of all Ill.
+THERIGATHA 60:6 (194) And I who heard his blessed words, abide Fain only and alway to do his will. The Threefold Wisdom have I gotten now, And done the bidding of the Buddha blest.
+THERIGATHA 60:7 (195) On every hand the love of sense is slain. And the thick gloom of ignorance is rent In twain. Know this, thou Evil One, avaunt! Here, O Destroyer! may'st thou not prevail.
+THERIGATHA 61:0 [Sīsupacālā]
+THERIGATHA 61:1 (196) Lo! here a Sister, in the Precepts sure, Well-guarded in the sixfold way of sense, Who hath attainèd to that Holy Path, That ever-welling elixir of life.
+THERIGATHA 61:2 (197) Māra. Now think upon the Three-and-Thirty Gods, And on the gods who rule in realm of Shades, On those who reign in heaven of Bliss, and on Those higher deities who live where life Yet flows by way of sense and of desire: Think and thither aspire with longing heart, Where in past ages thou hast lived before.
+THERIGATHA 61:3 (198) Ay, think upon the Three-and-Thirty gods, And on the gods who rule in realm of Shades; On those who reign in heaven of Bliss, and on Those higher deities who live where life Yet flows by way of sense and of desire.
+THERIGATHA 61:4 (199) Consider how time after time they go From birth to death, and death to birth again, Becoming this and then becoming that, Ever beset by the recurring doom Of hapless individuality, Whence comes no merciful enfranchisement.
+THERIGATHA 61:5 (200) On fire is all the world, is all in flames! Ablaze is all the world, the heav'ns do quake!
+THERIGATHA 61:6 (201) But that which quaketh not, that ever sure, That priceless thing, unheeded by the world, Even the Norm– that hath the Buddha taught To me, therein my mind delighted dwells.
+THERIGATHA 61:7 (202) And I who heard his blessed word abide Fain only and alway to do his will. The Threefold Wisdom have I gotten now, And done the bidding of the Buddha blest.
+THERIGATHA 61:8 (203) On every hand the love of sense is slain And the thick gloom of ignorance is rent In twain. Know this, O Evil One, avaunt! Here, O Destroyer, shalt thou not prevail!
+THERIGATHA 62:0 [Vaḍḍha's Mother]
+THERIGATHA 62:1 (204) O nevermore, my Vaḍḍha, do thou stray Into the jungle of this world's desires. Child of my heart! come thou not back and forth To share, reborn, in all the ills of life.
+THERIGATHA 62:2 (205) True happiness, O Vaḍḍha mine, is theirs Who, wise and freed from longing and from doubt, Cool and serene, have tamed the craving will, And dwell immune from all the deadly drugs.
+THERIGATHA 62:3 (206) The Way that Sages such as these have trod– Leading to that pure vision how they may Make a sure end of Ill–do thou, dear lad, Study and cause to grow to thine own weal.
+THERIGATHA 62:4 (207) Now in good hope and faith thou speakest thus, O little mother! well I trow, for thee. Dear mother mine, no jungle bars the way.
+THERIGATHA 62:5 (208) Ah, no! my Vaḍḍha, whatsoe'er I do, Or say, or think, in things or great or small, Not e'en the smallest growth of jungly vice Yet standeth in the onward way for me.
+THERIGATHA 62:6 (209) For all the deadly poison-plants are killed In me who meditate with strenuous zeal. The Threefold Wisdom have I gotten now, And all the Buddha's word have I fulfilled.
+THERIGATHA 62:7 (210) O splendid was the spur my mother used, And no less merciful the chastisement She gave to me, even the rune she spoke, Fraught with its burden of sublimest good.
+THERIGATHA 62:8 (211) I heard her words, I marked her counsel wise, And thrilled with righteous awe as she called up The vision of salvation to be won.
+THERIGATHA 62:9 (212) And night and day I strove unweariedly Until her admonitions bore their fruit, And I could touch Nibbana's utter peace.
+THERIGATHA 63:0 [Kisā-gotamī.]
+THERIGATHA 63:1 (213) Friendship with noble souls throughout the world The Sage hath praised. A fool, in sooth, grows wise If he but entertain a noble friend.
+THERIGATHA 63:2 (214) Cleave to the men of worth! In them who cleave Wisdom doth grow; and in that pious love From all your sorrows shall ye be released.
+THERIGATHA 63:3 (215) Mark Sorrow well; mark ye how it doth come, And how it passes; mark the Eightfold Path That endeth woe, the Four great Ariyan Truths.
+THERIGATHA 63:4 (216) Woeful is woman's lot! hath he declared, Tamer and Driver of the hearts of men: Woeful when sharing home with hostile wives, Woeful when giving birth in bitter pain, Some seeking death, or e'er they suffer twice,
+THERIGATHA 63:5 (217) Piercing the throat; the delicate poison take. Woe too when mother-murdering embryo Comes not to birth, and both alike find death.
+THERIGATHA 63:6 (218) 'Returning home to give birth to my child, I saw my husband in the jungle die. Nor could I reach my kin ere travail came.
+THERIGATHA 63:7 (219) My baby boys I lost, my husband too. And when in misery I reached my home, Lo! where together on a scanty pyre, My mother, father, and my brother burn!'
+THERIGATHA 63:8 (220) O wretched, ruined woman! all this weight Of sorrows hast thou suffered, shed these tears Through weary round of many thousand lives.
+THERIGATHA 63:9 (221) I too have seen where, in the charnel-field, Devourèd was my baby's tender flesh. Yet she, her people slain, herself outcast, Her husband dead, hath thither come Where death is not!
+THERIGATHA 63:10 (222) Lo! I have gone Up on the Ariyan, on the Eightfold Path That goeth to the state ambrosial. Nibbana have I realized, and gazed Into the Mirror of the holy Norm.
+THERIGATHA 63:11 (223) I, even I, am healèd of my hurt, Low is my burden laid, my task is done, My heart is wholly set at liberty. I, sister Kisā-gotamī, have uttered this!
+THERIGATHA 64:0 [Uppalavaṇṇā.]
+THERIGATHA 64:1 (224) 'In enmity we lived, bound to one man, Mother and daughter, both as rival wives! O what a woeful plight, I found, was ours, Unnatural offence! My hair stood up.
+THERIGATHA 64:2 (225) Horror fell on me. Fie upon this life Of sensual desire, impure and foul, A jungle thick with thorny brake, wherein We hapless pair, my girl and I, had strayed!'
+THERIGATHA 64:3 (226) The evils in the life of sense, the strong Sure refuge in renouncing all, she saw. At Rājagaha went she forth and left The home to live the life where no home is.
+THERIGATHA 64:4 (227) How erst I lived I know, the Heavenly Eye, Purview celestial, have I clarified; Clear too the inward life that others lead; Clear too I hear the sounds ineffable;
+THERIGATHA 64:5 (228) Powers supernormal have I made mine own; And won immunity from deadly Drugs. These, the six higher knowledges are mine. Accomplished is the bidding of the Lord.
+THERIGATHA 64:6 (229) With chariot and horses four I came, Made visible by supernormal power, And worshipped, wonder working, at his feet, The wondrous Buddha, Sovran of the world.
+THERIGATHA 64:7 (230) Thou that art come where fragrant the trees stand crownèd with blossoms, Standest alone [ in the shade, maiden so [fair and] foolhardy, None to companion thee–fearest thou not the wiles of seducers?
+THERIGATHA 64:8 (231) Were there an hundred thousand seducers e'en such as thou art, Ne'er would a hair of me stiffen or tremble–alone what canst thou do?
+THERIGATHA 64:9 (232) Here though I stand, I can vanish and enter into thy body. See! I stand 'twixt thine eyebrows, stand where thou canst not see me.
+THERIGATHA 64:10 (233) For all my mind is wholly self-controlled, And the four Paths to Potency are throughly learnt, Yea, the six Higher Knowledges are mine. Accomplished is the bidding of the Lord.
+THERIGATHA 64:11 (234) Like spears and jav'lins are the joys of sense, That pierce and rend the mortal frames of us. These that thou speak'st of as the joys of life– Joys of that ilk to me are nothing worth.
+THERIGATHA 64:12 (235) On every hand the love of pleasure yields, And the thick gloom of ignorance is rent In twain. Know this, O Evil One, avaunt! Here, O Destroyer! shalt thou not prevail.
+THERIGATHA 65:0 [Puṇṇā or Puṇṇikā.]
+THERIGATHA 65:1 (236) Drawer of water, I down to the stream, Even in winter, went in fear of blows, Harassed by fear of blame from mistresses.
+THERIGATHA 65:2 (237) 'What, brahmin, fearest thou that ever thus Thou goest down into the river? Why With shiv'ring limbs dost suffer bitter cold?'
+THERIGATHA 65:3 (238) 'Well know'st thou, damsel Puṇṇikā, why ask One who by righteous karma thus annuls Effect of evil karma? Who in youth,
+THERIGATHA 65:4 (239) Or age ill deeds hath wrought, by baptism Of water from that karma is released.'
+THERIGATHA 65:5 (240) 'Nay now, who, ignorant to the ignorant, Hath told thee this: that water-baptism From evil karma can avail to free?
+THERIGATHA 65:6 (241) Why then the fishes and the tortoises, The frogs, the watersnakes, the crocodiles And all that haunt the water straight to heaven
+THERIGATHA 65:7 (242) Will go. Yea, all who evil karma work– Butchers of sheep and swine, hunters of game, Thieves, murderers–so they but splash themselves With water, are from evil karma free!
+THERIGATHA 65:8 (243) And if these streams could bear away what erst Of evil thou hast wrought, they'd bear away Thy merit too, leaving thee stripped and bare.
+THERIGATHA 65:9 (244) That, dreading which, thou, brahmin, comest e'er To bathe and shiver here, that, even that Leave thou undone, and save thy skin from frost.'
+THERIGATHA 65:10 (245) 'Men who in error's ways had gone aside Thou leadest now into the Ariyan Path. Damsel, my bathing raiment give I thee.'
+THERIGATHA 65:11 (246) 'Keep thou thy raiment! Raiment seek I none. If ill thou fearest, if thou like it not,
+THERIGATHA 65:12 (247) Do thou no open, nor no hidden wrong. But if thou shalt do evil, or hast done,
+THERIGATHA 65:13 (248) Then is there no escape for thee from ill, E'en tho' thou see it come, and flee away. If thou fear ill, if ill delight thee not,
+THERIGATHA 65:14 (249) Go thou and seek the Buddha and the Norm And Order for thy refuge; learn of them To keep the Precepts. Thus shalt thou find good.'
+THERIGATHA 65:15 (250) 'Lo! to the Buddha I for refuge go, And to the Norm and Order. I will learn Of them to take upon myself and keep The Precepts; so shall I indeed find good.
+THERIGATHA 65:16 (251) Once but a son of brahmins born was I, To-day I stand brahmin in very deed. The nobler Threefold Wisdom have I won, Won the true Veda-lore, and graduate Am I, from better Sacrament returned, Cleansed by the inward spiritual bath.'
+THERIGATHA 66:0 [Ambapālī.]
+THERIGATHA 66:1 (252) Glossy and black as the down of the bee my curls once clustered. They with the waste of the years are liker to hempen or bark cloth. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:2 (253) Fragrant as casket of perfumes, as full of sweet blossoms the hair of me. All with the waste of the years now rank as the odour of hare's fur. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:3 (254) Dense as a grove well planted, and comely with comb, pin, and parting. All with the waste of the years dishevelled the fair plaits and fallen. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:4 (255) Glittered the swarthy plaits in head-dresses jewelled and golden. All with the waste of the years broken, and shorn are the tresses. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:5 (256) Wrought as by sculptor's craft the brows of me shone, finely pencilled. They with the waste of the years are seamèd with wrinkles, o'erhanging. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:6 (257) Flashing and brilliant as jewels, dark-blue and long-lidded the eyes of me. They with the waste of the years spoilt utterly, radiant no longer. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:7 (258) Dainty and smooth the curve of the nostrils e'en as in children. Now with the waste of the years searèd the nose is and shrivelled. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:8 (259) Lovely the lines of my ears as the delicate work of the goldsmith. They with the waste of the years are seamèd with wrinkles and pendent. Such and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:9 (260) Gleamed as I smiled my teeth like the opening buds of the plantain. They with the waste of the years are broken and yellow as barley. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:10 (261) Sweet was my voice as the bell of the cuckoo through woodlands flitting. Now with the waste of the years broken the music and halting. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:11 (262) Softly glistened of yore as mother-of-pearl the throat of me. Now with the waste of the years all wilted its beauty and twisted. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:12 (263) Beauteous the arms of me once shone like twin pillars cylindrical. They with the waste of the years hang feeble as withering branches. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:13 (264) Beauteous of yore were my soft hands with rings and gewgaws resplendent. They with the waste of the years like roots are knotted and scabrous. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:14 (265) Full and lovely in contour rose of yore the small breasts of me. They with the waste of the years droop shrunken as skins without water. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:15 (266) Shone of yore this body as shield of gold well-polishèd. Now with the waste of the years all covered with network of wrinkles. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:16 (267) Like to the coils of a snake the full beauty of yore of the thighs of me. They with the waste of the years are even as stems of the bamboo. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:17 (268) Beauteous to see were my ankles of yore, bedecked with gold bangles. They with the waste of the years are shrunken as faggots of sesamum. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:18 (269) Soft and lovely of yore as though filled out with down were the feet of me. They with the waste of the years are cracked open and wizened with wrinkles. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 66:19 (270) Such hath this body been. Now age-weary and weak and unsightly, Home of manifold ills; old house whence the mortar is dropping. So and not otherwise runneth the rune, the word of the Soothsayer.
+THERIGATHA 67:0 [Rohiṇī.]
+THERIGATHA 67:1 (271) '"See the recluses!" dost thou ever say. "See the recluses!" waking me from sleep. Praise of recluses ever on thy tongue. Say, damsel, hast a mind recluse to be?
+THERIGATHA 67:2 (272) Thou givest these recluses as they come, Abundant food and drink. Come, Rohiṇī. I ask, why are recluses dear to thee?
+THERIGATHA 67:3 (273) Not fain to work are they, the lazy crew. They make their living off what others give. Cadging are they, and greedy of tit-bits– I ask, why are recluses dear to thee?'
+THERIGATHA 67:4 (274) Full many a day, dear father, hast thou asked Touching recluses. Now will I proclaim Their virtues and their wisdom and their work.
+THERIGATHA 67:5 (275) Full fain of work are they, no sluggard crew. The noblest work they do, they drive out lust And hate. Hence are recluses dear to me.
+THERIGATHA 67:6 (276) The three fell roots of evil they eject, Making all pure within, leaving no smirch, No stain. Hence are recluses dear to me.
+THERIGATHA 67:7 (277) Their work in action's pure, pure is their work In speech, and pure no less than these their work In thought. Hence are recluses dear to me.
+THERIGATHA 67:8 (278) Immaculate as seashell or as pearl, Of lustrous characters compact, without, Within. Hence are recluses dear to me.
+THERIGATHA 67:9 (279) Learn'd and proficient in the Norm; elect, And living by the Norm that they expound And teach. Hence are recluses dear to me.
+THERIGATHA 67:10 (280) Learn'd and proficient in the Norm; elect, And living by the Doctrine; self-possessed, Intent. Hence are recluses dear to me.
+THERIGATHA 67:11 (281) Far and remote they wander, self-possessed; Wise in their words and meek, they know the end Of Ill. Hence are recluses dear to me.
+THERIGATHA 67:12 (282) And when along the village street they go, At naught they turn to look; incurious They walk. Hence are recluses dear to me.
+THERIGATHA 67:13 (283) They lay not up a treasure for the flesh, Nor storehouse-jar nor crate. The Perfected Their Quest. Hence are recluses dear to me.
+THERIGATHA 67:14 (284) They clutch no coin; no gold their hand doth take, Nor silver. For their needs sufficient yields The day. Hence are recluses dear to me.
+THERIGATHA 67:15 (285) From many a clan and many a countryside They join the Order, mutually bound In love. Hence are recluses dear to me.'
+THERIGATHA 67:16 (286) 'Now truly for our weal, O Rohiṇī, Wert thou a daughter born into this house! Thy trust is in the Buddha and the Norm And in the Order; keen thy piety.
+THERIGATHA 67:17 (287) For well thou know'st this is the Field supreme Where merit may be wrought. We too henceforth Will minister ourselves to holy men. For thereby shall accrue to our account A record of oblations bounteous.'
+THERIGATHA 67:18 (288) 'If Ill thou fearest, if thou like it not, Go thou and seek the Buddha and the Norm, And Order for thy refuge; learn of them And keep the Precepts. So shalt thou find weal.'
+THERIGATHA 67:19 (289) 'Lo! to the Buddha, I for refuge go And to the Norm and Order. I will learn Of them to take upon myself and keep The Precepts. So shall I indeed find weal.
+THERIGATHA 67:20 (290) Once but a son of brahmins born was I. To-day I stand brahmin in very deed. The nobler Threefold Wisdom have I won, Won the true Veda-lore, and graduate Am I from better Sacrament returned, Cleansed by the inward spiritual bath.'
+THERIGATHA 68:0 [Cāpā.]
+THERIGATHA 68:1 (291) 'Once staff in hand homeless I fared and free. Now but a trapper am I, sunken fast In baneful bog of earthly lusts, yet fain To come out on the yonder side. My wife
+THERIGATHA 68:2 (292) Plays with her child and mocks my former state, Deeming her charm yet holdeth me in thrall. But I will cut the knot and roam again.'
+THERIGATHA 68:3 (293) 'O be not angry with me, hero mine! O thou great prophet, be not wroth with me! For how may he who giveth place to wrath Attain to holy life and purity?'
+THERIGATHA 68:4 (294) 'Nay, I'll go forth from Nāla. Who would live At Nāla now, where he who fain to lead A life of righteousness sees holy men Beguilèd by the beauty of a girl!'
+THERIGATHA 68:5 (295) 'O turn again, my dark-eyed lover, come And take thy fill of Cāpā's love for thee, And I, thy slave, will meet thy every wish, And all my kinsfolk shall thy servants be.'
+THERIGATHA 68:6 (296) 'Nay, were a man desirous of thy love, He well might glory didst thou promise him A fourth of what thou temp'st me here withal!'
+THERIGATHA 68:7 (297) 'O dark-eyed love, am I not fair to see, As the liana swaying in the woods, As the pomegranate-tree in fullest bloom Growing on hill-top, or the trumpet-flower Drooping o'er mouth of island cavern? See,
+THERIGATHA 68:8 (298) With crimson sandal-wood perfumed, I'll wear Finest Benares robe for thee–O why, O how wilt thou go far away from me?'
+THERIGATHA 68:9 (299) 'Ay! so the fowler seeketh to decoy His bird. Parade thy charms e'en as thou wilt, Ne'er shalt thou bind me to thee as of yore.'
+THERIGATHA 68:10 (300) 'And this child-blossom, O my husband, see Thy gift to me-–now surely thou wilt not Forsake her who hath borne a child to thee?'
+THERIGATHA 68:11 (301) 'Wise men forsake their children, wealth and kin, Great heroes ever go forth from the world, As elephants sever their bonds in twain.'
+THERIGATHA 68:12 (302) 'Then this thy child straightway with stick or axe I'll batter on the ground–to save thyself From mourning for thy son thou wilt not go!'
+THERIGATHA 68:13 (303) 'And if thou throw the child to jackals, wolves, Or dogs, child-maker without ruth, e'en so 'Twill not avail to turn me back again!'
+THERIGATHA 68:14 (304) 'Why, then, go if thou must, and fare thee well. But tell me to what village wilt thou go, What town or burg or city is thy goal?'
+THERIGATHA 68:15 (305) 'In the past days we went in fellowship, Deeming our shallow practice genuine. Pilgrims we wandered–hamlet, city, town, And capital–we tramped to each in turn.'
+THERIGATHA 68:16 (306) 'But the Exalted Buddha now doth preach, Along the banks of the Nerañjarā, The Norm whereby all may be saved from ill. To him I go; he now my guide shall be.'
+THERIGATHA 68:17 (307) 'Yea, go, and take my homage unto him Who is the supreme Sovran of the World, And making salutation by the right, Do thou from us to him make offering.'
+THERIGATHA 68:18 (308) 'Now meet and right is this, e'en as thou say'st, That I in doing homage, speak for thee To him, the Supreme Sovran of the World. And making salutation by the right, I'll render offering for thee and me.'
+THERIGATHA 68:19 (309) So Kāla went to the Nerañjarā, And saw the very Buddha on the bank, Teaching the Way Ambrosial: of Ill,
+THERIGATHA 68:20 (310) And of how Ill doth rise, and how Ill may Be overpast, and of the way thereto, Even the Ariyan, the Eightfold Path.
+THERIGATHA 68:21 (311) Low at his feet the husband homage paid, Saluted by the right and Cāpā's vows Presented; then the world again renounced For homeless life; the Threefold Wisdom won, And brought to pass the bidding of the Lord.
+THERIGATHA 69:0 [Sundarī.]
+THERIGATHA 69:1 (312) Dame of the brahmins, thou too in the past– Thou knowest–'twas thy little babes Death robbed And preyed upon; and thou all night, all day Madest thy bitter wail. Vāsiṭṭhī, say!
+THERIGATHA 69:2 (313) How comes it that to-day thou, who hast lost So many–was it seven?–all thy sons, No more dost mourn and weep so bitterly?
+THERIGATHA 69:3 (314) Vāsiṭṭhī . Nay, brahmin, many hundreds of our babes, And of our kinsfolk many hundred more, Have we in all the ages past and gone Seen preyed upon by Death, both you and I.
+THERIGATHA 69:4 (315) But I have learnt how from both Birth and Death A way there is t' escape. Wherefore no more I mourn, nor weep, nor make my bitter wail.
+THERIGATHA 69:5 (316) Sujāta. Wondrous in sooth, Vāsiṭṭhī, are the words Thou speakest! Whose the doctrine thou hast learnt? Whence thine authority for speech like this?
+THERIGATHA 69:6 (317) Vāsiṭṭhī . 'Tis He, the Very Wake, the Buddha, He Who late, hard by the town of Mithilā, Did teach the Norm, brahmin, whereby All that hath life may put off every ill.
+THERIGATHA 69:7 (318) When I, O brahmin, when I heard the Arahant Reveal the Doctrine of the Non-Substrate, Forthwith the Gospel sank into my heart, And all my mother-grief fell off from me.
+THERIGATHA 69:8 (319) Sujāta. Then I too straight will go to Mithilā, If haply the Exalted Buddha may Me, even me, release from every ill.
+THERIGATHA 69:9 (320) The brahmin went; he saw the Awaken'd One, Th' Emancipated, Him in whom No base is found for rebirth, and from Him, The Seer, Him who hath passed beyond all ill,
+THERIGATHA 69:10 (321) He heard the Norm: the Truth of Ill, and how Ill comes, and how Ill may be overpassed, E'en by the Ariyan, the Eightfold Path, That leadeth to the abating of all Ill.
+THERIGATHA 69:11 (322) Forthwith the Gospel sank into his heart. He left the world, he chose the homeless life. On the third night of contemplation rapt, Sujāta touched and won the Threefold Lore.
+THERIGATHA 69:12 (323) 'Come, charioteer, now drive this chariot home! Wish thy good mistress health, the brahminee, And say: "'The brahmin hath renounced the world. On the third night of contemplation rapt Sujāta touched and won the Threefold Lore."'
+THERIGATHA 69:13 (324) And so the driver took the car and purse Of money home, and wished his mistress health, And said: 'The brahmin hath renounced the world. On the third night of contemplation rapt Sujāta touched and won the Threefold Lore.'
+THERIGATHA 69:14 (325) Sundarī's Mother. For this that thou hast heard, O Charioteer, And tellest: that the brahmin hath attained The Threefold Lore, no half-gift give I thee. Take thou the chariot, take the horses both, And take a thousand pieces for thy pains.
+THERIGATHA 69:15 (326) 'Let them remain thine own, O brahminee, Horses and chariot and the thousand coins, For I, too, have a mind to leave the world, Near him of chiefest wisdom to abide.'
+THERIGATHA 69:16 (327) 'But thou, my Sundarī, now that thy father hath gone forth, Leaving his home, renouncing all his great estate– Cattle and horses, elephants, jewels and rings– Dost thou at least come to thine own! Thou art the heir Of this thy family. Do thou enjoy thy wealth.'
+THERIGATHA 69:17 (328) 'Cattle and horses, elephants, jewels and rings– Ay, all that goes to make this fair and broad estate Hath he put far from him, my father dear, And left the world, afflicted for his son. I, too, afflicted at my brother's death, I have a mind like him to leave the world.'
+THERIGATHA 69:18 (329) 'May this, then, thine intention, Sundarī, Thy heart's desire, be crownèd with success! The food from hand to mouth, glean'd here and there, The patchwork robe–these things accomplishèd Will purify in other after-world Whate'er has poisoned life for thee in this.'
+THERIGATHA 69:19 (330) Sundarī. I've trained me, Lady, in the threefold course. Clear shines for me the Eye Celestial. I know the how and when I came to be Down the long past, and where it was I lived.
+THERIGATHA 69:20 (331) To thee I owe it, O thou noble friend, Thou loveliest of the Therī Sisterhood, That I the Threefold Lore have gotten now, And that the Buddha's will hath been obeyed.
+THERIGATHA 69:21 (332) Give to me, Lady, thy consent, for I Would go to Sāvatthī, so that I may Utter my 'lion's roar,'—my 'Hail, all hail!'— In presence of the Buddha, Lord and Chief.
+THERIGATHA 69:22 (333) See, Sundarī, the Master fair in hue, His countenance as fine gold, clear and bright, Him who is All-enlightened, Buddha, Best, Tamer of untamed, never tasting fear.
+THERIGATHA 69:23 (334) And see, O Master, Sundarī, who comes To tell thee of Emancipation won, And of the right no more to he reborn. Who hath herself from passion freed Unyoked from bondage, loosened from the world. Accomplished now is her appointed work, And all that drugged her heart is purged away.
+THERIGATHA 69:24 (335) Lo! from Benares I am come to thee– I, Sundarī, thy pupil, at thy feet, O mighty Hero, see me worship here.
+THERIGATHA 69:25 (336) Thou art Buddha! thou art Master! and thine, Thy daughter am I, issue of thy mouth, Thou Very Brahmin! even of thy word. Accomplished now is my appointed task, And all that drugged my heart is purged away.
+THERIGATHA 69:26 (337) 'Welcome to thee, thou gracious maiden! thence For thee 'twas but a little way to come. For so they come who, victors over self, Are fain to worship at the Master's feet, Who also have themselves from passion freed, Unyoked from bondage, loosened from the world, Who have accomplished their appointed task, And all that drugged their hearts have purged away.'
+THERIGATHA 70:0 [Subhā (The Goldsmith's Daughter)]
+THERIGATHA 70:1 (338) A maiden I, all clad in white, once heard
+THERIGATHA 70:2 (339) The Norm, and hearkened eager, earnestly, So in me rose discernment of the Truths. Thereat all worldly pleasures irked me sore, For I could see the perils that beset This reborn compound, 'personality,' And to renounce it was my sole desire.
+THERIGATHA 70:3 (340) So I forsook my world–my kinsfolk all, My slaves, my hirelings, and my villages, And the rich fields and meadows spread around, Things fair and making for the joy of life– All these I left, and sought the Sisterhood, Turning my back upon no mean estate.
+THERIGATHA 70:4 (341) Amiss were't now that I, who in full faith Renounced that world, who well discerned the Truth, Who, laying down what gold and silver bring, Cherish no worldly wishes whatsoe'er, Should, all undoing, come to you again!
+THERIGATHA 70:5 (342) Silver and gold avail not to awake, Or soothe. Unmeet for consecrated lives, They are not Ariyan–not noble–wealth.
+THERIGATHA 70:6 (343) Whereby greed is aroused and wantonness, Infatuation and all fleshly lusts, Whence cometh fear for loss and many a care: Here is no ground for lasting steadfastness.
+THERIGATHA 70:7 (344) Here men, heedless and maddened with desires, Corrupt in mind, by one another let And hindered, strive in general enmity.
+THERIGATHA 70:8 (345) Death, bonds, and torture, ruin, grief; and woe Await the slaves of sense, and dreadful doom.
+THERIGATHA 70:9 (346) Why herewithal, my kinsmen–nay, my foes– Why yoke me in your minds with sense-desires? Know me as one who saw, and therefore fled, The perils rising from the life of sense.
+THERIGATHA 70:10 (347) Not gold nor money can avail to purge The poison of the deadly Āsavas. Ruthless and murderous are sense-desires; Foemen of cruel spear and prison-bonds.
+THERIGATHA 70:11 (348) Why herewithal, my kinsmen–nay, my foes– Why yoke me in your minds with sense-desires? Know me as her who fled the life of sense, Shorn of her hair, wrapt in her yellow robe.
+THERIGATHA 70:12 (349) The food from hand to mouth, glean'd here and there, The patchwork robe–these things are meet for me, The base and groundwork of the homeless life.
+THERIGATHA 70:13 (350) Great sages spue forth all desires of sense, Whether they be in heaven or on earth; At peace they dwell, for they freeholders are, For they have won unfluctuating bliss.
+THERIGATHA 70:14 (351) Ne'er let me follow after worldly lusts, Wherein no refuge is; for they are foes, And murderers, and cruel blazing fires.
+THERIGATHA 70:15 (352) Oh! but an incubus is here, the haunt Of dread and fear of death, a thorny brake, A greedy maw it is, a path impassable, Mouth of a pit wherein we lose our wits,
+THERIGATHA 70:16 (353) A horrid shape of doom impending–such Are worldly lusts; uplifted heads of snakes. Therein they that be fools find their delight– The blinded, general, average, sensual man.
+THERIGATHA 70:17 (354) For all the many souls, who thus befooled Err ignorant in the marsh of worldly lusts, Heed not that which can limit birth and death.
+THERIGATHA 70:18 (355) Because of worldly lusts mankind is drawn By woeful way to many a direful doom– Where ev'ry step doth work its penalty.
+THERIGATHA 70:19 (356) Breeders of enmity are worldly lusts, Engendering remorse and vicious taints. Flesh baits, to bind us to the world and death.
+THERIGATHA 70:20 (357) Leading to madness, to hysteria, To ferment of the mind, are worldly lusts, Fell traps by Māra laid to ruin men.
+THERIGATHA 70:21 (358) Endless the direful fruit of worldly lusts, Surcharged with poison, sowing many ills, Scanty and brief its sweetness, stirring strife, And withering the brightness of our days.
+THERIGATHA 70:22 (359) For me who thus have chosen, ne'er will I Into the world's disasters come again, For in Nibbana is my joy alway.
+THERIGATHA 70:23 (360) So, fighting a [good] fight with worldly lusts, I wait in hope for the Cool Blessedness, Abiding earnest in endeavour, till Nought doth survive that fetters me to them.
+THERIGATHA 70:24 (361) T HIS is my Way, the Way that leads past grief, Past all that doth defile, the haven sure, Even the Ariyan Eightfold Path, called Straight. There do I follow where the Saints have crossed.
+THERIGATHA 70:25 (362) * * * * * See now this Subhā, standing on the Norm, Child of a craftsman in the art of gold! Behold! she hath attained to utter calm; Museth in rapture 'neath the spreading boughs.
+THERIGATHA 70:26 (363) To-day, the eighth it is since she went forth In faith, and radiant in the Gospel's light. By Uppalavaṇṇā instructed, lo! Thrice wise is she and conqueror over death.
+THERIGATHA 70:27 (364) Freed woman she, discharged is all her debt, A Bhikkhunī, trained in the higher sense. All sundered are the Bonds, her task is done, And the great Drugs that poisoned her are purged.
+THERIGATHA 70:28 (365) To her came Sakka, and his band of gods In all their glory, worshipping Subhā, Child of a craftsman in the art of gold, But lord of all things that have life and breath.
+THERIGATHA 71:0 [Subhā of Jīvaka's Mango-grove.]
+THERIGATHA 71:1 (366) In Jīvaka's pleasant woodland walked Subhā The Bhikkhunī. A gallant met her there And barred the way. To him thus spake Subhā:
+THERIGATHA 71:2 (367) 'What have I done to offend thee, that thus in my path thou comest? No man, O friend, it beseemeth to touch a Sister in Orders.
+THERIGATHA 71:3 (368) So hath my Master ordained in the precepts we honour and follow; So hath the Welcome One taught in the training wherein they have trained me, Purified discipline holy. Why standest thou blocking my pathway?
+THERIGATHA 71:4 (369) Me pure, thou impure of heart; me passionless, thou of vile passions; Me who as to the whole of me freed am in spirit and blameless, Me whence comes it that Thou dost hinder, standing obnoxious?'
+THERIGATHA 71:5 (370) 'Young art thou, maiden, and faultless–what seekest thou in the holy life? Cast off that yellow-hued raiment and come! in the blossoming woodland Seek we our pleasure. Filled with the incense of blossoms the trees waft
+THERIGATHA 71:6 (371) Sweetness. See, the spring's at the prime, the season of happiness! Come with me then to the flowering woodland, and seek we our pleasure.
+THERIGATHA 71:7 (372) Sweet overhead is the sough of the blossoming crests of the forest Swayed by the Wind-gods. But an thou goest alone in the jungle, Lost in its depths, how wilt thou find aught to delight or content thee?
+THERIGATHA 71:8 (373) Haunted is the great forest with many a herd of wild creatures, Broken its peace by the tramplings of elephants rutting and savage. Empty of mankind and fearsome –is't there thou would'st go uncompanioned?
+THERIGATHA 71:9 (374) Thou like a gold-wrought statue, like nymph in celestial garden Movest, O peerless creature. Radiant would shine thy loveliness Robed in raiment of beauty, diaphanous gear of Benares.
+THERIGATHA 71:10 (375) I would live but to serve thee, an thou would'st abide in the woodland. Dearer and sweeter to me than art thou in the world is no creature, Thou with the languid and slow-moving eyes of an elf of the forest.
+THERIGATHA 71:11 (376) If thou wilt list to me, come where the joys of the sheltered life wait thee: Dwell in a house of verandas and terraces, handmaidens serving thee.
+THERIGATHA 71:12 (377) Robe thyself in delicate gear of Benares, don garlands, use unguents. Ornaments many and divers I give to thee, fashioned with precious stones, Gold work and pearls. And thou shalt mount on a couch fair and sumptuous,
+THERIGATHA 71:13 (378) Carvèd in sandalwood, fragrant with essences, spread with new pillows, Coverlets fleecy and soft, and decked with immaculate canopies.
+THERIGATHA 71:14 (379) Like to a lotus upborne on the bosom of sprite-haunted water, Thou, O chaste anchorite, farest to old age, thy beauty unmated.'
+THERIGATHA 71:15 (380) 'What now to thee, in this carrion-filled, grave-filling carcass so fragile Seen by thee, seemeth to warrant the doctrine thou speakest, infatuate?'
+THERIGATHA 71:16 (381) 'Eyes hast thou like the gazelle's, like an elf's in the heart of the mountains– 'Tis those eyes of thee, sight of which feedeth the depth of my passion.
+THERIGATHA 71:17 (382) Shrined in thy dazzling, immaculate face as in calyx of lotus, 'Tis those eyes of thee, sight of which feedeth the strength of my passion.
+THERIGATHA 71:18 (383) Though thou be far from me, how could I ever forget thee, O maiden, Thee of the long-drawn eyelashes, thee of the eyes so miraculous? Dearer to me than those orbs is naught, O thou witching-eyed fairy!'
+THERIGATHA 71:19 (384) 'Lo! thou art wanting to walk where no path is; thou seekest to capture Moon from the skies for thy play; thou would'st jump o'er the ridges of Meru, Thou who presumest to lie in wait for a child of the Buddha!
+THERIGATHA 71:20 (385) Nowhere in earth or in heaven lives now any object of lust for me. Him I know not. What like is he? Slain, root and branch, through the Noble Path.
+THERIGATHA 71:21 (386) Hurled as live coal from the hand, and rated as deadly as poison-cup, Him I see not. What like is he? Slain, root and branch, through the Noble Path.
+THERIGATHA 71:22 (387) Tempt thou some woman who hath not discerned what I say, or whose teacher Is but a learner; haply she'll listen; tempt thou not Subhā; She understandeth. And now 'tis thyself hast vexation and failure.
+THERIGATHA 71:23 (388) For I have set my mind to be watchful in whatso befalls me– Blame or honour, gladness or sorrow–and knowing the principle:– 'Foul are all composite things,' nowhere the mind of me clings to them.
+THERIGATHA 71:24 (389) Yea, the disciple am I of the Welcome One; onward the march of me Riding the Car of the Road that is Eightfold. Drawn are the arrows Out of my wounds, and purged is my spirit of drugging Intoxicants. So I am come to haunts that are Empty. There lies my pleasure.
+THERIGATHA 71:25 (390) Oh! I have seen it–a puppet well painted, with new wooden spindles, Cunningly fastened with strings and with pins, and diversely dancing.
+THERIGATHA 71:26 (391) But if the strings and the pins be all drawn out and loosened and scattered, So that the puppet be made non-existent and broken in pieces, Which of the parts wilt thou choose and appoint for thy heart's rest and solace?
+THERIGATHA 71:27 (392) Such is the manner wherein persist these poor little bodies: Take away members and attributes–nothing surviveth in any wise. Nothing surviveth! Which dost thou choose for thy heart's rest and solace?
+THERIGATHA 71:28 (393) E'en as a fresco one sees drawn on a wall, painted in ochre, [Giveth us naught of the true and the real, save in the seeming ;] Thou herein with vision perverted [canst not distinguish; Judgest with] wisdom of average human, fallible, worthless.
+THERIGATHA 71:29 (394) O thou art blind! thou chasest a sham, deluded by puppet shows Seen in the midst of the crowd; thou deemest of value and genuine Conjurer's trickwork, trees all of gold that we see in our dreaming.
+THERIGATHA 71:30 (395) What is this eye but a little ball lodged in the fork of a hollow tree, Bubble of film, anointed with tear-brine, exuding slime-drops, Compost wrought in the shape of an eye of manifold aspects?'
+THERIGATHA 71:31 (396) Forthwith the maiden so lovely tore out her eye and gave it him: 'Here, then! take thou thine eye!' Nor sinned she, her heart unobstructed.
+THERIGATHA 71:32 (397) Straightway the lust in him ceasèd and he her pardon imploring: 'O that thou mightest recover thy sight, thou maid pure and holy! Never again will I dare to offend thee after this fashion.
+THERIGATHA 71:33 (398) Sore hast thou smitten my sin; blazing flames have I clasped to my bosom; Poisonous snake have I handled–but O! be thou heal'd and forgive me!'
+THERIGATHA 71:34 (399) Freed from molesting, the Bhikkhunī went on her way to the Buddha, Chief of th' Awakened. There in his presence, seeing those features Born of uttermost merit, straightway her sight was restored to her.
+THERIGATHA 72:0 [Isidāsī.]
+THERIGATHA 72:1 (400) In the fair city of Patna, earth's fairest city, Named for its beauty after the Trumpet-flower, Dwelt two saintly Sisters, born of the Sākiyas,
+THERIGATHA 72:2 (401) Isidāsī the one, Bodhi the other. Precept-observers, lovers of Jhāna-rapture, Learnèd ladies and cleansed from the taint of all worldliness.
+THERIGATHA 72:3 (402) These having made their round, and broken their fasting, Washed their bowls, and sitting in happy seclusion, Spake thus one to the other, asking and answering:
+THERIGATHA 72:4 (403) 'Thou hast a lovely mien, Isidāsī, Fresh and unwithered yet thy woman's prime, What flaw in the life yonder hast thou seen, That thou didst choose surrender for thy lot?'
+THERIGATHA 72:5 (404) Then in that quiet spot Isidāsī, Skilled in the exposition of the Norm, Took up her tale and thus did make reply: 'Hear, Bodhi, how it was that I came forth.
+THERIGATHA 72:6 (405) In Ujjenī, Avantī's foremost town, My father dwells, a virtuous citizen, His only daughter I, his well-beloved, The fondly cherished treasure of his life.
+THERIGATHA 72:7 (406) Now from Sāketa came a citizen Of the first rank and rich exceedingly To ask my hand in marriage for his son. And father gave me him, as daughter-in-law.
+THERIGATHA 72:8 (407) My salutation morn and eve I brought To both the parents of my husband, low Bowing my head and kneeling at their feet, According to the training given me.
+THERIGATHA 72:9 (408) My husband's sisters and his brothers too, And all his kin, scarce were they entered when I rose in timid zeal and gave them place.
+THERIGATHA 72:10 (409) And as to food, or boiled or dried, and drink, That which was to be stored I set aside, And served it out and gave to whom 'twas due.
+THERIGATHA 72:11 (410) Rising betimes, I went about the house, Then with my hands and feet well cleansed I went To bring respectful greeting to my lord,
+THERIGATHA 72:12 (411) And taking comb and mirror, unguents, soap, I dressed and groomed him as a handmaid might.
+THERIGATHA 72:13 (412) I boiled the rice, I washed the pots and pans; And as a mother on her only child, So did I minister to my good man.
+THERIGATHA 72:14 (413) For me, who with toil infinite thus worked, And rendered service with a humble mind, Rose early, ever diligent and good, For me he nothing felt save sore dislike.
+THERIGATHA 72:15 (414) Nay, to his mother and his father he Thus spake:–'Give ye me leave and I will go, For not with Isidāsī will I live Beneath one roof, nor ever dwell with her.'
+THERIGATHA 72:16 (415) 'O son, speak not on this wise of thy wife, For wise is Isidāsī and discreet, An early riser and a housewife diligent. Say, doth she find no favour in thine eyes?'
+THERIGATHA 72:17 (416) 'In nothing doth she work me harm, and yet With Isidāsī will I never live. I cannot suffer her. Let be, let be! Give ye me leave and I will go away.'
+THERIGATHA 72:18 (417) And when they heard, mother and father-in-law Asked of me: 'What then hast thou done t' offend? Speak to us freely, child, and speak the truth.'
+THERIGATHA 72:19 (418) 'Naught have I done that could offend, nor harm, Nor nagged at evil words. What can I do, That me my husband should so sore mislike?'
+THERIGATHA 72:20 (419) To guard and keep their son, they took me back, Unwilling guides, to father's house, distressed, Distraught: 'Alas! we're beaten, pretty Luck!'
+THERIGATHA 72:21 (420) Then father gave me for the second time as bride, Content with half my husband's sire had paid.
+THERIGATHA 72:22 (421) From that house too, when I had dwelt a month, I was sent back, though I had worked and served, Blameless and virtuous, as any slave.
+THERIGATHA 72:23 (422) And yet a third, a friar begging alms– One who had self controlled, and could control Favour in fellow-men–my father met And spake him thus: 'Be thou my son-in-law! Come, throw away that ragged robe and pot!'
+THERIGATHA 72:24 (423) He came, and so we dwelt one half moon more Together. Then to father thus he spake: 'O give me back my frock, my bowl and cup. Let me away to seek once more my scraps.'
+THERIGATHA 72:25 (424) Then to him father, mother, all the tribe Of kinsfolk clamouring: 'What is it then Here dwelling likes you not? Say quick, what is't That we can do to make you better pleased?'
+THERIGATHA 72:26 (425) Then he: 'If for myself I can suffice, Enough for me. One thing I know:–beneath One roof with Isidāsī I'll not live!'
+THERIGATHA 72:27 (426) Dismissed he went. I too, alone I thought. And then I asked my parents' leave to die, Or, that they suffer me to leave the world.
+THERIGATHA 72:28 (427) Now Lady Jinadattā on her beat Came by my father's house for daily alms, Mindful of every moral precept, she, Learnèd and expert in the Vinaya.
+THERIGATHA 72:29 (428) And seeing her we rose, and I prepared A seat for her, and as she sat I knelt, Then gave her food, both boiled and dried,
+THERIGATHA 72:30 (429) And water–dishes we had set aside– And satisfied her hunger. Then I said: 'Lady, I wish to leave the world.' 'Why here,'
+THERIGATHA 72:31 (430) My father said, 'dear child, is scope for thee To walk according to the Norm. With food And drink canst gratify the holy folk And the twice-born. But of my father I,
+THERIGATHA 72:32 (431) Weeping and holding out clasped hands, besought: 'Nay, but the evil karma I have done, That would I expiate and wear away.'
+THERIGATHA 72:33 (432) Then father said: 'Win thou Enlightenment And highest Truth, and gain Nibbana. That Hath He, the Best of Beings, realized.'
+THERIGATHA 72:34 (433) Then to my mother and my father dear, And all my kinsfolk tribe I bade farewell. And only seven days had I gone forth Ere I had touched and won the Threefold Lore.
+THERIGATHA 72:35 (434) Then did I come to know my former births, E'en seven thereof, and how e'en now I reap The harvest, the result, that then I sowed. That will I now declare to thee, an thou Wilt listen single-minded to my tale.
+THERIGATHA 72:36 (435) In Erakaccha's town of yore l lived, A wealthy craftsman in all works of gold. Incensed by youth's hot blood, a wanton, I Assailed the virtue of my neighbours' wives.
+THERIGATHA 72:37 (436) Therefrom deceasing, long I cooked in hell, Till, fully ripened, I emerged, and then Found rebirth in the body of an ape.
+THERIGATHA 72:38 (437) Scarce seven days I lived before the great Dog-ape, the monkeys' chief, castrated me. Such was the fruit of my lasciviousness.
+THERIGATHA 72:39 (438) Therefrom deceasing in the woods of Sindh, Reborn the offspring of a one-eyed goat
+THERIGATHA 72:40 (439) And lame; twelve years a gelding, gnawn by worms, Unfit, I carried children on my back. Such was the fruit of my lasciviousness.
+THERIGATHA 72:41 (440) Therefrom deceasing, I again found birth, The offspring of a cattle-dealer's cow, A calf of lac-red hue; in the twelfth month
+THERIGATHA 72:42 (441) Castrated, yoked, I drew the plough and cart, Purblind and worried, driven and unfit. Such was the fruit of my lasciviousness.
+THERIGATHA 72:43 (442) Therefrom deceasing, even in the street I came to birth, child of a household slave, Neither of woman nor of man my sex. Such was the fruit of my lasciviousness.
+THERIGATHA 72:44 (443) At thirty years of age I died, and was reborn A girl, the daughter of a carter, poor And of ill-fortune, and oppressed with debts Incurred to usurers. To pay the sum
+THERIGATHA 72:45 (444) Of interest that ever grew and swelled, In place of money, woeful little me The merchant of a caravan dragged off, Bearing me weeping from my home.
+THERIGATHA 72:46 (445) Now in my sixteenth year, when I Blossomed a maiden, that same merchant's son, Giridāsa the name of him, loved me And made me wife. Another wife he had,
+THERIGATHA 72:47 (446) A virtuous dame of parts and of repute, Enamoured of her mate. And thus I brought Discord and enmity within that house.
+THERIGATHA 72:48 (447) Fruit of my karma was it thus that they, In this last life, have slighted me, e'en tho' I waited on them as their humble slave. Well! of all that now have I made an end!
+THERIGATHA 73:0 [Sumedhā]
+THERIGATHA 73:1 (448) King Heron's daughter at Mantāvatī, Born of his chief consort, was Sumedhā, Devoted to the makers of the Law.
+THERIGATHA 73:2 (449) A virtuous maid was she and eloquent, Learnèd and in the system of our Lord Well trained. She of her parents audience sought, And spake: 'Now listen, mother, father, both!
+THERIGATHA 73:3 (450) All my heart's love is to Nibbana given. Transient is everything that doth become, E'en if it have the nature of a god. What truck have I, then, with the empty life Of sense, that giveth little, slayeth much?
+THERIGATHA 73:4 (451) Bitter as serpents' poison are desires Of sense, whereafter youthful fools do yearn. For that full many a night in wretchedness They drag out tortured lives in realms of woe.
+THERIGATHA 73:5 (452) The vicious-minded, vicious doers mourn In purgatorial lives. Ever are fools Without restraint in deed and word and thought.
+THERIGATHA 73:6 (453) Oh! but the foolish have no wit or will. They cannot grasp what maketh sorrow rise– When taught, they learn not; in their slumb'ring minds The Fourfold Ariyan Truth awakens not.
+THERIGATHA 73:7 (454) Those Truths, O mother, that th' Awakened One, The Best, the Buddha, hath revealed to us, They, the Majority, know not, and they Delight in coming aye again to be, And long to be reborn among the gods.
+THERIGATHA 73:8 (455) E'en with the gods is no eternal home. Becoming needs must be impermanent. Yet they, the foolish souls, are not afraid Again, again to come somewhere to birth.
+THERIGATHA 73:9 (456) Four are the ways of doleful life, and two Alone the ways of weal –and these how hard To win! Nor if one come into the four, Is there renunciation from that world.
+THERIGATHA 73:10 (457) Suffer ye both that I renounce my world; And in the blessed teaching of the Lord, Him of the Powers Ten, heedless of all Without, I'll strive to root out birth and death.
+THERIGATHA 73:11 (458) How can I take delight in many births, In this poor body, froth without a soul? That I may put an utter end to thirst Again to be, suffer that I go forth.
+THERIGATHA 73:12 (459) Now is the Age of Buddhas! Gone the want Of opportunity! The moment's won! O let me never while I live misprize The precepts, nor withstand the holy life!'
+THERIGATHA 73:13 (460) Thus spake Sumedhā, and again: 'Mother And father mine, never again will I As a laywoman break my fast and eat. Here will I sooner lay me down and die!'
+THERIGATHA 73:14 (461) Th' afflicted mother wept; the father, stunned With grief, strove to dissuade and comfort her Who prostrate lay upon the palace floor:–
+THERIGATHA 73:15 (462) 'Rise up, dear child. Why this unhappiness For thee? Thou art betrothed to go and reign In Vāraṇavatī, the promised bride Of King Anikaratta, handsome youth.
+THERIGATHA 73:16 (463) Thou art to be his chief consort, his queen. Hard is it, little child, to leave the world, Hard are the precepts and the holy life.
+THERIGATHA 73:17 (464) As queen thou wilt enjoy authority, Riches and sov'reignty and luxuries. Thou that art blest herein and young, enjoy The sweets life yields. Let's to thy wedding, child.'
+THERIGATHA 73:18 (465) Then answered them Sumedhā: 'Nay, not thus! No soul, no essence, can becoming yield. One or the other shall be–choose ye which: Or let me leave the world, or let me die. Thus, and thus only, would I choose to wed.
+THERIGATHA 73:19 (466) What is it worth –this body foul, unclean, Emitting odours, source of fears, a bag Of skin with carrion filled, oozing impure
+THERIGATHA 73:20 (467) The while? What is it worth to me who know– Repulsive carcass, plastered o'er with flesh And blood, the haunt of worms, dinner of birds– To whom shall such a thing as this be given?
+THERIGATHA 73:21 (468) Borne in a little while to charnel-field, There is this body thrown, when mind hath sped, Like useless log, from which e'en kinsfolk turn.
+THERIGATHA 73:22 (469) Throwing the thing that they have bathed to be The food of alien things, whereat recoil The very parents, let alone their kin.
+THERIGATHA 73:23 (470) They have a fondness for this soulless frame, That's knit of bones and sinews, body foul, Filled full of exudations manifold.
+THERIGATHA 73:24 (471) Where one the body to dissect, and turn The inside outermost, the smell would prove Too much for e'en one's mother to endure.
+THERIGATHA 73:25 (472) The factors of my being, organs, elements, All are a transient compound, rooted deep In birth, are Ill, and first and last the thing I would not. Whom, then, could I choose to wed?
+THERIGATHA 73:26 (473) Rather would I find death day after day With spears three hundred piercing me anew, E'en for an hundred years, if this would then Put a last end to pain, unending else.
+THERIGATHA 73:27 (474) The wise would with this [bargain] close, and meet Utter destruction, seeing that His Word, The Master's, runneth: "Long the wandering Of them who, smitten, ever rise again."
+THERIGATHA 73:28 (475) Countless the ways in which we meet our death, 'Mong gods and men, as demons or as beasts, Among the shades, or in the haunts of hell.
+THERIGATHA 73:29 (476) And there how many doomed tormented live! No sure refuge is ours even in heaven. Above, beyond Nibbana's bliss, is naught.
+THERIGATHA 73:30 (477) And they have won that Bliss who all their hearts Have plighted to the blessed Word of Him Who hath the Tenfold Power, and heeding naught, Have striv'n to put far from them birth and death.
+THERIGATHA 73:31 (478) This day, my father, will I get me forth! I'll naught of empty riches! Sense-desires Repel and sicken me, and are become E'en as the stump where once hath stood a palm.'
+THERIGATHA 73:32 (479) So spake she to her father. Now the King, Anikaratta, on his way to woo His youthful bride's consent, drew near At the appointed time. But Sumedhā
+THERIGATHA 73:33 (480) Let down the soft black masses of her hair And with a dagger cut them off. Then closed The door that led to her own terraced rooms, And forthwith to First Jhana-rapture won.
+THERIGATHA 73:34 (481) There sat she lost in ecstasy, the while Anikaratta reached the capital. Then she fell musing on impermanence, Developing the thought. Then is she ware
+THERIGATHA 73:35 (482) The while Anikaratta swiftly mounts The palace steps, in brave array of gems And gold, and bowing low woos Sumedhā.
+THERIGATHA 73:36 (483) 'Reign in my kingdom and enjoy my wealth And power. Rich, happy and so young thou art, Enjoy the sweets that life and love can yield, Though they be hard to win and won by few.
+THERIGATHA 73:37 (484) To thee my kingdom I surrender! Now Dispose as thou dost wish, give gifts galore. Be not downcast. Thy parents are distressed.'
+THERIGATHA 73:38 (485) To him thus Sumedhā, for whom desires Of sensuous love were worthless, nor availed To lead astray, made answer: 'O set not The heart's affections on this sensual love. See all the peril, the satiety of sense.
+THERIGATHA 73:39 (486) Mandhātā, King o' th' world's four continents, Had greater wealth to gratify his sense Than any other man, yet passed away Unsatisfied, his wishes unfulfilled.
+THERIGATHA 73:40 (487) Nay, an the rain-god rained all seven kinds Of gems till earth and heaven were full, still would The senses crave, and men insatiate die.
+THERIGATHA 73:41 (488) 'Like the sharp blades of swords are sense-desires.' 'Like the poised heads of snakes prepared to dart.' 'Like blazing torches,' and 'like bare gnawn bones.'
+THERIGATHA 73:42 (489) Transient, unstable are desires of sense, Pregnant with Ill and full of venom dire, Searing as heated iron globe to touch. Baneful the root of them, baleful the fruit.
+THERIGATHA 73:43 (490) As 'fruit' that brings the climber to a fall, Are sense-desires; evil as 'lumps of flesh' That greedy birds one from the other snatch; As cheating 'dreams'; as 'borrowed goods' reclaimed.
+THERIGATHA 73:44 (491) 'As spears and jav'lins are desires of sense,' 'A pestilence, a boil, and bane and bale. A furnace of live coals,' the root of bane, Murderous and the source of harrowing dread.
+THERIGATHA 73:45 (492) So hath the direfulness of sense-desires, Those barriers to salvation, been declared. Go, leave me, for I do not trust myself, While in this world I yet have part and lot.
+THERIGATHA 73:46 (493) What shall another do for me? For me Whose head is wrapped in flames, whose steps are dogged By age and death that tarry not. To crush Them utterly I needs must strive.'
+THERIGATHA 73:47 (494) Then coming to her door she saw the king Her suitor, and her parents seated there And shedding tears. And once more spake to them:
+THERIGATHA 73:48 (495) 'Long have they yet to wander through the worlds Who witless aye again their tears renew, Weeping world without end for father dead, Or brother slain, or that themselves must die.
+THERIGATHA 73:49 (496) Call ye to mind how it was said that tears And milk and blood flow on world without end. And bear in mind that tumulus of bones By creatures piled who wander through the worlds.
+THERIGATHA 73:50 (497) Remember the four oceans as compared With all the flow of tears and milk and blood. Remember the 'great cairn of one man's bones From one æon alone, equal to Vipula';
+THERIGATHA 73:51 (498) And how 'great India would not suffice To furnish little tally-balls of mould, Wherewith to number all the ancestors Of one's own round of life world without end.'
+THERIGATHA 73:52 (499) Remember how 'the little squares of straws And boughs and twigs could ne'er suffice As tallies for one's sires world without end.'
+THERIGATHA 73:53 (500) Remember how the parable was told Of 'purblind turtle in the Eastern Seas, Or other oceans, once as time goes by, Thrusting his head thro' hole of drifting yoke'; So rare as this the chance of human birth.
+THERIGATHA 73:54 (501) Remember too the 'body'-parable, The 'lump of froth,' of spittle without core, Drifting. See here the fleeting factors five. And O forget not hell where many thole.
+THERIGATHA 73:55 (502) Remember how we swell the charnel-fields, Now dying, now again elsewhere reborn. Remember what was said of 'crocodiles,' And what those perils meant for us, and O! Bear ye in mind the Four, the Ariyan Truths.
+THERIGATHA 73:56 (503) T HE NECTAR OF THE NORM IS HERE ! O how Canst thou be satisfied with bitter draughts Of sense satiety? All sensual joys Are bitterer for the fivefold dogging Ill.
+THERIGATHA 73:57 (504) T HE NECTAR OF THE NORM IS HERE ! O how Canst thou be satisfied with fevered fits Of sense-satiety? All sensual joys Are burning, boiling, ferment, stew.
+THERIGATHA 73:58 (505) T HERE IS, WHERE ENMITY IS NOT ! O how Canst thou be satisfied with joys of sense Engend'ring thee so many foes–the wrath Or greed of king, or thief, or rival, harm Through fire, or water–yea, so many foes!
+THERIGATHA 73:59 (506) E MANCIPATION WAITS ! O how canst thou Be satisfied with sensual joys, wherein Lie bonds and death? Yea, in those very joys Lurk gaol and headsman. They who seek t' indulge Their lusts needs must thereafter suffer ills.
+THERIGATHA 73:60 (507) Him will straw-torches burn who holds them long And lets not go. So, in the parable, Desires of sense burn them who let not go.
+THERIGATHA 73:61 (508) Cast not away, because of some vain joy Of sense, the vaster happiness sublime, Lest like the finny carp thou gulp the hook, Only to find thyself for that foredone
+THERIGATHA 73:62 (509) Tame thou thyself in sense-desires, nor let Thyself be bound by them, as is a dog Bound by a chain; else will they do forsooth With thee as hungry pariahs with that dog.
+THERIGATHA 73:63 (510) Once more I say, immeasurable Ills And many weary miseries of mind Thou'lt suffer yoked to sensual life. Renounce, Renounce desires of sense! They pass away.
+THERIGATHA 73:64 (511) T HERE IS, THAT GROWETH NEVER OLD ! O how Canst thou be satisfied with sense-desires That age so soon? Are not all things reborn, Where'er it be, gripped by disease and death?
+THERIGATHA 73:65 (512) T HIS that doth ne'er grow old, that dieth not, T HIS never-ageing, never-dying Path– No sorrow cometh there, no enemies, Nor is there any crowd; none faint or fail, No fear cometh, nor aught that doth torment–
+THERIGATHA 73:66 (513) To T HIS , the Path Ambrosial, have gone Full many. And to-day, e'en now 'tis to be won. But only by a life that's utterly Surrendered in devotion. Labour not, And ye shall not attain!' Thus Sumedhā
+THERIGATHA 73:67 (514) Ended her say, who found no joy in all Activities that lead from life to life, And, to Anikaratta thus her mind Declaring, dropped her tresses on the floor.
+THERIGATHA 73:68 (515) Then up he rose with outstretched folded hands, And with her father pleaded for her thus: 'O suffer Sumedhā to leave the world, That she may see the Truth and Liberty!'
+THERIGATHA 73:69 (516) The parents suffered her, and forth she went, Afeared to stay and build up fear and grief. Six branches of Insight she realized, As learner, winning to the Topmost Fruit.
+THERIGATHA 73:70 (517) O wondrous this! O marvellous in sooth! Nibbāna for the daughter of a king! Her state and conduct in her former births, E'en as she told in her last life were these:
+THERIGATHA 73:71 (518) 'When Koṇāgamana was Buddha here, And in a new abode, the Order's Park, Took up his dwelling, two o' my friends, and I Built a Vihāra for the Master's use.
+THERIGATHA 73:72 (519) And many scores and centuries of lives We lived among the gods, let alone men.
+THERIGATHA 73:73 (520) Mighty our glory and our power among The gods, nor need I speak of fame on earth. Was I not consort of an Emperor, The Treasure-Woman 'mongst the Treasures Seven?
+THERIGATHA 73:74 (521) Endurance in the Truth the Master taught– This was the cause, the source, the root, This the First Link in the long Causal Line, This is Nibbana if we love the Norm.
+THERIGATHA 73:75 (522) Thus acting, they who put their trust in Him, Wisdom Supreme, lose every wish and hope Of coming back to be–and thus released They from all passion's stain are purified.

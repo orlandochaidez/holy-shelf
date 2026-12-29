@@ -1,0 +1,496 @@
+# The Gateless Gate (Mumonkan / Wumenguan), compiled by Wumen Huikai
+# (Mumon Ekai) in 1228: 48 cases, each with Mumon's comment and verse,
+# plus the 49th case, Amban's Addition (added 1246).
+# Translation: Nyogen Senzaki and Paul Reps, The Gateless Gate (Los
+# Angeles: John Murray, 1934). Rights: public domain in the United States
+# because the 1934 copyright (registered 29 January 1934, A 70504) was not
+# renewed in 1961-62; so tagged by English Wikisource (PD-US-no-renewal)
+# and the Internet Sacred Text Archive. Blyth's and later translations are
+# in copyright and were not used. Note the 1934 edition swaps cases 37 and
+# 38 against the Chinese order (its 37 is the buffalo, its 38 the oak
+# tree); the edition's order and Japanese names (Joshu = Zhaozhou, Ummon =
+# Yunmen) are kept as printed. Mumon's preface/afterword are not in the
+# 1934 translation and are not included. Case = chapter; verse 0 is the
+# case title, then the case, Mumon's comment, and his verse lines.
+# Etext: English Wikisource, "The Gateless Gate" (49 subpages).
+MUMONKAN 1:0 [Case 1 — Joshu's Dog]
+MUMONKAN 1:1 A monk asked Joshu, a Chinese Zen master: "Has a dog Buddha-nature or not?"
+MUMONKAN 1:2 Joshu answered: "Mu."
+MUMONKAN 1:3 Mumon's comment: To realize Zen one has to pass through the barrier of the patriarchs. Enlightenment always comes after the road of thinking is blocked. If you do not pass the barrier of the patriarchs or if your thinking road is not blocked, whatever you think, whatever you do, is like a tangling ghost. You may ask: What is a barrier of a patriarch? This one word, Mu, is it.
+MUMONKAN 1:4 This is the barrier of Zen. If you pass through it you will see Joshu face to face. Then you can work hand in hand with the whole line of patriarchs. Is this not a pleasant thing to do?
+MUMONKAN 1:5 If you want to pass this barrier, you must work through every bone in your body, through every pore of your skin, filled with this question: What is Mu? and carry it day and night. Do not believe it is the common negative symbol meaning nothing. It is not nothingness, the opposite of existence. If you really want to pass this barrier, you should feel like drinking a hot iron ball that you can neither swallow nor spit out.
+MUMONKAN 1:6 Then your previous lesser knowledge disappears. As a fruit ripening in season, your subjectivity and objectivity naturally become one. It is like a dumb man who has had a dream. He knows about it but he cannot tell it.
+MUMONKAN 1:7 When he enters this condition his ego-shell is crushed and he can shake the heaven and move the earth. He is like a great warrior with a sharp sword. If a Buddha stands in his way, he will cut him down; if a patriarch offers him any obstacle, he will kill him; and he will be free in his way of birth and death. He can enter any world as if it were his own playground. I will tell you how to do this with this koan:
+MUMONKAN 1:8 Just concentrate your whole energy into this Mu, and do not allow any discontinuation. When you enter this Mu and there is no discontinuation, your attainment will be as a candle burning and illuminating the whole universe.
+MUMONKAN 1:9 Has a dog Buddha-nature?
+MUMONKAN 1:10 This is the most serious question of all.
+MUMONKAN 1:11 If you say yes or no,
+MUMONKAN 1:12 You lose your own Buddha-nature.
+MUMONKAN 2:0 [Case 2 — Hyakujo's Fox]
+MUMONKAN 2:1 Once when Hyakujo delivered some Zen lectures an old man attended them, unseen by the monks. At the end of each talk when the monks left so did he. But one day he remained after they had gone, and Hyakujo asked him: "Who are you?"
+MUMONKAN 2:2 The old man replied: "I am not a human being, but I was a human being when the Kashapa Buddha preached in this world. I was a Zen master and lived on this mountain. At that time one of my students asked me whether or not the enlightened man is subject to the law of causation. I answered him: 'The enlightened man is not subject to the law of causation.' For this answer evidencing a clinging to absoluteness I became a fox for five hundred rebirths, and I am still a fox. Will you save me from this condition with your Zen words and let me get out of a fox's body? Now may I ask you: Is the enlightened man subject to the law of causation?"
+MUMONKAN 2:3 Hyakujo said: "The enlightened man is one with the law of causation."
+MUMONKAN 2:4 At the words of Hyakujo the old man was enlightened. "I am emancipated," he said, paying homage with a deep bow. "I am no more a fox, but I have to leave my body in my dwelling place behind this mountain. Please perform my funeral as a monk." Then he disappeared.
+MUMONKAN 2:5 The next day Hyakujo gave an order through the chief monk to prepare to attend the funeral of a monk. "No one was sick in the infirmary," wondered the monks. "What does our teacher mean?"
+MUMONKAN 2:6 After dinner Hyakujo led the monks out and around the mountain. In a cave, with his staff he poked out the corpse of an old fox and then performed the ceremony of cremation.
+MUMONKAN 2:7 That evening Hyakujo gave a talk to the monks and told them this story about the law of causation.
+MUMONKAN 2:8 Obaku, upon hearing the story, asked Hyakujo: "I understand that a long time ago because a certain person gave a wrong Zen answer he became a fox for five hundred rebirths. Now I want to ask: If some modern master is asked many questions and he always gives the right answer, what will become of him?"
+MUMONKAN 2:9 Hyakujo said: "You come here near me and I will tell you."
+MUMONKAN 2:10 Obaku went near Hyakujo and slapped the teacher's face with his hand, for he knew this was the answer his teacher intended to give him.
+MUMONKAN 2:11 Hyakujo clapped his hands and laughed at this discernment. "I thought a Persian had a red beard," he said, "and now I know a Persian who has a red beard."
+MUMONKAN 2:12 Mumon's comment: "The enlightened man is not subject." How can this answer make the monk a fox?
+MUMONKAN 2:13 "The enlightened man is one with the law of causation." How can this answer make the fox emancipated?
+MUMONKAN 2:14 To understand this clearly one has to have just one eye.
+MUMONKAN 2:15 Controlled or not controlled?
+MUMONKAN 2:16 The same dice shows two faces.
+MUMONKAN 2:17 Not controlled or controlled,
+MUMONKAN 2:18 Both are a grievous error.
+MUMONKAN 3:0 [Case 3 — Gutei's Finger]
+MUMONKAN 3:1 Gutei raised his finger whenever he was asked a question about Zen. A boy attendant began to imitate him in this way. When anyone asked the boy what his master had preached about, the boy would raise his finger.
+MUMONKAN 3:2 Gutei heard about the boy's mischief. He seized him and cut off his finger. The boy cried and ran away. Gutei called and stopped him. When the boy turned his head to Gutei, Gutei raised up his own finger. In that instant the boy was enlightened.
+MUMONKAN 3:3 When Gutei was about to pass from this world he gathered his monks around him. "I attained my finger-Zen," he said, "from my teacher Tenryu, and in my whole life I could not exhaust it." Then he passed away.
+MUMONKAN 3:4 Mumon’s comment: Enlightenment, which Gutei and the boy attained, has nothing to do with a finger. If anyone clings to a finger, Tenryu will be so disappointed that he will annihilate Gutei, the boy, and the clinger all together.
+MUMONKAN 3:5 Gutei cheapens the teaching of Tenryu,
+MUMONKAN 3:6 Emancipating the boy with a knife.
+MUMONKAN 3:7 Compared to the Chinese god who pushed aside a mountain with one hand
+MUMONKAN 3:8 Old Gutei is a poor imitator.
+MUMONKAN 4:0 [Case 4 — A Beardless Foreigner]
+MUMONKAN 4:1 Wakuan complained when he saw a picture of bearded Bodhidharma: "Why hasn't that fellow a beard?"
+MUMONKAN 4:2 Mumon’s comment: If you want to study Zen, you must study it with your heart. When you attain realization, it must be true realization. You yourself must have the face of the great Bodhidharma to see him. Just one such glimpse will be enough. But if you say you met him, you never saw him at all.
+MUMONKAN 4:3 One should not discuss a dream
+MUMONKAN 4:4 In front of a simpleton.
+MUMONKAN 4:5 Why has Bodhidharma no beard?
+MUMONKAN 4:6 What an absurd question!
+MUMONKAN 5:0 [Case 5 — Kyogen Mounts the Tree]
+MUMONKAN 5:1 Kyogen said: "Zen is like a man hanging in a tree by his teeth over a precipice. His hands grasp no branch, his feet rest on no limb, and under the tree another person asks him: 'Why did Bodhidharma come to China from India?'"
+MUMONKAN 5:2 If the man in the tree does not answer, he fails; and if he does answer, he falls and loses his life. Now what shall he do?"
+MUMONKAN 5:3 Mumon’s comment: In such a predicament the most talented eloquence is of no use. If you have memorized all the sutras, you cannot use them. When you can give the right answer, even though your past road was one of death, you open up a new road of life. But if you cannot answer, you should live ages hence and ask the future Buddha, Maitreya.
+MUMONKAN 5:4 Kyogen is truly a fool
+MUMONKAN 5:5 Spreading that ego-killing poison
+MUMONKAN 5:6 That closes his pupils' mouths
+MUMONKAN 5:7 And lets their tears stream from their dead eyes.
+MUMONKAN 6:0 [Case 6 — Buddha Twirls a Flower]
+MUMONKAN 6:1 When Buddha was in Grdhrakuta mountain he turned a flower in his fingers and held it before his listeners. Every one was silent. Only Maha-Kashapa smiled at this revelation, although he tried to control the lines of his face.
+MUMONKAN 6:2 Buddha said: "I have the eye of the true teaching, the heart of Nirvana, the true aspect of non-form, and the ineffable stride of Dharma. It is not expressed by words, but especially transmitted beyond teaching. This teaching I have given to Maha-Kashapa."
+MUMONKAN 6:3 Mumon’s comment: Golden-faced Gautama thought he could cheat anyone. He made the good listeners as bad, and sold dog meat under the sign of mutton. And he himself thought it was wonderful. What if all the audience had laughed together? How could he have transmitted the teaching? And again, if Maha-Kashapa had not smiled, how could he have transmitted the teaching? If he says that realization can be transmitted, he is like the city slicker that cheats the country dub, and if he says it cannot be transmitted, why does he approve of Maha-Kashapa?
+MUMONKAN 6:4 At the turning of a flower
+MUMONKAN 6:5 His disguise was exposed.
+MUMONKAN 6:6 No one in heaven or earth can surpass
+MUMONKAN 6:7 Maha-Kashapa's wrinkled face.
+MUMONKAN 7:0 [Case 7 — Joshu Washes the Bowl]
+MUMONKAN 7:1 A monk told Joshu: "I have just entered the monastery. Please teach me."
+MUMONKAN 7:2 Joshu asked: "Have you eaten your rice porridge?"
+MUMONKAN 7:3 The monk replied: "I have eaten."
+MUMONKAN 7:4 Joshu said: "Then you had better wash your bowl."
+MUMONKAN 7:5 At that moment the monk was enlightened.
+MUMONKAN 7:6 Mumon’s comment: Joshu is the man who opens his mouth and shows his heart. I doubt if this monk really saw Joshu's heart. I hope he did not mistake the bell for a pitcher.
+MUMONKAN 7:7 It is too clear and so it is hard to see.
+MUMONKAN 7:8 A dunce once searched for a fire with a lighted lantern.
+MUMONKAN 7:9 Had he known what fire was,
+MUMONKAN 7:10 He could have cooked his rice much sooner.
+MUMONKAN 8:0 [Case 8 — Keichu's Wheel]
+MUMONKAN 8:1 Getsuan said to his students: "Keichu, the first wheel-maker of China, made two wheels of fifty spokes each. Now, suppose you removed the nave uniting the spokes. What would become of the wheel? And had Keichu done this, could he be called the master wheel-maker?"
+MUMONKAN 8:2 Mumon’s comment: If anyone can answer this question instantly, his eyes will be like a comet and his mind like a flash of lightning.
+MUMONKAN 8:3 When the hubless wheel turns,
+MUMONKAN 8:4 Master or no master can stop it.
+MUMONKAN 8:5 It turns above heaven and below earth,
+MUMONKAN 8:6 South, north, east, and west.
+MUMONKAN 9:0 [Case 9 — A Buddha before History]
+MUMONKAN 9:1 A monk asked Seijo: "I understand that a Buddha who lived before recorded history sat in meditation for ten cycles of existence and could not realize the highest truth, and so could not become fully emancipated. Why was this so?"
+MUMONKAN 9:2 Seijo replied: "Your question is self-explanatory."
+MUMONKAN 9:3 The monk asked: "Since the Buddha was meditating, why could he not fulfill Buddhahood?"
+MUMONKAN 9:4 Seijo said: "He was not a Buddha."
+MUMONKAN 9:5 Mumon’s comment: I will allow his realization, but I will not admit his understanding. When one ignorant attains realization he is a saint. When a saint begins to understand he is ignorant.
+MUMONKAN 9:6 It is better to realize mind than body.
+MUMONKAN 9:7 When mind is realized one need not worry about body.
+MUMONKAN 9:8 When mind and body become one
+MUMONKAN 9:9 The man is free. Then he desires no praising.
+MUMONKAN 10:0 [Case 10 — Seizei Alone and Poor]
+MUMONKAN 10:1 A monk named Seizei asked of Sozan: "Seizei is alone and poor. Will you give him support?"
+MUMONKAN 10:2 Sozan asked: "Seizei?"
+MUMONKAN 10:3 Seizei responded: "Yes, sir."
+MUMONKAN 10:4 Sozan said: "You have Zen, the best wine in China, and already have finished three cups, and still you are saying that they did not even wet your lips."
+MUMONKAN 10:5 Mumon’s comment: Seizei overplayed his hand. Why was it so? Because Sozan had eyes and knew with whom to deal. Even so, I want to ask: At what point did Seizei drink wine?
+MUMONKAN 10:6 The poorest man in China,
+MUMONKAN 10:7 The bravest man in China,
+MUMONKAN 10:8 He barely sustains himself,
+MUMONKAN 10:9 Yet wishes to rival the wealthiest.
+MUMONKAN 11:0 [Case 11 — Joshu Examines a Monk in Meditation]
+MUMONKAN 11:1 Joshu went to a place where a monk had retired to meditate and asked him: "What is, is what?"
+MUMONKAN 11:2 The monk raised his fist.
+MUMONKAN 11:3 Joshu replied: "Ships cannot remain where the water is too shallow." And he left.
+MUMONKAN 11:4 A few days later Joshu went again to visit the monk and asked the same question.
+MUMONKAN 11:5 The monk answered the same way.
+MUMONKAN 11:6 Joshu said: "Well given, well taken, well killed, well saved." And he bowed to the monk.
+MUMONKAN 11:7 Mumon’s comment: The raised fist was the same both times. Why is it Joshu did not admit the first and approved the second one? Where is the fault?
+MUMONKAN 11:8 Whoever answers this knows that Joshu's tongue has no bone so he can use it freely. Yet perhaps Joshu is wrong. Or, through that monk, he may have discovered his mistake.
+MUMONKAN 11:9 If anyone thinks that the one's insight exceeds the other's, he has no eyes.
+MUMONKAN 11:10 The light of the eyes is as a comet,
+MUMONKAN 11:11 And Zen's activity is as lightning.
+MUMONKAN 11:12 The sword that kills the man
+MUMONKAN 11:13 Is the sword that saves the man.
+MUMONKAN 12:0 [Case 12 — Zuigan Calls His Own Master]
+MUMONKAN 12:1 Zuigan called out to himself every day: "Master."
+MUMONKAN 12:2 Then he answered himself: "Yes, sir."
+MUMONKAN 12:3 And after that he added: "Become sober."
+MUMONKAN 12:4 Again he answered: "Yes, sir."
+MUMONKAN 12:5 "And after that," he continued, "do not be deceived by others."
+MUMONKAN 12:6 "Yes, sir; yes, sir," he answered.
+MUMONKAN 12:7 Mumon’s comment: Old Zuigan sells out and buys himself. He is opening a puppet show. He uses one mask to call "Master" and another that answers the master. Another mask says "Sober up" and another, "Do not be cheated by others." If anyone clings to any of his masks, he is mistaken, yet if he imitates Zuigan, he will make himself fox-like.
+MUMONKAN 12:8 Some Zen students do not realize the true man in a mask
+MUMONKAN 12:9 Because they recognize ego-soul.
+MUMONKAN 12:10 Ego-soul is the seed of birth and death,
+MUMONKAN 12:11 And foolish people call it the true man.
+MUMONKAN 13:0 [Case 13 — Tokusan Holds His Bowl]
+MUMONKAN 13:1 Tokusan went to the dining room from the meditation hall holding his bowl. Seppo was on duty cooking. When he met Tokusan he said: "The dinner drum is not yet beaten. Where are you going with your bowl?"
+MUMONKAN 13:2 So Tokusan returned to his room.
+MUMONKAN 13:3 Seppo told Ganto about this. Ganto said: "Old Tokusan did not understand ultimate truth."
+MUMONKAN 13:4 Tokusan heard of this remark and asked Ganto to come to him. "I have heard," he said, "you are not approving my Zen." Ganto admitted this indirectly. Tokusan said nothing.
+MUMONKAN 13:5 The next day Tokusan delivered an entirely different kind of lecture to the monks. Ganto laughed and clapped his hands, saying: "I see our old man understands ultimate truth indeed. None in China can surpass him."
+MUMONKAN 13:6 Mumon’s comment: Speaking about ultimate truth, both Ganto and Tokusan did not even dream it. After all, they are dummies.
+MUMONKAN 13:7 Whoever understands the first truth
+MUMONKAN 13:8 Should understand the ultimate truth.
+MUMONKAN 13:9 The last and first,
+MUMONKAN 13:10 Are they not the same?
+MUMONKAN 14:0 [Case 14 — Nansen Cuts the Cat in Two]
+MUMONKAN 14:1 Nansen saw the monks of the eastern and western halls fighting over a cat. He seized the cat and told the monks: "If any of you say a good word, you can save the cat."
+MUMONKAN 14:2 No one answered. So Nansen boldly cut the cat in two pieces.
+MUMONKAN 14:3 That evening Joshu returned and Nansen told him about this. Joshu removed his sandals and, placing them on his head, walked out.
+MUMONKAN 14:4 Nansen said: "If you had been there, you could have saved the cat."
+MUMONKAN 14:5 Mumon’s comment: Why did Joshu put his sandals on his head? If anyone answers this question, he will understand exactly how Nansen enforced the edict. If not, he should watch his own head.
+MUMONKAN 14:6 Had Joshu been there,
+MUMONKAN 14:7 He would have enforced the edict oppositely.
+MUMONKAN 14:8 Joshu snatches the sword
+MUMONKAN 14:9 And Nansen begs for his life.
+MUMONKAN 15:0 [Case 15 — Tozan's Three Blows]
+MUMONKAN 15:1 Tozan went to Ummon. Ummon asked him where he had come from.
+MUMONKAN 15:2 Tozan said: "From Sato village."
+MUMONKAN 15:3 Ummon asked: "In what temple did you remain for the summer?"
+MUMONKAN 15:4 Tozan replied: "The temple of Hoji, south of the lake."
+MUMONKAN 15:5 "When did you leave there?" asked Ummon, wondering how long Tozan would continue with such factual answers.
+MUMONKAN 15:6 "The twenty-fifth of August," answered Tozan.
+MUMONKAN 15:7 Ummon said: "I should give you three blows with a stick, but today I forgive you."
+MUMONKAN 15:8 The next day Tozan bowed to Ummon and asked: "Yesterday you forgave me three blows. I do not know why you thought me wrong."
+MUMONKAN 15:9 Ummon, rebuking Tozan's spiritless responses, said: "You are good for nothing. You simply wander from one monastery to another."
+MUMONKAN 15:10 Before Ummon's words were ended Tozan was enlightened.
+MUMONKAN 15:11 Mumon’s comment: Ummon fed Tozan good Zen food. If Tozan can digest it, Ummon may add another member to his family.
+MUMONKAN 15:12 In the evening Tozan swam around in a sea of good and bad, but at dawn Ummon crushed his nut shell. After all, he wasn't so smart.
+MUMONKAN 15:13 Now, I want to ask: Did Tozan deserve the three blows? If you say yes, not only Tozan but every one of you deserves them. If you say no, Ummon is speaking a lie. If you answer this question clearly, you can eat the same food as Tozan.
+MUMONKAN 15:14 The lioness teaches her cubs roughly;
+MUMONKAN 15:15 The cubs jump and she knocks them down.
+MUMONKAN 15:16 When Ummon saw Tozan his first arrow was light;
+MUMONKAN 15:17 His second arrow shot deep.
+MUMONKAN 16:0 [Case 16 — Bells And Robes]
+MUMONKAN 16:1 Ummon asked: "The world is such a wide world, why do you answer a bell and don ceremonial robes?"
+MUMONKAN 16:2 Mumon’s comment: When one studies Zen one need not follow sound or color or form. Even though some have attained insight when hearing a voice or seeing a color or a form, this is a very common way. It is not true Zen. The real Zen student controls sound, color, form, and actualizes the truth in his everyday life.
+MUMONKAN 16:3 Sound comes to the ear, the ear goes to sound. When you blot out sound and sense, what do you understand? While listening with ears one never can understand. To understand intimately one should see sound.
+MUMONKAN 16:4 When you understand, you belong to the family;
+MUMONKAN 16:5 When you do not understand, you are a stranger.
+MUMONKAN 16:6 Those who do not understand belong to the family,
+MUMONKAN 16:7 And when they understand they are strangers.
+MUMONKAN 17:0 [Case 17 — The Three Calls Of The Emperor's Teacher]
+MUMONKAN 17:1 Chu, called Kokushi, the teacher of the emperor, called to his attendant: "Oshin."
+MUMONKAN 17:2 Oshin answered: "Yes."
+MUMONKAN 17:3 Chu repeated, to test his pupil: "Oshin."
+MUMONKAN 17:4 Oshin repeated: "Yes."
+MUMONKAN 17:5 Chu called: "Oshin."
+MUMONKAN 17:6 Oshin answered: "Yes."
+MUMONKAN 17:7 Chu said: "I ought to apologize to you for all this calling, but really you ought to apologize to me."
+MUMONKAN 17:8 Mumon’s comment: When old Chu called Oshin three times his tongue was rotting, but when Oshin answered three times his words were brilliant. Chu was getting decrepit and lonesome, and his method of teaching was like holding a cow's head to feed it clover.
+MUMONKAN 17:9 Oshin did not trouble to show his Zen either. His satisfied stomach had no desire to feast. When the country is prosperous everyone is indolent; when the home is wealthy the children are spoiled.
+MUMONKAN 17:10 Now I want to ask you: Which one should apologize?
+MUMONKAN 17:11 When prison stocks are iron and have no place for the head, the prisoner is doubly in trouble.
+MUMONKAN 17:12 When there is no place for Zen in the head of our generation, it is in grievous trouble.
+MUMONKAN 17:13 If you try to hold up the gate and door of a falling house,
+MUMONKAN 17:14 You also will be in trouble.
+MUMONKAN 18:0 [Case 18 — Tozan's Three Pounds]
+MUMONKAN 18:1 A monk asked Tozan when he was weighing some flax: "What is Buddha?"
+MUMONKAN 18:2 Tozan said: "This flax weighs three pounds."
+MUMONKAN 18:3 Mumon’s comment: Old Tozan's Zen is like a clam. The minute the shell opens you see the whole inside. However, I want to ask you: Do you see the real Tozan?
+MUMONKAN 18:4 Three pounds of flax in front of your nose,
+MUMONKAN 18:5 Close enough, and mind is still closer.
+MUMONKAN 18:6 Whoever talks about affirmation and negation
+MUMONKAN 18:7 Lives in the right and wrong region.
+MUMONKAN 19:0 [Case 19 — Everyday Life Is The Path]
+MUMONKAN 19:1 Joshu asked Nansen: "What is the path?"
+MUMONKAN 19:2 Nansen said: "Everyday life is the path."
+MUMONKAN 19:3 Joshu asked: "Can it be studied?"
+MUMONKAN 19:4 Nansen said: "If you try to study, you will be far away from it."
+MUMONKAN 19:5 Joshu asked: "If I do not study, how can I know it is the path?"
+MUMONKAN 19:6 Nansen said: "The path does not belong to the perception world, neither does it belong to the nonperception world. Cognition is a delusion and noncognition is senseless. If you want to reach the true path beyond doubt, place yourself in the same freedom as sky. You name it neither good nor not-good."
+MUMONKAN 19:7 At these words Joshu was enlightened.
+MUMONKAN 19:8 Mumon’s comment: Nansen could melt Joshu's frozen doubts at once when Joshu asked his questions. I doubt though if Joshu reached the point that Nansen did. He needed thirty more years of study.
+MUMONKAN 19:9 In spring, hundreds of flowers; in autumn, a harvest moon;
+MUMONKAN 19:10 In summer, a refreshing breeze; in winter, snow will accompany you.
+MUMONKAN 19:11 If useless things do not hang in your mind,
+MUMONKAN 19:12 Any season is a good season for you.
+MUMONKAN 20:0 [Case 20 — The Enlightened Man]
+MUMONKAN 20:1 Shogen asked: "Why does the enlightened man not stand on his feet and explain himself?" And he also said: "It is not necessary for speech to come from the tongue."
+MUMONKAN 20:2 Mumon’s comment: Shogen spoke plainly enough, but how many will understand? If anyone comprehends, he should come to my place and test out my big stick. Why, look here, to test real gold you must see it through fire.
+MUMONKAN 20:3 If the feet of enlightenment moved, the great ocean would overflow;
+MUMONKAN 20:4 If that head bowed, it would look down upon the heavens.
+MUMONKAN 20:5 Such a body has no place to rest...
+MUMONKAN 20:6 Let another continue this poem.
+MUMONKAN 21:0 [Case 21 — Dried Dung]
+MUMONKAN 21:1 A monk asked Ummon: "What is Buddha?"
+MUMONKAN 21:2 Ummon answered him: "Dried dung."
+MUMONKAN 21:3 Mumon’s comment: It seems to me Ummon is so poor he cannot distinguish the taste of one food from another, or else he is too busy to write readable letters. Well, he tried to hold his school with dried dung. And his teaching was just as useless.
+MUMONKAN 21:4 Lightning flashes,
+MUMONKAN 21:5 Sparks shower.
+MUMONKAN 21:6 In one blink of your eyes
+MUMONKAN 21:7 You have missed seeing.
+MUMONKAN 22:0 [Case 22 — Kashapa's Preaching Sign]
+MUMONKAN 22:1 Ananda asked Kashapa: "Buddha gave you the golden-woven robe of successorship. What else did he give you?"
+MUMONKAN 22:2 Kashapa said: "Ananda."
+MUMONKAN 22:3 Ananda answered: "Yes, brother."
+MUMONKAN 22:4 Said Kashapa: "Now you can take down my preaching sign and put up your own."
+MUMONKAN 22:5 Mumon’s comment: If one understands this, he will see the old brotherhood still gathering, but if not, even though he has studied the truth from ages before the Buddhas, he will not attain enlightenment.
+MUMONKAN 22:6 The point of the question is dull but the answer is intimate.
+MUMONKAN 22:7 How many persons hearing it will open their eyes?
+MUMONKAN 22:8 Elder brother calls and younger brother answers,
+MUMONKAN 22:9 This spring does not belong to the ordinary season.
+MUMONKAN 23:0 [Case 23 — Do Not Think Good, Do Not Think Not-Good]
+MUMONKAN 23:1 When he became emancipated the sixth patriarch received from the fifth patriarch the bowl and robe given from the Buddha to his successors, generation after generation.
+MUMONKAN 23:2 A monk named E-myo out of envy pursued the patriarch to take this great treasure away from him. The sixth patriarch placed the bowl and robe on a stone in the road and told E-myo: "These objects just symbolize the faith. There is no use fighting over them. If you desire to take them, take them now."
+MUMONKAN 23:3 When E-myo went to move the bowl and robe they were as heavy as mountains. He could not budge them. Trembling for shame he said: "I came wanting the teaching, not the material treasures. Please teach me."
+MUMONKAN 23:4 The sixth patriarch said: "When you do not think good and when you do not think not-good, what is your true self?"
+MUMONKAN 23:5 At these words E-myo was illumined. Perspiration broke out all over his body. He cried and bowed, saying: "You have given me the secret words and meanings. Is there yet a deeper part of the teaching?"
+MUMONKAN 23:6 The sixth patriarch replied: "What I have told you is no secret at all. When you realize your own true self the secret belongs to you."
+MUMONKAN 23:7 E-myo said: "I was under the fifth patriarch many years but could not realize my true self until now. Through your teaching I find the source. A person drinks water and knows himself whether it is cold or warm. May I call you my teacher?"
+MUMONKAN 23:8 The sixth patriarch replied: "We studied together under the fifth patriarch. Call him your teacher, but just treasure what you have attained."
+MUMONKAN 23:9 Mumon’s comment: The sixth patriarch certainly was kind in such an emergency. It was as if he removed the skin and seeds from the fruit and then, opening the pupil's mouth, let him eat.
+MUMONKAN 23:10 You cannot describe it, you cannot picture it,
+MUMONKAN 23:11 You cannot admire it, you cannot sense it.
+MUMONKAN 23:12 It is your true self, it has nowhere to hide.
+MUMONKAN 23:13 When the world is destroyed, it will not be destroyed.
+MUMONKAN 24:0 [Case 24 — Without Words, Without Silence]
+MUMONKAN 24:1 A monk asked Fuketsu: "Without speaking, without silence, how can you express the truth?"
+MUMONKAN 24:2 Fuketsu observed: "I always remember springtime in southern China. The birds sing among innumerable kinds of fragrant flowers."
+MUMONKAN 24:3 Mumon’s comment: Fuketsu used to have lightning Zen. Whenever he had the opportunity, he flashed it. But this time he failed to do so and only borrowed from an old Chinese poem. Never mind Fuketsu's Zen. If you want to express the truth, throw out your words, throw out your silence, and tell me about your own Zen.
+MUMONKAN 24:4 Without revealing his own penetration,
+MUMONKAN 24:5 He offered another's words, not his to give.
+MUMONKAN 24:6 Had he chattered on and on,
+MUMONKAN 24:7 Even his listeners would have been embarrassed.
+MUMONKAN 25:0 [Case 25 — Preaching From The Third Seat]
+MUMONKAN 25:1 In a dream Kyozan went to Maitreya's Pure Land. He recognized himself seated in the third seat in the abode of Maitreya. Someone announced: "Today the one who sits in the third seat will preach."
+MUMONKAN 25:2 Kyozan arose and, hitting the gavel, said: "The truth of Mahayana teaching is transcendent, above words and thought. Do you understand?"
+MUMONKAN 25:3 Mumon’s comment: I want to ask you monks: Did he preach or did he not?
+MUMONKAN 25:4 When he opens his mouth he is lost. When he seals his mouth he is lost. If he does not open it, if he does not seal it, he is 108,000 miles from truth.
+MUMONKAN 25:5 In the light of day,
+MUMONKAN 25:6 Yet in a dream he talks of a dream.
+MUMONKAN 25:7 A monster among monsters,
+MUMONKAN 25:8 He intended to deceive the whole crowd.
+MUMONKAN 26:0 [Case 26 — Two Monks Roll Up The Screen]
+MUMONKAN 26:1 Hogen of Seiryo monastery was about to lecture before dinner when he noticed that the bamboo screen lowered for meditation had not been rolled up. He pointed to it. Two monks arose from the audience and rolled it up.
+MUMONKAN 26:2 Hogen, observing the physical moment, said: "The state of the first monk is good, not that of the other."
+MUMONKAN 26:3 Mumon’s comment: I want to ask you: Which of those two monks gained and which lost? If any of you has one eye, he will see the failure on the teacher's part. However, I am not discussing gain and loss.
+MUMONKAN 26:4 When the screen is rolled up the great sky opens,
+MUMONKAN 26:5 Yet the sky is not attuned to Zen.
+MUMONKAN 26:6 It is best to forget the great sky
+MUMONKAN 26:7 And to retire from every wind.
+MUMONKAN 27:0 [Case 27 — It Is Not Mind, It Is Not Buddha, It Is Not Things]
+MUMONKAN 27:1 A monk asked Nansen: "Is there a teaching no master ever preached before?"
+MUMONKAN 27:2 Nansen said: "Yes, there is."
+MUMONKAN 27:3 "What is it?" asked the monk.
+MUMONKAN 27:4 Nansen replied: "It is not mind, it is not Buddha, it is not things."
+MUMONKAN 27:5 Mumon’s comment: Old Nansen gave away his treasure-words. He must have been greatly upset.
+MUMONKAN 27:6 Nansen was too kind and lost his treasure.
+MUMONKAN 27:7 Truly, words have no power.
+MUMONKAN 27:8 Even though the mountain becomes the sea,
+MUMONKAN 27:9 Words cannot open another's mind.
+MUMONKAN 28:0 [Case 28 — Blow Out The Candle]
+MUMONKAN 28:1 Tokusan was studying Zen under Ryutan. One night he came to Ryutan and asked many questions. The teacher said: "The night is getting old. Why don't you retire?"
+MUMONKAN 28:2 So Tokusan bowed and opened the screen to go out, observing: "It is very dark outside."
+MUMONKAN 28:3 Ryutan offered Tokusan a lighted candle to find his way. Just as Tokusan received it, Ryutan blew it out. At that moment the mind of Tokusan was opened.
+MUMONKAN 28:4 "What have you attained?" asked Ryutan. "From now on," said Tokusan, "I will not doubt the teacher's words."
+MUMONKAN 28:5 The next day Ryutan told the monks at his lecture: "I see one monk among you. His teeth are like the sword tree, his mouth is like the blood bowl. If you hit him hard with a big stick, he will not even so much as look back at you. Someday he will mount the highest peak and carry my teaching there."
+MUMONKAN 28:6 On that day, in front of the lecture hall, Tokusan burned to ashes his commentaries on the sutras. He said: "However abstruse the teachings are, in comparison with this enlightenment they are like a single hair to the great sky. However profound the complicated knowledge of the world, compared to this enlightenment it is like one drop of water to the great ocean." Then he left that monastery.
+MUMONKAN 28:7 Mumon’s comment: When Tokusan was in his own country he was not satisfied with Zen although he had heard about it. He thought: "Those Southern monks say they can teach Dharma outside of the sutras. They are all wrong. I must teach them." So he traveled south. He happened to stop near Ryutan's monastery for refreshments. An old woman who was there asked him: "What are you carrying so heavily?"
+MUMONKAN 28:8 Tokusan replied: "This is a commentary I have made on the Diamond Sutra after many years of work."
+MUMONKAN 28:9 The old woman said: "I read that sutra which says: 'The past mind cannot be held, the present mind cannot be held, the future mind cannot be held.' You wish some tea and refreshments. Which mind do you propose to use for them?"
+MUMONKAN 28:10 Tokusan was as though dumb. Finally he asked the woman: "Do you know of any good teacher around here?"
+MUMONKAN 28:11 The old woman referred him to Ryutan, not more than five miles away. So he went to Ryutan in all humility, quite different from when he had started his journey. Ryutan in turn was so kind he forgot his own dignity. It was like pouring muddy water over a drunken man to sober him. After all, it was an unnecessary comedy.
+MUMONKAN 28:12 A hundred hearings cannot surpass one seeing,
+MUMONKAN 28:13 But after you see the teacher, that one glance cannot surpass a hundred hearings.
+MUMONKAN 28:14 His nose was very high
+MUMONKAN 28:15 But he was blind after all.
+MUMONKAN 29:0 [Case 29 — Not The Wind, Not The Flag]
+MUMONKAN 29:1 Two monks were arguing about a flag. One said: "The flag is moving."
+MUMONKAN 29:2 The other said: "The wind is moving."
+MUMONKAN 29:3 The sixth patriarch happened to be passing by. He told them: "Not the wind, not the flag; mind is moving."
+MUMONKAN 29:4 Mumon’s comment: The sixth patriarch said: "The wind is not moving, the flag is not moving. Mind is moving." What did he mean? If you understand this intimately, you will see the two monks there trying to buy iron and gaining gold. The sixth patriarch could not bear to see those two dull heads, so he made such a bargain.
+MUMONKAN 29:5 Wind, flag, mind moves,
+MUMONKAN 29:6 The same understanding.
+MUMONKAN 29:7 When the mouth opens
+MUMONKAN 29:8 All are wrong.
+MUMONKAN 30:0 [Case 30 — This Mind Is Buddha]
+MUMONKAN 30:1 Daibai asked Baso: "What is Buddha?"
+MUMONKAN 30:2 Baso said: "This mind is Buddha."
+MUMONKAN 30:3 Mumon’s comment: If anyone wholly understands this, he is wearing Buddha's clothing, he is eating Buddha's food, he is speaking Buddha's words, he is behaving as Buddha, he is Buddha. This anecdote, however, has given many a pupil the sickness of formality. If one truly understands, he will wash out his mouth for three days after saying the word Buddha, and he will close his ears and flee after hearing "This mind is Buddha."
+MUMONKAN 30:4 Under blue sky, in bright sunlight,
+MUMONKAN 30:5 One need not search around.
+MUMONKAN 30:6 Asking what Buddha is
+MUMONKAN 30:7 Is like hiding loot in one's pocket and declaring oneself innocent.
+MUMONKAN 31:0 [Case 31 — Joshu Investigates]
+MUMONKAN 31:1 A traveling monk asked an old woman the road to Taizan, a popular temple supposed to give wisdom to the one who worships there. The old woman said: "Go straight ahead." When the monk proceeded a few steps, she said to herself: "He also is a common church-goer."
+MUMONKAN 31:2 Someone told this incident to Joshu, who said: "Wait until I investigate." The next day he went and asked the same question, and the old woman gave the same answer.
+MUMONKAN 31:3 Joshu remarked: "I have investigated that old woman."
+MUMONKAN 31:4 Mumon’s comment: The old woman understood how war is planned, but she did not know how spies sneak in behind her tent. Old Joshu played the spy's work and turned the tables on her, but he was not an able general. Both had their faults. Now I want to ask you: What was the point of Joshu's investigating the old woman?
+MUMONKAN 31:5 When the question is common
+MUMONKAN 31:6 The answer is also common.
+MUMONKAN 31:7 When the question is sand in a bowl of boiled rice
+MUMONKAN 31:8 The answer is a stick in the soft mud.
+MUMONKAN 32:0 [Case 32 — A Philosopher Asks Buddha]
+MUMONKAN 32:1 A philosopher asked Buddha: "Without words, without the wordless, will you tell me truth?"
+MUMONKAN 32:2 The Buddha kept silence.
+MUMONKAN 32:3 The philosopher bowed and thanked the Buddha, saying: "With your loving kindness I have cleared away my delusions and entered the true path."
+MUMONKAN 32:4 After the philosopher had gone, Ananda asked the Buddha what he had attained.
+MUMONKAN 32:5 The Buddha replied: "A good horse runs even at the shadow of the whip."
+MUMONKAN 32:6 Mumon’s comment: Ananda was the disciple of the Buddha. Even so, his opinion did not surpass that of outsiders. I want to ask you monks: How much difference is there between disciples and outsiders?
+MUMONKAN 32:7 To tread the sharp edge of a sword,
+MUMONKAN 32:8 To run on smooth-frozen ice,
+MUMONKAN 32:9 One needs no footsteps to follow.
+MUMONKAN 32:10 Walk over the cliffs with hands free.
+MUMONKAN 33:0 [Case 33 — This Mind Is Not Buddha]
+MUMONKAN 33:1 A monk asked Baso: "What is Buddha?"
+MUMONKAN 33:2 Baso said: "This mind is not Buddha."
+MUMONKAN 33:3 Mumon’s comment: If anyone understands this, he is a graduate of Zen.
+MUMONKAN 33:4 If you meet a fencing-master on the road, you may give him your sword,
+MUMONKAN 33:5 If you meet a poet, you may offer him your poem.
+MUMONKAN 33:6 When you meet others, say only a part of what you intend.
+MUMONKAN 33:7 Never give the whole thing at once.
+MUMONKAN 34:0 [Case 34 — Learning Is Not The Path]
+MUMONKAN 34:1 Nansen said: "Mind is not Buddha. Learning is not the path."
+MUMONKAN 34:2 Mumon’s comment: Nansen was getting old and forgot to be ashamed. He spoke out with bad breath and exposed the scandal of his own home. However, there are few who appreciate his kindness.
+MUMONKAN 34:3 When the sky is clear the sun appears,
+MUMONKAN 34:4 When the earth is parched rain will fall.
+MUMONKAN 34:5 He opened his heart fully and spoke out,
+MUMONKAN 34:6 But it was useless to talk to pigs and fish.
+MUMONKAN 35:0 [Case 35 — Two Souls]
+MUMONKAN 35:1 "Seijo, the Chinese girl," observed Goso, "had two souls, one always sick at home and the other in the city, a married woman with two children. Which was the true soul?"
+MUMONKAN 35:2 Mumon’s comment: When one understands this, he will know it is possible to come out from one shell and enter another, as if one were stopping at a transient lodging house. But if he cannot understand, when his time comes and his four elements separate, he will be just like a crab dipped in boiling water, struggling with many hands and legs. In such a predicament he may say: "Mumon did not tell me where to go!" but it will be too late then.
+MUMONKAN 35:3 The moon above the clouds is the same moon,
+MUMONKAN 35:4 The mountains and rivers below are all different.
+MUMONKAN 35:5 Each is happy in its unity and variety.
+MUMONKAN 35:6 This is one, this is two.
+MUMONKAN 36:0 [Case 36 — Meeting A Zen Master On The Road]
+MUMONKAN 36:1 Goso said: "When you meet a Zen master on the road you cannot talk to him, you cannot face him with silence. What are you going to do?"
+MUMONKAN 36:2 Mumon’s comment: In such a case, if you can answer him intimately, your realization will be beautiful, but if you cannot, you should look about without seeing anything.
+MUMONKAN 36:3 Meeting a Zen master on the road,
+MUMONKAN 36:4 Face him neither with words nor silence.
+MUMONKAN 36:5 Give him an uppercut
+MUMONKAN 36:6 And you will be called one who understands Zen.
+MUMONKAN 37:0 [Case 37 — A Buffalo Passes Through The Enclosure]
+MUMONKAN 37:1 Goso said: "When a buffalo goes out of his enclosure to the edge of the abyss, his horns and his head and his hoofs all pass through, but why can't the tail also pass?"
+MUMONKAN 37:2 Mumon’s comment: If anyone can open one eye at this point and say a word of Zen, he is qualified to repay the four gratifications, and, not only that, he can save all sentient beings under him. But if he cannot say such a word of true Zen, he should turn back to his tail.
+MUMONKAN 37:3 If the buffalo runs, he will fall into the trench;
+MUMONKAN 37:4 If he returns, he will be butchered.
+MUMONKAN 37:5 That little tail
+MUMONKAN 37:6 Is a very strange thing.
+MUMONKAN 38:0 [Case 38 — An Oak Tree In The Garden]
+MUMONKAN 38:1 A monk asked Joshu why Bodhidharma came to China.
+MUMONKAN 38:2 Joshu said: "An oak tree in the garden."
+MUMONKAN 38:3 Mumon’s comment: If one sees Joshu's answer clearly, there is no Shakyamuni Buddha before him and no future Buddha after him.
+MUMONKAN 38:4 Words cannot describe everything.
+MUMONKAN 38:5 The heart's message cannot be delivered in words.
+MUMONKAN 38:6 If one receives words literally, he will be lost,
+MUMONKAN 38:7 If he tries to explain with words, he will not attain enlightenment in this life.
+MUMONKAN 39:0 [Case 39 — Ummon's Sidetrack]
+MUMONKAN 39:1 A Zen student told Ummon: "Brilliancy of Buddha illuminates the whole universe."
+MUMONKAN 39:2 Before he finished the phrase Ummon asked: "You are reciting another's poem, are you not?"
+MUMONKAN 39:3 "Yes," answered the student.
+MUMONKAN 39:4 "You are sidetracked," said Ummon.
+MUMONKAN 39:5 Afterwards another teacher, Shishin, asked his pupils: "At what point did that student go off the track?"
+MUMONKAN 39:6 Mumon’s comment: If anyone perceives Ummon's particular skillfulness, he will know at what point the student was off the track, and he will be a teacher of man and Devas. If not, he cannot even perceive himself.
+MUMONKAN 39:7 When a fish meets the fishhook
+MUMONKAN 39:8 If he is too greedy, he will be caught.
+MUMONKAN 39:9 When his mouth opens
+MUMONKAN 39:10 His life already is lost.
+MUMONKAN 40:0 [Case 40 — Tipping Over A Water Vase]
+MUMONKAN 40:1 Hyakujo wished to send a monk to open a new monastery. He told his pupils that whoever answered a question most ably would be appointed. Placing a water vase on the ground, he asked: "Who can say what this is without calling its name?"
+MUMONKAN 40:2 The chief monk said: "No one can call it a wooden shoe."
+MUMONKAN 40:3 Isan, the cooking monk, tipped over the vase with his foot and went out.
+MUMONKAN 40:4 Hyakujo smiled and said: "The chief monk loses." And Isan became the master of the new monastery.
+MUMONKAN 40:5 Mumon’s comment: Isan was brave enough, but he could not escape Hyakujo's trick. After all, he gave up a light job and took a heavy one. Why, can't you see, he took off his comfortable hat and placed himself in iron stocks.
+MUMONKAN 40:6 Giving up cooking utensils,
+MUMONKAN 40:7 Defeating the chatterbox,
+MUMONKAN 40:8 Though his teacher sets a barrier for him
+MUMONKAN 40:9 His feet will tip over everything, even the Buddha.
+MUMONKAN 41:0 [Case 41 — Bodhidharma Pacifies The Mind]
+MUMONKAN 41:1 Bodhidharma sits facing the wall. His future successor stands in the snow and presents his severed arm to Bodhidharma. He cries: "My mind is not pacified. Master, pacify my mind."
+MUMONKAN 41:2 Bodhidharma says: "If you bring me that mind, I will pacify it for you."
+MUMONKAN 41:3 The successor says: "When I search my mind I cannot hold it."
+MUMONKAN 41:4 Bodhidharma says: "Then your mind is pacified already."
+MUMONKAN 41:5 Mumon’s comment: That broken-toothed old Hindu, Bodhidharma, came thousands of miles over the sea from India to China as if he had something wonderful. He is like raising waves without wind. After he remained years in China he had only one disciple and that one lost his arm and was deformed. Alas, ever since he has had brainless disciples.
+MUMONKAN 41:6 Why did Bodhidharma come to China?
+MUMONKAN 41:7 For years monks have discussed this.
+MUMONKAN 41:8 All the troubles that have followed since
+MUMONKAN 41:9 Came from that teacher and disciple.
+MUMONKAN 42:0 [Case 42 — The Girl Comes Out From Meditation]
+MUMONKAN 42:1 In the time of Buddha Shakyamuni, Manjusri went to the assemblage of the Buddhas. When he arrived there, the conference was over and each Buddha had returned to his own Buddha-land. Only one girl was yet unmoved in deep meditation.
+MUMONKAN 42:2 Manjusri asked Buddha Shakyamuni how it was possible for this girl to reach this state, one which even he could not attain. "Bring her out from Samadhi and ask her yourself," said the Buddha.
+MUMONKAN 42:3 Manjusri walked around the girl three times and snapped his fingers. She still remained in meditation. So by his miracle power he transported her to a high heaven and tried his best to call her, but in vain.
+MUMONKAN 42:4 Buddha Shakyamuni said: "Even a hundred thousand Manjusris could not disturb her, but below this place, past twelve hundred million countries, is a Bodhisattva, Mo-myo, seed of delusion. If he comes here, she will awaken."
+MUMONKAN 42:5 No sooner had the Buddha spoken than that Bodhisattva sprang up from the earth and bowed and paid homage to the Buddha. Buddha directed him to arouse the girl. The Bodhisattva went in front of the girl and snapped his fingers, and in that instant the girl came out from her deep meditation.
+MUMONKAN 42:6 Mumon’s comment: Old Shakyamuni set a very poor stage. I want to ask you monks: If Manjusri, who is supposed to have been the teacher of seven Buddhas, could not bring this girl out of meditation, how then could a Bodhisattva who was a mere beginner?
+MUMONKAN 42:7 If you understand this intimately, you yourself can enter the great meditation while you are living in the world of delusion.
+MUMONKAN 42:8 One could not awaken her, the other could.
+MUMONKAN 42:9 Neither are good actors.
+MUMONKAN 42:10 One wears the mask of god, one a devil's mask.
+MUMONKAN 42:11 Had both failed, the drama still would be a comedy.
+MUMONKAN 43:0 [Case 43 — Shuzan's Short Staff]
+MUMONKAN 43:1 Shuzan held out his short staff and said: "If you call this a short staff, you oppose its reality. If you do not call it a short staff, you ignore the fact. Now what do you wish to call this?"
+MUMONKAN 43:2 Mumon’s comment: If you call this a short staff, you oppose its reality. If you do not call it a short staff, you ignore the fact. It cannot be expressed with words and it cannot be expressed without words. Now say quickly what it is.
+MUMONKAN 43:3 Holding out the short staff,
+MUMONKAN 43:4 He gave an order of life or death.
+MUMONKAN 43:5 Positive and negative interwoven,
+MUMONKAN 43:6 Even Buddhas and patriarchs cannot escape this attack.
+MUMONKAN 44:0 [Case 44 — Basho's Staff]
+MUMONKAN 44:1 Basho said to his disciple: "When you have a staff, I will give it to you. If you have no staff, I will take it away from you."
+MUMONKAN 44:2 Mumon’s comment: When there is no bridge over the creek the staff will help me. When I return home on a moonless night the staff will accompany me. But if you call this a staff, you will enter hell like an arrow.
+MUMONKAN 44:3 With this staff in my hand
+MUMONKAN 44:4 I can measure the depths and shallows of the world.
+MUMONKAN 44:5 The staff supports the heavens and makes firm the earth.
+MUMONKAN 44:6 Everywhere it goes the true teaching will be spread.
+MUMONKAN 45:0 [Case 45 — Who Is He?]
+MUMONKAN 45:1 Hoen said: "The past and future Buddhas, both are his servants. Who is he?"
+MUMONKAN 45:2 Mumon’s comment: If you realize clearly who he is, it is as if you met your own father on a busy street. There is no need to ask anyone whether or not your recognition is true.
+MUMONKAN 45:3 Do not fight with another's bow and arrow.
+MUMONKAN 45:4 Do not ride another's horse.
+MUMONKAN 45:5 Do not discuss another's faults.
+MUMONKAN 45:6 Do not interfere with another's work.
+MUMONKAN 46:0 [Case 46 — Proceed From The Top Of The Pole]
+MUMONKAN 46:1 Sekiso asked: "How can you proceed on from the top of a hundred-foot pole?" Another Zen teacher said: "One who sits on the top of a hundred-foot pole has attained a certain height but still is not handling Zen freely. He should proceed on from there and appear with his whole body in the ten parts of the world."
+MUMONKAN 46:2 Mumon’s comment: One can continue his steps or turn his body freely about on the top of the pole. In either case he should be respected. I want to ask you monks, however: How will you proceed from the top of that pole? Look out!
+MUMONKAN 46:3 The man who lacks the third eye of insight
+MUMONKAN 46:4 Will cling to the measure of the hundred feet.
+MUMONKAN 46:5 Such a man will jump from there and kill himself,
+MUMONKAN 46:6 Like a blind man misleading other blind men.
+MUMONKAN 47:0 [Case 47 — Three Gates Of Tosotsu]
+MUMONKAN 47:1 Tosotsu built three barriers and made the monks pass through them. The first barrier is studying Zen. In studying Zen the aim is to see one's own true nature. Now where is your true nature?
+MUMONKAN 47:2 Secondly, when one realizes his own true nature he will be free from birth and death. Now when you shut the light from your eyes and become a corpse, how can you free yourself?
+MUMONKAN 47:3 Thirdly, if you free yourself from birth and death, you should know where you are. Now your body separates into the four elements. Where are you?
+MUMONKAN 47:4 Mumon’s comment: Whoever can pass these three barriers will be a master wherever he stands. Whatever happens about him he will turn into Zen.
+MUMONKAN 47:5 Otherwise he will be living on poor food and not even enough of that to satisfy himself.
+MUMONKAN 47:6 An instant realization sees endless time.
+MUMONKAN 47:7 Endless time is as one moment.
+MUMONKAN 47:8 When one comprehends the endless moment
+MUMONKAN 47:9 He realizes the person who is seeing it.
+MUMONKAN 48:0 [Case 48 — One Road Of Kembo]
+MUMONKAN 48:1 A Zen pupil asked Kembo: "All Buddhas of the ten parts of the universe enter the one road of Nirvana. Where does that road begin?"
+MUMONKAN 48:2 Kembo, raising his walking stick and drawing the figure one in the air, said: "Here it is."
+MUMONKAN 48:3 This pupil went to Ummon and asked the same question. Ummon, who happened to have a fan in his hand, said: "This fan will reach to the thirty-third heaven and hit the nose of the presiding deity there. It is like the Dragon Carp of the Eastern Sea tipping over the rain-cloud with his tail."
+MUMONKAN 48:4 Mumon’s comment: One teacher enters the deep sea and scratches the earth and raises dust. The other goes to the mountain top and raises waves that almost touch heaven. One holds, the other gives out. Each supports the profound teaching with a single hand. Kembo and Ummon are like two riders neither of whom can surpass the other. It is very difficult to find the perfect man. Frankly, neither of them know where the road starts.
+MUMONKAN 48:5 Before the first step is taken the goal is reached.
+MUMONKAN 48:6 Before the tongue is moved the speech is finished.
+MUMONKAN 48:7 More than brilliant intuition is needed
+MUMONKAN 48:8 To find the origin of the right road.
+MUMONKAN 49:0 [Case 49 — Amban's Addition]
+MUMONKAN 49:1 Amban, a layman Zen student, said: "Mu-mon has just published forty-eight koans and called the book Gateless Gate. He criticizes the old patriarchs’ words and actions. I think he is very mischievous. He is like an old doughnut seller trying to catch a passerby to force his doughnuts down his mouth. The customer can neither swallow nor spit out the doughnuts, and this causes suffering. Mu-mon has annoyed everyone enough, so I think I shall add one more as a bargain. I wonder if he himself can eat this bargain. If he can, and digest it well, it will be fine, but if not, we will have to put it back into the frying pan with his forty-eight also and cook them again. Mu-mon, you eat first, before someone else does:
+MUMONKAN 49:2 "Buddha, according to a sutra, once said: 'Stop, stop. Do not speak. The ultimate truth is not even to think.'"
+MUMONKAN 49:3 Amban's comment: Where did that so-called teaching come from? How is it that one could not even think it? Suppose someone spoke about it then what became of it? Buddha himself was a great chatterbox and in this sutra spoke contrarily. Because of this, persons like Mu-mon appear afterwards in China and make useless doughnuts, annoying people. What shall we do after all? I will show you.
+MUMONKAN 49:4 Then Amban put his palms together, folded his hands, and said: "Stop, stop. Do not speak. The ultimate truth is not even to think. And now I will make a little circle on the sutra with my finger and add that five thousand other sutras and Vimalakirti's gateless gate all are here!"
+MUMONKAN 49:5 If anyone tells you fire is light,
+MUMONKAN 49:6 Pay no attention.
+MUMONKAN 49:7 When two thieves meet they need no introduction:
+MUMONKAN 49:8 They recognize each other without question.

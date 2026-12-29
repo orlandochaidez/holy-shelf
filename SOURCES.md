@@ -1549,3 +1549,32 @@ in copyright, described not reproduced; Garcilaso 1609 PD
 described), Kogi/Arhuaco & Muisca, Mapuche, Guaraní, Amazonia,
 Candomblé in Brazil, Umbanda & Brazilian Spiritism, Folk Saints
 (Difunta Correa/Gauchito Gil/María Lionza). 621 rows / ~25.5k words.
+
+## More Buddhist pack (2026-12-28, v246)
+10 works, Spanish stubs only, 4,639 rows / ~154k words.
+Tibetan Book of the Dead (Bardo Thodol), Dawa-Samdup rendering
+ed. Evans-Wentz 1927, PD USA (pre-1930; Evans-Wentz d.1965
+life+70 caveat), primary text only, Theosophical framing
+labeled, 669 rows/~28.5k. Milarepa songs selections (22 songs),
+Evans-Wentz 1928 PD USA, Chang 1962 not used, 277/~8.8k.
+Platform Sutra of Huineng: Goddard's abridged reader's edition
+(A Buddhist Bible 1st ed. 1932, copyright not renewed, PD USA)
+based on Wong Mou-lam 1930, honestly labeled abridged, 458/~22.5k;
+Humphreys revision and Yampolsky 1967 in copyright, not used.
+Mumonkan/Gateless Gate complete 48 cases + Amban's Addition,
+Senzaki & Reps 1934, US PD (copyright not renewed), 481/~8.3k.
+Dogen selections: original AI-assisted summary (Genjokoan, Uji,
+Zazengi), labeled not a translation — no PD English translation
+exists; Nishijima/Tanahashi in copyright, not copied, 32/~1.9k.
+Lalitavistara selections ch.1,6,7, Mitra 1881-86 PD (Mitra
+covers ch.1-15 of 27), 70/~5.9k. Nagarjuna Mulamadhyamaka-
+karika complete 27 ch./448 verses, original AI-assisted
+translation from PD Sanskrit, labeled not scholarly, 475/~9.6k.
+Shantideva Bodhicharyavatara selections, Barnett Path of Light
+1909 PD USA (Barnett abridged), 54/~5.3k. Therigatha complete
+73 poems/522 verses, Rhys Davids Psalms of the Sisters 1909 PD,
+595/~16.4k. Udana (80) + Itivuttaka (112) complete, Bhikkhu
+Sujato/SuttaCentral CC0 1.0 with attribution, 1,528/~47.4k;
+Woodward 1935 not relied on. Heart Sutra and Pure Land
+Sukhavati already shelved inside Buddhist Mahayana Texts
+(SBE XLIX) — not duplicated; mahayana blurb updated to name them.
