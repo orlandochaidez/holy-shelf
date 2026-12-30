@@ -1793,3 +1793,20 @@ Waaqeffanna & gadaa, Dinka & Nuer, Amazigh & Tuareg (African
 Traditional), Beta Israel & Lemba (Judaism; Sigd, ngoma lungundu,
 DNA reported with limits), Madagascar ancestors & famadihana
 (African Traditional; public outline only).
+
+## Dudeism + parody religions pack (2026-12-29, v259)
+5 works under new Parody Religions tradition (ES Religiones
+paródicas), Spanish title/blurb stubs only, 360 rows/~20.6k words,
+original Holy Shelf summaries (AI-assisted); copyrighted film,
+books and pamphlets described, not reproduced beyond brief famous
+phrases; no ritual procedure; parody roots and sincere adherents
+presented descriptively and even-handedly:
+Dudeism — Church of the Latter-Day Dude (Oliver Benjamin, The Big
+Lebowski described, Taoist/Epicurean roots claimed, abiding,
+holidays, Lebowski Fest), Discordianism (Eris, Principia Discordia
+rights noted, Chao/apple, popes/cabals, Operation Mindfuck),
+Church of the SubGenius ('Bob' Dobbs, Slack, Conspiracy, devivals,
+X-Day), Pastafarianism (Henderson's Kansas letter, Monster/pirates,
+Loose Canon, colander headgear cases, recognition by jurisdiction),
+Jediism (2001 census, Temple of the Jedi Order, sincere belief,
+charity/trademark law by jurisdiction, May the Fourth).
