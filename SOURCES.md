@@ -1774,3 +1774,22 @@ Supreme Mathematics described, hip-hop), Black Hebrew Israelites
 (Crowdy, Commandment Keepers, Twelve Tribes chart attributed,
 diversity), NOI after Elijah (Warith Deen Mohammed reforms,
 split, community today).
+
+## More African pack (2026-12-29, v258)
+13 works, Spanish title/blurb stubs only, 936 rows/~44k words,
+original Holy Shelf summaries (AI-assisted) of public history;
+no restricted ritual procedure; colonial/missionary sources
+flagged in file headers:
+Timbuktu & Sankore manuscripts (Islam; Ahmed Baba, family
+libraries, 1591 invasion, 2012 rescue), Sokoto Caliphate &
+Usman dan Fodio (Islam; Nana Asma'u, Qadiriyya), Mouride &
+Amadou Bamba (Sufi; Touba, Grand Magal public outline), Coptic
+Christians (Orthodox; Alexandria, Desert Fathers, Chalcedon),
+Nubian Christian kingdoms (Christianity; Faras, baqt, Aswan),
+Kongo Catholic Kingdom (Catholic; Afonso I, Kimpa Vita, diaspora),
+African Independent Churches (Christianity; Kimbangu, Shembe,
+Aladura, Zionist), Shona Mwari & Great Zimbabwe, Oromo
+Waaqeffanna & gadaa, Dinka & Nuer, Amazigh & Tuareg (African
+Traditional), Beta Israel & Lemba (Judaism; Sigd, ngoma lungundu,
+DNA reported with limits), Madagascar ancestors & famadihana
+(African Traditional; public outline only).
