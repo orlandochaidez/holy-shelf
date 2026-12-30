@@ -1810,3 +1810,23 @@ X-Day), Pastafarianism (Henderson's Kansas letter, Monster/pirates,
 Loose Canon, colander headgear cases, recognition by jurisdiction),
 Jediism (2001 census, Temple of the Jedi Order, sincere belief,
 charity/trademark law by jurisdiction, May the Fourth).
+
+## New Zealand pack (2026-12-29, v260)
+7 works under new New Zealand tradition (ES Neozelandés), Spanish
+title/blurb stubs only, 504 rows/~29.1k words, original Holy Shelf
+summaries (AI-assisted); no restricted ritual procedure; colonial
+sources flagged; claims/criticisms attributed; Māori Pacific pack
+(Rangi/Papa/Māui) not duplicated:
+Māori World — Tapu, Noa, Marae & Karakia (mana/whakapapa, marae,
+pōwhiri public outline, tangihanga, Matariki, te Tiriti, revival),
+Rātana — Te Haahi Rātana (1918 vision, healing, Rātana Pā, Labour
+alliance), Ringatū — Te Kooti and the Upraised Hand (Chatham exile,
+1868 escape, Saturday Sabbath, Tūhoe), Kīngitanga — the Māori King
+Movement (1858, Waikato invasion/raupatu, Tāwhiao, Kuini Ngā Wai
+Hono i te Pō 2024), Christianity & the Secular Majority (Marsden
+1814, historic churches, secular schools, 2023 census approx.),
+Destiny Church — Brian Tamaki (Pentecostal megachurch, Man Up,
+parties, controversies attributed), Jedi, Pastafarians & the
+Census (2001 Jedi census, Pastafarian weddings approved 2015,
+colander licence cases; general Jediism/Pastafarianism shelved
+separately in Parody Religions pack).
