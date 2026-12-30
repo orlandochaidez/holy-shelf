@@ -1830,3 +1830,24 @@ parties, controversies attributed), Jedi, Pastafarians & the
 Census (2001 Jedi census, Pastafarian weddings approved 2015,
 colander licence cases; general Jediism/Pastafarianism shelved
 separately in Parody Religions pack).
+
+## Native Mexican pack (2026-12-29, v261)
+9 works under new Native Mexican tradition (ES Indígena mexicano),
+Spanish title/blurb stubs only, 648 rows/~28.4k words, original
+Holy Shelf summaries (AI-assisted); public history, colonial
+sources flagged, no peyote/mushroom procedure or dosage, no
+restricted ritual procedure; Aztec/Maya Mesoamerican pack not
+duplicated:
+Zapotec & Mixtec — Oaxaca (Monte Albán, codices/Eight Deer,
+ancestors, Day of the Dead roots, language revival), Purépecha
+(Tzintzuntzan, Curicaueri, copper, Janitzio, Cherán), Wixárika
+(Kauyumari Blue Deer, Tatewari, Wirikuta outline only, five sacred
+sites, yarn/bead art), Rarámuri (Copper Canyon, rarajipari,
+tesguino outline, missions, Onoruame), Yaqui (deer dance outline,
+Pascua, deportation to Yucatán, return, water/sovereignty),
+Mazatec (María Sabina, velada history outline only, Wasson
+controversy, tourism), Tzeltal & Tzotzil — Chiapas Maya (Chamula,
+cargo system, Zapatista country, Lacandon note), Otomí, Totonac,
+Huastec & Seri (tenango, vanilla, El Tajín voladores, Teenek,
+Comcaac), Afro-Mexicans (Costa Chica, Gaspar Yanga, Mascogos,
+Danza de los Diablos, 2019 recognition/census).
