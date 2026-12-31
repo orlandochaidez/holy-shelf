@@ -1910,3 +1910,20 @@ Sophia, icons, 1054, hesychasm, 1453), The Desert Fathers &
 Mothers (Anthony, Pachomius, ammas, sayings described),
 Charlemagne, Bede & the Early Medieval Church (800, Alcuin,
 Bede, missions and Saxon wars honest).
+
+## Napoleon / Revolution pack (2026-12-31, v265)
+8 works under new Revolutionary France tradition, Spanish
+title/blurb stubs only, 576 rows, original Holy Shelf summaries
+(AI-assisted); public history, revolutionary/Catholic/royalist
+partisan sources flagged and weighed, contested claims attributed:
+Dechristianization (Civil Constitution, refractory clergy, closures,
+resistance), The Cult of Reason (Notre Dame Nov 1793, suppression),
+The Cult of the Supreme Being (Robespierre, Rousseau, Festival
+8 June 1794, Thermidor), The Revolutionary Calendar (Year I, months,
+décade, metric time, abolition 1806), Napoleon's Concordat of 1801
+(Pius VII, Organic Articles, coronation, to 1905), Napoleon,
+Religion, Egypt & the Jews (beliefs attributed, Egypt 1798,
+Notables, Grand Sanhedrin 1807, Infamous Decree honest), The War
+in the Vendée (uprising, infernal columns, Nantes, tolls/memory
+attributed), Laïcité (Ferry schools, 1905 law, Alsace-Moselle,
+modern debates attributed).
