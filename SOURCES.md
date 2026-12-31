@@ -1851,3 +1851,22 @@ cargo system, Zapatista country, Lacandon note), Otomí, Totonac,
 Huastec & Seri (tenango, vanilla, El Tajín voladores, Teenek,
 Comcaac), Afro-Mexicans (Costa Chica, Gaspar Yanga, Mascogos,
 Danza de los Diablos, 2019 recognition/census).
+
+## Southern hemisphere gaps pack (2026-12-30, v262)
+7 works, Spanish title/blurb stubs only, 504 rows, original
+Holy Shelf summaries (AI-assisted); public oral tradition and
+history, colonial sources flagged, no restricted ritual or
+iboga procedure; existing Pacific/South American/African packs
+not duplicated:
+Papua New Guinea — Sepik & Cargo Cults (Pacific; haus tambaran,
+Asaro mudmen, wantok, cargo movements), Fiji, Tonga & the Cook
+Islands (Pacific; Degei/Tangaloa, kava outline, Tongan monarchy,
+Fiji Hindu indenture), Selk'nam & Tehuelche — Patagonia (South
+American; Hain outline only, genocide, last speakers, revival),
+Chewa Nyau & Gule Wamkulu — Malawi (African Traditional; masked
+dancers, UNESCO), Buganda (African Traditional; kabaka, lubaale,
+Kasubi, Namugongo martyrs, restoration), Bwiti — Gabon outline
+(African Traditional; outline only, no iboga procedure, heritage
+and ethics), Mauritius & Comoros (African Traditional; Shivaratri,
+Cavadee, Creole Catholic/Muslim, Comoros Sunni/Sufi, Grand
+Marriage).
