@@ -1891,3 +1891,22 @@ GNH attributed, Kumari outline, Lumbini), Thai & Lao Theravada
 Shwedagon, Tam Giao, Mother Goddess, Cao Dai, Hoa Hao), Siberian
 Peoples (Sakha olonkho/Yhyakh, Evenki, Chukchi, shamanism outline,
 Soviet suppression, revival).
+
+## Medieval pack (2026-12-30, v264)
+9 works under new Medieval tradition plus Catholic, Orthodox and
+Christianity, Spanish title/blurb stubs only, 648 rows, original
+Holy Shelf summaries (AI-assisted); public history, medieval
+chronicle/hagiographic/partisan sources flagged and weighed,
+contested claims attributed; existing Cathar Scriptures entry
+cross-referenced not duplicated:
+Knights Templar, Hospitaller & Teutonic Orders (fall of Templars,
+Malta, Baltic), The Crusades (Clermont to Acre, Saladin, 1204,
+legacy honest), Joan of Arc (voices, Orléans, Rouen trial,
+rehabilitation), Francis of Assisi & the Franciscans (poverty,
+stigmata, Clare, Canticle), The Cathars (dualism, Albigensian
+Crusade, Montségur, inquisition), Wycliffe, Hus & the Hussites
+(Lollards, Constance, chalice, Žižka), Byzantine Orthodoxy (Hagia
+Sophia, icons, 1054, hesychasm, 1453), The Desert Fathers &
+Mothers (Anthony, Pachomius, ammas, sayings described),
+Charlemagne, Bede & the Early Medieval Church (800, Alcuin,
+Bede, missions and Saxon wars honest).
