@@ -1870,3 +1870,24 @@ Kasubi, Namugongo martyrs, restoration), Bwiti — Gabon outline
 and ethics), Mauritius & Comoros (African Traditional; Shivaratri,
 Cavadee, Creole Catholic/Muslim, Comoros Sunni/Sufi, Grand
 Marriage).
+
+## Central Asia / Silk Road pack (2026-12-30, v263)
+9 works under new Central Asian, Himalayan, Southeast Asian, and
+Siberian traditions plus Buddhism, Spanish title/blurb stubs
+only, 648 rows, original Holy Shelf summaries (AI-assisted);
+public history, colonial/state sources flagged, modern contested
+claims attributed, no restricted ritual procedure; Mongolian,
+Cambodian, Manichaean, Zoroastrian, Tibetan Book of the Dead and
+Milarepa entries cross-referenced not duplicated:
+Kazakh, Kyrgyz & the Manas Epic (steppe, manaschi, Nauryz, Soviet
+famine), Timur, Samarkand & the Uzbeks (conquests honest,
+Registan, Ulugbek, Naqshbandi), Uyghurs (Tarim oases, Kashgar,
+muqam, modern Xinjiang attributed, diaspora), Silk Road
+Religions (Church of the East/Xi'an stele, Sogdians, Buddhist
+transmission, Dunhuang), Tibetan Buddhism (Bon, schools, Dalai
+Lama, exile attributed), Bhutan & Nepal (Drukpa Kagyu, dzongs,
+GNH attributed, Kumari outline, Lumbini), Thai & Lao Theravada
+(wat, phi, Baci outline, forest monks), Myanmar & Vietnam (nats,
+Shwedagon, Tam Giao, Mother Goddess, Cao Dai, Hoa Hao), Siberian
+Peoples (Sakha olonkho/Yhyakh, Evenki, Chukchi, shamanism outline,
+Soviet suppression, revival).
