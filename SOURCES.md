@@ -1977,3 +1977,6 @@ Steiner Knowledge of the Higher Worlds (Gysi 1910 + Bax 1909) translated to clea
 
 ## Esoteric Spanish (v279)
 Rumi Masnavi (Whinfield 1898 abridged) translated to clean Mexican Spanish, row-parallel, AI-assisted.
+
+## Esoteric Spanish (v280)
+Blavatsky Isis Unveiled selections (1878) translated to clean Mexican Spanish, row-parallel, AI-assisted.
