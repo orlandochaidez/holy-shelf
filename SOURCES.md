@@ -1971,3 +1971,6 @@ Ibn Arabi Tarjuman al-Ashwaq (Nicholson 1911) translated to clean Mexican Spanis
 
 ## Esoteric Spanish (v277)
 Steiner Theosophy (Shields 1910) translated to clean Mexican Spanish, row-parallel, AI-assisted.
+
+## Esoteric Spanish (v278)
+Steiner Knowledge of the Higher Worlds (Gysi 1910 + Bax 1909) translated to clean Mexican Spanish, row-parallel, AI-assisted.
