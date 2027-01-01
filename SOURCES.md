@@ -1939,3 +1939,6 @@ Holy Shelf Spanish translation (AI-assisted, row-parallel) of Eliphas Levi, Tran
 
 ## Occult Spanish (v270)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Picatrix from Celestia/626 Labs 2026 English draft (CC BY 4.0), withheld/gap markers kept.
+
+## Occult Spanish (v271)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Manly P. Hall Secret Teachings selections (1928).
