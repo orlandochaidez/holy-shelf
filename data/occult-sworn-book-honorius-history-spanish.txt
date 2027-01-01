@@ -1,0 +1,26 @@
+# Libro Jurado de Honorio — Español (nuestro)
+# Traducción del Estante Sagrado desde el resumen histórico en inglés del Estante Sagrado, asistida por IA.
+HONORIUS 1:1 [Capítulo 1. Qué es el Libro Jurado]
+HONORIUS 1:2 El Libro Jurado de Honorio, en latín Liber juratus Honorii, es uno de los grimorios medievales más antiguos e influyentes. Juratus significa obligado por juramento: el libro se llama jurado porque sus dueños estaban obligados por un juramento severo a mantenerlo en secreto.
+HONORIUS 1:3 Se atribuye a Honorio de Tebas, de quien se dice que fue hijo de Euclides y maestro de los tebanos. Honorio de Tebas es probablemente una figura legendaria; no sobrevive ningún registro independiente de él.
+HONORIUS 1:4 La fecha es incierta. Un Liber Sacer, un libro sagrado, posiblemente este, se menciona en el siglo XIII. El primer registro seguro es un acta de juicio de 1347 de Mende, en Francia. El manuscrito sobreviviente más antiguo, Sloane MS 3854 de la British Library, es del siglo XIV. Otra copia, Sloane MS 313, perteneció una vez a John Dee.
+HONORIUS 1:5 En 1456 Johannes Hartlieb lo incluyó entre los libros usados en la nigromancia. Circuló en manuscrito durante siglos; la imprenta llegó tarde, en 1629. Como los dueños guardaban el juramento, sobreviven pocas copias, y solo una copia medieval está completa.
+HONORIUS 2:1 [Capítulo 2. La historia del prólogo]
+HONORIUS 2:2 El prólogo cuenta una historia de origen. La Iglesia, dice, perseguía a los magos por toda Europa: practicantes arrestados y ejecutados, libros quemados, tradiciones destruidas.
+HONORIUS 2:3 En respuesta, se dice que ochenta y nueve magos de toda la cristiandad se reunieron en consejo secreto y eligieron a uno de ellos, Honorio de Tebas, para reunir todo su conocimiento en un solo libro antes de que se perdiera.
+HONORIUS 2:4 El consejo es casi con seguridad ficción. La persecución que describe fue real, y la historia se lee mejor como la defensa que el autor hace de su arte: la afirmación de que esta magia es una herencia sagrada que vale la pena preservar con riesgo mortal.
+HONORIUS 2:5 El prólogo también argumenta, con audacia, que el Diablo ha manipulado a las autoridades eclesiásticas para que condenen estas conjuraciones, convirtiendo la propia condena en evidencia de la legitimidad de la práctica.
+HONORIUS 3:1 [Capítulo 3. Qué hay dentro: la forma de la obra]
+HONORIUS 3:2 La obra consta de noventa y tres capítulos, dispuestos como un sistema graduado en cinco libros, y su objetivo rector la distingue de la mayoría de los grimorios. La meta no es la riqueza ni el poder. Es la visión beatífica: la vista directa de Dios.
+HONORIUS 3:3 El Libro I concierne al Sello de Dios y a la visión divina: el gran diagrama llamado Sigillum Dei, una larga preparación y purificación, y los nombres del Dios vivo. A la visión se llega por medio de intermediarios angélicos, no se arrebata directamente.
+HONORIUS 3:4 El Libro II trata de los ángeles planetarios, sus naturalezas y oficios. El Libro III trata de los espíritus del aire, y el Libro IV de los espíritus de la tierra. El Libro V es una exposición general que une el sistema.
+HONORIUS 3:5 Alrededor de ese núcleo místico se sitúan las preocupaciones prácticas de su época: liberar almas del purgatorio, atrapar ladrones, encontrar tesoros y conocer lo que hay en el Cielo. La mezcla es característica de la magia medieval, en la que la contemplación y la utilidad todavía no eran mundos separados.
+HONORIUS 3:6 En todo momento, el énfasis recae en la transmisión obligada por juramento, el secreto y la aptitud moral del operador. El libro se presenta menos como una bolsa de hechizos que como una disciplina religiosa en desacuerdo con las autoridades eclesiásticas establecidas de su época.
+HONORIUS 4:1 [Capítulo 4. El Sello de Dios y John Dee]
+HONORIUS 4:2 El elemento más trascendental del libro es el Sigillum Dei, el Sello de Dios: un elaborado diagrama geométrico de círculos, nombres y números, usado en sus operaciones más altas.
+HONORIUS 4:3 El Sello pasó del Libro Jurado a la obra angélica de John Dee en la década de 1580 —Dee poseía una copia del Liber juratus— y de Dee a toda la tradición posterior de la magia ceremonial. Cuando los ocultistas posteriores dibujaban el Sello de Dios, estaban, a sabiendas o no, copiando a Honorio.
+HONORIUS 4:4 El Libro Jurado también es vecino del Ars Notoria, el arte medieval de la memoria y el conocimiento por medio de la oración y las figuras. Ambos pertenecen a una magia clerical, latina y erudita, muy distinta de los encantos populares.
+HONORIUS 5:1 [Capítulo 5. No es el grimorio del papa Honorio]
+HONORIUS 5:2 El Libro Jurado de Honorio de Tebas se confunde a menudo con el Grimorio del papa Honorio, una obra mucho más tardía atribuida a un papa. Comparten un nombre y una reputación, no un texto. El Liber juratus medieval fue primero; el grimorio del papa tomó prestada su fama.
+HONORIUS 5:3 La erudición moderna recuperó el Libro Jurado solo recientemente: una edición crítica latina de Gosta Hedegard en 2002 y la traducción inglesa de Joseph Peterson con comentario en 2016, la primera traducción completa publicada.
+HONORIUS 5:4 Guardado aquí como historia. Las instrucciones operativas del libro no se reproducen; lo que se preserva es qué era, qué afirmaba y por qué importaba.

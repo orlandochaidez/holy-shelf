@@ -1,0 +1,64 @@
+# Libro de Soyga — Español (nuestro)
+# Traducción del Estante Sagrado desde el resumen histórico en inglés del Estante Sagrado, asistida por IA.
+SOYGA 1:1 [Capítulo 1. Qué es el Libro de Soyga]
+SOYGA 1:2 El Libro de Soyga es un tratado latino del siglo XVI sobre astrología, nombres de ángeles y la estructura oculta de las letras. Su propio título es Aldaraia sive Soyga vocor, «Me llamo Aldaraia, o Soyga». Leído al revés, Soyga da agyos, cercano al griego hagios, «santo».
+SOYGA 1:3 Sobreviven dos copias: Sloane MS 8 de la British Library y Bodley MS 908 de la Bodleian Library. Ambas están asociadas con John Dee, el matemático, astrólogo y consejero isabelino de la reina Isabel I, cuya True and Faithful Relation también está en este estante.
+SOYGA 1:4 Dee valoraba enormemente el libro. En sus primeras conferencias con espíritus junto a Edward Kelley, que comenzaron en marzo de 1581/2, Dee preguntó al ángel Uriel por el Libro de Soyga y sus tablas, que no podía leer. La tradición en el círculo de Dee sostenía que era el libro que Adán había escrito en el Paraíso, conservado a través de los siglos.
+SOYGA 1:5 Después de la muerte de Dee, el libro prácticamente desapareció. Durante siglos los estudiosos conocieron el título por los diarios de Dee, pero no qué manuscrito sobreviviente era. En 1994 la historiadora Deborah Harkness identificó los manuscritos Aldaraia de Londres y Oxford como el perdido Libro de Soyga de Dee.
+SOYGA 1:6 El tratado mismo mezcla varios tipos de material: doctrina astrológica, listas de nombres angélicos y divinos, saber sobre las letras y, al final, el rasgo que lo hizo famoso: treinta y seis grandes cuadrados de letras.
+SOYGA 2:1 [Capítulo 2. Las treinta y seis tablas]
+SOYGA 2:2 Hay treinta y seis tablas. Cada una es un cuadrado de treinta y seis filas y treinta y seis columnas: 1,296 letras por tabla, 46,656 letras en total.
+SOYGA 2:3 Las tablas están encabezadas por regentes cósmicos: los doce signos del zodíaco dos veces, los siete planetas, los cuatro elementos y una tabla final del maestro, magistri. Doce duplicado, más siete, más cuatro, más uno, da treinta y seis.
+SOYGA 2:4 Las letras provienen del alfabeto latino clásico de veintitrés letras: a b c d e f g h i k l m n o p q r s t u x y z. No hay j, no hay v separada y no hay w.
+SOYGA 2:5 A la vista, las tablas parecen ruido con patrones. Se repiten fragmentos cortos —ndiz, bdiz, oyoy, yoyo—, pero no aparecen palabras, oraciones ni ningún mensaje legible en ningún idioma.
+SOYGA 2:6 Ese fue el enigma que Dee planteó a los ángeles, y permaneció sin resolver durante unos cuatrocientos años: ¿eran las tablas un cifrado que ocultaba un texto, un oráculo aleatorio que debía consultarse por suerte, o algo completamente distinto?
+SOYGA 3:1 [Capítulo 3. La primera tabla, Aries, regenerada por la regla de Reeds]
+SOYGA 3:2 La tabla de Aries está cifrada con la palabra de seis letras NISRAM. Su primera columna es esa palabra y su inversa, repetidas: nisram, marsin, nisram, marsin, y así sucesivamente a lo largo de las treinta y seis filas. Cada otra letra se deriva de la regla explicada en el capítulo 4. A continuación están las treinta y seis filas, regeneradas por esa regla; la primera fila coincide exactamente con los manuscritos.
+SOYGA 3:3 ndizbdizbdizbdizbdizbdizbdizbdizbdiz
+SOYGA 3:4 isrlytrlytrlytrlytrlytrlytrlytrlytrl
+SOYGA 3:5 scucbxibaxibaxibaxibaxibaxibaxibaxib
+SOYGA 3:6 roernmhggdokqsrnplfdfzlyqsrnplfdfzly
+SOYGA 3:7 aqbtxdnxytybscuefnutohqtauiducisohqt
+SOYGA 3:8 mppimcqsgbadzelbhsekfkhaczlaysrfqegb
+SOYGA 3:9 mozlirdziqxthkceykubhpxqzbnpmreuhkyr
+SOYGA 3:10 aqucmqablnmsqgitgqrnygdxppcsuiteybat
+SOYGA 3:11 rdbectiqhsukhmhaigzpmffzrcfumhageqxl
+SOYGA 3:12 smagikasqpkbkdnpyypeciupgiumlepuuhco
+SOYGA 3:13 icdmhpoctzmamcqmxozgizygnzydqbrhbksy
+SOYGA 3:14 nrpbkgusdecdroaofquyabaidensadyzdphd
+SOYGA 3:15 nhurxymrpslatyqlctenpporpsxkqaabfrtm
+SOYGA 3:16 iymqsgsbrfnpingrodkefrbtzunasipptbxd
+SOYGA 3:17 sgsauykreueflkyiessnuiqqummzuarcyris
+SOYGA 3:18 rscdbamqbyuxcnnzgauelfsaydrlrmqzatrf
+SOYGA 3:19 ausmacpfddbzedshmzyuciipmcucudxpodyx
+SOYGA 3:20 mtcpolmesmabgkkzohdbezlmlzysesfrbfaz
+SOYGA 3:21 mslmnbonicdgnamyfktkupaothdzgahyrrmy
+SOYGA 3:22 aucpceedolaidfogmikbygguleshmzkobtuo
+SOYGA 3:23 rhhusntmnbcmciexdoskopumkukzohpdgbyf
+SOYGA 3:24 sqelpcydsksusrqsmniaqmtubybbqeffiqto
+SOYGA 3:25 iglhusgkkbumregaoxactulrnnqyhkxxasdt
+SOYGA 3:26 nxclrfiamaydyuyqlsirgcobpctgosfzcxtd
+SOYGA 3:27 nmbnhlfcpogkoengrflopqlygikyfuxpqsdi
+SOYGA 3:28 icednbhhufiaqbpuiucrcttgnzmxxmugyktr
+SOYGA 3:29 slbfppxzyxactkgcmtlolqqdshrimlrsgqqo
+SOYGA 3:30 ryrrcsfbazcfxbirzxcryhxtclorznhzigyf
+SOYGA 3:31 aatbeiurmysofdobbzehdnmslhtbbpxpyyoo
+SOYGA 3:32 mzxrqfyicbufhieqypsqapbuclqyrcarkoyf
+SOYGA 3:33 mynhxxorokmeyagyozuhfrnlzngehhftsyoo
+SOYGA 3:34 aapxnmnhtsuuoixoypkzhyebbpuuzkxlpmne
+SOYGA 3:35 rmofpbpxlpkmnzzqtzmyzaghgxmthplhudsn
+SOYGA 3:36 sufhurcanfmlkpngbbogfckzimlqefnymcxe
+SOYGA 3:37 ilclrermmecoszpurnexxsshouctnuencfzg
+SOYGA 3:38 nbebtnhrzgieiozyidknmrfkfysdsetxsohm
+SOYGA 4:1 [Capítulo 4. La solución: Jim Reeds, 1998]
+SOYGA 4:2 En 1998 Jim Reeds, criptógrafo de AT&T Bell Laboratories, transcribió las 46,656 letras y encontró la regla generadora. Las tablas no son un cifrado y no ocultan ningún mensaje. Son el resultado de un procedimiento determinista.
+SOYGA 4:3 Cada tabla se siembra con una palabra clave de seis letras escrita en la primera columna, seguida de su inversa, repetida tres veces para llenar treinta y seis filas. La palabra clave de Aries es NISRAM; la tabla de Leo, por ejemplo, está cifrada con ORRASE.
+SOYGA 4:4 Cada otra celda se calcula a partir de sus vecinas. Numera las veintitrés letras de a=1 a z=23. Cada letra también lleva un valor auxiliar fijo. La letra de una celda es la letra que está encima de ella, avanzada por el valor auxiliar de la letra a su izquierda, dando la vuelta al alfabeto de veintitrés letras. La fila superior usa la letra a su izquierda en lugar de la letra de encima.
+SOYGA 4:5 Un ejemplo pequeño muestra las famosas repeticiones. La letra o, valor 14, tiene valor auxiliar 8; 14 más 8 es 22, la letra y. La letra y, valor 22, tiene valor auxiliar 15; 22 más 15, dando la vuelta más allá de 23, es 14, la letra o otra vez. De ahí los patrones oyoy y yoyo esparcidos por las tablas.
+SOYGA 4:6 Con solo una palabra clave y la regla, cualquiera de las treinta y seis tablas puede regenerarse exactamente, aparte de los errores de copia de los escribas del siglo XVI que hacían decenas de miles de sumas minuciosas a mano.
+SOYGA 4:7 En términos modernos, las tablas son parientes cercanas de un autómata celular: reglas locales simples, aplicadas celda por celda, que producen un resultado que parece caótico y aleatorio. A veces se llama al Libro de Soyga un antepasado accidental de esa idea, cuatro siglos antes.
+SOYGA 4:8 Para qué servían las tablas sigue siendo desconocido. Reeds resolvió cómo se hicieron, no por qué. Pudieron servir como oráculos, como reservas de nombres angélicos para leerse a lo largo de filas, columnas o diagonales, o como una demostración de que el orden cósmico podía generar un patrón inagotable a partir de una sola palabra.
+SOYGA 5:1 [Capítulo 5. Por qué importa]
+SOYGA 5:2 El Libro de Soyga se encuentra en el cruce de tres historias: la magia angélica del Renacimiento, la historia de la criptografía y la historia de la computación. Dee pidió a los ángeles que lo explicaran; cuatrocientos años después, un criptógrafo de Bell Labs lo explicó con aritmética.
+SOYGA 5:3 También es una historia de advertencia sobre el conocimiento oculto. Las tablas realmente ocultaban un secreto, pero el secreto no era un mensaje. Era un método. Todo en ellas estaba determinado por seis letras y una regla, y no había nada más que encontrar.
+SOYGA 5:4 Guardado aquí como historia y matemáticas. El material operativo del tratado no se reproduce.

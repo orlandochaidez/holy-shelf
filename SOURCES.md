@@ -1927,3 +1927,6 @@ Notables, Grand Sanhedrin 1807, Infamous Decree honest), The War
 in the Vendée (uprising, infernal columns, Nantes, tolls/memory
 attributed), Laïcité (Ferry schools, 1905 law, Alsace-Moselle,
 modern debates attributed).
+
+## Occult Spanish batch 1 (2026-12-31, v267)
+Holy Shelf Spanish translations (AI-assisted, row-parallel) of Soyga, Honorius, Petit Albert, Shams al-Ma'arif histories and Crowley's Book of the Law, from the shelved English.
