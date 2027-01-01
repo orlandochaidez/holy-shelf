@@ -1936,3 +1936,6 @@ Holy Shelf Spanish translation (AI-assisted, row-parallel) of Dee's True and Fai
 
 ## Occult Spanish (v269)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Eliphas Levi, Transcendental Magic, from Waite 1896 English.
+
+## Occult Spanish (v270)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Picatrix from Celestia/626 Labs 2026 English draft (CC BY 4.0), withheld/gap markers kept.
