@@ -1945,3 +1945,6 @@ Holy Shelf Spanish translation (AI-assisted, row-parallel) of Manly P. Hall Secr
 
 ## Occult Spanish (v272)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Mathers Kabbalah Unveiled (1887).
+
+## Occult Spanish (v273)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Malleus Maleficarum from Summers 1928 English. Historical document; claims not endorsed.
