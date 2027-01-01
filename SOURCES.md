@@ -1933,3 +1933,6 @@ Holy Shelf Spanish translations (AI-assisted, row-parallel) of Soyga, Honorius, 
 
 ## Occult Spanish (v268)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Dee's True and Faithful Relation selections, from Casaubon 1659 English. Latin/Enochian passages kept as in original.
+
+## Occult Spanish (v269)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Eliphas Levi, Transcendental Magic, from Waite 1896 English.
