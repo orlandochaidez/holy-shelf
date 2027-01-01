@@ -1942,3 +1942,6 @@ Holy Shelf Spanish translation (AI-assisted, row-parallel) of Picatrix from Cele
 
 ## Occult Spanish (v271)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Manly P. Hall Secret Teachings selections (1928).
+
+## Occult Spanish (v272)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Mathers Kabbalah Unveiled (1887).
