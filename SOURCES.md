@@ -1930,3 +1930,6 @@ modern debates attributed).
 
 ## Occult Spanish batch 1 (2026-12-31, v267)
 Holy Shelf Spanish translations (AI-assisted, row-parallel) of Soyga, Honorius, Petit Albert, Shams al-Ma'arif histories and Crowley's Book of the Law, from the shelved English.
+
+## Occult Spanish (v268)
+Holy Shelf Spanish translation (AI-assisted, row-parallel) of Dee's True and Faithful Relation selections, from Casaubon 1659 English. Latin/Enochian passages kept as in original.
