@@ -1948,3 +1948,17 @@ Holy Shelf Spanish translation (AI-assisted, row-parallel) of Mathers Kabbalah U
 
 ## Occult Spanish (v273)
 Holy Shelf Spanish translation (AI-assisted, row-parallel) of Malleus Maleficarum from Summers 1928 English. Historical document; claims not endorsed.
+
+## Astrology pack (2026-12-31, v274)
+9 works under new Astrology tradition, Spanish title/blurb stubs
+only, 648 rows / ~35,724 words, original Holy
+Shelf summaries (AI-assisted); neutral history, practitioners'
+claims attributed, historians'/critics' assessments named, no
+personal horoscope advice, no copyrighted text reproduced:
+Babylonian Astrology (Enuma Anu Enlil, zodiac origin),
+Hellenistic Astrology & Ptolemy's Tetrabiblos, Vedic Jyotish
+(nakshatras, dashas), Chinese Astrology (animals, BaZi), Maya
+Tzolk'in & Aztec Tonalpohualli, Egyptian Decans & Dendera,
+Arabic & Medieval Astrology (Abu Ma'shar to Lilly), Nostradamus
+(prophecies examined), Western Modern Astrology (signs, houses,
+Theosophy revival, science debate).
