@@ -1968,3 +1968,6 @@ Shiva Sutras, Vijnana Bhairava, Voice of the Silence and Attar Conference of the
 
 ## Esoteric Spanish (v276)
 Ibn Arabi Tarjuman al-Ashwaq (Nicholson 1911) translated to clean Mexican Spanish, row-parallel, AI-assisted.
+
+## Esoteric Spanish (v277)
+Steiner Theosophy (Shields 1910) translated to clean Mexican Spanish, row-parallel, AI-assisted.
