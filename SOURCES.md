@@ -1965,3 +1965,6 @@ Theosophy revival, science debate).
 
 ## Esoteric Spanish (v275)
 Shiva Sutras, Vijnana Bhairava, Voice of the Silence and Attar Conference of the Birds translated to clean Mexican Spanish, row-parallel, AI-assisted.
+
+## Esoteric Spanish (v276)
+Ibn Arabi Tarjuman al-Ashwaq (Nicholson 1911) translated to clean Mexican Spanish, row-parallel, AI-assisted.
