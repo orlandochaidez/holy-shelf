@@ -1,0 +1,721 @@
+# La conferencia de los pájaros — Español (nuestro)
+# Traducción del Estante Sagrado desde el inglés de Edward FitzGerald (1889, abreviado), asistida por IA.
+BIRDS 1:0 [Parlamento de las Aves — La Conferencia de las Aves]
+BIRDS 1:1 Una vez, desde los siete Círculos / Entre la firme Tierra y el Cielo que gira
+BIRDS 1:2 LAS AVES, de todo Nombre, Plumaje y Grado, / Que flotan en el Aire y se posan en el Árbol;
+BIRDS 1:3 Y las que de las Aguas arrebatan su Alimento, / Y las que recorren el Desierto con Patas largas;
+BIRDS 1:4 Aves de todas las Naturalezas, conocidas o no por el Hombre, / Se reunieron desde todos los Rumbos en pleno Diván,
+BIRDS 1:5 En asunto no menos solemne que encontrar / O elegir, un Sultán Califa de su especie,
+BIRDS 1:6 Por quien, si nunca fue suyo, o lo perdieron, se consumían. / La Serpiente tenía el suyo, se decía; y también la Bestia
+BIRDS 1:7 Su señor León: y el Hombre tenía el suyo, al menos: / Y que las Aves, que eran las más cercanas a los Cielos,
+BIRDS 1:8 Y vestían sus Tintes de Ángel, / Estuvieran sin él —bajo ninguna Ley mejor
+BIRDS 1:9 Que la que perdía a todas las demás en las Fauces—, / Dispersas sin un Vínculo de Unión —más aún,
+BIRDS 1:10 O reuniéndose para hacerse presa unas de otras—, / Esta era la Queja; este el asunto solemne
+BIRDS 1:11 Por el cual la dispersa Comunidad de Alas, / Desde los cuatro Vientos, volando como Nube
+BIRDS 1:12 Que se encontró y ennegreció el Cielo, y con estruendo de Trueno / Con Sonido de Alas que zumbaban y Picos que chocaban
+BIRDS 1:13 Bajó como un Torrente sobre el Desierto: / Hasta que, por Grados, el Alboroto y la Confusión
+BIRDS 1:14 Cayeron en cierto Orden y Precedencia, / Y, hecha Proclamación de Silencio, cada una
+BIRDS 1:15 Con Acento especial, pero en Habla general / Que todas entendieran, como le pareció mejor,
+BIRDS 1:16 Se dirigió a la Congregación de todas las Alas. / Y primero, con el Corazón tan lleno que de sus Ojos
+BIRDS 1:17 Corría el llanto, se levantó Tajidar el Sabio; / La Marca mística sobre cuyo Pecho mostraba
+BIRDS 1:18 Que Él solo de todas las Aves EL CAMINO / Había viajado; y la Corona sobre su Cabeza
+BIRDS 1:19 Había alcanzado la Meta; y se adelantó y dijo: / «Oh Aves, por qué Autoridad divina
+BIRDS 1:20 Hablo lo saben por Su Señal auténtica, / Y Nombre, blasonado en mi Pecho y mi Pico:
+BIRDS 1:21 A cuyo Consejo asisto, y cumplo: / A Su Mandato medí como Él planeó
+BIRDS 1:22 Los Espacios del Aire y el Mar y la Tierra; / Medí las fuentes secretas de los Manantiales
+BIRDS 1:23 Desde la Nube hasta el Pez: la Sombra de mis Alas / Soñó sobre el Diluvio dormido: pilotó
+BIRDS 1:24 La Ráfaga que llevaba el Trono de Sulayman: y guió / La Nube de Aves que cubría su Cabeza;
+BIRDS 1:25 Cuya Palabra llevé a Balkis: y compartí / El Consejo que con Asaf preparó.
+BIRDS 1:26 Y ahora quieren un Califa: y yo lo conozco / A Él, y su paradero, y Cómo ir:
+BIRDS 1:27 Y solo podría ir, y defender su causa / Solo por todas: pero, por las leyes eternas,
+BIRDS 1:28 Ustedes mismas con Esfuerzo y Viaje propios / Deben expiar su antigua Delincuencia.
+BIRDS 1:29 Si en verdad no estuvieran cegadas por la Maldición / Del Autoexilio, que sigue empeorando más y más,
+BIRDS 1:30 Ustedes mismas sabrían que, aunque no lo vean, / Él está con ustedes en este Momento, en este Lugar,
+BIRDS 1:31 Su Señor a través de todo Olvido y Crimen, / Aquí, Allí, y en Todas Partes, y a través de todo el Tiempo.
+BIRDS 1:32 Pero como un Padre, a quien algún Hijo descarriado / Por pecaminosa Voluntad propia ha enemistado,
+BIRDS 1:33 Espera hasta que el hosco Réprobo a costa / De largo Arrepentimiento recupere lo Perdido;
+BIRDS 1:34 Por lo tanto, para verse como son vistas, / Ustedes mismas deben tender un puente sobre el Abismo que hicieron entre
+BIRDS 1:35 Mediante tal Búsqueda y Viaje que ha de ir / Hasta la poderosa montaña Kaf, sobre la cual
+BIRDS 1:36 Gira el Mundo, y alrededor de cuyas Rodillas / En un solo Océano se mezclan los Siete Mares;
+BIRDS 1:37 En cuyos impenetrables Pliegues de Bosque / De Luz y Oscuridad «Symurgh» mantiene su Presencia;
+BIRDS 1:38 Inalcanzable, si es que puede alcanzarse / Sino por un Camino que al más fuerte podría espantar;
+BIRDS 1:39 De Viaje no de Días o Meses, sino de Años, / Quizá de por vida: de Peligros, Dudas y Miedos
+BIRDS 1:40 Hasta ahora nunca oídos: Sudor de Sangre y Cerebro / Interminable, a menudo todo en vano,
+BIRDS 1:41 Y, si tiene éxito, sin Regreso otra vez: / Un Camino cuya sola Preparación asustó
+BIRDS 1:42 Al Viajero que aun así debe estar preparado. / Quien entonces lleve este Viaje a su Resultado
+BIRDS 1:43 Necesita tanto un Corazón de León bajo el Ala, / Como, aún más, un Espíritu purificado
+BIRDS 1:44 De Pasión Mundana, Malicia, Lujuria y Orgullo: / Sí, incluso de Sabiduría Mundana, que se oscurece
+BIRDS 1:45 Y se entenebrece, cuanto más se acerca a Él, / Que solo al Ojo del Espíritu se reveló,
+BIRDS 1:46 Por sacrificio de la propia Sabiduría desellado; / Sin lo cual ninguno que alcance el Lugar podría soportar
+BIRDS 1:47 Mirar la Gloria que habita allí». / Una Noche, desde la Puerta de la Ciudad bullente
+BIRDS 1:48 Salió el santo Bajazyd, a meditar / Solo entre los Campos que respiraban y se extendían
+BIRDS 1:49 En solitario Silencio a leguas de distancia, / Bajo una Luna y Estrellas tan brillantes como el Día.
+BIRDS 1:50 Y el Santo, preguntándose que tal Templo existiera, / Y tan iluminado, y apenas un adorador,
+BIRDS 1:51 Una voz del Cielo entre la quietud dijo: / «El Camino Real no es para que todos lo pisen,
+BIRDS 1:52 Ni el Palacio Real es para la Multitud, / Que, incluso si llega a él, queda excluida.
+BIRDS 1:53 El Resplandor que desde la ventana de mi Harén irrumpe / Con espanto toma a la Chusma del Camino;
+BIRDS 1:54 E incluso de aquellos que golpean en mi Portal, / Miles pueden llamar por uno que entra».
+BIRDS 1:55 Así habló el Tajidar: y la multitud alada, / Que bajo su Palabra en Silencio se inclinó, 1
+BIRDS 1:56 Aplaudió en Aclamación: y sus Corazones y Ojos / Fueron encendidos por la Tea del Sabio.
+BIRDS 1:57 Sintieron su Degradación: creyeron / La palabra que les decía cómo ser redimidas,
+BIRDS 1:58 Y en esa gloriosa Consumación ganada / Olvidaron el Costo al que debía hacerse.
+BIRDS 1:59 «Solo anhelaban seguir: irían / Adonde él guiara, a través de Inundación, o Fuego, o Nieve»,
+BIRDS 1:60 Así gritó la Multitud. Pero algunas había / Que escuchaban con aire frío y desdeñoso,
+BIRDS 1:61 Contentas con lo que eran, o escatimando el Costo / De Tiempo o Viaje que podría perderse todo;
+BIRDS 1:62 Estas, una por una, se adelantaron y presentaron / Objeción imprudente: la cual la Palabra más sabia
+BIRDS 1:63 Disparó con Reproche directo, o sutilmente alrededor / Con Argumento y Alegoría envolvió.
+BIRDS 1:64 El Faisán primero quiso saber con qué pretexto / El Tajidar a esa preeminencia
+BIRDS 1:65 Fue elevado —un Ave, salvo por su alta Cresta / (Y tal tenía el Faisán) como todas las Demás—,
+BIRDS 1:66 Que respondió: «Por ninguna Virtud mía / Sulayman me eligió, sino solo por la Suya:
+BIRDS 1:67 No por el Oro y la Plata de mis Suspiros / Hechos míos, sino por la libre Generosidad de sus Ojos.
+BIRDS 1:68 Miren, la Gracia de Allah viene y va / Como a Sí misma le parece bien: y nadie sabe
+BIRDS 1:69 Hacia dónde se vuelve: en esa misteriosa Corte / No encuentra más quien más lejos viaja por ella.
+BIRDS 1:70 Porque uno puede arrastrarse de rodillas toda la Vida, / Y aun así nunca llegar, o todo salir mal:
+BIRDS 1:71 Otro apenas llegando al Lugar / Por el que se esforzó, y —¡la Puerta cerrada en su Rostro!:
+BIRDS 1:72 Mientras que Otro, apenas dado un Paso, / Y de repente —¡Miren, está Dentro!—
+BIRDS 1:73 Pero aunque el Corredor no gane, quien se queda quieto, / Ninguna Espina se convertirá en Rosas en sus Manos:
+BIRDS 1:74 Cada uno debe hacer lo mejor y soportarlo todo, / Y esforzarse todo, esperando pero sin estar seguro.
+BIRDS 1:75 El Cielo es su propio Árbitro; haz su Mandato, / Y tú quizá serás también de Sulayman».
+BIRDS 1:76 Un día Shah Mahmud, cabalgando con el Viento / De caza, dejó atrás a su Séquito,
+BIRDS 1:77 Y llegando a un Río, cuyo curso veloz / Hacía retroceder a la Presa y al Perro, y al Hombre y al Caballo,
+BIRDS 1:78 Vio en la Orilla a un muchachito / Pescando, muy pobre y harapiento
+BIRDS 1:79 Estaba, y llorando como si su Corazón se rompiera. / Así que el Gran Sultán, por buen humor,
+BIRDS 1:80 Detuvo su Caballo un momento y se acercó, / Y después de hacer su Salam, preguntó por qué
+BIRDS 1:81 Lloraba —llorando, dijo el Sultán, tan amargamente / Como nunca había visto llorar a nadie antes.
+BIRDS 1:82 El Niño levantó la vista, y «Oh Amir», dijo, / «Siete somos en casa, y Padre muerto,
+BIRDS 1:83 Y Madre quedó con apenas un Pedazo de Pan: / Y ahora desde el Amanecer he pescado, ¡y miren!
+BIRDS 1:84 No he atrapado nada para nuestra Cena: ¡Ay de Mí!» / El Sultán bajó de su caballo. «Mira»,
+BIRDS 1:85 Dijo él, «la Buena Fortuna no se deja controlar: / Y, como Hoy la tuya parece apartarse de ti,
+BIRDS 1:86 Supongamos que probamos por una vez lo que la mía hará, / Y compartiremos por igual todo lo que yo gane».
+BIRDS 1:87 Así que el Shah tomó y arrojó su Fortuna, / La Red; que, lanzada por la Mano del Gran Mahmud,
+BIRDS 1:88 Cien Peces brillantes trajo a Tierra. / El Muchacho levantó la vista con Asombro; Mahmud sonrió
+BIRDS 1:89 Y saltó a la Silla. Pero el Niño / Corrió tras él: «No, Amir, pero la mitad de la Pesca
+BIRDS 1:90 Es tuya por el Trato» —«No, Hoy toma todo», / Gritó el Sultán, y sacudió su Brida para liberarla,
+BIRDS 1:91 «Pero cuidado: Mañana Todo me pertenece a Mí», / Y así se fue cabalgando. A la mañana siguiente en el Diván
+BIRDS 1:92 La Mente del Sultán recorrió su Trato, / Y estando algo inclinado a la diversión
+BIRDS 1:93 Mandó llamar al Muchacho: quien, llevado a la Corte, / Y marchando hacia el pleno Resplandor de la Realeza
+BIRDS 1:94 Con una Pesca de Peces como la de ayer, / El Sultán lo llamó y lo sentó a su lado,
+BIRDS 1:95 Y preguntándole: «¿Qué Suerte?» El Niño respondió: / «Esta es la Suerte que sigue a cada Lanzamiento,
+BIRDS 1:96 Desde que sobre mi Red pasó la Sombra del Sultán». / Entonces vino El Ruiseñor, de tal Trago
+BIRDS 1:97 De Éxtasis que de la Rosa bebió / Tambaleándose como ebrio, y siempre destilaba
+BIRDS 1:98 En exquisitas divisiones desde su Pico / Para inflamar los Corazones de los Hombres, y así cantó Él:
+BIRDS 1:99 «Solo a mí, solo a mí, se me ha dado la Llave / Del Amor; de cuyo Misterio entero poseído,
+BIRDS 1:100 Cuando revelo un poco a los Demás, / Enseguida la Creación escuchando abandona
+BIRDS 1:101 Las Riendas de la Razón, y mi Frenesí toma: / Sí, quienquiera que una vez haya probado este vino
+BIRDS 1:102 Deja sin escuchar el Canto de David por el mío. / En vano los Hombres se esfuerzan por mis Divisiones,
+BIRDS 1:103 Y mueren ellos mismos haciendo vivir Laúdes muertos: / Cuelgo las Estrellas con Redes para las Almas de los Hombres:
+BIRDS 1:104 El Jardín bajo mi Música gira. / Las largas, largas Mañanas que lamentan la ausencia de la Rosa
+BIRDS 1:105 Me siento en silencio, y me alimento de Angustia: / Pero el primer Aire que respire el Año Nuevo
+BIRDS 1:106 Hasta mis Ramas traerá Mensaje desde abajo / De que en su verde Harén mi Novia se desvela,
+BIRDS 1:107 Mi Garganta rompe el silencio y saluda su Llegada, / Que en su volumen carmesí registra
+BIRDS 1:108 Las Notas de Aquel cuya Vida se pierde en la suya. / La Rosa que amo y adoro ahora está aquí;
+BIRDS 1:109 Si muere, aun así revive, Año tras Año; / Pero esa de la que hablan, ¿por qué desperdiciar toda mi Vida
+BIRDS 1:110 Buscándola en vano; o, si la encuentro, no probarla?» / Así con División infinita y Trino
+BIRDS 1:111 Habría seguido gorjeando el Ruiseñor, / Y todo el Mundo habría escuchado; pero una Nota
+BIRDS 1:112 De importancia más severa detuvo la garganta enferma de amor. / «Oh tú que riegas con tus melodiosas Lágrimas
+BIRDS 1:113 El Jardín del Amor, y que en verdad los Oídos / De los hombres con tus melodiosos Dedos moldeas
+BIRDS 1:114 Como el Dedo de David moldeó el Hierro antaño: / ¿Por qué no, como David, dedicas tu Don
+BIRDS 1:115 De Canto a algo mejor que una Flor? / Emperatriz en verdad de la Belleza, así dicen,
+BIRDS 1:116 Pero una cuyo Imperio apenas dura un Día, / Por Insurrección del Aliento de la Mañana
+BIRDS 1:117 Que la apresuró a la Decadencia y la Muerte: / Y mientras dura, contenta de ser vista,
+BIRDS 1:118 Y adorada, como única Reina del Jardín, / Dejándote cantando en tu Rama desamparado,
+BIRDS 1:119 O si te sonríe, quizá con Desprecio». / Como aquel afectuoso Derviche esperando en la multitud
+BIRDS 1:120 Cuando alguna Belleza de fama mundial pasaba, / Que sonriendo al Bufón al pasar,
+BIRDS 1:121 Enseguida arrojó Bastón, Cuenta y Alforja, / Y revolcándose en la Alcantarilla, se puso a gemir
+BIRDS 1:122 Ante su Puerta entre los Perros y los Cerdos. / La cual cuando a menudo pasaba sin hacerle caso,
+BIRDS 1:123 Pero un día igual de distraída le preguntó: «¿Por qué?», / Él le contó de aquella única Sonrisa, que, pasando por alto todo lo Demás,
+BIRDS 1:124 Había encendido Esperanza en su Pecho. / De nuevo ella sonrió y dijo: «Oh autoengañado
+BIRDS 1:125 Pobre Desdichado, de quien y no a quien sonreí». / Entonces vino el sutil Loro con un traje
+BIRDS 1:126 Más verde que el Césped, y alrededor de su Garganta / Corría un Collar de Oro casi sulfuroso;
+BIRDS 1:127 Y en su Pico hacía rodar una Ciruela de Azúcar, / De modo que todas sus Palabras corrían con delicioso Ceceo,
+BIRDS 1:128 Y con esta Tonada: «Oh cruel Jaula, y Hombre / Aún más de hierro que me confinó allí,
+BIRDS 1:129 Quien de otro modo con aquel cuya Librea visto / Antes de esto a su Fuente Eterna habría estado,
+BIRDS 1:130 Y bebido lo que me habría mantenido siempre verde. / Pero ahora conozco el Lugar, y soy libre
+BIRDS 1:131 De ir, y todos los Sabios me seguirán. / Algunos» —y sobre el Ruiseñor un Ojo
+BIRDS 1:132 Miró de reojo— «por nada más que la Flor suspiran: / Pero yo estoy por la deliciosa Pulpa que crece
+BIRDS 1:133 Donde, y para lo cual, la Flor solo florece: / Y la cual, mientras el Árbol Verde la provea,
+BIRDS 1:134 ¿Qué mejor crece a lo largo de los tristes Lados de Kaf? / ¿Y qué Profeta más necesario allí que Aquel
+BIRDS 1:135 Que me da Vida para arrancarla del Árbol?» / A quien el Tajidar: «Oh tú cuyo Mejor
+BIRDS 1:136 En la hoja verde del Paraíso está vestido, / Pero cuyo Cuello se enciende con un Fuego más bajo,
+BIRDS 1:137 Oh quítate el collar del vil Deseo, / ¡Y ponte el Tejido entero del Cielo!
+BIRDS 1:138 Esta Vida que cuelga tan dulce de tus Labios / Pero, a pesar de todo tu Khizar, se desliza y se desliza,
+BIRDS 1:139 ¿Qué es sino la Corteza más tosca / De la Vida Verdadera dentro y detrás,
+BIRDS 1:140 A la cual nunca, nunca llegará / Hasta que rompa la burda Cáscara del Cadáver?»
+BIRDS 1:141 Porque ¿qué dijo Él, aquel Ermitaño moribundo, a quien / Tu Profeta vino, arrastrándose a través de la Penumbra
+BIRDS 1:142 Su Vestido Esmeralda, y lo tentó: «Ven Conmigo, / Y Vive». El Ermitaño respondió: «No Contigo.
+BIRDS 1:143 Dos Mundos hay, y Este fue tu Designio, / Y lo has obtenido; pero El Siguiente es mío;
+BIRDS 1:144 Cuya Fuente es la Muerte de esta vida, y hacia cuyo Lado / Incluso ahora encuentro mi Camino sin Guía».
+BIRDS 1:145 Entonces, como un Sultán que brilla en todos los Rayos / De Joyería, y adornado con su propio Resplandor,
+BIRDS 1:146 El glorioso Pavo Real entró barriendo en el Círculo: / Y, girando lentamente para que la gloriosa Cosa
+BIRDS 1:147 Llenara todos los Ojos de asombro, así dijo Él. / «Miren, el Artista Secreto, al hacerme,
+BIRDS 1:148 Con ningún Color de los cielos adornado, / Sino que de las Plumas de su Ángel seleccionó
+BIRDS 1:149 Para componer las mías, el Gabriel / De todas las Aves: aunque de mi Lugar caí
+BIRDS 1:150 En Edén, cuando hice Conocimiento / En aquellos días benditos con aquella Serpiente de siete cabezas,
+BIRDS 1:151 Y desde entonces con ella, mi perfecta Belleza estropeada / Con estos malos Pies, fui expulsado y excluido.
+BIRDS 1:152 Poco me importa el Fruto o la Flor Mundana, / ¿Me restaurarían al perdido Emparrado del Edén,
+BIRDS 1:153 Pero primero haciendo completa toda mi Belleza / Con la reparación de estos feos Pies?»
+BIRDS 1:154 «Si fuera», se respondió, «solo para regresar / A aquel Edén perdido, mucho mejor quemar
+BIRDS 1:155 En Autoabatimiento tu Orgullo emplumado, / E incluso con pies más cojos arrastrarte dentro,
+BIRDS 1:156 Pero están muy equivocados tú y todos los como tú / Que anhelan aquel Edén perdido como el verdadero;
+BIRDS 1:157 Hermoso como era, aún nada más que la sombra / Y el Patio Exterior de la Majestad que lo hizo.
+BIRDS 1:158 Aquello hacia lo que te señalo, y sobre lo que el Rey / Del que te hablo se cierne con su Ala,
+BIRDS 1:159 Con ninguna hoja caduca, sino con la Rosa / De la Belleza Espiritual, huele y resplandece:
+BIRDS 1:160 Ninguna parcela de Deleite Terrenal, sino todo / El Verdadero Jardín del Alma Universal».
+BIRDS 1:161 Porque así la Joya Maestra de la Creación cayó / De ese mismo Edén: amándolo demasiado,
+BIRDS 1:162 La Obra antes que al Artista prefirió, / Y en el Jardín perdió al Jardinero.
+BIRDS 1:163 Por lo cual un Día alrededor del Jardín fue / Una voz que lo encontró en su falso Contentamiento,
+BIRDS 1:164 Y como un amargo Sarsar del Norte / Marchitó el Jardín y lo expulsó
+BIRDS 1:165 Al Desierto: y así el Ojo / Del Edén se cerró sobre él hasta dentro de un tiempo.
+BIRDS 1:166 Entonces desde una Ruina donde oculto yacía / Vigilando su Oro enterrado, y odiando el Día,
+BIRDS 1:167 Ululó El Búho. —«Les digo, mi Deleite / Está en la Ruina y en lo Muerto de la Noche
+BIRDS 1:168 Donde nací, y donde amo morar / Toda mi Vida, sentado sobre alguna piedra fría
+BIRDS 1:169 Lejos de todas sus ruidosas Compañías, / En algún Rincón oscuro donde yace un Tesoro;
+BIRDS 1:170 Que, enterrado por algún Avaro en la Oscuridad, / Me habla a Medianoche como una Chispa;
+BIRDS 1:171 Y sobre él como un Talismán me cierno, / Compañero de la Serpiente y el Sapo.
+BIRDS 1:172 ¿Qué necesidad de otro Soberano, habiendo encontrado, / Y guardando como en Prisión bajo tierra,
+BIRDS 1:173 Uno ante quien todos los demás Reyes se inclinan, / Y con su Talón brillante coronan sus Frentes?»
+BIRDS 1:174 «Quien como Avaro vive y como Avaro muere, / En el Último Día, ¿qué Figura se levantará?»
+BIRDS 1:175 Un Compañero toda su vida vivió atesorando Oro, / Y, muriendo, atesorado lo dejó. Y miren,
+BIRDS 1:176 Una Noche su Hijo vio asomándose por la Casa / A un Hombre, con aún la semejanza de un Ratón,
+BIRDS 1:177 Vigilando una grieta en la Pared, y gritó: / «¿Mi Padre?» —«Sí», respondió el Musulmán,
+BIRDS 1:178 «¡Tu Padre!» —«¿Pero por qué vigilas así?» —«Por miedo / De que alguien huela mi Tesoro enterrado aquí».
+BIRDS 1:179 «¿Pero por qué, Señor, tan metamorfoseado?» / «Porque, Hijo mío, tal es el verdadero exterior
+BIRDS 1:180 Del Alma interior por la cual viví y morí». / «Sí», dijo La Perdiz, con su Pie y Pico
+BIRDS 1:181 Carmesíes por escarbar Rubíes de la Colina, / Y haciendo sonar sus Espolones: «Con los cuales el Suelo
+BIRDS 1:182 Apuñalo», dijo ella, «en busca de Rubíes, que, cuando los encuentro, / Trago; los cuales, en cuanto son tragados, se convierten
+BIRDS 1:183 En Chispas que, sin embargo, queman mi pico y mis ojos. / El Oro, como dicen, es solo Metal sordo y muerto,
+BIRDS 1:184 Y cuelga del Alma del Atesorador como Plomo: / Pero los Rubíes que tienen Sangre dentro, y han crecido
+BIRDS 1:185 Y se han nutrido en el Corazón de Piedra de la Montaña, / Arden con una Luz interior, que inspiran,
+BIRDS 1:186 Y hacen a sus Dueños Señores de su Deseo». / A quien el Tajidar: «Tan inútilmente vendido
+BIRDS 1:187 A la rápida Piedrecilla como al somnoliento Oro, / Tan muerto cuando duerme en su mina de montaña
+BIRDS 1:188 Como peligroso para Aquel que los hace brillar: / Esclavos en verdad para hacer los Mandatos de su Señor,
+BIRDS 1:189 Y como esclavos, más aptos para escapar de sus Manos, / Y servir a un segundo Amo como al primero,
+BIRDS 1:190 Y obrando todas sus maravillas para lo peor». / Nunca hubo Joya después ni antes
+BIRDS 1:191 Como la que Sulayman llevaba como Sello: / Por la cual un Rubí, que pesaba apenas un grano,
+BIRDS 1:192 Constreñía el Mar y la Tierra y todo lo que hay en ellos, / Sí, incluso los Vientos del Cielo: hizo que el feroz Este
+BIRDS 1:193 Llevara su Pabellón de extensión de leguas como una Bestia, / Adonde él quisiera: sí, mantuvo al Ángel Bueno
+BIRDS 1:194 Como su súbdito, y obligó al Demonio inferior. / Hasta que, mirando a su alrededor con orgullo,
+BIRDS 1:195 Sobrecargó la Fuente que lo abastecía, / Orando para que después de él ningún Hijo de Arcilla
+BIRDS 1:196 Tocara jamás su Gloria. Y un Día / Dios Todopoderoso le robó su Joya,
+BIRDS 1:197 Y se la dio al Div, que con el Anillo / Llevó también la Semejanza del Rey,
+BIRDS 1:198 Y así durante cuarenta días jugó tal Juego / Que mancha los cuarenta años de Sulayman con Vergüenza.
+BIRDS 1:199 Entonces El Halcón del Shah, levantando su Cabeza / Con capucha cegadora como estaba: «Miren», dijo,
+BIRDS 1:200 «Soy el Compañero elegido del Rey, / Y me poso sobre el Puño que lleva el Anillo;
+BIRDS 1:201 Nacido, criado y nutrido en la Corte Real, / Tomo el Nombre Real y hago el Deporte.
+BIRDS 1:202 Y si estricta Disciplina sufro / Y la mitad de mi Vida estoy cegado, que así sea;
+BIRDS 1:203 Porque el Compañero del Shah mal puede soportar / Mirar otra cosa que no sea Compañía Real.
+BIRDS 1:204 ¿Y por qué he de dejar a mi Rey, e ir / Con todas estas Alas de Chusma no sé adónde?»
+BIRDS 1:205 «Oh ciego en verdad» —fue la Respuesta— «y oscuro / Para todo menos una vulgar Marca Mortal,
+BIRDS 1:206 Y ebrio de Orgullo de Vasallaje hacia aquellos / Cuyo Humor, como su Reino, viene y va;
+BIRDS 1:207 Todo Mutabilidad: que un Día se complacen / En dar: y al Día siguiente lo que dieron no lo arrebatan:
+BIRDS 1:208 Como el Fuego: un Amigo peligroso en el mejor caso, / Del que quien se mantiene más lejos actúa con más sabiduría.
+BIRDS 1:209 Cierto Shah había en Días pasados / Que tenía un hermoso Esclavo al que adoraba,
+BIRDS 1:210 Y cuidaba como la Niña de su Ojo, / Vestido gloriosamente, alimentado suntuosamente, puesto en alto,
+BIRDS 1:211 Y nunca estaba tranquilo si Él no estaba cerca, / Quien sin embargo, a pesar de todo este Sol, Día tras Día
+BIRDS 1:212 Era visto marchitarse como una Flor. / Lo cual, al observarlo, uno sin el Velo
+BIRDS 1:213 Del Favor preguntó al Favorito: «¿Por qué tan pálido / Y triste?» Así tristemente respondió la pobre Cosa:
+BIRDS 1:214 «Ningún Sol que sale se pone hasta que el Rey, / Cuyo Tiro con arco es famoso entre los Hombres,
+BIRDS 1:215 Apunta a una Manzana en mi Cabeza, y cuando / La Manzana golpeada se parte, y los que están
+BIRDS 1:216 Alrededor gritan “¡Miren la Mano certera del Shah!”, / Entonces Él también riendo me pregunta “¿Por qué tan pálido
+BIRDS 1:217 Y afligido? ¿Como si el Sultán pudiera fallar, / Quien es tan maestro del Arco confeso,
+BIRDS 1:218 Y apuntando por la Cabeza que más ama?”» / Entonces de repente se lanzó El Fénix hacia abajo
+BIRDS 1:219 Como si llevara además de dar La Corona: / Y gritó: «¡No me importa, a mí, esperar a los Reyes,
+BIRDS 1:220 Cuyas coronas son solo la Sombra de mis Alas!» / «Sí», fue la Respuesta, «Y, por favor, ¿cómo le ha ido,
+BIRDS 1:221 Sobre la que se posó, a muchas cabezas mortales?» / Cierto Sultán muriendo, su Visir
+BIRDS 1:222 En Sueño lo vio, y con miedo mortal / Comenzó: «¡Oh poderoso Shah de Shahs! Tres veces bendito»,
+BIRDS 1:223 Pero fuerte la Visión gritó y golpeó su Pecho, / Y «¡No me apuñales con Título vacío!» gritó,
+BIRDS 1:224 «Un solo Shah hay, y ninguno más, / Que desde su Trono en lo alto para ciertos Fines
+BIRDS 1:225 Por un tiempo presta alguna Lentejuela de su Gloria / A los Hombres en la Tierra; pero al reclamarla de nuevo
+BIRDS 1:226 Exige cuenta estricta de cada Grano. / Sultán viví, y tuve el Mundo en desprecio:
+BIRDS 1:227 ¡Oh, mejor hubiera espigado el Campo de Maíz! / ¡Oh, mejor hubiera nacido Mendigo,
+BIRDS 1:228 Y por mi Trono y Corona, en el Polvo / Mi Cabeza viva hubiera puesto donde Muerto debo estar!
+BIRDS 1:229 ¡Oh marchita, marchita, marchita sea el Ala / Cuya Sombra que cubre me hizo Rey!»
+BIRDS 1:230 Entonces desde un Estanque, donde todo el día se quedaba, / Se balanceó el elegante Pato recatado, adepto
+BIRDS 1:231 A infinitas Abluciones, y preciso / En mantener su Vestidura limpia y agradable.
+BIRDS 1:232 Y «Seguro que de toda la Raza de las Aves», dijo Él, / «Ninguna por Pureza Religiosa como Yo,
+BIRDS 1:233 Más allá de lo que los más estrictos Rituales prescriben: / Creo que soy el Santo de toda nuestra Tribu,
+BIRDS 1:234 Para quien, por Milagro, el Agua, en la que / Me lavo, también hace mi Alfombra de Oración».
+BIRDS 1:235 A quien, más enojado que con todos, respondió / El Líder, azotando ese Orgullo religioso,
+BIRDS 1:236 Que bajo Obediencia ritual / A la Ley externa con lo interno podría dispensar:
+BIRDS 1:237 Porque, hermosa como toda la Pluma para ser vista, / Si uno pudiera ver a través, el Buche no estaba tan limpio:
+BIRDS 1:238 Pero Aquel que hizo tanto el Buche como la Pluma / Pediría cuentas, viendo a través y a través.
+BIRDS 1:239 Un Shah que regresaba a su Capital, / Sus súbditos la adornaron en Festival,
+BIRDS 1:240 Llenando con Aclamación la Plaza y la Calle, / Y arrodillándose arrojaron ante los pies de su Caballo
+BIRDS 1:241 Joyas y Oro. Todo lo cual apenas con un Ojo / El Sultán desdeñosamente pasó cabalgando:
+BIRDS 1:242 Hasta que llegando a la Prisión pública, Los / Que habitaban dentro de esos espantosos Muros, a manera
+BIRDS 1:243 De Bienvenida, no teniendo ni Perla ni Oro, / Sobre el muro hicieron rodar Cabeza y Cadáver cortados,
+BIRDS 1:244 Algunos casi resecos como Momia por el Sol, / Algunos mojados por la Ejecución de ese día.
+BIRDS 1:245 Ante lo cual, con ese sombrío Cumplido, por fin el Shah / Tiró de la Brida: y en medio de un salvaje Hurra
+BIRDS 1:246 De reconocimiento salvaje, sonriendo arrojó / Plata y Oro entre la desdichada Multitud,
+BIRDS 1:247 Y así siguió cabalgando. Ante lo cual, de su Séquito / Uno, preguntándose que, mientras otros suplicaban en vano
+BIRDS 1:248 Con costosos regalos, que él descuidadamente pasaba, / Pero sonreía ante una Bienvenida espantosa como la última;
+BIRDS 1:249 El Shah respondió: «Todo esa Perla y Oro / De Bienvenida ostentosa solo decía:
+BIRDS 1:250 Un poco con gran Clamor del Almacén / De hipócritas que guardaban en casa mucho más.
+BIRDS 1:251 Pero cuando esas Cabezas y Troncos separados vi, / Salvo por estricta Ejecución de mi Ley
+BIRDS 1:252 No se habían separado; ninguno / Sino que decía mi Voluntad no hablada, sino hecha».
+BIRDS 1:253 Entonces desde un Bosque se oyó, invisible, arrullar / A la Tórtola: «¡Yusuf! ¡Yusuf! ¡Yusuf! ¡Yu-»
+BIRDS 1:254 (Porque así su dolor partió su Nota en dos, / Y, justo donde se partió, la retomó de nuevo)
+BIRDS 1:255 «-suf! ¡Yusuf! ¡Yusuf! ¡Yusuf!» Pero una sola Nota, / Que aún repitiendo, enronqueció su garganta:
+BIRDS 1:256 Hasta que fue detenida: «Oh tú, que con tus vanos Suspiros / Bloqueas el Camino de mejor Empresa;
+BIRDS 1:257 Dolor fingido todo, o tan malo como fingido si es verdadero, / Cuando una vez ha llegado lo mejor para hacer;
+BIRDS 1:258 Ten cuidado, no sea que lamentándote así encuentres su Perdición, / Quien demasiado tiempo lloró a su Amado, de quien
+BIRDS 1:259 Tomas el mismo Nombre que tienes tan querido, / Y que el Mundo está algo cansado de oír».
+BIRDS 1:260 Cuando Yusuf fue arrancado del Hogar de su Padre, / El Corazón del Patriarca quedó totalmente desamparado,
+BIRDS 1:261 Y, como una Flauta con un solo agujero, su Lengua / Con nada más que el nombre de Yusuf sonaba.
+BIRDS 1:262 Entonces bajó de las Ramas del Cielo el Ave / Del Cielo y dijo: «Dios se cansa de esa palabra:
+BIRDS 1:263 ¿No tienes otra cosa que hacer y otra que decir?» / Así los labios de Jacob fueron sellados desde ese Día.
+BIRDS 1:264 Pero una Noche en una Visión, lejos / A su amado en algún Campo extraño vio
+BIRDS 1:265 Atando la Gavilla; y entre el Temor / Del Desagrado de Dios y el amargo Paso
+BIRDS 1:266 De afecto apasionado, suspiró: «¡Ay!», / Y se detuvo. Pero con la Espada de Llama de la mañana
+BIRDS 1:267 Que abrió sus Ojos vino la del Ángel más severo / Porque la Palabra prohibida no pronunciada por
+BIRDS 1:268 Tus Labios aún estaba secuestrada en ese Suspiro». / Y la Pasión correcta cuyo Exceso era erróneo
+BIRDS 1:269 Cegó los ojos ancianos que lloraron demasiado tiempo. / Y después de estas vinieron otras: argumentando,
+BIRDS 1:270 Preguntando y excusándose, alguna una Cosa, / Y alguna otra, interminable de repetir,
+BIRDS 1:271 Pero, en lo Principal, Pereza, Locura o Engaño. / Sus Almas fueron moldeadas según la vulgar Figura
+BIRDS 1:272 Del alimento terrenal, no del Ayuno Celestial. / Al fin un Ave más pequeña, de especie rara,
+BIRDS 1:273 De Plumaje modesto y Mente sin presunción, / Susurró: «Oh Tajidar, sabemos en verdad
+BIRDS 1:274 Cómo Tú tanto conoces como ayudarías en nuestra Necesidad; / Porque eres sabio y santo, y has estado
+BIRDS 1:275 Detrás del Velo, y allí has visto La Presencia. / Pero somos débiles y vanas, con poco cuidado
+BIRDS 1:276 Más allá de nuestros Nidos anuales y nuestro Alimento diario: / ¿Cómo llegaríamos a la Montaña? Y si allí,
+BIRDS 1:277 ¿Cómo hacer que tan gran Príncipe escuche nuestra Oración? / Porque allí, dices, habita El Symurgh solo
+BIRDS 1:278 En Gloria, como Sulayman en su Trono, / Y nosotras solo Hormigas a sus pies: ¿puede Él
+BIRDS 1:279 A criaturas tan insignificantes inclinarse a escuchar, o ver; / O escuchando, viendo, reconocernos, sin parentesco
+BIRDS 1:280 Como Él con la Locura, el Dolor, y la Muerte, y el Pecado?» / A lo cual el Tajidar, cuya Voz para aquellas
+BIRDS 1:281 Perplejas se elevó a plena Compasión: / «Oh perdidas tanto tiempo en el exilio, reniegan
+BIRDS 1:282 De la misma Fuente del Ser de donde vinieron, / De la que no pueden separarse, y, quieran o no,
+BIRDS 1:283 Ya sea para Bien o para Mal deben refluir. / Porque miren: las Sombras en las que la Luz
+BIRDS 1:284 De su esencia pura, bajando por infinita / Gradación, disminuye, que al azar juegan
+BIRDS 1:285 A través del Espacio en Forma indefinida, un Rayo / De su Voluntad Creadora en definida
+BIRDS 1:286 Creación aviva: Nosotras que nadamos el Viento, / Y ellas la Inundación de abajo, y el Hombre y la Bestia
+BIRDS 1:287 Que caminan en medio, desde el León hasta la menor / Hormiga que se arrastra a lo largo del Muro de Sulayman,
+BIRDS 1:288 Sí, aquello en lo que nadan, vuelan, caminan y se arrastran, / Por cerca que estén de la Luz de la Fuente, o lejos
+BIRDS 1:289 Apartadas, aun así son Sus Sombras auténticas; / El propio Yo de la Materia Muerta, solo el oscuro Residuo
+BIRDS 1:290 Al que la Gloria exterminadora disminuye. / Un Misterio demasiado temible en la Multitud
+BIRDS 1:291 Para pronunciar —apenas para Ti misma en voz alta—, / Pero cuando en solitaria Vigilia y Oración
+BIRDS 1:292 Se considera: y religiosamente ten cuidado / No sea que confundas la Copia con el Tipo;
+BIRDS 1:293 Y la Deidad, con la Deidad ahogada en ella, / Porque como Agua pura en Vino más puro
+BIRDS 1:294 Al incorporarse se revestirá de nuevo / Mientras la sorda Droga yace medio disuelta abajo,
+BIRDS 1:295 Con Él y con sus Sombras así es: / Las Formas más viles, a cualquier Cambio
+BIRDS 1:296 Sujetas, aún varían en su rango inferior: / Al cual incluso las superiores decaerán,
+BIRDS 1:297 Que, dejando escurrir su mejor Parte / Por Cosas de Sentido y Materia, al Final
+BIRDS 1:298 Se fundirán en la Arcilla hacia la que tienden. / A diferencia de aquel que, esforzándose a través del Vínculo
+BIRDS 1:299 Del Ser exterior por una Vida más allá, / Mientras el burdo Mundano a su Centro se aferra,
+BIRDS 1:300 Que lo arrastra más profundo, exultante salta / Para fundirse en el Alma central de las Cosas.
+BIRDS 1:301 ¿Y no pasará a casa con otro Entusiasmo / Quien, con pleno Conocimiento, anhela tal Descanso,
+BIRDS 1:302 Que aquel que, en lucha con su mejor yo, / Arrastra el cansado Exilio llamado Esta Vida?
+BIRDS 1:303 Uno, como un niño con Brazos extendidos y Rostro / Levantado, anticipa el Abrazo de su Padre;
+BIRDS 1:304 El otro, encogido como un Esclavo culpable / Hasta ser azotado al Castigo a través de la Tumba.
+BIRDS 1:305 Y, sabiendo que Su gloria mal puede soportar / El Ojo no purgado, prepara tu Pecho:
+BIRDS 1:306 Y el misterioso Espejo que Él puso allí, / Para templar en él su Imagen reflejada,
+BIRDS 1:307 Límpialo de Distorsión, Duplicidad y Pecado: / Y en tu Conciencia entendiendo esto,
+BIRDS 1:308 Que lo Doble solo parece, pero Lo Uno es, / Entrégate a la Autoaniquilación
+BIRDS 1:309 Para que este falso Dos en aquel verdadero Uno pueda vivir. / Porque esto digo: si, mirando en tu Corazón,
+BIRDS 1:310 Confundes con tu Yo entero tu parte de Sombra, / Esa parte de Sombra en verdad en El Sol
+BIRDS 1:311 Se derretirá, pero insensible a su Unión: / Pero en ese Espejo si con ojos purgados
+BIRDS 1:312 Tu Sombra reconoces como Sombra, / Entonces caerás de vuelta a tu Centro,
+BIRDS 1:313 Un Rayo consciente de aquel Todo eterno». / Él cesó, y por un tiempo el Asombro contuvo
+BIRDS 1:314 A la Hueste, y en la Cadena del Silencio la mantuvo: / Un Misterio tan terrible, ¿quién se atrevería
+BIRDS 1:315 Tan glorioso, quién no desearía compartir? / Así el Silencio se cernió sobre el pueblo emplumado,
+BIRDS 1:316 Hasta que aquí y allá un tímido Murmullo se rompió / De alguna demasiado pobre en honesta Confianza,
+BIRDS 1:317 Y luego de otras de demasiada Pretensión; / A las cuales ambas, según cada una indebidamente esperaba o temía,
+BIRDS 1:318 El Tajidar en respuesta contuvo o animó. / Algunas dijeron que sus Corazones estaban bien en verdad para ir
+BIRDS 1:319 Por el Camino que él señalaba: pero eran lentas / De Comprensión, y apenas entendían
+BIRDS 1:320 Su Mal presente o el Bien prometido: / Y así, aunque dispuestas a hacer todo lo que pudieran,
+BIRDS 1:321 ¿No debían quedarse cortas, o ir totalmente mal, / En una misión tan misteriosa, y tan larga?
+BIRDS 1:322 A quienes el sabio Líder mandó solo Hacer lo Mejor / Con Esperanza y Fe, y dejarle a Él el resto,
+BIRDS 1:323 Porque Él que fijó la Carrera, y conocía su Longitud / Y Peligro, también conocía la Fuerza del Corredor.
+BIRDS 1:324 Shah Mahmud, ausente en una Empresa, / Ayas, el mismo Amado de sus ojos,
+BIRDS 1:325 En casa bajo un Mal de Ojo cayó enfermo, / Entonces gritó el Sultán a un soldado: «¡Rápido!
+BIRDS 1:326 ¡A Caballo! ¡A Caballo! sin un Momento de Espera, / El Camino más corto con toda la Velocidad que puedas,
+BIRDS 1:327 O, por el Señor, tu Cabeza pagará por ello». / Partió el Soldado, usando Espuela y Freno,
+BIRDS 1:328 Sobre el Desierto arenoso, sobre el verde / Valle, y la Montaña, y el Arroyo entre ellos,
+BIRDS 1:329 Sin un Momento de Parada para descanso o alimento, / Hasta la Ciudad, hasta la Puerta del Palacio,
+BIRDS 1:330 Hasta la Cámara de Presencia de un Salto, / ¡Y miren! ¡El Sultán al lado de su Amado!
+BIRDS 1:331 Entonces pensó el Soldado: «He hecho lo Mejor, / Y aun así moriré por ello». El Sultán adivinó
+BIRDS 1:332 Su Pensamiento y sonrió. «En verdad hiciste lo Mejor, / El Camino más cercano que conocías, y bien cabalgaste:
+BIRDS 1:333 Y si yo conocía uno más corto, mi Exceso / De Conocimiento solo justifica tu Menor».
+BIRDS 1:334 Y luego, con Cresta y Pluma caídas, vinieron / Otras, inclinadas por Penitencia y Vergüenza.
+BIRDS 1:335 Anhelaban en verdad ir; «pero ¿cómo comenzar, / Enredadas y atrapadas como estaban en Pecado
+BIRDS 1:336 Que a menudo el Arrepentimiento del mal pasado, / Tan a menudo roto, había atado más fuerte?»
+BIRDS 1:337 A quienes el sabio Líder mandó tener buen ánimo, / Y, conscientes de la Falta, desechar el Miedo,
+BIRDS 1:338 Ni en la misma Entrada de la Lucha / Su Arma, aunque rota, arrojar:
+BIRDS 1:339 Ya que la Misericordia en la Rama rota de nuevo / Florecería si cada Arrepentimiento fuera verdadero.
+BIRDS 1:340 Porque ¿no reprendió Dios a su Profeta? / «Siete veces Karun te pidió Perdón;
+BIRDS 1:341 Lo cual, si hubieras sido como Yo su Hacedor, sí, / Pero presente en el Amasado de su Arcilla
+BIRDS 1:342 Con aquellos dos Elementos del Infierno y el Cielo, / Una oración habría ganado lo que Tú niegas a Siete».
+BIRDS 1:343 Porque como un Niño enviado con una Luz parpadeante / Para tantear su camino en una Noche ventosa
+BIRDS 1:344 Camina el Hombre por el Mundo: una y otra vez / La Lámpara será por Ataques de Pasión apagada:
+BIRDS 1:345 Pero ¿no Aquel que lo envió desde la Puerta / Reencenderá la Lámpara una vez más, y otra vez más?
+BIRDS 1:346 Cuando la Hueste rebelde de la Muerte despierte / Negra de Desesperación del Juicio, Dios tomará
+BIRDS 1:347 Edades de Mérito santo de la Cuenta / De los Ángeles para completar la corta Cantidad del Hombre,
+BIRDS 1:348 Y mandará al Ángel que murmura que alegremente ceda / De aquello que, sin disminuir su Parte
+BIRDS 1:349 De Dicha, rescatará a Miles del Costo / De la Bancarrota dentro de la Prisión perdida.
+BIRDS 1:350 Otra Historia contó cómo en la Balanza / La Buena Voluntad más allá del mero Conocimiento prevalecería.
+BIRDS 1:351 En el Paraíso el Ángel Gabriel oyó / Los Labios de Allah temblando con la Palabra
+BIRDS 1:352 De perfecta Aceptación: y pensó: / «Alguna Fe perfecta obró tan perfecta Respuesta,
+BIRDS 1:353 ¿Pero de quién?» Y con eso, deslizándose de la Cripta / De Sidra, a través de las filas de Ángeles se deslizó
+BIRDS 1:354 Vigilando qué Labio aún temblaba con el Disparo / Que tanto había dado en el Blanco, pero no lo encontró.
+BIRDS 1:355 Luego, en una Mirada a la Tierra, se enhebró a través de / Mezquita, Palacio, Celda y Cabaña de la Verdadera
+BIRDS 1:356 Creencia, en vano; así que volvió al Cielo / Y —¡los Labios de Allah aún temblando de asentimiento!
+BIRDS 1:357 Entonces el tenaz Ángel una vez más / Enhebró las Filas del Cielo y la Tierra, en vano,
+BIRDS 1:358 Hasta que, una vez más vuelto al Paraíso, / Allí, mirando dentro de los de Dios, los Ojos del Ángel
+BIRDS 1:359 Vieron la Oración que trajo esa Bendición / Elevándose como Incienso desde los Labios de uno
+BIRDS 1:360 Que ante un Ídolo se inclinaba, como mejor sabía / Bajo ese Dios Falso adorando al Verdadero.
+BIRDS 1:361 Y luego vinieron otras a quienes el llamado encontró / No totalmente enfermas en verdad, pero lejos de sanas:
+BIRDS 1:362 Cuya Alma ligera e inconstante alternadamente volaba / De Santo a Pecador, y a ambos infiel;
+BIRDS 1:363 Que como un Sastre avaro, trataban de igualar / La única Vestidura de la Verdad con un Parche mundano.
+BIRDS 1:364 Un Juego peligroso; porque, esforzándose por ajustar / La Balanza vacilante de cada Lujuria,
+BIRDS 1:365 Aquello que tenía menos dentro volaba hacia arriba, / Y aún lo más pesado hacia la Tierra arrastraba,
+BIRDS 1:366 Y, mientras estaba suspendida entre Subida y Caída, / Propensa con mano temblorosa a perderlo todo.
+BIRDS 1:367 Había una Reina de Egipto como la Novia / De la Noche, de rostro de Luna llena y ojos de Canopus,
+BIRDS 1:368 A quien uno entre los más bajos de su Multitud / Amaba, y ella lo sabía (porque él amaba en voz alta),
+BIRDS 1:369 Y lo mandó llamar, y dijo: «Amas a tu Reina: / Ahora por lo tanto tienes esto para elegir entre:
+BIRDS 1:370 Huir por tu Vida: o por esta sola noche Casarte / Con tu Reina, y con el Amanecer perder tu Cabeza».
+BIRDS 1:371 Él se detuvo, se volvió para huir, ella lo mató. / «Porque si verdaderamente hubiera amado a su Reina», dijo Ella,
+BIRDS 1:372 «Enseguida habría dado su Vida por mí, / Y Vida y Esposa habría llevado: pero mintió;
+BIRDS 1:373 Y amando solo la Vida, justamente ha muerto». / Y luego vino uno que, habiéndose aclarado la Garganta
+BIRDS 1:374 Con santurrona Dulzura en su Nota, / Así ceceó: «Miren, languidezco desde el principio
+BIRDS 1:375 Con apasionada y no correspondida Sed / De Amor por más que cualquier Ave mortal.
+BIRDS 1:376 Por lo tanto me he retirado de la Manada / Para consumirme en Soledad. Pero Tú al fin
+BIRDS 1:377 Has trazado una línea a través del triste Pasado, / Y seguro estoy por el Anticipado Sabor de que el Vino
+BIRDS 1:378 Que anhelaba, y del que Tú hablas, será mío». / Pero fue severamente detenido. «Te digo esto:
+BIRDS 1:379 Tal Alarde no es Garantía de tal Dicha: / Ni siquiera puedes llenar la vela de la Oración
+BIRDS 1:380 A menos que de Él sople ese Aire auténtico / Que levantará la Cortina que divide
+BIRDS 1:381 A su Amante del Harén donde Él se esconde, / Y el Cumplimiento de tus Votos debe ser,
+BIRDS 1:382 No por tu Amor por Él, sino por el Suyo por Ti». / La tercera noche después de que Bajazyd había muerto,
+BIRDS 1:383 Uno lo vio, en un sueño, junto a su Cama, / Y dijo: «¿Tú, Bajazyd? Dime, oh Pyr,
+BIRDS 1:384 ¿Cómo te fue allí con Munkar y Nakyr?» / Y Bajazyd respondió: «Cuando de la Tumba
+BIRDS 1:385 Me encontraron levantándome, y “Si esclavo de Allah” / Me preguntaron, “o encadenado con la Cadena del Infierno”,
+BIRDS 1:386 Dije: “No yo, sino solo Dios puede decirlo: / Mi Pasión por su servicio sería solo afectuosa
+BIRDS 1:387 Ambición si Él no hubiera aprobado el Vínculo: / Si Él no hubiera arrojado el Collar alrededor de mi cuello
+BIRDS 1:388 Y me hubiera contado en el Número de los suyos; / Y eso solo Él lo sabía. ¿Qué significan
+BIRDS 1:389 Cien Años de Oración si nadie responde?”» / «Pero», dijo Otro, «¿entonces nadie el Sello
+BIRDS 1:390 De Aceptación en su Frente sentirá / Antes de que la Tumba los entregue al otro Lado
+BIRDS 1:391 Donde todo se resuelve?» Pero el Jefe respondió: / «Suficiente para nosotras saber que quien es apto
+BIRDS 1:392 Entrará, y con Pies sin reproche, / (Incluso como podría sobre las Aguas caminar)
+BIRDS 1:393 A la Sala de Presencia, y en la Presencia hablará / Con tan desenfrenada Licencia que parecerá
+BIRDS 1:394 A los No Iniciados blasfemar». / Justo cuando otro Espíritu Santo huyó,
+BIRDS 1:395 Los Cielos sobre él estallaron en un Lecho / De Ángeles mirando hacia abajo y cantando claramente:
+BIRDS 1:396 «¡Ruiseñor! ¡Ruiseñor! ¡Tu Rosa está aquí!» / Y sin embargo, la Puerta muy abierta a esa Dicha,
+BIRDS 1:397 Como algún Amante ardiente desprecia un Beso escaso, / El Santo gritó: «¡Todo lo que suspiré llega a esto!
+BIRDS 1:398 ¡Yo que toda la vida he luchado, Señor, por ser / No uno de tus Ángeles, sino uno Contigo!»
+BIRDS 1:399 Otras estaban seguras de que todo lo que él decía era verdad: / Eran extremadamente malvadas, eso lo sabían:
+BIRDS 1:400 Y mucho anhelaban ir enseguida, pero algunas, / Decían, tan inesperadamente habían venido
+BIRDS 1:401 Dejando sus Nidos a medio construir, en mal Estado, / Con Hijos dentro, ellas mismas a punto de aparearse:
+BIRDS 1:402 «¿No podría él elegir una mejor Temporada? Más aún, / Mejor quizá una Demora de un Año o Dos,
+BIRDS 1:403 Hasta que todo estuviera resuelto, y ellas mismas más robustas / Y fuertes para llevar a cabo su Arrepentimiento, y entonces»,
+BIRDS 1:404 «Y entonces, la misma o semejante Excusa, / Con Corazón endurecido y Resolución floja
+BIRDS 1:405 Por demorarse: y la misma Vejez comprometida / Aún a eludir aquello que eludiendo hemos envejecido:
+BIRDS 1:406 Y así con Autoengaño, hasta que, demasiado tarde, / La Muerte sobre todo Arrepentimiento cierra la Puerta;
+BIRDS 1:407 O algún golpe feroz obliga a elegir el Camino, / Y el Arrepentimiento forzado pierde la mitad de su Virtud».
+BIRDS 1:408 Como de un anciano Rey indio cuentan, / Quien, cuando su Imperio con su Ejército cayó
+BIRDS 1:409 Bajo la Espada de Ira del joven Mahmud, fue enviado / Al atardecer al Conquistador en su Tienda;
+BIRDS 1:410 Pero, antes de que la cabeza plateada del viejo Rey pudiera llegar / Al Suelo, fue levantado, con amable Habla,
+BIRDS 1:411 Y con tan santa Misericordia tranquilizado, / Que, después de debida Persuasión, abjuró
+BIRDS 1:412 De sus ídolos, se sentó en el Diván de Mahmud, / Y tomó el Nombre y la Fe de Musulmán.
+BIRDS 1:413 Pero cuando cayó la Noche, en su Tienda solo / Al pobre viejo Rey se le oyó llorar y gemir
+BIRDS 1:414 Y golpearse el Pecho; lo cual, cuando Mahmud lo supo, / Fue a él y dijo: «Mira, si lamentas
+BIRDS 1:415 Tu Dominio perdido, llevarás el Anillo / De un Reino tres veces más grande». Pero el oscuro Rey
+BIRDS 1:416 Aún lloraba, y Cenizas sobre su Frente arrojó / Y gritó: «No por mi Reino perdido lamento:
+BIRDS 1:417 Sino pensando cómo en el Último Día se situará / El Profeta con El Volumen en su Mano,
+BIRDS 1:418 Y me preguntará: “¿Cómo fue que, en tu Día / De Gloria, te apartaste de Mí y mataste
+BIRDS 1:419 A Mi Pueblo; pero tan pronto como tu Infiel / Ante el Ejército de mis Verdaderos Creyentes cayó
+BIRDS 1:420 Como Maíz ante el Segador, reconociste / Su Espada, tú que me despreciaste?” De semilla así sembrada,
+BIRDS 1:421 ¿Qué Cosecha provechosa debería crecer?» / Luego, después de animar a otras que se demoraban,
+BIRDS 1:422 No del Camino sino de Sí Mismas temerosas, / El Tajidar se dirigió a la Tropa de aquellas,
+BIRDS 1:423 Cuya Actitud no complaciente confesaba / Sus Almas enredadas en el viejo Engaño,
+BIRDS 1:424 Y anhelando aún Carne prohibida: / «Oh ustedes que tanto tiempo alimentándose de la Cáscara
+BIRDS 1:425 Renuncian a la Fruta, y adorando el Crepúsculo / Del falso Amanecer, están cegadas al Verdadero:
+BIRDS 1:426 Que en el Maidan de este Mundo persiguen / La Bola Dorada que, llevada a la Meta,
+BIRDS 1:427 Gana el Juego del Mundo pero pierde su propia Alma: / O como Niños tras Burbujas corren
+BIRDS 1:428 Que aún eluden sus Dedos; o, si se ganan, / Estallan en Burla a su Toque; todo fino
+BIRDS 1:429 Brillo por fuera, y Viento vacío por dentro. / Así como un próspero Mundano en el Lecho
+BIRDS 1:430 De la Muerte: “Miren, soy como uno”, dijo, / “Que toda mi Vida he estado midiendo Viento,
+BIRDS 1:431 Y, muriendo, ahora dejo incluso eso atrás”: / Este Mundo es un Nido en el que el Basilisco
+BIRDS 1:432 Es calentado y empollado por la Vanidad y el Vicio: / Un falso Bazar cuyas Mercancías son todas una mentira,
+BIRDS 1:433 O nunca valen el Precio al que las compran: / Un Monstruo de muchas cabezas que, abastecido
+BIRDS 1:434 Cuanto más rápido, más rápido queda insatisfecho; / Así como uno, oyendo a un rico Necio un día
+BIRDS 1:435 A Dios por aún otra Bendición orar, / Le mandó no cansar más al generoso Cielo
+BIRDS 1:436 Por Vida para alimentar, sino Muerte para apagar, el Fuego. / ¿Y qué son todas las Vanidades y Artimañas
+BIRDS 1:437 Con las que el falso Mundo se adorna y sonríe / Para arrastrar a los Hombres a su regazo de ramera?
+BIRDS 1:438 Lujurias de la Carne que minan Alma y Cuerpo, / Y, derritiendo el Alma en lujuria carnal,
+BIRDS 1:439 Incluso aquello por lo que es sacrificada disgusta: / O Lujuria de Gloria mundana, más hueca
+BIRDS 1:440 Que el Tambor golpeado a la Puerta del Sultán, / Y fluctuando con el Aliento del Hombre
+BIRDS 1:441 Como el Estandarte Vano ondeando en la Vanguardia. / Y Lujuria de Oro, quizá de las Lujurias la peor;
+BIRDS 1:442 El Ídolo mal creado más maldito / Que entre el Hombre y Aquel que lo hizo se sitúa:
+BIRDS 1:443 El Criminal que con manos suicidas / Él suda para desenterrar y rescatar de su Tumba,
+BIRDS 1:444 Y pone en libertad para hacerse su Esclavo. / Porque miren, a qué peor que el olvido han ido
+BIRDS 1:445 Algunos a quienes el Mundo engañador más adoró. / Faraón probó la Gloria: y sus Carros se ahogaron:
+BIRDS 1:446 Karun con todo su Oro se fue bajo tierra: / Se derrumbó Nembroth con su aérea Escalera:
+BIRDS 1:447 Schedad entre sus Rosas vivió, ¡pero dónde! / «Y así como el Mundo de sus víctimas se alimenta,
+BIRDS 1:448 Así Ella misma baja por el Camino que guía. / Porque todos sus falsos atractivos son los Hilos
+BIRDS 1:449 Que la Araña de su Entraña hila, y extiende / Como Hogar y coto de caza: Y dentro de poco
+BIRDS 1:450 Se lanza a la señal debida sobre la Mosca enredada, / La agarra, la desalada, y le drena la Vida, y deja
+BIRDS 1:451 El Cadáver oscilante, y enseguida vuelve a tejer / Su Tela: cada Víctima añadiendo a la reserva
+BIRDS 1:452 De Entraña envenenada para enredar más. / Y así Ella se hincha en Gloria: hasta que un Día
+BIRDS 1:453 El Amo de la Casa, pasando por ese camino, / Lo percibe, y con un floreo de su Escoba
+BIRDS 1:454 De Tela y Mosca y Araña limpia la Habitación. / «Miren, caído a través de la Puerta del Nacimiento Mortal,
+BIRDS 1:455 El Alma Caballeresca desciende del Cielo a la Tierra; / Comienza su Carrera, pero apenas siente la Silla,
+BIRDS 1:456 Cuando un repugnante Diablillo desde la distancia se desliza, / Y, por más que se doble, alrededor de sus Talones
+BIRDS 1:457 Más cerca y siempre más cerca en círculos se arrastra, / Luego, medio invitado, salta a la Silla,
+BIRDS 1:458 Se aferra alrededor del Jinete, y, una vez allí, en vano / El más fuerte se esfuerza por expulsarlo de nuevo.
+BIRDS 1:459 En la Infancia apenas asoma la Hoja del Mal, / Que la Juventud eleva a Lujuria, Furia y Voluntad propia:
+BIRDS 1:460 Y, a medida que el Hombre se enfría al Deseo sensual, / La Ambición lo atrapa con un Fuego igual de feroz;
+BIRDS 1:461 Hasta que la Vejez lo envía con una última Lujuria / De Oro, a guardarlo donde lo encontró: en el Polvo.
+BIRDS 1:462 Vida en ambos extremos tan débil y constreñida, / ¿Cómo debería ese Diablillo del Pecado ser muerto o encadenado?
+BIRDS 1:463 ¡Y ay de aquel que alimenta a la odiosa Bestia / Que de su Alimentador hace un festín posterior!
+BIRDS 1:464 Conocemos al Lobo: por Estratagema y Fuerza / Podemos cazar al Tigre: pero ¿qué Recurso
+BIRDS 1:465 Contra la Peste que descuidadamente empollamos dentro, / Luego, creciendo, mimamos hasta convertirla en Pecado pleno
+BIRDS 1:466 Con el propio yo del Alma: incluso, como dijo el sabio, / Alimentando al mismo Diablo con el propio Pan de Dios;
+BIRDS 1:467 Hasta que el Señor su Generosidad mal aplicada / Resienta, y nos expulse totalmente de su Lado?
+BIRDS 1:468 Porque si el Galgo al que un Sultán alimentó, / Y con una cuerda enjoyada llevó de caza,
+BIRDS 1:469 Se volviera en el Camino a roer alguna Cosa repugnante / Y gruñera a Aquel que tiraba de la cuerda de seda,
+BIRDS 1:470 ¿No se cansaría pronto su Señor de la Disputa, / Y soltaría a la Bestia incorregible?
+BIRDS 1:471 «No, si uno quisiera seguir, y sin Cadena, / Al único Maestro verdaderamente digno del Dolor,
+BIRDS 1:472 Debe cuidarse, no sea que, encariñándose demasiado / Incluso con el Vínculo más consagrado de la Vida,
+BIRDS 1:473 Obstruyamos nuestros Pasos al Mundo más allá. / Como aquel viejo Jefe árabe, que confesó
+BIRDS 1:474 Su alma por dos Cosas demasiado Amadas poseída: / Aquel único Hijo suyo, y aquel único Potro
+BIRDS 1:475 Descendiente del Rayo del Profeta. / “Y bien podría entregar el último”, dijo,
+BIRDS 1:476 “A quien me trajera Palabra de que el Niño estaba muerto”. / Y si tan vano es el brillante Pez que obtenemos,
+BIRDS 1:477 Cuánto doblemente vano adorar la Red, / Llamada Vida, que los arrastra, remendando este fino
+BIRDS 1:478 Tejido de Respirar hacia fuera y Respirar hacia dentro, / Y así, economizando cada miserable Hilo,
+BIRDS 1:479 Prolongar el mismo terror de la Muerte que tememos, / Porque como la Gota de lluvia desde la esfera de Dios
+BIRDS 1:480 Caída por un tiempo en el Terrón Mortal, / Tan poco hace de su Tiempo asignado
+BIRDS 1:481 Para volver a sublimarse a su Cielo, / Que solo sirve para saturar su Arcilla
+BIRDS 1:482 Con Amargura que no pasará». / Un día el Profeta en la Orilla de un Río,
+BIRDS 1:483 Sumergiendo sus Labios en el Canal, bebió / Un Trago tan dulce como la Miel. Entonces vino
+BIRDS 1:484 Uno que un Cántaro de barro del mismo / Sacó, y bebió: y después de una corta estancia
+BIRDS 1:485 Bajo la Sombra, se levantó y siguió su Camino, / Dejando su Cuenco de barro. En el cual, de nuevo
+BIRDS 1:486 Sediento, el Profeta del Río sacó, / Y bebió: pero el Agua que subió
+BIRDS 1:487 Dulce desde la Corriente, se bebió amarga desde la Copa. / Ante lo cual el Profeta, con tranquila Sorpresa,
+BIRDS 1:488 Para Respuesta volviendo al Cielo sus Ojos, / Los Labios de Barro del Recipiente con Respuesta corrieron:
+BIRDS 1:489 «La Arcilla de la que estoy hecho una vez fue Hombre, / Que muriendo, y resuelto en la misma
+BIRDS 1:490 Tierra borrada de la que vino, / Fue para el Alfarero excavado, y perseguido a su vez
+BIRDS 1:491 A través de larga Vicisitud de Cuenco y Urna: / Pero comoquiera que fuera moldeado, aún el Dolor
+BIRDS 1:492 De aquella primera Angustia mortal retendría, / Y moldeado, y remoldeado, por Mil años
+BIRDS 1:493 Convertiría el Agua más dulce en Lágrimas». / ¿Y después de la Muerte? Eso, por más que lo eludamos,
+BIRDS 1:494 Vendrá, y con ella traerá su Día Posterior, / Porque incluso como Yusuf (cuando su Hermandad
+BIRDS 1:495 Subió de Egipto a comprar Maíz, y se situó / Ante su Hermano en su elevado Lugar,
+BIRDS 1:496 Sin conocerlo, por un Velo ante su Rostro) / Golpeó su Copa Mística, que enseguida entonces
+BIRDS 1:497 Hizo sonar su Historia a aquellos diez culpables: / No solo a ellos, sino a cada uno;
+BIRDS 1:498 Todo lo que haya dicho y pensado y hecho, / Desenterrado con el Cuerpo volará hacia arriba,
+BIRDS 1:499 Y se reunirá en la Copa invertida del Cielo, / Que, golpeada por el Dedo de Dios, contará toda
+BIRDS 1:500 La Historia por la cual debemos mantenernos o caer. / Y aunque caminemos este Mundo como si detrás
+BIRDS 1:501 No hubiera Juicio, o el Juez estuviera medio ciego, / Tengan cuidado, porque Aquel con quien tenemos que tratar
+BIRDS 1:502 Ve más que el Lince, vive más que el Fénix también. / Así el Sultán Mahmud, llegando Cara a Cara
+BIRDS 1:503 Con números más poderosos de la raza morena, / Juró que si Dios le daba la batalla,
+BIRDS 1:504 El Pueblo Derviche de Dios todo el Botín tendría. / Y Dios le dio la Batalla; y el Fruto
+BIRDS 1:505 De una gran Conquista llegando a calcularse, / Un Murmullo a través del Ejército del Sultán se agitó,
+BIRDS 1:506 No fuera que, mal comprometido a una palabra apresurada, / El Shah derrochara en una prole ociosa
+BIRDS 1:507 Lo que debería ser de aquellos que lo ganaron con su Sangre, / O fuera a llenar las Arcas del Estado.
+BIRDS 1:508 Así el Alma de Mahmud comenzó a vacilar: / Hasta que mirando alrededor con Duda de lado a lado,
+BIRDS 1:509 A un Zelote delirante en la Multitud espió, / Y lo llamó e hizo traer ante su Rostro,
+BIRDS 1:510 Y, contándoselo, le mandó arbitrar el caso. / Quien, habiendo escuchado, dijo: «El Asunto es claro:
+BIRDS 1:511 Si Tú y Dios nunca hubieran de nuevo / De tratar juntos, róbale su parte:
+BIRDS 1:512 Pero si por casualidad debieran, entonces ¡ten cuidado!» / Así habló el Tajidar: pero el Miedo y la Duda
+BIRDS 1:513 Entre las Aves en Susurros anduvieron: / Grande era su Necesidad: y Socorro debía buscarse
+BIRDS 1:514 A cualquier Riesgo: a cualquier Rescate comprado: / Pero tal Monarca, mayor que Mahmud
+BIRDS 1:515 ¡El Grande mismo! ¿Por qué, cómo debería ser cortejado / Para escucharlas? Ellas también han venido
+BIRDS 1:516 Oh tan repentinamente, y sin preparación desde casa, / Sin Oro, o Joya, o cosa rica
+BIRDS 1:517 Para llevar con ellas a tan gran Rey, / ¡Pobres Criaturas! con la vieja y carnal Ceguera,
+BIRDS 1:518 A pesar de todo lo dicho, tan espesa sobre la Mente, / Ideando cómo podrían congraciarse para lograr
+BIRDS 1:519 Acceso, como ante algún Potentado terrenal. / «Que quien con este Monarca quiera tratar
+BIRDS 1:520 Traiga el Polvo de Oro de una larga Peregrinación: / El Rubí de un Corazón sangrante, cuyos Suspiros
+BIRDS 1:521 Respiran más que Incienso de Ámbar al morir; / Y mientras en desnuda Mendicidad se sitúa,
+BIRDS 1:522 Espere la Túnica de Honor de sus Manos». / Y, como ningún don este Soberano recibe
+BIRDS 1:523 Salvo el mero Alma y el Yo de quien da, / Así que esa Alma no busque otra Recompensa
+BIRDS 1:524 Que la Presencia de su Señor Soberano». / Y como sus Oyentes parecían estimar
+BIRDS 1:525 Su Escala de Gloria desde Mahmud el Grande, / Una simple Historia del Sultán contó,
+BIRDS 1:526 Cómo mejor un súbdito con su Shah se envalentonó: / Una noche Shah Mahmud, que había estado últimamente
+BIRDS 1:527 Algo indispuesto por Asuntos de Estado, / Paseó por las Calles disfrazado, como solía hacer,
+BIRDS 1:528 Y, llegando a los Baños, allí en el Conducto / Vio al pobre Compañero que alimentaba el Horno
+BIRDS 1:529 Sentado junto a su Jarra de agua y Pan. / Mahmud entró, se sentó, sin pedir tomó
+BIRDS 1:530 Y probó el Pan y la Copa no probados, / Diciéndose dentro: «Escatima solo un poco,
+BIRDS 1:531 Y, por el Señor, tu Cabeza pagará por ello». / Así, habiendo descansado, calentado y satisfecho
+BIRDS 1:532 Él mismo sin una Palabra de ningún lado, / Al fin el caprichoso Sultán se levantó para irse.
+BIRDS 1:533 Y entonces por fin su Anfitrión rompió el silencio: «¿Así? / ¿Estás satisfecho? Bien, Hermano, cualquier Día
+BIRDS 1:534 O de noche, recuerda, cuando vengas por este Camino / y quieras un poco de Provisiones — pues, tú
+BIRDS 1:535 eres bienvenido, y si no — pues, bienvenido también». — / El Sultán quedó tan divertido con el capricho
+BIRDS 1:536 de este singular Entretenimiento y de aquel / que lo ofreció, que muchas noches más
+BIRDS 1:537 el Fogonero y el Shah se reunieron en ese tono — / hasta que, habiendo el pobre Compañero superado la Prueba
+BIRDS 1:538 de la verdadera Camaradería, Mahmud confesó / una noche al Sultán que había sido su Huésped:
+BIRDS 1:539 y en recompensa por la escasa Dádiva / que el Pobre ofreció con un alma tan grande,
+BIRDS 1:540 le pidió que solicitara cualquier Merced que deseara / un Trono — si lo quería, así lo tendría.
+BIRDS 1:541 El Pobre besó el Polvo, y «Todo», dijo, / «lo que pido es lo que soy y donde estoy;
+BIRDS 1:542 si solo el Shah de vez en cuando viene / como ahora y me ve en el humilde Hogar
+BIRDS 1:543 que su presencia convierte en palacio, y mi propio / pobre Conducto, más real que el Trono de otro».
+BIRDS 1:544 Así habló el alegre Cuento: y, al escucharlo, / de nuevo el Corazón bajo la Pluma se estremeció:
+BIRDS 1:545 de nuevo olvidó el Peligro y las Penas / del largo Viaje ante su glorioso Final: —
+BIRDS 1:546 «Aquí en verdad todo era Pobreza, Desesperación / y miserable Destierro — pero allí
+BIRDS 1:547 Aquel, más que Mahmud, por no más que una Oración / los restauraría a su antiguo Lugar,
+BIRDS 1:548 y sobre sus Hombros arrojaría su Manto de Gracia». / Batieron sus Alas, encendidos por ser probados
+BIRDS 1:549 y demostrar de qué verdadero Metal estaban hechos, / aunque desfigurados, y carentes del verdadero Anillo
+BIRDS 1:550 y la Inscripción de su legítimo Rey. / «¡El Camino! ¡El Camino!», en incontables voces gritó
+BIRDS 1:551 la Hueste — «¡El Camino! ¿y quién será nuestro Guía?» / Y ellos mismos «¡El Tajidar!» respondieron:
+BIRDS 1:552 sin embargo, para estar doblemente seguros de que la Voz / del Cielo coincidía con la Elección del Pueblo,
+BIRDS 1:553 debían echarse suertes; y aquel sobre quien recayera / la Mano del Cielo — juraron seguirlo sin dudar.
+BIRDS 1:554 Resuelto esto, y una vez más calmado el Alboroto, / una vez más la Expectación mantuvo a la Hueste en Silencio,
+BIRDS 1:555 mientras, Tribu por Tribu, las Aves echaban su suerte; / y ¡miren! sobre el Tajidar recayó.
+BIRDS 1:556 Entonces, alzándose de nuevo en amplia y alta / Circunferencia de alas que enredaban el cielo
+BIRDS 1:557 «¡El Tajidar! ¡El Tajidar!», gritan — / «¡El Tajidar! ¡El Tajidar!», con Él
+BIRDS 1:558 estaba el Cielo, ¡y lo seguirían en Vida y Miembros! / Luego, revoloteando una vez más hasta sus Lugares,
+BIRDS 1:559 sobre su Cabeza pusieron la Corona Real / como Khalif de su Khalif tanto tiempo perdido,
+BIRDS 1:560 y Capitán de su Hueste ahora arrepentida; / y colocándolo en alto, y pedido Silencio,
+BIRDS 1:561 el Tajidar, instalado en el trono-púlpito, / su Voz en una lengua de Trompeta tan clara
+BIRDS 1:562 que toda la Multitud alada pudiera oír / alzó, para proclamar el Orden y la Disposición
+BIRDS 1:563 de la Marcha; lo cual, a muchos asustó — sí, / el Corazón de Multitudes al comienzo quebró,
+BIRDS 1:564 pero por debida Preparación debía decirse. / — Un Camino en verdad que nunca Ala antes
+BIRDS 1:565 voló, ni Pie pisó, ni Corazón imaginó — sobre / Desiertos sin agua — Aguas donde no hay Orilla —
+BIRDS 1:566 Valles que comprenden Montañas altas como nubes: estos / a su vez sus Valles más profundos que los Mares:
+BIRDS 1:567 cuyo Polvo son todo Víboras, y cuyo vapor Fuego: / donde todos los Elementos una vez hostiles conspiran
+BIRDS 1:568 para volver el Alma contra sí misma, y desgarrar / el Valor en Terror — la Esperanza en Desesperación,
+BIRDS 1:569 y Locura; Terrores, Pruebas, para hacer extraviarse / o Detenerse donde la Muerte acecha al vagar o demorarse:
+BIRDS 1:570 donde, cuando medio muerto de Hambre, Fatiga y Calor, / era Muerte en verdad descansar, o beber, o comer.
+BIRDS 1:571 Un Camino que aún crecía en Autosacrificio / a medida que avanzaba: aún resonando con los Gritos
+BIRDS 1:572 y Gemidos de quienes aún no habían prevalecido, / y blanqueando con los Huesos de quienes fracasaron:
+BIRDS 1:573 donde, casi todo resistido, quizá para ganar / Nada: y, ganando, nunca regresar. —
+BIRDS 1:574 Y primero el VALLE DE LA BÚSQUEDA: un Laberinto sin fin, / que se ramifica en innumerables Caminos
+BIRDS 1:575 todos cortejando la Entrada: pero uno correcto: y este / acosado por Trampas, Abismos y Precipicios,
+BIRDS 1:576 donde el Polvo son Brasas, el Aire un granizo ardiente, / a través del cual con Ojos cegados y Pies sangrantes
+BIRDS 1:577 el Peregrino tropieza, con el Aullido de la Hiena / alrededor, y la Serpiente siseante, y el Ghoul mortal,
+BIRDS 1:578 cuya Presa cae si es tentado solo a decaer, / o si a vagar hambriento lejos del Grupo
+BIRDS 1:579 por fruta que se vuelve cenizas en la Mano, / Agua que al alcanzarse retrocede en la Arena.
+BIRDS 1:580 La única palabra es «¡Adelante!», el Guía a la vista, / tras él, sin desviarse ni a izquierda ni a derecha,
+BIRDS 1:581 tú mismo tu propio Alimento de Día, / de noche tu propio Ser tu Caravasar.
+BIRDS 1:582 Hasta que de pronto, quizá cuando más sometido / y desesperado, el Corazón será renovado
+BIRDS 1:583 cuando, profundo en total Oscuridad, por un Destello / de Gloria desde el lejano y remoto Harim,
+BIRDS 1:584 que, con un apenas consciente Golpe de Cambio, / iluminará al Peregrino hacia la Cordillera
+BIRDS 1:585 del CONOCIMIENTO: donde, si más fuerte y más pura / la Luz y el Aire, aún más difícil de soportar;
+BIRDS 1:586 y si, quizá, el Apoyo más seguro, / más difícil seguir el paso de un Guía ágil,
+BIRDS 1:587 menos por camino perdido que por zancada insuficiente — / aún tentado por falsas Muestras fuera de la Senda,
+BIRDS 1:588 y por falsas Voces llamado a un lado o atrás, / que resuenan desde el Pecho, como si ganado
+BIRDS 1:589 el Fin del Viaje cuando apenas ha comenzado, / y no un Pico de Montaña alcanzado con Fatiga
+BIRDS 1:590 sino que muestra una cima aún más alta por ganar. / Por tanto, aún ¡Adelante, Adelante! El Amor que encendió
+BIRDS 1:591 primero tu búsqueda, por la Búsqueda tan reinspirado / que el Espíritu la carga carnal
+BIRDS 1:592 quemará, y te dará dobles alas en el Camino; / que si estuvieras llamando a la misma Puerta
+BIRDS 1:593 del Cielo, aún gritarías por Más, Más, ¡Más! / Hasta que asome el Pico de la Montaña de Kaf envuelto
+BIRDS 1:594 en Niebla — incierto aún si Montaña o Nube, / pero donde el Peregrino comienza a oír la Marea
+BIRDS 1:595 de ese único Mar en el que los Siete se sumergen; / y no solo los Siete Mares: sino las siete
+BIRDS 1:596 y autoenvueltas Esferas de la Tierra y el Cielo — / sí, los Dos Mundos, que ahora como Cuadros duermen
+BIRDS 1:597 sobre su Superficie — pero cuando una vez lo Profundo / de su largo Sueño comienza a agitarse y mecerse —
+BIRDS 1:598 bajo la Tempestad serán barridos / con todas sus Fases y Fenómenos:
+BIRDS 1:599 no solo Materia insensible, sino combinada / con Vida en todas las Variedades de Tipo;
+BIRDS 1:600 sí, incluso las Formas abstractas que Espacio y Tiempo / llaman los hombres, y Bien y Mal, Virtud y Crimen,
+BIRDS 1:601 y todos los diversos Credos como aquellos que cayeron / antes que ellos, Musulmán e Infiel
+BIRDS 1:602 se derretirán del Rostro del Ser, / cancelados y barridos como Sueños ante el Día.
+BIRDS 1:603 Así has visto al Astrólogo preparar / su mística Tabla lisa de arena, y allí
+BIRDS 1:604 inscribir sus místicas figuras, Cuadrado y Trino, / Círculo y Pentagrama, y signo celestial
+BIRDS 1:605 de Estrella y Planeta: de cuyo Ocaso y Salida, / Encuentro y Diferencia, profetiza;
+BIRDS 1:606 y, habiéndolo hecho, con su Dedo limpio / las borra como si nunca hubieran sido.
+BIRDS 1:607 Así es cuando se alcanza la Meseta del Uno / y la Maravilla: ardiendo con un Sol tan feroz
+BIRDS 1:608 de Unidad que ciega mientras revela / el Universo que en un Punto se congela,
+BIRDS 1:609 así, aturdido con total Revelación, se tambalea / el Peregrino, cuando esa Casa de apariencia Doble,
+BIRDS 1:610 contra cuyas Vigas mucho tiempo había rozado sus Cejas, / se desmorona y agrieta ante ese Mar, cuya cercana
+BIRDS 1:611 y más cercana Voz ahora abruma su Oído. / Hasta que cegado, ensordecido, enloquecido, ebrio de duda
+BIRDS 1:612 de todo dentro de Sí mismo como todo fuera, / no, si existe un Fuera, o no,
+BIRDS 1:613 o un Dentro que duda: y si es así, ¿qué? — / Así parecerá el desconcertado Peregrino
+BIRDS 1:614 cuando más cerca de despertar, más profundamente en Sueño, / y más oscuro junto al Amanecer; y perdido lo que tenía
+BIRDS 1:615 cuando Todo se encuentra: y justo cuando cuerdo, completamente Loco — / como quien habiendo encontrado la Llave una vez más
+BIRDS 1:616 regresa, y ¡miren! no puede encontrar la Puerta / con la que tropieza — Así el Peregrino se detiene
+BIRDS 1:617 un momento en el Umbral — con Manos alzadas / llama al eterno Saki por un Trago
+BIRDS 1:618 de Luz de la Única Esencia: el cual, una vez bebido, / se sumerge de cabeza: y todo está bien
+BIRDS 1:619 con quien nunca más regresa para contar. / Siendo tal entonces la Carrera y tal la Meta,
+BIRDS 1:620 juzga si no debes Cuerpo y Alma a la vez / con Meditación, Vigilia y Ayuno preparar.
+BIRDS 1:621 Pues quien consume su cuerpo hasta un Cabello / asirá los Rizos de la Verdad: y quien ora
+BIRDS 1:622 a los Buenos Ángeles en su Ministerio acecha: / y al Vigilante de Medianoche en los Pliegues
+BIRDS 1:623 de su propia Oscuridad Dios Todopoderoso sostiene. / Quien quiera prosperar aquí debe despojarse
+BIRDS 1:624 del Mundo, y tomar la Túnica y el Morral del Derviche: / y al ir debe reunir de todos Lados
+BIRDS 1:625 Ambiciones irrelevantes, Lujurias y Orgullos, / Gloria y Oro, y Deseo sensual,
+BIRDS 1:626 con qué construir la Pira fundamental / de la Autoaniquilación: y arrojar en ella
+BIRDS 1:627 todas las viejas Relaciones y Consideraciones de Parentesco / y País: y, la Pila con este perplejo
+BIRDS 1:628 Mundo como plataforma, desde las Fábulas del Siguiente / elevarla hacia la Culminación, con los desgarrados
+BIRDS 1:629 Harapos y Tegumentos de Credos gastados; / y coronar la vertiginosa Cumbre con el Pergamino
+BIRDS 1:630 de la Razón que en humo turbio rodará / sobre el verdadero Autosacrificio del Alma:
+BIRDS 1:631 (pues tal fue su Oración — «Oh Dios, Tú / con toda mi Riqueza en el otro Mundo dota
+BIRDS 1:632 a mis Amigos: y con mi Riqueza en este a mis Enemigos, / hasta que, en bancarrota en tus Riquezas, yo repose!»)
+BIRDS 1:633 Luego, completada toda la Pila del Botín / de ambos Mundos — al fin arrójate a Ti mismo,
+BIRDS 1:634 y con la antorcha de la Autonegación enciéndela; / y siempre que las Llamas suban alto y más alto,
+BIRDS 1:635 con Gritos de agonizante Gloria aún / todo ese Yo «quema lo que quemarse quiera»,
+BIRDS 1:636 dejando el Fénix que ningún Fuego puede matar / para surgir de sus propias Cenizas encendidas — no,
+BIRDS 1:637 él mismo una Chispa inextinguible / del Ser, ahora bajo cenizas de tierra oscura,
+BIRDS 1:638 trascendiendo estas, al fin a Sí mismo trasciende / y con la Única Esencia Eterna se mezcla.
+BIRDS 1:639 Las Polillas habían estado mucho tiempo exiliadas de la Llama / que adoran: así a solemne Consejo vinieron,
+BIRDS 1:640 y votaron que Una de ellas por Suerte fuera enviada / a encontrar su Ídolo. Una fue elegida: fue.
+BIRDS 1:641 Y después de un largo Circuito en pura Penumbra, / viendo, pensó, la VELA en una Habitación
+BIRDS 1:642 voló de vuelta enseguida para decirlo. Pero el jefe / de Mothistan despreció tan leve Creencia,
+BIRDS 1:643 y envió otro Mensajero, que voló / hasta la Casa, entrando por la ventana, a través de
+BIRDS 1:644 la Llama misma; y de vuelta trae el Mensaje, / sin aún señal de Conflicto en sus alas.
+BIRDS 1:645 Entonces fue una Tercera, y espoleada por verdadero Deseo, / sumergiéndose enseguida en el fuego sagrado,
+BIRDS 1:646 plegó sus Alas dentro, hasta que se volvió / un Color y una Sustancia con la Llama.
+BIRDS 1:647 Solo conocía la Llama quien en ella ardió; / y solo Él podía contar quien nunca regresó para contar.
+BIRDS 1:648 Después de declarar lo que de esto declarado / debía ser, que todos los que fueran debían estar preparados,
+BIRDS 1:649 desde su alta Estación cesó el Tajidar — / y ¡miren! los Terrores que, cuando contados de lejos,
+BIRDS 1:650 parecían solo Sombras de un Sol de Mediodía, / ahora que la Cosa contada debía hacerse,
+BIRDS 1:651 alargándose en los del Día que cierra / avanzaron a total Oscuridad: y la Consternación
+BIRDS 1:652 como Noche sobre el silenciado Mar de Plumas yació, / antes tan exaltada — «¡Tan terrible Senda!
+BIRDS 1:653 ¡Sin fin — o, al terminar, nunca volver! — / ¡Nunca al País, la Familia o el Amigo!» —
+BIRDS 1:654 ¡en verdad no es arco fácil de tensar para Aves! — / Incluso mientras hablaba, cuántas Alas y Crestas
+BIRDS 1:655 se habían escabullido a distantes Bosques y Nidos; / otras de nuevo en Preparación gastaron
+BIRDS 1:656 la poca Fuerza que tenían, y nunca fueron: / y otras, después de debida preparación —
+BIRDS 1:657 cuando se alzó el Velo de ese primer Valle / de cuyo desolado Desierto de Oscuridad sopló
+BIRDS 1:658 un Sarsar, ya bordeado de Llamas o Nieves, / que de Raíz a Punta sus Plumas congeló —
+BIRDS 1:659 se alzó una Multitud que por encima / un momento oscureció, luego por todos lados huyó,
+BIRDS 1:660 reduciendo la Caravana reunida del Mundo / a menos de la mitad del Número que comenzó.
+BIRDS 1:661 De quienes no huyeron, algunos en Pavor y Duda / se sentaron sin moverse: otros que partieron
+BIRDS 1:662 con fuerza espumosa, o estúpidamente resignados, / antes de una Legua, se alejaron volando o quedaron atrás.
+BIRDS 1:663 Y comoquiera que los más Valientes y Fuertes / en Valor, Ala o Sabiduría avanzaran,
+BIRDS 1:664 aún Legua tras Legua el Camino estaba más espesamente cubierto / por el rápido follaje caído de los Muertos:
+BIRDS 1:665 algunos agotados por Viajar sobre Ola y Tierra; / quemados, congelados, muertos de Sed, o ahogados al beber.
+BIRDS 1:666 Hambrientos, o envenenados con la Comida al encontrarla: / por Cansancio, o Hambre, o Pavor
+BIRDS 1:667 seducidos a detenerse o extraviarse, se volvían Bocado / de Tigre que aúlla alrededor o Serpiente siseante,
+BIRDS 1:668 o Cocodrilo que los miraba desde el Lago: / o locos delirantes, o en desesperación suicidas:
+BIRDS 1:669 o matándose unos a otros por un Grano: — / hasta que de la poderosa Hueste que emplumó la Cúpula
+BIRDS 1:670 del Cielo y el Suelo de la Tierra al dejar el Hogar, / un Puñado llegó y trepó por las Rodillas
+BIRDS 1:671 de Kaf cuyos Pies se sumergen en los Siete Mares; / y de los pocos que por sus laderas boscosas
+BIRDS 1:672 de Luz y Oscuridad donde La Presencia se oculta, / solo Treinta — treinta cosas desesperadas y harapientas,
+BIRDS 1:673 medio muertas, apenas con una Pluma en sus Alas, / aturdidas, cegadas, ensordecidas con el Choque y el Frenesí
+BIRDS 1:674 de Roca y Mar colapsando en un Resplandor / que convirtió el Sol en Ceniza — cayeron sobre
+BIRDS 1:675 el Umbral del Eterno Uno, / con apenas suficiente Vida en cada una para gritar,
+BIRDS 1:676 a AQUELLO que todo absorbía— Y de pronto / destelló un Heraldo alado de Llama
+BIRDS 1:677 y Lengua de Fuego, y «¿Quién?» y «¿De dónde vienen?» / ¿Y por qué?», demandó. Y el Tajidar
+BIRDS 1:678 por los Treinta le respondió — «Somos / esas Fracciones de la Suma del Ser, lejos
+BIRDS 1:679 malgastadas y feamente desfiguradas, que una vez más / golpean por Admisión en la Puerta del Tesoro».
+BIRDS 1:680 A quien el Ángel respondió — «¿No saben / que Aquel que buscan poco le importa quién o qué
+BIRDS 1:681 en Cantidad y Tipo — él mismo la Fuente / del Ser Universal no necesita Cuenta
+BIRDS 1:682 de todas las Gotas que desbordan de su Urna, / en qué Grado salen o regresan?»
+BIRDS 1:683 Entonces gritó el Portavoz: «Sea incluso así: / déjennos solo ver la Fuente de la que fluimos,
+BIRDS 1:684 y, al verla, perdernos en ella!» y, ¡miren! / Antes de que la Palabra fuera pronunciada, o la Lengua
+BIRDS 1:685 de Fuego respondiera, o el Portal se abriera de golpe. / Estaban dentro — estaban ante el Trono,
+BIRDS 1:686 ante la Majestad que se sentaba en él, / pero envuelta en un Resplandor tan insoportable
+BIRDS 1:687 de Gloria que abatió su desconcertada Mirada. / La cual, cayendo hacia abajo, cayó sobre un Pergamino
+BIRDS 1:688 que, como un Relámpago, devolvió a cada uno toda / la pasada Historia medio olvidada de su Alma:
+BIRDS 1:689 como aquel que Yusuf en su Gloria dio / a sus Hermanos como un Escrito que quería que
+BIRDS 1:690 interpretaran; y de un Vistazo, ¡miren / su propio Contrato por su Hermano vendido!
+BIRDS 1:691 Y así con estos pobres Treinta: quienes, avergonzados / en Memoria toda expuesta y Conciencia azotada,
+BIRDS 1:692 por plena Confesión y Autodesprecio arrojaron / los Harapos del Yo carnal que a su alrededor se aferraban;
+BIRDS 1:693 y, sus viejos yoes reconocidos y aborrecidos por sí mismos, / y en la Integridad del Alma revestidos,
+BIRDS 1:694 una vez más se atrevieron desde el Polvo a alzar / sus Ojos — hacia el Trono — hacia el Resplandor,
+BIRDS 1:695 y en el Centro de la Gloria allí / contemplaron la Figura de — Ellos Mismos — como si estuvieran
+BIRDS 1:696 transfigurados — mirándose a Sí Mismos, contemplaron / la Figura en el Trono hecha milagro,
+BIRDS 1:697 hasta que sus Ojos, ellos mismos y Aquello entre / dudaron quién era el Vidente, quién lo Visto;
+BIRDS 1:698 Ellos Aquello, Aquello Ellos: Otro, pero el Mismo: / divididos, pero Uno: de quien vino
+BIRDS 1:699 una Voz de terrible Respuesta, apenas discernida / de cuál a la Aspiración de quién regresó
+BIRDS 1:700 apenas sabían; como cuando un Hombre apartado / responde en voz alta la Pregunta en su Corazón —
+BIRDS 1:701 «El Sol de mi Perfección es un Espejo / en el que de Ver a Ser pasan
+BIRDS 1:702 todos los que, reflejando como reflejados ven / a Sí Mismos en Mí, y a Mí en Ellos: no a Mí,
+BIRDS 1:703 sino todo de Mí que un Ojo contraído / es capaz de abarcar del Infinito:
+BIRDS 1:704 ni tampoco a Sí Mismos: no Yoes, sino del Todo / Fracciones, de las que se separan y adonde caen.
+BIRDS 1:705 Como Agua levantada de lo Profundo, de nuevo / cae en Gotas individuales de Lluvia
+BIRDS 1:706 luego se funde en el Mar Universal. / Todo lo que han sido, y visto, y hecho, y pensado,
+BIRDS 1:707 no Ustedes sino Yo, he visto y sido y obrado: / Yo fui el Pecado que de Mí Mismo se rebeló:
+BIRDS 1:708 Yo el Remordimiento que hacia Mí Mismo obligó: / Yo fui el Tajidar que guió la Senda:
+BIRDS 1:709 Yo fui la pequeña Zarza que los jaló atrás: / Pecado y Contrición — Retribución debida,
+BIRDS 1:710 y cancelada — Peregrino, Peregrinación y Camino, / no fue sino Yo Mismo hacia Mí Mismo: y su
+BIRDS 1:711 Llegada solo Yo Mismo en mi propia Puerta: / quienes en su Fracción de Mí Mismo contemplan
+BIRDS 1:712 a Mí Mismo dentro del Espejo que Yo Mismo sostengo / para verme, y cada parte de Mí
+BIRDS 1:713 que se ve a sí misma, aunque ahogada, siempre verá. / Vengan, Átomos perdidos, a su Centro acérquense,
+BIRDS 1:714 y sean el Espejo Eterno que vieron: / Rayos que han vagado en amplia Oscuridad
+BIRDS 1:715 regresen, y de nuevo en su Sol sumérjanse». — / Este fue el Parlamento de las Aves: y esta
+BIRDS 1:716 la Historia de la Hueste que se extravió, / y de los Pocos que mejor Resultado hallaron;
+BIRDS 1:717 lo cual, ahora relatado, miren, el Suelo / del Habla falta bajo los pies: Pero esto hay que decir —
+BIRDS 1:718 Su Camino es el tuyo — Sigue — y que te vaya bien.

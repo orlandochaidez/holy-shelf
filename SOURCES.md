@@ -1962,3 +1962,6 @@ Tzolk'in & Aztec Tonalpohualli, Egyptian Decans & Dendera,
 Arabic & Medieval Astrology (Abu Ma'shar to Lilly), Nostradamus
 (prophecies examined), Western Modern Astrology (signs, houses,
 Theosophy revival, science debate).
+
+## Esoteric Spanish (v275)
+Shiva Sutras, Vijnana Bhairava, Voice of the Silence and Attar Conference of the Birds translated to clean Mexican Spanish, row-parallel, AI-assisted.
